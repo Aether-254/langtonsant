@@ -1,0 +1,7 @@
+import PeriodicWordFast
+
+namespace LangtonsAnt
+
+theorem fastScan_36_615 : fastScan 36 16777216 (16777216 * 615) = true := by native_decide
+
+end LangtonsAnt
