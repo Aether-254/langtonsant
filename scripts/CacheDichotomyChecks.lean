@@ -1,0 +1,21 @@
+import CacheDichotomy
+
+#print axioms LangtonsAnt.CacheDichotomy.EventCount
+#print axioms LangtonsAnt.CacheDichotomy.BoundedEvents
+#print axioms LangtonsAnt.CacheDichotomy.NoMissFrom
+#print axioms LangtonsAnt.CacheDichotomy.CacheSublinear
+#print axioms LangtonsAnt.CacheDichotomy.miss_nonneg
+#print axioms LangtonsAnt.CacheDichotomy.miss_mono
+#print axioms LangtonsAnt.CacheDichotomy.miss_zero_of_noMiss
+#print axioms LangtonsAnt.CacheDichotomy.noMiss_of_count_bound
+#print axioms LangtonsAnt.CacheDichotomy.boundedEvents_iff_eventually_noMiss
+#print axioms LangtonsAnt.CacheDichotomy.reads_of_key_noMiss
+#print axioms LangtonsAnt.CacheDichotomy.key_future_noMiss
+#print axioms LangtonsAnt.CacheDichotomy.positions_noMiss
+#print axioms LangtonsAnt.CacheDichotomy.periodicTail_of_noMiss
+#print axioms LangtonsAnt.CacheDichotomy.periodicTail_of_boundedEvents
+#print axioms LangtonsAnt.CacheDichotomy.noMiss_of_boundedMemory
+#print axioms LangtonsAnt.CacheDichotomy.noMiss_mono
+#print axioms LangtonsAnt.CacheDichotomy.exists_boundedEvents_iff_periodicTail
+#print axioms LangtonsAnt.CacheDichotomy.sublinear_of_boundedEvents
+#print axioms LangtonsAnt.CacheDichotomy.cacheSublinear_of_periodicTail

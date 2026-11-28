@@ -11,3 +11,4 @@ __pycache__/
 
 # Local workflow notes (not published)
 AGENTS.md
+research/persist-*.md

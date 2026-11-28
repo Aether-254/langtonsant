@@ -1,6 +1,6 @@
 # Lean 形式化状态
 
-更新日期：2026-11-22。各轮旧验证记录按原范围保留，最新一轮的范围见文末“双前沿探索”。
+更新日期：2026-11-28。各轮旧验证记录按原范围保留，最新一轮的范围见文末“双前沿探索”。
 
 ## 当前结论
 
@@ -539,8 +539,8 @@ theorem periodic_tail_eight_le_growth (hs : FiniteSupport s.board) (hP : 0 < P)
 
 **[已证明，纯内核]** `DiagonalMultipleLanes.lean`。对任意 `m ≥ 1`、完整漂移 `(m, −m)` 的自洽字（**不假设最小周期**），按完整平移类（通道）分开的第一内层入射表满足：相邻通道的首次物理返回关系（`adjacent_lane_second_inner_relation`）；第一内层不能有三个连续通道的入射表同为 `1000`（`no_three_consecutive_1000`）；特例 `m = 2` 时两条通道不能都为 `1000`，`m = 1` 时该表不能为 `1000`。正例检查：旋转到 `(2, −2)` 的标准字两条通道分别为 `001` 与 `1000`。
 
-- **来源**：纸面证明由 GPT-6 Astra 在 `research/persist-B-diagonal-m3-2026-11-22.md` 第 1、9 轮给出，是单位对角证明逐通道的推广；未见于已检索的文献（`research/prior-art-survey-2026-11-22.md`）。
-- **边界**：这是局部禁型，不排除任何 `m`；排除 `m ≥ 3` 仍需全局论证（见该日志）。
+- **来源**：纸面证明由 GPT-6 Astra 在本地持久研究日志 B 第 1、9 轮给出，是单位对角证明逐通道的推广；未见于已检索的文献（`research/prior-art-survey-2026-11-22.md`）。
+- **边界**：这是局部禁型，不排除任何 `m`；排除 `m ≥ 3` 仍需全局论证。
 
 ### 两格对角混合尾迹的模 2 缺陷恒等式（2026-11-23）
 
@@ -563,9 +563,9 @@ theorem periodic_tail_eight_le_growth (hs : FiniteSupport s.board) (hP : 0 < P)
 - **来源**：纸面引理为 GPT-6 Astra 第二轮 brainstorm T2（`research/brainstorm2-T2-diagonal-multiples-2026-11-22.md`），Lean 证明由 GPT-6 Astra 完成。
 - **边界**：这只是 T2 排除 `m ≥ 3` 路线的第一步；由方向表对称推出单环、更短周期或矛盾的部分仍未形式化。
 
-### 秩 0 通道：局部归约与标准字见证（2026-11-23，部分）
+### 秩 0 通道：局部归约、环绕恒等式与存在性（2026-11-23）
 
-**[已证明，纯内核；一般定理未完成]** `DiagonalRankZeroLane.lean`。对完整漂移 `(m, −m)` 且顶层占满（`TopOccupied`）的自洽字：每个顶层类长度恰为 1；每条第一内层通道的入射表属于 `100 / 1000 / 001 / 0010`，且前两种的上入口、上出口秩为 `(0, 2)`，后两种为 `(2, 0)`（`first_inner_port_ranks`）；同类中秩 0 的稳定时间严格小于秩 2。另有纯有限求和引理 `early_of_negative_sum`。标准字（旋转到 `(2, −2)`）上验证了顶层占满、两条通道分别为 `001` 与 `1000`、端口相位与稳定时间差 `20 + (−120) = 2·2 − 104`。
+**[已证明，纯内核；局部归约]** `DiagonalRankZeroLane.lean`。对完整漂移 `(m, −m)` 且顶层占满（`TopOccupied`）的自洽字：每个顶层类长度恰为 1；每条第一内层通道的入射表属于 `100 / 1000 / 001 / 0010`，且前两种的上入口、上出口秩为 `(0, 2)`，后两种为 `(2, 0)`（`first_inner_port_ranks`）；同类中秩 0 的稳定时间严格小于秩 2。另有纯有限求和引理 `early_of_negative_sum`。标准字（旋转到 `(2, −2)`）上验证了顶层占满、两条通道分别为 `001` 与 `1000`、端口相位与稳定时间差 `20 + (−120) = 2·2 − 104`。
 
 
 **[已证明，纯内核]** `DiagonalWinding.lean` 补齐 T2 命题 1：`exists_rank_zero_lane`——完整漂移 `(m, −m)`、`m > 0`、顶层占满的任意自洽字（不假设最小周期），第一内层至少一条通道的入射表为 `100` 或 `1000`。两个中间结论：
@@ -588,7 +588,7 @@ theorem periodic_tail_eight_le_growth (hs : FiniteSupport s.board) (hP : 0 < P)
 - `odd_drift_root`：`m` 为奇数时根漂移仍为奇数且 `≥ 3`。
 - 非空泛检查：标准字的 2 次幂（`P = 208`，漂移 `(4, −4)`）自洽，其 104 步根自洽且 104 是最小读周期。
 
-- **来源**：纸面论证为 GPT-6 Astra（`research/persist-B-diagonal-m3-2026-11-22.md` 第 18 轮）；Lean 证明由 GPT-6 Astra 完成，并补出了纸面中略过的朝向恢复。
+- **来源**：纸面论证为 GPT-6 Astra（本地持久研究日志 B 第 18 轮）；Lean 证明由 GPT-6 Astra 完成，并补出了纸面中略过的朝向恢复。
 - **推论**：完整漂移为奇素数倍 `(p, −p)`（`p ≥ 3`，如 `(3, −3)`）的自洽字，所选周期已是最小读周期，直接构成目标 B 的反例；奇数倍 `m ≥ 3` 的自洽字取最小根（`least_root_diagonal`、`odd_drift_root`）后，根的倍数仍为奇数且 `≥ 3`，同样构成反例。（`m = 2` 是素数，但对应标准公路，不是反例。）目标 B 等价于：任意完整漂移 `(m, −m)` 自洽字的最小根，其漂移倍数恰为 2（单位倍数已排除）。这是纸面上的等价改写，未单列为 Lean 定理，也不是目标 B 的证明。
 
 ### `(2, −2)` 的共同时间坐标与秩间隔展开（2026-11-23）
@@ -600,8 +600,8 @@ theorem periodic_tail_eight_le_growth (hs : FiniteSupport s.board) (hP : 0 < P)
 - `boundary_rank_gap_expansion`：通道的带符号边界时间 `Σ charge·η`（向下直穿 `+1`、向上直穿 `−1`、反弹 `0`）按秩做分部求和后的精确展开，末项保留；`chargePrefix_full_eq_counts` 把末项系数还原为实际端口计数。
 - 标准字数据（`decide +kernel`）：例如 `(6, true)` 秩 2→3 的间隔为 232，大于 `2·104`，说明不能假设间隔小于两个周期。
 
-- **来源**：A 日志（`research/persist-A-width-2026-11-22.md`）第 36、37 轮，GPT-6 Astra；Lean 证明由 GPT-6 Astra 完成。
-- **边界**：第 36 轮的完整切口求和式、第 33–35 轮的游程与缺陷计数仍未形式化；不给出宽度上界。
+- **来源**：本地持久研究日志 A 第 36、37 轮，GPT-6 Astra；Lean 证明由 GPT-6 Astra 完成。
+- **边界**：第 36 轮完整切口求和式与第 33–35 轮游程及缺陷计数分别由下方 `WidthCutSum.lean` 与 `WidthDefects.lean` 补齐；均不给出宽度上界。
 
 **[已证明，纯内核]** `WidthCutSum.lean` 补上第 36 轮的 (36.1)：对完整漂移 `(2, −2)` 的自洽字和任意切口 `t`，
 
@@ -699,7 +699,7 @@ ConsistentWord P w  ⟺  对 U 访问过的 p：T_V(p+d) = a_U(p) ⊕ T_U(p+2d)�
   ```
 
   其中 `E_W(N)` 是时刻 `W..N−1` 中“黑读且所读格不在最近 `W` 步读过的格中”的次数（`missCount`）。`black_bound_finiteSupport` 对任意无重复的精确黑格枚举成立。证明：无事件（无失配、无黑格淘汰）区间上，窗口缓存本身按真实蚂蚁规则演化（`cacheState_run`）；相同的长 `W` 读色后缀使缓存相差一个刚体运动（`cacheState_rigid_of_suffix`）；有限棋盘不能在正时间后回到自身的刚体像（`finite_no_rigid_return`：迭代四次得平移回返，即零净增长的有限支撑公路，与增长 ≥ 8 矛盾）。故每 `2^W` 步至少一个事件（`event_bound_suffix`，此步对任意初态成立），再代入缓存收支。状态数确为 `2^W`：后缀只决定缓存到刚体运动，不需要朝向因子。
-- **来源**：纸面论证为 GPT-6 Astra（`research/persist-C-periodic-tail-2026-11-23.md` 第 3 轮）；Lean 证明由 GPT-6 Astra 完成，用刚体回返直接排除重复后缀，绕开了纸面的“抽象预测器循环”。
+- **来源**：纸面论证为 GPT-6 Astra（本地持久研究日志 C 第 3 轮）；Lean 证明由 GPT-6 Astra 完成，用刚体回返直接排除重复后缀，绕开了纸面的“抽象预测器循环”。
 - **边界**：这不证明窗口外黑读稀疏（C-M），也不证明最终周期性。
 
 ### 方向进度预算（C 第 2 会话；2026-11-23）
@@ -717,6 +717,29 @@ E_W(N) ≤ |B_0| + 2L · D_{⌈N/L⌉}
 
 **[已证明，纯内核]** `TimeReversal.lean`、`PeriodicFlux.lean`（C 第 2 会话草稿，GPT-6 Astra；由 DeepSeek V4.1 Flash 并入，仅改命名空间与一处 linter 选项，证明未改）：完整状态时间反演 `reverseC` 是对合、把一步前进共轭为一步后退、保持有限支撑，反演后的运行按逆序读出补色（`read_reverseC_run`）；`axisParity` 沿运行守恒而反演必翻转它，故任何运行状态都不等于自身某状态的反演，也不等于其偶平移，连位姿相同都不可能（`run_pose_ne_translate_reverseC_C`）。仓库已有的 44 步背景字增长为 12、黑输入相位恰为 7 个，有背景实现却不是白背景自洽字（`mixed44_positive_growth_not_white_C`）：正增长加背景实现推不出白背景自洽。
 
+### 缓存失配计数有界与周期尾的等价关系（2026-11-25）
+
+**[已证明，纯内核]** `CacheDichotomy.lean`（审计脚本：`scripts/CacheDichotomyChecks.lean`）。记 `EventCount s W N = missCount s W W (N − W)`，`BoundedEvents s W` 为其对 `N` 一致有界，`NoMissFrom s T W` 为时刻 `T` 起无缓存失配：
+
+- `boundedEvents_iff_eventually_noMiss`：对任意初态 `s`（无需有限支撑），`BoundedEvents s W ↔ ∃ T, NoMissFrom s T W`；由此 `periodicTail_of_boundedEvents` 对任意初态直接由单一窗口失配数有界推出 `PeriodicTail s`。
+- `exists_boundedEvents_iff_periodicTail`：在 `FiniteSupport s.board` 下，`(∃ W, 0 < W ∧ BoundedEvents s W) ↔ PeriodicTail s`（反向需要对 `W` 存在量化，不能固定预先选定的窗口）。
+- `cacheSublinear_of_periodicTail`：有限支撑周期尾必满足存在 `W > 0` 使 `EventCount s W` 次线性（`CacheSublinear s`）。
+- **边界**：反向“失配次线性推出失配有界（`CacheSublinear → PeriodicTail`）”以及任意无限初态上的密度二分并未证明，模块头注释已逐条说明原草稿第 43–44 轮对应推论的缺口。
+
+### 扩展到周期 ≤ 37（P = 36 的块在 Kaggle 上计算）
+
+**[已证明，信任基础同 `Small35`]** `PeriodicNative/Small37.lean`：
+
+```lean
+theorem no_periodic_tail_native37 {s : State} {T P : Nat} {v : Point}
+    (hs : FiniteSupport s.board) (h1 : 0 < P) (h2 : P <= 37) :
+    ¬ HighwayFrom s T P v
+```
+
+- **块的计算**：`P = 36` 的 4096 个分块（`PeriodicNative/P36B0.lean` … `P36B4095.lean`，`fastScan 36 2^24 (2^24·k)`）经 16 个二级聚合模块 `All36G0.lean` … `All36G15.lean` 汇总到 `All36.lean`，由 Kaggle 云端 Linux Lean 4.36.0 实例针对 commit `bbe6e53` 校验源码哈希后并行计算完成，4096 块全部通过、0 失败；运行日志、汇总与 4096 个 `.olean` 的 SHA-256 存于 `data/periodic-native/kaggle-p36-*`。
+- **源码自洽与构建注意**：`P34B*`（1024 个）与 `P36B*`（4096 个）共 5120 个分块 `.lean` 源文件均已纳入版本库以保证干净克隆的依赖完整；但切勿在普通单机直接运行全量 `lake build PeriodicNative`，否则会在本地重算全部原生扫描块。
+- **公理审计**：`propext`、`Classical.choice`、`Quot.sound`，加上恰好 **5481** 个 `*._native.native_decide.ax_*`（`Small` 361 + `P = 34` 1024 + `P = 36` 4096），没有其他公理。
+
 ### 扩展到周期 ≤ 35（P = 34 的块在 Kaggle 上计算）
 
 **[已证明，信任基础进一步扩大]** `PeriodicNative/Small35.lean`：
@@ -730,7 +753,7 @@ theorem no_periodic_tail_native35 (hs : FiniteSupport s.board) (h1 : 0 < P) (h2 
   - 环境：Linux 版 Lean 4.36.0 工具链；源文件与 commit `bbe6e53` 一致，运行前在云端逐个校验了 SHA-256。
   - 结果：1024 块全部通过、0 失败，用时约 6.5 小时。
   - 记录：日志、汇总与 1024 个 olean 的 SHA-256 存于 `data/periodic-native/`。
-- **装配方式**：olean 下载后放入 `.lake/build/lib/lean/PeriodicNative/`，在本机用 `lean` 直接编译 `All34.lean` 与 `Small35.lean`。不要对 `PeriodicNative.P34B*` 运行 `lake build`，否则会在本机重算（约 20 核时）。
+- **装配方式**：1024 个 `P34B*.lean` 源文件已入库；云端生成的 olean 放入 `.lake/build/lib/lean/PeriodicNative/` 后，可在本机用 `lean` 直接编译 `All34.lean` 与 `Small35.lean`。不要对 `PeriodicNative.P34B*` 运行 `lake build`，否则会在本机重算（约 20 核时）。
 - **信任基础**：除 `Small.lean` 已有的部分外，又增加了 1024 个 `native_decide` 公理。这些公理由 Kaggle 上运行的 Lean 编译器与原生代码产生，因此还需要信任该机器如实执行了计算。任何人都可以按 `scripts/kaggle_make_kernel.py` 或 `scripts/gen_periodic_native.py` 重算。
 - **公理审计**：`propext`、`Classical.choice`、`Quot.sound`，加上 1385 个 `*._native.native_decide.ax_*`，没有其他公理。
 - **与已有工作的关系**：Jillhewar 的预印本已用非形式化的穷举排除了周期 ≤ 48（见 `research/related-work.md`），因此本结果的意义仅在于它是 Lean 检查的。
@@ -1214,6 +1237,6 @@ Windows 本地工具链位于 `tools/lean-4.36.0-windows/`，下载自 [Lean 官
 
 新增 `AxisClockObstruction`：排除在全部有限状态上逐步严格增长的横向二周期加性整数时钟，允许任意位置/朝向头部修正。证明用两个不同有限初态的四步轨迹增量相消；没有把它们误认为同一条周期轨道，也不排除非线性或周期尾专用的势函数。
 
-五个模块已加入默认构建。本轮 `lake build` 通过 147 项任务；`D:/langtonsant/scripts/BrainstormChecks.lean` 的 33 项公理检查均只依赖标准三公理的子集。未使用 `sorry`、`admit`、自定义 `axiom`、`unsafe` 或 `native_decide`，未重建重型单黑格或原生枚举目标。详细推导、候选前提和复现命令见 `D:/langtonsant/research/brainstorm-results-2026-11-22.md`。
+五个模块已加入默认构建。本轮 `lake build` 通过 147 项任务；`scripts/BrainstormChecks.lean` 的 33 项公理检查均只依赖标准三公理的子集。未使用 `sorry`、`admit`、自定义 `axiom`、`unsafe` 或 `native_decide`，未重建重型单黑格或原生枚举目标。详细推导、候选前提和复现命令见 `research/brainstorm-results-2026-11-22.md`。
 
 一般有限支撑最终周期化、非对角漂移排除、最小周期完整位移分类，以及周期无关的宽度/回访间隔上界仍未证明。

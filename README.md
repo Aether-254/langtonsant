@@ -5,8 +5,9 @@ Langton's ant, in particular the structure of periodic highways reached from fin
 
 - `drafts/proof-status.md` (in Chinese) lists every result, its trust base and its source.
 - The default libraries `LangtonsAnt` and `PeriodicWords` are pure kernel proofs whose axioms are
-  only `propext`, `Classical.choice` and `Quot.sound`. `scripts/Checks20261123.lean` audits the
-  modules added on 2026-11-23.
+  only `propext`, `Classical.choice` and `Quot.sound`. `scripts/ProofAudit.lean`,
+  `scripts/Checks20261123.lean` and `scripts/CacheDichotomyChecks.lean` audit the core and recent
+  pure-kernel modules.
 - `PeriodicNative` modules use `native_decide` and therefore also trust the Lean compiler; they are
   kept separate and labelled.
 - `SingleBlackEarly` and `SingleBlackFull` are large kernel certificates. Do not build them with
