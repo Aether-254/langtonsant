@@ -1,0 +1,21 @@
+{
+  "title": "Langton's Ant Formalization Frontiers: Pure-Kernel Lean 4 Obstructions, Parametric Bounds, and Certified SAT/LRAT Tooling (v0.1.1)",
+  "upload_type": "software",
+  "description": "Timestamped formalization artifact for Langton's Ant containing 46 compiled pure-kernel Lean 4 modules (19,345 lines, 1,221 theorem/lemma declarations, zero sorry, zero custom axiom, zero native_decide) across five orthogonal research fronts (Fronts A, B, B', C, D), alongside 612 audited pure-kernel core structural theorems and certified CaDiCaL 3.1.0 + cake_lpr LRAT, Cube-and-Conquer, and CUDA verification tooling.",
+  "creators": [
+    {
+      "name": "Aether-254"
+    }
+  ],
+  "keywords": [
+    "Langton's Ant",
+    "Lean 4",
+    "Formal Verification",
+    "Interactive Theorem Proving",
+    "Highway Conjecture",
+    "SAT",
+    "LRAT",
+    "cake_lpr"
+  ],
+  "access_right": "open"
+}
