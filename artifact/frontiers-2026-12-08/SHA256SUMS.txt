@@ -14,7 +14,6 @@ f5928558673bcfd9d294d2ceeafd5538f2804201898533d074dcb3281aaa82bd  artifact/front
 ace01d24803a4eb7934e9dc60c3021c62f801b448a11c6e31dce1e8cf8561677  artifact/frontiers-2026-12-08/persist-b/S45.lean
 700bb65cf69b49a8e8ab25a31c3e072c51b2f62fc9eed8633822f5f70a4177b4  artifact/frontiers-2026-12-08/persist-b/S46Struct.lean
 defcf804154835072b41947faec47eb0a20f0f35e3f274180a5607ccaec27750  artifact/frontiers-2026-12-08/persist-b/S47Sum.lean
-b6894463893c43d50f7a240d7bedf780813c76ee712a37c3822faa3de8b32fae  artifact/frontiers-2026-12-08/persist-b/s125_probe2.lean
 fed979b55b75927a9add374465ea38a34dbc4252ebc13feeb4f68e603abcc7e1  artifact/frontiers-2026-12-08/persist-bprime/BP66Witness44.lean
 c320ccd75deb47e4c7c2f307a6a5d84f764739ae4ee5397631c6706dedaae2a6  artifact/frontiers-2026-12-08/persist-bprime/Round62Core.lean
 88c2b91c21ec90af5132ac01ad3ef72d9b466e516d2f6d2579199347cbf20736  artifact/frontiers-2026-12-08/persist-bprime/Round63Core.lean
@@ -38,8 +37,15 @@ b4190984d7b2869af61575ba9c950d7c5d2457d9f02bf5fd10c3ce09b427d900  artifact/front
 b974b23466498d1f06077f42082250d55cefc0f28827accf283024c7b096da2c  artifact/frontiers-2026-12-08/persist-c/r69_rank_forest.lean
 511d2148bcc146952aeda480639fb65159daea84502751493a25a3b9f8ddd267  artifact/frontiers-2026-12-08/persist-c/r69_rank_gate.lean
 57426adef646c28df0b8edad8e99fbbebf8cffc6bc056fa13f4092d34cdd4487  artifact/frontiers-2026-12-08/persist-c/r69_rank_theta.lean
-62b13c84109d52cebdfed9f48ffd1915a8a42513fa5cb9abd47dae23ef64c8ac  artifact/frontiers-2026-12-08/persist-c/zz.lean
+414b6d5da47781567797dbe1e344ea3415da3c53432b262e33440252e2d22572  artifact/frontiers-2026-12-08/persist-d/Structural29.lean
+f66e5591e8481060d52b7a00736c32ea0067313e27b27e36e6c233a0b1b42832  artifact/frontiers-2026-12-08/persist-d/Structural30.lean
+2f89a466fc362e96e4735e4fe32c88df3f0938532fed7e13692b925b6151fee6  artifact/frontiers-2026-12-08/persist-d/Structural31.lean
+e02cacb8265faec24f876854bb3ca28dc87c0d166c7ddf6034b9a8c56479fae8  artifact/frontiers-2026-12-08/persist-d/Structural32.lean
+ab54312da51c704f883276e5d7e5bc1cee08dc49c5c4f1b3017309c10554fafb  artifact/frontiers-2026-12-08/persist-d/Structural33Gap.lean
 0f6e83d0c54a717783ea14394a45240591dcdea1a33dbac17be75ccde6087d27  artifact/frontiers-2026-12-08/persist-d/Structural33Pot.lean
+01eccf13fd863f957e34da502b3a92e570311f95eb562cdba7dad5065293aabe  artifact/frontiers-2026-12-08/persist-d/Structural34Q1.lean
+20f5aefac2e1259e3cdfe6abfd39630531fb20dfe132d61486312ce6bdce90f5  artifact/frontiers-2026-12-08/persist-d/Structural34Tables.lean
+e72c3dae212bb72cac178a7b7c9e301afe93be837dad81b81f70cfa182589a0b  artifact/frontiers-2026-12-08/persist-d/Structural35A3B.lean
 c00e57f36dba722c27fde1f0ecf4f8f161efc9953b2300257b54260f7be947e5  artifact/frontiers-2026-12-08/tools/cuda-ant/Makefile
 507693c19715d9bae2d5abb4e57c7b8fe07fb033a9807b2d1bb73ba27f09448b  artifact/frontiers-2026-12-08/tools/cuda-ant/ant_gpu.cu
 3d5a9f41f1881d275c1ddcae4057a7a22570f67f264ee6321f6310a3300920f0  artifact/frontiers-2026-12-08/tools/daytona-jobs/job3_front_a_sat.py
