@@ -1,0 +1,1453 @@
+% preprint_v2_2026_12_08.tex
+% Langton's Ant: kernel-checked partial mechanization, with an explicit trust ledger.
+% Target: ITP / CPP / arXiv cs.LO, math.DS.  Draft v2 of 2026-12-08.
+% Compile: pdflatex (twice for \ref).  No external figures; no bibtex required.
+
+\documentclass[10pt,a4paper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[margin=2.2cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage{microtype}
+\usepackage[hidelinks]{hyperref}
+\urlstyle{same}
+\hypersetup{
+  pdftitle={Mechanizing Langton's Ant, Partially: Kernel-Checked Certificates, a Trust Ledger, and Four Equivalences of an Open Conjecture},
+  pdfauthor={Aether-254},
+  pdfsubject={A Lean 4 formalization of partial results on Langton's ant},
+  pdfkeywords={Langton's ant, Lean 4, formal verification, trust base, highway conjecture, certified computation}
+}
+\setlength{\emergencystretch}{8em}
+\tolerance=2500
+\hbadness=10000
+\vbadness=10000
+
+\newcommand{\lean}[1]{\texttt{\detokenize{#1}}}
+\newcommand{\K}{\textsf{[K]}}
+\newcommand{\N}{\textsf{[N]}}
+\newcommand{\SAT}{\textsf{[S]}}
+\newcommand{\LR}{\textsf{[L]}}
+\newcommand{\OPEN}{\textsc{open}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\Nn}{\mathbb{N}}
+\newcommand{\bool}{\mathbb{B}}
+
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{openproblem}[theorem]{Open Problem}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{\bfseries Mechanizing Langton's Ant, Partially:\\
+Kernel-Checked Certificates, a Trust Ledger,\\
+and Four Equivalences of an Open Conjecture}
+\author{Aether-254}
+\date{Draft v2 --- 2026-12-08}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+\noindent
+Langton's ant is a two-dimensional rewriting system whose orbits from finite initial
+boards are universally observed, but never proved, to settle into a period-104
+translation pattern (a \emph{highway}). We report a Lean~4 formalization
+(Lean 4.36.0, no Mathlib, no third-party packages) of a large partial mechanization
+of this phenomenon. The formalization proves that the visited set is infinite from
+\emph{every} board; isolates a reusable highway-continuation certificate and proves
+its induction principle; proves four \emph{characterisation} theorems stating that
+the highway conjecture is equivalent to the eventual existence of such a certificate,
+to the success of an executable detector, to stability under flipping the cell under
+the ant, and to stability under adding one fresh obstacle; certifies the standard
+highway together with the minimality of its read period 104; proves the
+single-black-cell theorem for every position and heading; and constructs finite and
+infinite obstacle families with exact minimal eventual periods, including infinite
+chains that are never eventually periodic.
+
+This v2 refresh adds four upgrades. First, Front~D is unified: the kernel theorem
+\lean{Structural39Universal2a.combined_depth_bound} proves
+\(\max(a+2b,2a-b)\le H\) for every consistent word of drift \((b,-a)\) with
+\(0<b\) and \(2b<a\), with \emph{no} coprimality hypothesis, while
+\lean{Structural40Coprime2a.coprime_depth_bound} strengthens this to \(2a-1\le H\)
+for every \emph{coprime} pair by a Bezout modular potential. A companion theorem,
+\lean{scaled_boundary_no_potential}, exhibits an exact six-step obstruction showing
+why the natural point-potential route cannot yield the stronger all-parameter bound.
+Second, Front~C is corrected rather than inflated: we explicitly demote every
+\(\forall t\) forever-confined corollary as vacuous. The kernel theorem
+\lean{Round73GlobalR2.rank2_confined_core_false} derives \lean{False} from
+\lean{escapes_finite_set}, so those corollaries are true but have unsatisfiable
+premises; the genuinely non-vacuous content is finite-window
+(\lean{Round68Chord}, \lean{Round69Confined} at horizon \(N+2\), and
+\lean{Round70NoStart} with the explicit witness \lean{rUsedUpTo blank 12 = 2}).
+Third, a four-check audit gate over 41 headline theorems sweeps \texttt{\#print axioms}
+and non-vacuity witnesses and reports 0 \lean{sorryAx}, 0 \lean{Lean.ofReduceBool},
+0 \lean{implemented_by} and 0 \lean{unsafe}: \textsc{pass}. Fourth, all 13
+complete-box diagonal-drift periods \(P=14,16,\ldots,38\) now carry LRAT proofs
+accepted by \lean{cake_lpr} (\lean{s VERIFIED UNSAT}), extending the diagonal-drift
+evidence beyond the previous \(P\le37\) native bound while remaining external to Lean.
+
+On top of this library we report five research fronts (A, B, B$'$, C, D) adding
+64 content modules, 38{,}192 lines and 1{,}667 top-level theorem/lemma declarations
+(1{,}302 human-authored after subtracting 365 generated enumeration leaves), together
+with 612 audited core structural theorems. Every result is labelled by its trust
+class: \K{} (Lean kernel only), \N{} (\lean{native_decide}), \SAT{} (bounded-box
+SAT, no proof object), or \LR{} (LRAT checked by a verified checker, but not a Lean
+theorem). \textbf{The general highway conjecture remains open.} Nothing here decides
+it, and no equivalence below is easier than it. We document the trust ledger, the
+artifact, the anti-overclaim boundary, and the one obstruction that all five fronts
+converge on.
+\end{abstract}
+
+\section{Introduction}
+
+\subsection{The rule and the conjecture}
+
+Fix the plane \(\Z^2\). A \emph{board} is a function \(b:\Z^2\to\bool\) (black =
+true), and a \emph{state} is a pair \((p,d)\) with \(p\in\Z^2\) a position and
+\(d\in\{N,E,S,W\}\) a heading. One step of Langton's ant reads the colour of the
+cell under the ant, turns right on black and left on white, flips that cell, and
+moves one cell forward:
+\[
+  (p,d)\longmapsto \bigl(p+\mathrm{step}(d'),\ d'\bigr),
+  \qquad
+  d'=\begin{cases}\mathrm{right}(d), & b(p)=\text{black},\\
+  \mathrm{left}(d), & b(p)=\text{white},\end{cases}
+\]
+with the cell \(p\) flipped. The map is a bijection on finite-support states and is
+universal for computation; it is also the standard example of a system in which
+local simplicity and global intractability coexist.
+
+Empirically, every finite initial board that has been tried produces the same
+asymptotic behaviour: after a finite transient the ant enters a periodic
+\emph{highway} of read period \(104\), translating by \((-2,-2)\) per period. The
+single black cell on an otherwise white plane does so, the blank plane does so
+(from step \(12080\)), and so does every one of the \(2{,}215\) single-black-cell
+states covered by the certificate family of \SAT\ref{sec:single-black}.
+
+\begin{openproblem}[Highway conjecture, informally]\label{op:highway}
+Every finite-support board eventually enters the standard \(104\) highway.
+\end{openproblem}
+
+\noindent
+Problem~\ref{op:highway} is \OPEN. It has been open since 1986 and no proof is known
+to us or, to our knowledge, to anyone. Its difficulty is structural: the rule
+strictly alternates between adding a black cell (on white) and deleting one (on
+black), so no monotone potential decreases, and every ``obvious'' argument by
+well-foundedness fails at the first step. The literature contains strong
+\emph{necessary} conditions, a Java search excluding periods \(\le 48\), and ---
+independently of this work --- a Lean-checked proof of the single-black-cell case;
+\SAT\ref{sec:related} states exactly what is and is not attributable to whom.
+
+\subsection{What this paper is, and what it is not}
+
+This paper is a \emph{partial mechanization with an explicit trust ledger}. It
+contributes:
+\begin{enumerate}[label=(\roman*),leftmargin=2.2em,itemsep=1pt]
+\item a reusable \emph{certificate calculus} in which a finite half-plane agreement
+      condition implies permanent periodic motion, with an induction principle that
+      tolerates arbitrary (even infinite) history outside the protected region;
+\item four \emph{characterisations} of the conjecture as equivalences of identical
+      logical strength, one of which turns the dynamical statement into a statement
+      about a total executable search;
+\item certified concrete instances with \emph{exact}, not merely sufficient,
+      quantities: the minimal read period \(104\) of the standard highway, the exact
+      minimal eventual periods of a parameterised obstacle family, and one
+      \emph{two-sided} onset bound;
+\item a mechanized necessary-condition chain for periodic tails, including
+      \(g\ge 8\) and \(2\mid P\);
+\item five research fronts adding 1{,}667 top-level declarations over 64 content
+      modules that constrain the shape of any eventual highway (Fronts A, B, B$'$,
+      C, D; \SAT\ref{sec:fronts});
+\item a \emph{four-check audit gate} over 41 headline theorems, including explicit
+      non-vacuity witnesses (\SAT\ref{sec:audit});
+\item a \emph{trust discipline} (\SAT\ref{sec:trust}) in which every claim carries one
+      of four labels and the labels are machine-checkable from the artifact.
+\end{enumerate}
+
+It is \emph{not} a proof of Problem~\ref{op:highway}, and it is not a reduction of
+Problem~\ref{op:highway} to anything easier. Each of the four equivalences in
+\SAT\ref{sec:characterisations} preserves logical strength exactly; we say so in the
+same sentence as we state them, because the opposite reading is the single easiest
+way to misrepresent this work.
+
+\subsection{Contributions, with trust classes}
+
+\begin{description}[leftmargin=1.4em,style=nextline,itemsep=2pt]
+\item[Unboundedness, no hypotheses.] \K. The visited set is infinite from every
+  board, and beyond every time \(T\). Formalised as \lean{escapes_finite_set} and
+  \lean{escapes_finite_set_after} in \lean{LangtonsAnt.lean}.
+\item[Certificate calculus.] \K. \lean{HighwayCertificate} with the consequences
+  \lean{.highway}, \lean{.reads}, \lean{.all_bounded} and the entry form
+  \lean{highway_of_entry} (\lean{Highway.lean}).
+\item[Four characterisations.] \K. \lean{eventuallyStandard_iff_enters},
+  \lean{highwayConjecture_iff_detectorEventuallySucceeds},
+  \lean{highwayConjecture_iff_currentCellFlipStability},
+  \lean{highwayConjecture_iff_freshObstacleStability}.
+\item[Exact 104.] \K. \lean{highwaySeed_highway},
+  \lean{highwaySeed_minimal_read_period}, \lean{blank_minimal_read_period}
+  (\lean{StandardHighway.lean}, \lean{BlankHighway.lean}).
+\item[Single black cell.] \K. \lean{singleBlackAt_standard}
+  (\lean{SingleBlackTheorem.lean} over \(2{,}454\) generated cell modules).
+  \emph{Re-certification}: Ke proved this first (\SAT\ref{sec:related}).
+\item[Obstacle families.] \K. \lean{multipleObstacles_standard},
+  \lean{infiniteObstacles_highway}, \lean{spacedObstacles_highway_iff},
+  \lean{finiteSchedule_exact_highway_start}.
+\item[Five fronts.] \K{} throughout. Front D: the universal Case~II bound
+  \(\max(a+2b,2a-b)\le H\) without coprimality, the coprime bound
+  \(2a-1\le H\) via a Bezout potential, a six-step obstruction to the stronger
+  all-parameter potential, and residue-class-exact \(q=3\) and \(q=4\) families.
+  Front C: the theta rank gate \(r\le 2\Rightarrow\mathrm{mult}\le 3\) without a
+  start hypothesis, the finite-window confinement theorem at horizon \(N+2\), and an
+  explicit vacuity correction for all \(\forall t\) forever-confined corollaries.
+  Front B: layer normal form and \(2\mid P\). Front B$'$: a primitive
+  \(44\)-event witness. Front A: parity dichotomy, spin symmetry, a
+  class-multiplicity bound, and infinite spin-compatible families.
+\item[Audit gate.] \K. The four-check \lean{audit-v02} gate re-checks 41 headline
+  theorems, their axiom footprints, their source text, and explicit witnesses for
+  the key hypotheses; see \SAT\ref{sec:audit}.
+\item[LRAT sweep.] \LR. All 13 complete-box diagonal-drift periods
+  \(P=14,16,\ldots,38\) have LRAT proofs accepted by \lean{cake_lpr}
+  (\lean{s VERIFIED UNSAT}); see \SAT\ref{sec:lrat}. This is external evidence, not
+  a Lean theorem, and it is restricted to diagonal drift.
+\end{description}
+
+\subsection{What changed in v2}
+
+This is a refresh of the 2026-12-08 v1 draft, not a new claim about the highway
+conjecture. The changes are deliberately of three kinds.
+\begin{enumerate}[label=(\alph*),leftmargin=2.0em,itemsep=1pt]
+\item \emph{New mathematics.} Front D now has a universal non-coprime bound
+  (\lean{combined_depth_bound}), a universal coprime bound
+  (\lean{coprime_depth_bound}), an explicit obstruction
+  (\lean{scaled_boundary_no_potential}), and the \(q=3\) and \(q=4\) residue-class
+  families (\lean{q3_depth_bound}, \lean{q4_depth_bound}).
+\item \emph{Correction.} Every "forever confined" corollary in Front C is demoted
+  to vacuous, with \lean{rank2_confined_core_false} as the kernel proof of the
+demotion. The finite-window theorems are retained and made the headline.
+\item \emph{Evidence and bookkeeping.} A four-check audit gate is added, the
+  complete-box diagonal-drift LRAT sweep is reported for \(P=14,\ldots,38\), the
+  per-front counts are put on a single counting rule, and both the concept DOI and
+  the v0.1.1 DOI are cited.
+\end{enumerate}
+
+\section{The artifact and the formal setting}\label{sec:artifact}
+
+\subsection{The model in Lean}
+
+Points are \texttt{Point := Int $\times$ Int}; boards are \lean{Board := Point → Bool};
+\lean{step}, \lean{run} and the predicates \lean{FiniteSupport}, \lean{HighwayFrom}
+and \lean{StandardHighwayFrom} are defined in \lean{LangtonsAnt.lean} (287 lines).
+The key derived objects are:
+\begin{itemize}[leftmargin=1.6em,itemsep=1pt]
+\item \lean{AgreesBelow M s s'} --- agreement of two states on the half-plane below a
+  cut \(M\), with algebra \lean{.refl}, \lean{.trans}, \lean{.weaken}, \lean{.step},
+  \lean{.run}, \lean{.translate};
+\item \lean{HighwayCertificate} --- a finite data block whose repeated placement
+  forces the standard highway, together with its induction principle;
+\item \lean{ConsistentWord} --- the combinatorial shadow of a periodic tail: a cyclic
+  word of turn events that is realisable by \emph{some} finite board
+  (\lean{consistentWord_iff_finite_realization}).
+\end{itemize}
+
+The last item is the pivot of the whole programme. Because
+\lean{consistentWord_iff_finite_realization} is an equivalence, the open part of
+Problem~\ref{op:highway} becomes purely combinatorial: a statement about cyclic
+words, with no quantifier over infinite boards remaining. Prior work (Jillhewar;
+Ke) leaves this orbit-to-word extraction outside the proof assistant; here it is a
+theorem.
+
+\subsection{Repository, toolchain and reproducibility}
+
+The development is pinned at \lean{leanprover/lean4:v4.36.0} with no Mathlib and no
+third-party imports. The external import surface of the five fronts is eight names:
+six first-party modules (\lean{LangtonsAnt}, \lean{WidthLemmas}, \lean{DriftRank},
+\lean{DiagonalReturnOrder}, \lean{DiagonalRankZeroLane},
+\lean{PersistA.TwoGateDecomposition}) plus \lean{Std} and
+\lean{Lean.Elab.Tactic.Omega}. Finite computations are discharged by \lean{decide}
+and \lean{decide +kernel}, i.e.\ by the kernel's evaluator, never by the compiler.
+
+The artifact is deposited under the Zenodo \emph{concept} DOI
+\begin{center}
+\url{https://doi.org/10.5281/zenodo.24973140}\quad
+(DOI \texttt{10.5281/zenodo.24973140}),
+\end{center}
+which always resolves to the latest version of the project. The exact v0.1.1
+artifact is pinned by the version DOI
+\begin{center}
+\url{https://doi.org/10.5281/zenodo.24973141}\quad
+(DOI \texttt{10.5281/zenodo.24973141}),
+\end{center}
+mirroring the GitHub release \lean{v0.1.1-2026-12-08}:
+\begin{center}
+\url{https://github.com/Aether-254/langtonsant/releases/tag/v0.1.1-2026-12-08}.
+\end{center}
+We cite the concept DOI for the project and the version DOI whenever a claim is
+tied to the exact v0.1.1 files.
+The repository contains \(10{,}835\) Lean files, of which \(149\) are hand-written
+root modules (\(36{,}187\) lines), \(2{,}454\) are generated single-black cell
+certificates (\(30{,}474\) lines) and \(5{,}512\) are generated \lean{PeriodicNative}
+blocks. Two build disciplines are load-bearing and are documented in the artifact:
+\lean{SingleBlackEarly}/\lean{SingleBlackFull} must never be built by a plain
+\lean{lake build} (each module's kernel check needs \(1\)--\(2\)\,GB), and
+\lean{PeriodicWords} is a serial import chain with \lean{-M1536} and
+\lean{-DwarningAsError=true}.
+
+\section{Trust discipline}\label{sec:trust}
+
+\subsection{Four classes, never merged}
+
+``No \lean{sorry}'' is not a trust statement. A development can be \lean{sorry}-free
+and still rest on the compiler, on an unverified external solver, or on a
+mis-stated definition. We therefore attach one of four labels to every claim.
+
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{@{}p{1.1cm}p{5.0cm}p{8.0cm}@{}}
+\toprule
+Class & Meaning & What enters the trust base \\
+\midrule
+\K & Pure Lean kernel & \texttt{\#print axioms} \(\subseteq\)
+\{\lean{propext}, \lean{Classical.choice}, \lean{Quot.sound}\}; finite leaves closed
+by \lean{decide +kernel}, so the \emph{kernel evaluator} is used and the compiler is
+not. \\
+\addlinespace
+\N & \lean{native_decide} & Additionally the Lean compiler, the runtime, the code
+generator, and the assumption that a (in one case remote) machine executed
+faithfully. \\
+\addlinespace
+\SAT & Bounded-box SAT & Nothing is checked: no UNSAT proof object was retained. Scope
+is box-relative and drift-relative. \\
+\addlinespace
+\LR & LRAT checked by \lean{cake_lpr} & Additionally the CakeML-verified checker,
+the CNF encoding of the combinatorial claim, and the solver's claim that the emitted
+proof is complete. No Lean theorem is produced. \\
+\bottomrule
+\end{tabular}
+\caption{The four trust classes. \K{} is the only class used for headline
+mathematical results. \LR{} is externally checked evidence, not a Lean theorem.}
+\label{tab:trust}
+\end{table}
+
+\begin{remark}
+\K{} is \emph{not} ``axiom-free''. \lean{Classical.choice} appears where infinite
+boards are described, and \lean{propext} and \lean{Quot.sound} are standard. The
+correct claim is: the axiom set is a subset of the three standard Lean axioms, and
+the computational leaves are kernel reductions. We write ``kernel-checked''
+throughout, never ``verified'' bare.
+\end{remark}
+
+\subsection{The De-Native Core audit and the counts}
+
+A dedicated \emph{De-Native Core} audit pass re-checked every structural theorem in
+the tracked library for dependence on \lean{Lean.ofReduceBool} (the axiom that
+\lean{native_decide} introduces) and on \lean{Lean.trustCompiler}. Result:
+\(612\) audited core structural theorems are pure kernel, with \(0\) occurrences of
+\lean{Lean.ofReduceBool} and \(0\) of \lean{Lean.trustCompiler}; no \lean{sorryAx}
+appears in any axiom log.
+
+For the five research fronts, the same discipline was applied mechanism by
+mechanism: comments are stripped, then the code is matched against
+\texttt{\textbackslash bsorry\textbackslash b}, \texttt{\textbackslash bnative\_decide\textbackslash b}
+and line-initial \lean{axiom}. In the audit gate's 13-file scan the result is
+\textbf{zero hits in code}; the modules that mention a forbidden word do so only in
+a self-describing header that asserts its absence. This is a scan of the audited
+files, not a claim that every one of the 64 front modules was re-scanned for v2.
+
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{@{}lrrrrl@{}}
+\toprule
+Front & Modules & Lines & Declarations & Generated & Trust \\
+\midrule
+A \quad width / \((2,-2)\) rank order & 14 & \(2{,}265\) & \(167\) & 0 & \K \\
+B \quad diagonal \(m=3\) layer tables   & 7  & \(2{,}536\) & \(123\) & 0 & \K \\
+B$'$ port/voltage witness              & 8  & \(1{,}717\) & \(494\) & 365 & \K \\
+C \quad theta / rank gate              & 20 & \(8{,}678\) & \(316\) & 0 & \K \\
+D \quad Case~II oblique drift          & 15 & \(22{,}996\) & \(567\) & 0 & \K \\
+\midrule
+total (one source-level rule)           & 64 & \(38{,}192\) & \(1{,}667\) & 365 & \K \\
+\bottomrule
+\end{tabular}
+\caption{Per-front ledger for the five content trees on 2026-12-08. Counts are
+top-level \lean{theorem}/\lean{lemma} declarations in comment-stripped source. Of the
+\(1{,}667\) declarations, \(365\) are generated enumeration leaves in
+\texttt{Round63Core.lean}, leaving \(1{,}302\) human-authored declarations.
+\texttt{S48Bridge.lean} is included in the source count but is not used by a
+headline claim.}
+\label{tab:fronts}
+\end{table}
+
+One counting rule is used throughout this paper. Table~\ref{tab:fronts} counts
+top-level \lean{theorem}/\lean{lemma} declarations in the comment-stripped source of
+the five content trees: \(64\) modules, \(38{,}192\) lines, \(1{,}667\) declarations,
+\(1{,}302\) of them human-authored. We do not add this to the \(612\) De-Native Core
+theorems, because the latter are main-library structural theorems counted under a
+different rule; nor do we add the \(41\) audit-gate theorems of
+\SAT\ref{sec:audit}. The v1 draft's \(1{,}221\) / \(1{,}223\) pair is retired rather
+than reconciled: it mixed a declaration count with a \texttt{\#print axioms}
+obligation count, and the resulting two-declaration gap invited exactly the wrong
+kind of attention.
+
+\subsection{The four-check audit gate}\label{sec:audit}
+
+The v0.2 artifact adds an independent gate in \lean{audit-v02/} that checks a fixed,
+named set of \textbf{41 headline theorems} rather than counting declarations. The
+four checks are compilation, an axiom sweep, a textual backdoor scan, and explicit
+non-vacuity witnesses.
+
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{@{}p{0.9cm}p{4.9cm}p{8.2cm}@{}}
+\toprule
+\# & Artifact & Result \\
+\midrule
+1 & \lean{NonVacuityWitnesses.lean}, \lean{Audit.lean} & Both compile; \lean{lean}
+exit 0. \\
+\addlinespace
+2 & 41 \texttt{\#print axioms} obligations & All depend only on a subset of
+\{\lean{propext}, \lean{Classical.choice}, \lean{Quot.sound}\}; \textbf{0}
+\lean{sorryAx}, \textbf{0} \lean{Lean.ofReduceBool}. \\
+\addlinespace
+3 & Comment-stripped scan of the 13 source files & \textbf{0} hits for
+\lean{sorry}, \lean{axiom}, \lean{native_decide}, \lean{implemented_by},
+\lean{extern} or \lean{unsafe} in code. \\
+\addlinespace
+4 & Explicit witnesses in \lean{NonVacuityWitnesses.lean} & \lean{seed_highway_witness},
+\lean{blank_highway_witness} (entry 12080), \lean{frontB_nonvacuous},
+\lean{frontC_rank_blank12}, \lean{frontA_W0_spin_compatible},
+\lean{frontA_W1_spin_compatible}. \\
+\bottomrule
+\end{tabular}
+\caption{The four-check audit gate. Verdict recorded in
+\lean{audit_report_v02.md}: \textsc{pass}. The gate is a non-vacuity check, not a
+replacement for the per-front declaration counts of Table~\ref{tab:fronts}.}
+\label{tab:audit}
+\end{table}
+
+The non-vacuity check is the part that v1 lacked. A theorem of the form
+\(\mathit{hyp}\Rightarrow\mathit{concl}\) is useless as evidence if
+\(\mathit{hyp}\) is uninhabited, and several Front~C statements are exactly of that
+shape. The witness \lean{frontC_rank_blank12 : Round69.rUsedUpTo blank 12 = 2}
+populates the rank hypothesis of
+\lean{mult_le_three_of_rank_le_two_nostart}; the seed and blank witnesses populate
+the core highway hypotheses; \lean{frontB_nonvacuous} populates the
+\lean{ConsistentWord 104} hypothesis; and the two Front~A witnesses populate
+\lean{SpinCompatible 4}. The gate records the witnesses as kernel theorems, not as
+external assertions. The report is explicit that the 41-theorem set is a selected
+headline set; the \(612\)-theorem De-Native Core pass and the \(1{,}667\)-declaration
+front count are separate sweeps.
+
+\section{Kernel-checked headline results}\label{sec:headline}
+
+This section states the main-library results that any reader can check against the
+artifact without reading the five fronts. All are \K.
+
+\subsection{Unboundedness}
+
+\begin{theorem}[Unboundedness; \lean{LangtonsAnt.lean}]\label{thm:escape}
+For every board \(b\) --- with \emph{no} finite-support hypothesis --- the set of
+positions visited by the orbit is infinite; moreover for every \(T\) the set of
+positions visited at times \(\ge T\) is infinite.
+\end{theorem}
+
+\noindent
+Formalised as \lean{escapes_finite_set} and \lean{escapes_finite_set_after}. The
+statement is folklore and the corner argument is classical; the added value is a
+kernel-checked statement with no hypotheses at all, which is then reused as the
+engine behind \lean{HighwayFrom.drift_ne_zero} and
+\lean{BlackCountBound2.finite_no_rigid_return}. Theorem~\ref{thm:escape} does
+\emph{not} give a finite visit count per cell, divergence of the norm, or eventual
+periodicity; the gap between it and Problem~\ref{op:highway} is exactly the content
+of \SAT\ref{sec:characterisations}.
+
+\subsection{The certificate calculus}
+
+\begin{theorem}[Certificate induction; \lean{Highway.lean}]\label{thm:cert}
+Let \(s\) be a state and \(M\) a cut such that \(s\) agrees with the certified
+standard state on the half-plane below \(M\). Then the orbit is eventually
+periodic with read period \(104\) and drift \((-2,-2)\), the reads are the standard
+word, and the orbit stays in a fixed half-plane. The induction is over the number of
+period blocks; intra-period coverage is \lean{.block_prefix}.
+\end{theorem}
+
+\noindent
+Formalised as the field consequences \lean{HighwayCertificate.highway},
+\lean{.reads}, \lean{.all_bounded}, with \lean{.blocks} the induction and
+\lean{highway_of_entry} the entry form. The certificate is deliberately \emph{not} an
+assumption of infinite repetition: it is a finite half-plane agreement condition,
+and the passage from the finite condition to the infinite tail is what is proved.
+The \lean{AgreesBelow} cut is what makes the calculus reusable downstream: arbitrary
+history, including infinitely many black cells, may survive outside the protected
+half-plane.
+
+\begin{theorem}[Arbitrary history; \lean{Highway.lean}]\label{thm:arbhist}
+If a state matches the certified state below the cut, then the standard highway
+follows regardless of the board's colours above the cut.
+\end{theorem}
+
+\noindent
+Formalised as \lean{highway_of_matches} and \lean{highway_of_entry}. Every
+downstream instance in this paper --- the seed, the blank plane, the obstacle
+chains, all \(22\) recovery phases --- is an application of
+Theorem~\ref{thm:arbhist}.
+
+\subsection{Four characterisations of the open problem}\label{sec:characterisations}
+
+\begin{theorem}[Characterisations; four modules]\label{thm:char}
+The following are equivalent, each to Problem~\ref{op:highway} and hence to each
+other, with \emph{identical logical strength}:
+\begin{enumerate}[label=(\alph*),leftmargin=2.0em,itemsep=1pt]
+\item for every finite-support state there is an entry certificate
+  (\lean{eventuallyStandard_iff_enters}, \lean{HighwayEntrance.lean});
+\item the executable detector \lean{searchEntry} eventually succeeds on every finite
+  input (\lean{highwayConjecture_iff_detectorEventuallySucceeds},
+  \lean{EntranceChecker.lean});
+\item the property is stable under flipping the cell under the ant
+  (\lean{highwayConjecture_iff_currentCellFlipStability},
+  \lean{SingleFlipReduction.lean});
+\item the property is stable under adding one fresh obstacle, possibly during the
+  transient (\lean{highwayConjecture_iff_freshObstacleStability},
+  \lean{FreshObstacleReduction.lean}).
+\end{enumerate}
+\end{theorem}
+
+\noindent
+Item~(b) is the hook for a certified-computation reading: it converts a dynamical
+statement into a statement about a total, executable, sound-and-complete search
+(\lean{checkEntry_iff}, \lean{searchEntry_sound}, \lean{searchEntry_complete}).
+Item~(d) is the sharpest statement of what is missing: a \emph{uniform} recovery
+argument for a fresh obstacle first visited during the pre-highway transient.
+
+\begin{remark}
+None of (a)--(d) is easier than Problem~\ref{op:highway}. We state them as
+equivalences, not reductions. A reader who takes away ``the conjecture was reduced
+to a finite check'' has taken away the opposite of what is proved.
+\end{remark}
+
+\subsection{The standard highway and the minimality of 104}
+
+\begin{theorem}[\lean{StandardHighway.lean}]\label{thm:seed}
+The explicit \(23\)-cell seed runs the standard highway from step \(0\), with drift
+\((-2,-2)\) and read period \(104\); and \(104\) is \emph{minimal}: no
+\(1\le q<104\) is a read period of that trajectory.
+\end{theorem}
+
+\noindent
+Formalised as \lean{highwaySeed_highway}, \lean{highwaySeed_exact_reads} and
+\lean{highwaySeed_minimal_read_period}. Minimality is a kernel enumeration over all
+\(1\le q<104\). Two honesty points attach to this theorem. First, the reference word
+is \emph{not} silently redefined: \lean{standardColor_eq_certifiedColor} proves that
+the definition of \lean{standardColor} (sampled at step \(10000\)) coincides with
+the certified word. Second, \(23\) is the size of \emph{this} certificate's seed; no
+minimality of the black-cell count is claimed.
+
+\begin{theorem}[\lean{BlankHighway.lean}]\label{thm:blank}
+The blank board runs the standard highway from step \(12080\); no read period
+\(<104\) occurs from that step; and the whole blank orbit stays in the half-plane
+\(x+y\le 126\).
+\end{theorem}
+
+\noindent
+Formalised as \lean{blank_standard}, \lean{blank_entry_check},
+\lean{blank_minimal_read_period} and \lean{blank_all_bounded}. The step \(12080\) is
+a proved \emph{sufficient} onset; its minimality is not claimed, and we do not know
+it.
+
+\subsection{The single-black-cell theorem, and Ke}\label{sec:single-black}
+
+\begin{theorem}[\lean{SingleBlackTheorem.lean}]\label{thm:single-black}
+For every position \(p\in\Z^2\) and every heading \(d\), the board that is black only
+at \(p\) eventually enters the standard \(104\) highway.
+\end{theorem}
+
+\noindent
+Formalised as \lean{singleBlackAt_standard}, over the reduction chain
+\lean{singleBlackAt_eq_pose} and the three-case split (never visited / late,
+\(\tau\ge 13952 = 12080 + 104\cdot 18\) / early), with
+\lean{earlyCells_cover} and \lean{earlyCells_ok} covering \(2{,}215\) early cells
+and a thirteen-way segmentation of the \(52{,}421\)-step phase-49 prefix. The cost
+is roughly \(33\) million kernel-checked steps over \(2{,}454\) generated modules.
+
+\paragraph{Priority.} This theorem was proved first by Ke (preprint of 2026-10-26),
+whose formalization also covers the single-white-board highway case; the two
+developments are independent. Our contribution here is \emph{re-certification}, not
+first proof: (i) a second, independent kernel proof; (ii) a strictly smaller trust
+base --- Ke's argument has three \lean{native_decide} leaves, whereas this one uses
+only \lean{propext}, \lean{Classical.choice}, \lean{Quot.sound} with
+\lean{decide +kernel} throughout; (iii) explicit per-cell certificate
+\emph{soundness} theorems rather than an opaque enumeration; and (iv) a documented
+kernel-performance pathology and its fix (the \lean{FastCell3} finding of
+\SAT\ref{sec:engineering}). We are grateful to Ke for the independent confirmation of
+the statement. Nothing here covers two or more black cells.
+
+\subsection{Obstacle families and a two-sided onset bound}
+
+\begin{theorem}[Chains; five modules]\label{thm:chains}
+Let \(n\) obstacles be placed on the certified diagonal. Then:
+\begin{enumerate}[label=(\alph*),leftmargin=2.0em,itemsep=1pt]
+\item the highway starts at \(12496+548n\), and the \(i\)-th obstacle is first
+  visited at \(12604+548i\) (\lean{multipleObstacles_standard},
+  \lean{multipleObstacles_visits}, \lean{multipleObstacles_first_visits});
+\item the \emph{infinite} chain runs a non-standard period-\(548\) highway with
+  drift \((-8,-8)\), is not finitely supported, and never runs the \(104\) highway
+  (\lean{infiniteObstacles_highway}, \lean{infiniteObstacles_not_finite},
+  \lean{infiniteObstacles_no_period104});
+\item \(548\) is the exact minimal read period of that tail, at every start time
+  (\lean{infiniteObstacles_minimal_read_period},
+  \lean{infiniteObstacles_no_short_tail});
+\item every finite truncation is eventually standard, the infinite chain is never
+  eventually periodic, and the observation windows agree exactly
+  (\lean{finiteChains_match_infinite_prefix},
+  \lean{finiteChains_standard_infiniteChain_nonstandard});
+\item for spacings \(8+2k\) the minimal eventual period is exactly \(548+104k\) and
+  the set of all eventual \((Q,w)\) is completely classified
+  (\lean{spacedObstacles_exact_minimal_period},
+  \lean{spacedObstacles_highway_iff}).
+\end{enumerate}
+\end{theorem}
+
+\noindent
+Item~(d) is the mathematical point: the natural ``pass to the limit'' inference from
+finite truncations to the infinite chain is \emph{false}, and the development proves
+it as a theorem rather than warning about it in prose. Item~(e) is a two-sided
+classification, not a family of examples.
+
+\begin{theorem}[Exact onset; \lean{ExactVariableRecovery.lean}]\label{thm:onset}
+For independent spacings with partial sums \(T_n\), the earliest \(104\)-step onset
+is exactly \(12915+T_n\), with a matching lower bound excluding every earlier start
+for every displacement.
+\end{theorem}
+
+\noindent
+Formalised as \lean{finiteSchedule_exact_highway_start},
+\lean{finiteSchedule_exact_start_lower_bound} and
+\lean{growing_finite_exact_highway_start}. This is not numerology: the upper bound
+is a certificate and the lower bound is a proof that every earlier start fails,
+obtained from \lean{HighwayFrom.extend_one} plus \(129\) kernel-checked read-colour
+equalities.
+
+\subsection{Necessary conditions for periodic tails}
+
+\begin{theorem}[Necessary conditions; \lean{PeriodicWords}]\label{thm:necessary}
+Let \(s\) be a finite-support state with an eventual read period \(P\), drift \(v\),
+and growth \(g\). Then:
+\begin{enumerate}[label=(\alph*),leftmargin=2.0em,itemsep=1pt]
+\item the tail is described by a consistent word
+  (\lean{periodic_tail_consistent_at_start});
+\item \(P\) is even (\lean{no_odd_periodic_tail}) and \(P>13\)
+  (\lean{no_periodic_tail_small}; \(P\le 37\) additionally modulo \N);
+\item \(4\lVert v\rVert_1 \le P\) (\lean{ConsistentWord.four_mul_driftL1_le}) and
+  every consistent word contains the cyclic factor \(100001\)
+  (\lean{ConsistentWord.front_factor});
+\item no consistent word has full-drift unit diagonal
+  (\lean{no_unit_diagonal_periodic_tail'}); two-cell axial drift forces
+  \(P\equiv 4 \pmod 8\) and \(8\mid g\)
+  (\lean{ConsistentWord.twoCellAxial_mod_eight}); two-cell diagonal drift forces the
+  checkerboard-mixed profile (\lean{twoCellDiagonal_checker_mixed});
+\item consequently \(g\ge 8\) (\lean{ConsistentWord.eight_le_growth});
+\item consistent words are exactly the realisable ones, with at most \(2P^2\) black
+  cells (\lean{consistentWord_iff_finite_realization},
+  \lean{wordRealization_support_bound});
+\item and \lean{ballistic_iff_periodicTail},
+  \lean{highwayConjecture_iff_ballistic_and_periodicIsStandard},
+  \lean{highwayConjecture_iff_ballistic_and_consistentWordsAreStandard} hold.
+\end{enumerate}
+\end{theorem}
+
+\noindent
+Item~(e) is the cleanest ``necessary conditions'' result in the paper: \(g=4\) is
+eliminated by a trichotomy over drift classes (unit diagonal, two-cell axial,
+two-cell diagonal, remainder), each branch a separate theorem. The caption-level
+warning is essential: \(g\ge 8\) does \emph{not} bound the period, and none of
+(a)--(g) is sufficient for Problem~\ref{op:highway}.
+
+\section{Five research fronts}\label{sec:fronts}
+
+The fronts below are independent campaigns that constrain the shape of an eventual
+highway. They were developed in parallel sessions and audited as a block; Table
+\ref{tab:fronts} is their ledger. Each front proves \emph{necessary} conditions on
+consistent words, not exclusions of them.
+
+\subsection{Front D: exact level-depth bounds for Case~II oblique drift}
+
+\begin{definition}
+A \emph{consistent word} of period \(P\) is a cyclic word \(w\) of turn events with
+drift \(v\), satisfying the flow and matching conditions of
+\lean{ConsistentWord}. The \emph{level} \(\mathrm{lvl}\) is the transverse
+coordinate along the drift; a word is \emph{confined at depth \(H\)} if some level
+maximum \(M\) satisfies \(\mathrm{lvl}\ge M-H\) at every index.
+\end{definition}
+
+The v2 headline is a pair of unconditional-in-coprimality bounds, followed by a
+sharp obstruction and two residue-class families.
+
+\begin{theorem}[Universal Case~II bound; \lean{Structural39Universal2a.lean}]
+\label{thm:caseII}
+Let \(w\) be a consistent word of period \(P\) and drift \((b,-a)\), with a period
+level maximum \(M\) attained and with \(M-H\le\mathrm{lvl}\) at every index. If
+\(0<b\) and \(2b<a\), then
+\[
+  \max(a+2b,\,2a-b)\;\le\;H .
+\]
+No coprimality hypothesis is used, and no finite table of parameter values enters
+the proof.
+\end{theorem}
+
+\noindent
+Formalised as \lean{combined_depth_bound}. It combines the earlier
+\lean{a3b_depth_bound} and \lean{oblique_drift_level_gap_caseII_unified} with the
+new \lean{depth_bound}. Since \(\max(a+2b,2a-b)\ge a+2b\), the theorem subsumes the
+v1 Case~II bound; it is strictly stronger when \(a>3b\). At \(a=3b\) the two terms
+coincide at \(5b\), which is exactly the sharp boundary of the earlier round.
+
+\begin{theorem}[Exact six-step obstruction; \lean{Structural39Universal2a.lean}]
+\label{thm:sixstep}
+Fix \(b>0\) and \(H\ge 5b\), and let \(R\) be a successor-closed set of states
+containing \((H,\mathrm{east})\). There is no direction-dependent point potential
+\(\Phi\) satisfying the edge recurrence for weights \((3b,b)\) on every legal edge of
+\(R\). The obstruction is the legal six-step cycle
+\[
+  (H,E)\to(H-b,S)\to(H-4b,W)\to(H-5b,S)
+  \to(H-2b,E)\to(H-3b,S)\to(H,E),
+\]
+whose displacement is \((1,-3)\). For \(b\ge2\) the cycle fits both candidate
+windows \(H=6b-2\) and \(H=6b-1\); at \((a,b)=(6,2)\), \(H=10\) already suffices.
+\end{theorem}
+
+\noindent
+Formalised as \lean{scaled_boundary_no_potential}. The theorem is a statement about
+the \emph{method}, not about ants: it rules out the natural point-potential route to
+a stronger all-parameter bound, and it allows an arbitrary reachable predicate and
+an arbitrary direction-dependent potential. It is \emph{not} a consistent-word
+counterexample, and it does not decide the stronger theorem for consistent words.
+
+\begin{theorem}[Universal coprime \(2a-1\); \lean{Structural40Coprime2a.lean}]
+\label{thm:coprime}
+Let \(w\) be a consistent word of period \(P\) and drift \((b,-a)\), with a period
+level maximum \(M\) attained and with \(M-H\le\mathrm{lvl}\) at every index. If
+\(0<b\), \(2b<a\) and \(\gcd(a,b)=1\), then
+\[
+  2a-1\;\le\;H .
+\]
+\end{theorem}
+
+\noindent
+Formalised as \lean{coprime_depth_bound}. The proof constructs a Bezout pair
+\(a k+b j=1\) by kernel Euclidean induction and uses the modular potential
+\[
+  \operatorname{rank}(t)=(-k(t+1))\bmod b,\qquad f(t)=-\operatorname{rank}(t).
+\]
+Then \(f(t+b)=f(t)\) and \(f(t+a-b)=f(t)+1\) on the relevant band; extending to all
+four headings gives a potential that advances by exactly the horizontal
+displacement on every legal edge. Equal endpoint level and heading force zero
+horizontal drift, contradicting \(b>0\). The construction uses no graph-library
+spanning tree, no division algorithm on the trace, and no finite table. Since
+\(2a-1\ge 2a-b\), Theorem~\ref{thm:coprime} is stronger than the second term of
+Theorem~\ref{thm:caseII} whenever \(b>1\), and equal at \(b=1\).
+
+\begin{theorem}[Residue-class \(q=3\) and \(q=4\); \lean{Structural36Q3.lean},
+\lean{Structural37Q4.lean}]\label{thm:q3q4}
+Let \(w\) be consistent with drift \((3,-a)\), \(a>6\) and
+\(a\bmod 6\in\{1,2,4,5\}\). Then
+\[
+  H\;\ge\;
+  \begin{cases}
+    2a, & a\bmod 6\in\{1,2\},\\
+    2a+2, & a\bmod 6=4,\\
+    2a+1, & a\bmod 6=5.
+  \end{cases}
+\]
+Let \(w\) be consistent with drift \((4,-a)\), \(a>8\) odd. Then
+\[
+  H\;\ge\;2a+
+  \begin{cases}
+    2, & a\bmod 8=1,\\
+    0, & a\bmod 8=3,\\
+    3, & a\bmod 8\in\{5,7\}.
+  \end{cases}
+\]
+\end{theorem}
+
+\noindent
+Formalised as \lean{q3_depth_bound} and \lean{q4_depth_bound}, with 78 and 84
+top-level declarations respectively. Each residue class has a symbolic proof in
+\(a\); these are not finite tables, and the four (respectively four) cases exhaust
+the stated coprimality condition. The formulas are lower bounds: we do not claim
+that an actual consistent word attains them. They sit above the \(2a-1\) bound of
+Theorem~\ref{thm:coprime} in their ranges, so they are genuine strengthenings for
+\(q=3,4\), not restatements.
+
+\paragraph{Precursors retained.} The sharp boundary theorem
+\lean{a3b_depth_bound} (\(a=3b\Rightarrow a+2b\le H\)) and the parametric
+\(q=1\) theorem \lean{q1_depth_bound}
+(\(2a-(a\bmod 2)\le H\)) are retained as the base cases. The \(q=1\) bound is
+subsumed by Theorem~\ref{thm:coprime} at \(b=1\), which gives \(2a-1\) for every
+\(a>2\), including even \(a\). The generic potential lemma
+\lean{Structural33Pot.no_drift_of_potential} is still the interface reused by the
+later rounds.
+
+\paragraph{What is not claimed.} The conclusions are lower bounds on \(H\) for
+words that exist under the stated hypotheses. They are \emph{not} existence
+statements and \emph{not} exclusions: ``depth \(H\) is impossible'' is a statement
+about \(H\), not about the word. We do not claim that
+\(\max(a+2b,2a-b)\) is sharp at every parameter pair; sharpness at \(a=3b\) is a
+statement about the abstract graph, not about actual consistent words. We do not
+prove \(2a-1\) without coprimality, and we do not prove the stronger \(2a\) bound
+for \(b\ge2\). The obstruction of Theorem~\ref{thm:sixstep} is not a
+counterexample to any consistent-word statement; it is an obstruction to a
+particular proof strategy.
+
+
+\subsection{Front C: finite-window gates, and a vacuity correction}
+
+Front C studies \emph{theta} frames (two branch vertices joined by three
+internally disjoint paths, of which the trajectory uses two), and the figure-8 and
+dumbbell frames of the non-theta programme. The v1 draft presented both
+finite-window and forever-confined results under one heading. v2 separates them,
+because the forever-confined half is vacuous.
+
+\paragraph{The v1 framing was partly vacuous.}
+The kernel theorem \lean{Round73GlobalR2.rank2_confined_core_false} proves
+\lean{False} from any \lean{Round72.Rank2ConfinedCore}. More generally, for every
+state \(s\) and every finite theta, figure-8 or dumbbell frame,
+\lean{theta_not_forever_confined}, \lean{fig8_not_forever_confined} and
+\lean{dumbbell_not_forever_confined} prove
+\[
+  \neg\,\forall t,\ \text{the orbit at time }t\text{ lies in the frame}.
+\]
+The proof is the global escape theorem \lean{escapes_finite_set}: from \emph{every}
+board, with no finite-support hypothesis, the visited set is infinite, while a
+finite frame contains only finitely many cells. Hence no trajectory is forever
+confined to such a frame. Concretely, the demoted set comprises the \(\forall t\)
+corollaries of \lean{Round70Escape}, \lean{Round71NonThetaConfined} and
+\lean{Round72Rank2Unified}; Table~\ref{tab:vacuity} lists four representative
+statements.
+
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{@{}p{7.2cm}p{2.6cm}p{4.2cm}@{}}
+\toprule
+v1 statement & Truth value & Constraint on a real orbit \\
+\midrule
+\lean{mult_eq_zero_of_theta_forever_confined} & true & none: premise unsatisfiable \\
+\lean{fig8_mult_le_two_of_forever_confined} & true & none: premise unsatisfiable \\
+\lean{dumbbell_mult_le_two_of_forever_confined} & true & none: premise unsatisfiable \\
+\lean{rank2_forever_confined_mult_le_two} & true & none: premise unsatisfiable \\
+\bottomrule
+\end{tabular}
+\caption{The forever-confined corollaries demoted in v2. Each is a true implication
+with an unsatisfiable premise, so none constrains an actual Langton-ant trajectory.}
+\label{tab:vacuity}
+\end{table}
+
+We therefore withdraw any reading of these corollaries as evidence about real
+orbits. This is not a defect in the kernel proofs; it is a defect in the v1 framing,
+and \lean{rank2_confined_core_false} is the kernel certificate of the correction.
+The same applies to the conditional escape-unreachable lemmas of Round~71: they
+remain in the artifact, but their forever-confinement premise cannot be met.
+
+\paragraph{What survives: finite windows.}
+The non-vacuous content is local or finite-horizon, and it is what v2 headlines.
+
+\begin{theorem}[Demand-bit interlacing; \lean{Round68Chord.lean}]\label{thm:interlace}
+The colour bit at a corridor cell alternates, so a second transit of the same
+directed corridor \(p\to z\) cannot leave towards the same \(q\); with \(z\)'s only
+frame neighbours \(p,q\), the ant must leave the frame.
+\end{theorem}
+
+\noindent
+Formalised as \lean{second_transit_leaves}, with the explicit
+\lean{chord3_pattern_leaves} witness. The theorem has no forever-confinement
+premise: it is a statement about two concrete transits, and the eight recorded
+Round-67 runs satisfy its hypotheses. It is the cell-level separation of ``real
+ant'' from ``pure theta'' that the later gates consume.
+
+\begin{theorem}[Rank gate without a start hypothesis; \lean{Round70NoStart.lean}]
+\label{thm:rankgate}
+Let \(r(\mathrm{used})\le 2\) in a finite window. Then the arc multiplicity
+satisfies \(\mathrm{mult}\le 3\), with \emph{no} \lean{hstart} hypothesis: the
+trajectory may begin outside the theta, and the one-way door is \emph{derived} from
+the rank after the first visit, never assumed.
+\end{theorem}
+
+\noindent
+Formalised as \lean{mult_le_three_of_rank_le_two_nostart} and
+\lean{honeway_after_of_rank_le_two}. The rank is purely combinatorial:
+\lean{rUsedUpTo_eq_qUsed} identifies the cycle rank of the used graph with the
+number of non-tree steps in the window. The hypothesis is inhabited and saturated:
+the audit witness \lean{frontC_rank_blank12} proves
+\[
+  \lean{Round69.rUsedUpTo blank 12}=2 .
+\]
+So this is not an empty implication, and the witness is a kernel theorem, not an
+external assertion.
+
+\begin{theorem}[Finite confinement and its sharp horizon;
+\lean{Round69Confined.lean}]\label{thm:confinement}
+Confinement at horizon \(N+2\) gives \(\mathrm{mult}\le 2\). Horizon \(N\) is
+\emph{false}: the eight Round-67 witnesses have three chord traversals and escape
+two steps past the last one, so they satisfy confinement up to \(N\) with
+\(\mathrm{mult}=3\).
+\end{theorem}
+
+\noindent
+Formalised as \lean{mult_le_two_of_theta_confined}. The pair is a genuine sharpness
+result for the finite window: \(N+2\) cannot be lowered to \(N\). Unlike the
+forever-confined versions, this theorem has satisfiable finite-window hypotheses and
+is therefore non-vacuous; its conclusion is still only about a finite prefix.
+
+\paragraph{The non-theta closure, restated.}
+The Round-71 stratification of figure-8 and dumbbell cores is retained as
+conditional structure, but it is not a constraint on real orbits: its confinement
+premise is the one refuted above. In v1, obligation \(R2'\) was recorded as open.
+The correct v2 statement is narrower: the \emph{forever-confined} form of \(R2'\)
+is not open --- it is vacuous --- while the meaningful finite-prefix form (a bound on
+an actual trajectory without assuming forever confinement) remains open. We do not
+promote the vacuous form to a solution.
+
+\paragraph{No straight passage.} The geometric lemma \lean{no_straight_passage}
+(\lean{Round69NonTheta.lean}) is retained: a confined run cannot cross a straight
+degree-\(2\) frame cell, because the ant always turns. It is a local frame statement,
+not a forever-confinement corollary, and it explains why the figure-8 and dumbbell
+\emph{cores} are degenerate in the configuration space.
+
+\paragraph{What is not claimed.} All \(\mathrm{mult}\le k\) statements concern the
+multiplicity of a \emph{directed arc in a finite window} of a theta or frame
+subgraph, under an explicit frame hypothesis. They are not statements about the
+highway conjecture, and they do not exclude any choice of parameters. The
+forever-confined versions of Table~\ref{tab:vacuity} are true but provide no
+constraint and are not used as evidence anywhere in this paper.
+
+\subsection{Front B and B\texorpdfstring{$'$}{'}: layer normal form and a primitive witness}
+
+\begin{theorem}[Layer normal form; \lean{S46Struct.lean, S47Sum.lean}]\label{thm:layer}
+For a consistent word with drift \((2,-2)\) in the anti-diagonal setting
+(\(\mathrm{layer}=0\)):
+\begin{enumerate}[label=(\alph*),leftmargin=2.0em,itemsep=1pt]
+\item \(n_\ell = u_{\ell-1}+u_\ell\) for every layer
+  (\lean{layerCount_telescope});
+\item up-crossings of the cut \(\ell\leftrightarrow\ell+1\) equal down-crossings,
+  \(u_\ell=d_{\ell+1}\) (\lean{crossing_balance});
+\item the extreme-layer counts are exactly the upward departures, \(b=u_B\) and
+  \(c=u_{T-1}\) (\lean{botPhases_length_eq_up_bot},
+  \lean{topPhases_length_eq_up_below_top});
+\item \(P = 2\sum_\ell u_\ell\) over \([\mathrm{botLayer},\mathrm{topLayer})\)
+  (\lean{sum_layerCount_eq_twice_up});
+\item \(2\mid P\) (\lean{two_dvd_P});
+\item and \(2(b+c)\le P\) when the extreme layers are separated
+  (\lean{two_mul_b_add_c_le_P}).
+\end{enumerate}
+\end{theorem}
+
+\noindent
+Item~(e) is a new parity obstruction on top of the axial \(P\equiv 4\pmod 8\). The
+scope is drift \((2,-2)\) in the \(\mathrm{layer}=0\) setting, and we do not
+generalise it in prose.
+
+\begin{theorem}[Primitive \(44\)-event witness; \lean{BP66Witness44.lean}]\label{thm:witness}
+There is an explicit orbit whose period is exactly \(44\), whose winding is \(1\)
+(the \(x\)-coordinate grows by exactly \(2\) per period), with \(30\) returns of
+which \(14\) are rank-non-increasing and \(8\) are \(\tau\)-inverting, and none
+depth-strict. The witness is primitive: \(x\mapsto x+1\) is not a symmetry of its
+table, so ``strict first returns satisfy \(\mathrm{rank}+1\)'' cannot force a
+\(\tau\)-monotone rank layout.
+\end{theorem}
+
+\noindent
+Formalised as \lean{witness_certificate}, \lean{minimal_period},
+\lean{primitive} and \lean{not_translation_invariant}. This is a counterexample to a
+published proof route, and it is model-specific: the value is that it closes a road,
+not that it classifies anything.
+
+\subsection{Front A: parity dichotomy, spin symmetry, class multiplicity}
+
+\begin{theorem}[Parity dichotomy; \lean{A219Parity.lean}]\label{thm:parity}
+A closed block matched in \emph{both} starting parity states \(\sigma\in\{0,1\}\) has
+every signed imbalance zero and flow defect \((0,0)\).
+\end{theorem}
+
+\noindent
+Formalised as \lean{parity_dichotomy} and \lean{parity_dichotomy_defect}. The block
+model here is combinatorial only; spatial (rank-order) feasibility is explicitly out
+of scope of that module.
+
+\begin{theorem}[Spin symmetry; \lean{A221SpinSym.lean}]\label{thm:spin}
+The column-spin operator \(\langle ev,od\rangle\mapsto
+\langle od,\mathrm{rotateRight}(ev)\rangle\) identifies the two parity conditions:
+``\(\sigma=0\) on the spun block'' is equivalent to ``\(\sigma=1\) on the original''.
+Hence a nonzero-defect block is admissible in \emph{at most one} parity state.
+\end{theorem}
+
+\noindent
+Formalised as \lean{spin_matchAt_iff_matchAtShift} and
+\lean{nonzero_defect_not_spin_matched}. The admissible parity, when it exists, is
+forced and never a free choice --- which is what makes the survival question in
+Theorem~\ref{thm:survivors} well posed.
+
+\begin{theorem}[Class-multiplicity bound; \lean{A221QuadEta.lean}]\label{thm:classmult}
+For every consistent drift-\((2,-2)\) word with period \(P\),
+\[
+  4\cdot\mathrm{classMult} \;\le\; P^2 + P + 4 .
+\]
+\end{theorem}
+
+\noindent
+Formalised as \lean{classMult_quad_bound}: the first multiplicity bound in this
+programme with no extra hypothesis. It is complemented by the rank bridge
+\lean{rankEta_cumulative_gap} (inside one translation class \(\eta\) grows by
+\(\ge 8\) per rank step) and \lean{rankEta_window_bound} (a window of width \(W\)
+bounds the rank index by \(W/8\)), which together replace a route that probes
+falsified.
+
+\begin{theorem}[Port-walk rigidity; \lean{A220PortWalk.lean}]\label{thm:portwalk}
+When the layer shift \(t\neq 0\), \(\beta=n/t\) is the \emph{unique} integer closing
+the port-matching offset (\lean{cycle_ratio_unique}); and \(\beta\) is constant along
+any budget-\(0\) closed walk (\lean{qwalk_beta_cycle_constant}). A single tight edge
+is not enough --- the latter is the kernel form of the SCC-conflict obstruction.
+\end{theorem}
+
+\begin{theorem}[Survivor structure; \lean{A222Survivors.lean}]\label{thm:survivors}
+Define \(\mathrm{SpinCompatible}(M,B)\) as: \(B\) is matched at \(\sigma=0\)
+\emph{and} at \(\sigma=1\) (the latter expressed as \(\mathrm{MatchAt}(M,\mathrm{spin}(B))\)).
+Then spin-compatible blocks have defect \((0,0)\), the two-step spin orbit is
+stable, and spin-compatibility is preserved by concatenation. Both explicit
+witnesses \(W_0\) (slope \(0\), cut \([6]\), a \(6+2\) composition) and \(W_1\)
+(slope \(1\), cut \([2]\), a \(2+6\) composition) are spin-compatible, of width \(4\)
+on every row, with defect \((0,0)\), each with an explicit matched decomposition.
+\end{theorem}
+
+\noindent
+Formalised as \lean{spin_compatible_defect}, \lean{spin2_matchAt_iff_matchAt},
+\lean{spin_compatible_app}, \lean{W0_spin_compatible}, \lean{W1_spin_compatible},
+\lean{W0_decomp}, \lean{W1_decomp}. An external exhaustive scan of the matched
+constant-flow space at \(n=8\) (\(3{,}276{,}100\) blocks) reported exactly \(8\) joint
+survivors of both parity readings, every one with defect \((0,0)\) and cut \([2]\) or
+\([6]\). That scan is \emph{not} kernel-checked and is class \SAT; the two witnesses and
+the closure properties are kernel certificates, and the scan's role is to explain why
+\(W_0\) and \(W_1\) are the objects to certify.
+
+\section{Evidence outside the kernel: \N{}, \SAT{}, and \LR{}}\label{sec:evidence}
+
+Nothing in this section is a \K{} theorem. The \N{} row is a Lean theorem checked
+modulo a compiler, the \LR{} row is checked by a verified external checker modulo an
+encoding, and the \SAT{} row is not checked at all.
+
+\subsection{The \texorpdfstring{\N}{[N]} row: \lean{native_decide}}
+
+\lean{PeriodicNative/Small.lean}, \lean{Small35.lean} and \lean{Small37.lean} give
+\lean{no_periodic_tail_native37} (\(\supset\) \lean{...35} \(\supset\)
+\lean{...native}): no positive read period \(P\le 37\) occurs. The trust base is
+\(5{,}481\) \lean{*._native.native_decide.ax_*} axioms, plus the Lean compiler, the
+runtime, the code generator, and the assumption that the (in one case remote)
+execution was faithful. Mitigations recorded in the artifact: source SHA-256 verified
+before each remote run, logs and \lean{.olean} hashes archived under
+\lean{data/periodic-native/}, and regeneration scripts
+(\lean{scripts/gen_periodic_native.py}, \lean{scripts/kaggle_make_kernel.py}).
+This is mechanically checked \emph{modulo a compiler}; it is not \K, and we never
+call it ``formalised'' in the \K{} sense.
+
+v1 described milestone M1 (LRAT proofs checked by \lean{cake_lpr}) as a future
+strategy. It has now been run for the complete box at diagonal drift and all even
+periods \(P=14,\ldots,38\); see \SAT\ref{sec:lrat}. This does \emph{not} fully
+replace the native theorem: the native scan is unbounded in drift, while the LRAT
+sweep fixes diagonal drift. The native theorem therefore remains the stronger
+mathematical statement at the weaker trust class. In the evidence ledger, the LRAT
+sweep replaces the native leaves for the diagonal-drift row at \(P=14,\ldots,36\)
+and extends that row to \(P=38\). Neither result subsumes the other.
+
+\subsection{The \texorpdfstring{\LR}{[L]} row: complete-box LRAT}\label{sec:lrat}
+
+The M1 pipeline (\lean{sat-m1/m1_lrat_pipeline.sh}) builds CaDiCaL 3.1.0 and the
+CakeML-verified checker \lean{cake_lpr} (commit \lean{033aad5}, 1 November 2026),
+with the extended-resolution features \lean{factor}, \lean{cover},
+\lean{instantiate} and \lean{elimdef} pinned off, so the emitted object is plain
+LRAT. For each period \(P\), \lean{periodic_sat.py} emits \lean{sweepL_P.cnf} over
+a box that is \emph{complete} for period \(P\):
+\[
+  z=x-y\in[-P/2,\,P/2],\qquad
+  u=x+y\in[-P/2-2,\,P/2-2],
+\]
+with drift \((-2,-2)\), one-hot positions and a free start. CaDiCaL writes the LRAT
+proof with \lean{--lrat}; \lean{cake_lpr} checks it and prints
+\lean{s VERIFIED UNSAT}.
+
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{@{}p{4.0cm}p{9.8cm}@{}}
+\toprule
+Item & Value \\
+\midrule
+Periods & \(14,16,18,20,22,24,26,28,30,32,34,36,38\) (13 values) \\
+Box & complete for \(P\): \(z\in[-P/2,P/2]\), \(u\in[-P/2-2,P/2-2]\) \\
+Drift & \((-2,-2)\) and its rotations (diagonal drift only) \\
+Solver & CaDiCaL 3.1.0, \lean{--lrat}, ER features off \\
+Checker & \lean{cake_lpr} 033aad5 \\
+Result & \lean{s VERIFIED UNSAT} for all 13 periods \\
+Trust class & \LR{} (external; not a Lean theorem) \\
+\bottomrule
+\end{tabular}
+\caption{The complete-box diagonal-drift LRAT sweep. All 13 even periods
+\(P=14,\ldots,38\) produced LRAT proofs accepted by the verified checker.}
+\label{tab:lrat}
+\end{table}
+
+\paragraph{Why the box is complete, and what that buys.} A period-\(P\) walk with
+\(\Delta u=-4\) and \(\Delta z=0\) automatically satisfies \(|z|\le P/2\) and
+\(-P/2-2\le u\le P/2-2\). The box above is therefore not a restriction on
+diagonal-drift words of period \(P\), unlike the historical Day-14 box, which is
+complete only for \(P\le20\). Within diagonal drift, UNSAT at \(P\) is a statement
+about \emph{all} period-\(P\) words, not only those that stay in a small window.
+
+\paragraph{Honesty note: what is still trusted.} Three qualifications matter.
+\begin{enumerate}[label=(\roman*),leftmargin=2.0em,itemsep=1pt]
+\item The CNF encoding of \lean{ConsistentWord} is a trusted translation. No Lean
+theorem connects the CNF to the inductive predicate, so this sweep does \emph{not}
+produce \lean{no_periodic_tail} for \(P\le38\) as a kernel theorem. It is
+external evidence, not \K.
+\item Only diagonal drift is encoded. The native theorem covers all drifts at
+\(P\le37\); the LRAT sweep covers diagonal drift at \(P\le38\). Neither subsumes
+the other, and we do not describe the sweep as an all-drift replacement.
+\item Combined with the kernel theorem \lean{no_odd_periodic_tail}, which excludes
+odd periods, the sweep covers every \(P\in[14,38]\) for diagonal drift. It does
+not extend to \(P\ge40\): the complete-box \(P=40\) run was killed after 13 minutes
+with its proof still growing.
+\end{enumerate}
+
+The sweep does replace the \lean{PeriodicNative/*} \lean{native_decide} leaves for
+the diagonal-drift periods \(14,\ldots,36\) in the evidence ledger, and it extends
+that row to \(38\). We keep the native row visible because its drift coverage is
+strictly larger.
+
+\subsection{The \texorpdfstring{\SAT}{[S]} row: bounded-box SAT}
+
+A CaDiCaL sweep over the historical Day-14 box (\(z=x-y\in[-10,10]\),
+\(u=x+y\in[-20,12]\), drift fixed to \((-2,-2)\), one-hot positions) found 12 of
+the 18 even periods in \(68\ldots 102\) UNSAT. \textbf{That sentence cannot be
+shortened.} Six periods (\lean{80, 84, 88, 92, 96, 100}) have no conclusion at all;
+periods 50, 62 and 64 timed out in the initial two-hour sweep; eight of the twelve
+UNSAT results were produced on a machine whose logs are not archived with the
+repository and are therefore weaker than the four (\lean{68, 72, 76, 98}) with
+retained logs. The attempt at \(P=104\) (1{,}626{,}254 variables, 6{,}533{,}981
+clauses, \(586{,}670\)\,s CPU) was interrupted with roughly \(1\%\) of variables
+undecided and is reported as a negative engineering data point, not as evidence.
+
+For these Day-14 rows no UNSAT proof log was retained, so there is \emph{nothing to
+check}. Scope is box-relative and drift-relative: UNSAT means ``no such word inside
+this box'', never ``no such word''. The complete-box diagonal sweep of
+\SAT\ref{sec:lrat} is the part that now has proof objects; the \(68\ldots102\) rows
+remain \SAT{}.
+
+Compared with the Java search of Jillhewar (period \(\le48\), no machine-checked
+certificate), the situation is still a genuine asymmetry, but it has moved. Our
+\emph{certified} diagonal range stops at \(38\), below their \(48\); our uncertified
+box sweep reaches higher but has no proof objects. Neither subsumes the other. The
+honest summary is: the LRAT pipeline closed the diagonal-drift gap up to \(38\) and
+made the proof objects checkable, not that it matched the published \(48\) bound.
+
+
+\section{Related work and priority}\label{sec:related}
+
+\paragraph{Unformalized theory.} Gajardo, Moreira and Goles established the
+computational universality of the rule and the standard structural results on
+periodic behaviour; Etse (MFCS 2026) surveys the state of the art, including the
+unboundedness argument we mechanize in Theorem~\ref{thm:escape}. The \(104\)
+highway is asserted numerically throughout this literature; we are not aware of a
+prior \emph{proof} of its minimality as a read period, but our claim is the modest
+one: we did not find one.
+
+\paragraph{Jillhewar.} Necessary conditions on periodic tails and a Java search
+excluding periods \(\le 48\), plus transverse-width exclusions whose enumeration
+completeness is left outside the proof assistant. Our Fronts B and D mechanize
+statements in the same programme but are not a superset of it: the width
+exclusions are not formalized here.
+
+\paragraph{Ke (2026-10-26).} An independent Lean formalization of the
+single-white-board highway and of the single-black-cell theorem, with three
+\lean{native_decide} leaves. Theorem~\ref{thm:single-black} is an independent second
+proof with a strictly smaller trust base; the mathematical statement is Ke's
+priority, and we state this in the introduction rather than in a footnote because a
+referee will find it.
+
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{@{}p{6.4cm}p{6.4cm}@{}}
+\toprule
+New in this artifact & Re-certified here (priority elsewhere) \\
+\midrule
+Certificate calculus and its induction principle (\lean{Highway.lean}) &
+Unboundedness from an arbitrary board (folklore; Etse MFCS 2026) \\
+\addlinespace
+Four characterisations of the conjecture as equivalences of equal strength &
+The \(104\) highway as a numerically observed period (standard literature) \\
+\addlinespace
+Minimality of the read period \(104\) as a theorem &
+Single-black-cell theorem (Ke 2026-10-26) \\
+\addlinespace
+All \(22\) first-visit phases recover, with arbitrary history; phase \(49\) needs
+\lean{TrailAgreement 0} & Period \(\le 48\) exclusion (Jillhewar, Java; unverified here) \\
+\addlinespace
+Finite/infinite separation; exact onsets with two-sided bounds &
+Transverse-width exclusions (Jillhewar; not formalized here) \\
+\addlinespace
+\(g\ge 8\) necessary-condition chain and the orbit-to-word reduction &
+The \(104\) highway table values \\
+\addlinespace
+Fronts A, B, B$'$, C, D (1{,}667 declarations; 1{,}302 human-authored) & --- \\
+\addlinespace
+Complete-box diagonal-drift LRAT sweep \(P=14,\ldots,38\) (\LR{}) & --- \\
+\bottomrule
+\end{tabular}
+\caption{What is new here versus what is re-certified. This table is the honesty
+anchor of the paper and is referenced from the abstract.}
+\label{tab:new}
+\end{table}
+
+\section{Formalization engineering}\label{sec:engineering}
+
+Two findings are reusable beyond this artifact.
+
+\paragraph{The \lean{FastCell3} pathology.} Binding the turned heading with
+\texttt{let d := turn $\ldots$} and then using \lean{d} in two record fields made kernel
+reduction super-linear: \(4000\) steps took \(3.3\)\,s, \(8000\) steps \(96\)\,s, and
+\(18991\) steps exceeded \(600\)\,s. Inlining \texttt{turn $\ldots$} into both fields
+restored linear behaviour (cell C0898: \(7.7\)\,s; the previously timing-out
+\(76{,}377\)-step cell C2055: \(27.9\)\,s). \lean{IdxState.step3} is proved equal to
+the original step function (\lean{step3_eq}), so soundness is inherited rather than
+assumed. We report the mechanism as \emph{suspected} --- repeated \lean{let}
+re-instantiation defeating the kernel cache --- and explicitly not confirmed against
+kernel sources.
+
+\paragraph{Segmented certificates.} \lean{SegmentCheck} writes one literal
+intermediate state per \(12{,}000\) steps and links segments with \lean{run_add}; \(34\)
+cells use it. The \(52{,}421\)-step phase-49 prefix had to be split into thirteen
+modules of \(4{,}000\) steps each to stay inside memory. Together with the
+\lean{-M1536} bound on \lean{PeriodicWords} and the \lean{OOM}-on-plain-\lean{lake
+build} behaviour of \lean{SingleBlackEarly}, this is the practical reason the
+artifact ships a bounded-concurrency build script (\lean{scripts/build_cells.py})
+rather than a plain \lean{lake build}.
+
+\paragraph{Reproducibility.} Windows and Linux, same Lean 4.36.0, \lean{.olean}
+interoperability verified in both directions. Lean \lean{.olean}s are not
+bit-reproducible across paths, so the artifact's reproducibility claim is
+\emph{declaration-level}: rebuild, re-run the audit, and diff the sorted
+\texttt{\#print axioms} output. A hash mismatch is expected and is not a defect.
+
+\section{Open problems and non-claims}\label{sec:open}
+
+\begin{openproblem}[Highway conjecture]
+Problem~\ref{op:highway} is open. So are its equivalents
+\lean{Period104Conjecture}, \lean{DetectorEventuallySucceeds},
+\lean{CurrentCellFlipStability}, \lean{AddBlackStability},
+\lean{FreshObstacleStability}, \lean{Ballistic}, \lean{PeriodicIsStandard} and
+\lean{ConsistentWordsAreStandard}. \lean{highwayConjecture_implies_period104}
+proves only the implication from the strong premise, and the premise is open.
+\end{openproblem}
+
+\begin{openproblem}[The sharpest missing lemma, in our view]
+A uniform recovery theorem for a fresh obstacle first visited during the
+pre-highway transient. All \(22\) certified phases are \emph{mature-cycle} first
+visits; the transient case is untouched, and
+\lean{highwayConjecture_iff_freshObstacleStability} says precisely that it is
+equivalent to the whole problem.
+\end{openproblem}
+
+\begin{openproblem}[Front C, finite-prefix \(R2'\)]
+The \emph{forever-confined} form of \(R2'\) is not open: it is vacuous, because
+\lean{rank2_confined_core_false} proves that no such core exists. What remains open
+is the finite-prefix form: for a pure figure-8 or dumbbell, bound the multiplicity of
+an actual trajectory over \([0,N]\) \emph{without} assuming forever confinement, or
+rule out the reverse-traversal alternative under an explicit finite-window
+hypothesis. Round~71's conditional lemmas do not settle this, and we do not present
+them as doing so.
+\end{openproblem}
+
+\paragraph{Why ``two black cells'' is not the modest next step.} It is the natural
+referee request and we decline it explicitly. For two cells the relative position
+ranges over all of \(\Z^4\), the second collision may occur during the transient, and
+the only known uniform argument is \lean{FreshObstacleStability}, which is
+\emph{equivalent} to Problem~\ref{op:highway}. Every solved family in this
+repository circumvents this by geometric arrangement: the obstacles are placed so
+that each collision is followed by a certified \(548\)-step block returning to a
+canonical entry state. Uniformizing that block is the open problem.
+
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{@{}p{6.9cm}p{7.4cm}@{}}
+\toprule
+Do not write & Write instead \\
+\midrule
+``We prove Langton's ant always reaches the highway.'' &
+\lean{HighwayConjecture} remains open; we prove it is equivalent to four other,
+equally open, statements. \\
+\addlinespace
+``Every finite initial state eventually enters the \(104\) highway.'' &
+Arbitrary \emph{single} black cell, or the explicit obstacle families. \\
+\addlinespace
+``The proof uses no axioms.'' &
+Subsets of \{\lean{propext}, \lean{Classical.choice}, \lean{Quot.sound}\};
+\texttt{\#print axioms} output is in Appendix~A. \\
+\addlinespace
+``\lean{sorry}-free, hence trusted.'' &
+Give the axiom list; \lean{sorry}-freeness is necessary, not sufficient. \\
+\addlinespace
+``No period \(\le 37\) occurs (Lean).'' &
+Modulo \(5{,}481\) \lean{native_decide} axioms and hence the compiler and the remote
+machine; the LRAT sweep covers only diagonal drift, and only up to \(38\). \\
+\addlinespace
+``Forever confinement is a live hypothesis, and \(\mathrm{mult}=0\) constrains real
+runs.'' &
+It is unsatisfiable by \lean{escapes_finite_set}; those corollaries are true but
+vacuous. The finite-window statements are the evidence. \\
+\addlinespace
+``The LRAT sweep proves that no period \(\le38\) occurs.'' &
+It proves complete-box UNSAT for \emph{diagonal} drift at \(P=14,\ldots,38\), with a
+trusted CNF encoding and no Lean bridge. \\
+\addlinespace
+``The LRAT sweep replaces \lean{native_decide} entirely.'' &
+Only for the diagonal-drift row; the native theorem covers all drifts at
+\(P\le37\), so neither subsumes the other. \\
+\addlinespace
+``We are first to prove the single-black-cell theorem.'' &
+Independent second formalization; Ke (2026-10-26) proved it first. \\
+\addlinespace
+``The infinite chains are counterexamples to the conjecture.'' &
+They are not finitely supported; they show the finite-to-infinite limit argument
+fails. \\
+\addlinespace
+``All \(104\) phases recover.'' &
+All \(22\) first-visit phases; of the other \(82\), only \(4\) (\(5,66,94,95\)) plus
+\(4\) and \(208\) have explicit certificates. \\
+\bottomrule
+\end{tabular}
+\caption{Anti-overclaim pairs, excerpted from the artifact's Appendix~D. Every row is
+a sentence that is false, unsupported, or misleading if written bare.}
+\label{tab:anti}
+\end{table}
+
+\section{Conclusion}
+
+The honest summary of this artifact is short. Langton's ant from finite boards is
+not decided here. What is decided: unboundedness with no hypotheses; a certificate
+calculus that converts a finite half-plane check into permanent periodic motion and
+tolerates arbitrary history outside the cut; four equivalences that fix the
+vocabulary in which future progress can be stated and checked; exact minimal read
+periods for the standard highway and for a parameterised obstacle family, including
+a two-sided onset bound; a re-certified single-black-cell theorem on a strictly
+smaller trust base than the first proof; a universal Case~II depth bound
+\(\max(a+2b,2a-b)\le H\) without coprimality and a coprime \(2a-1\le H\) bound via a
+Bezout potential; and 64 content modules with 1{,}667 declarations (1{,}302
+human-authored) plus 612 audited core structural theorems; the front declarations and
+the core theorems are all \K{}, with zero \lean{sorry}, zero \lean{axiom} and zero
+\lean{native_decide}.
+
+The v2 correction is as important as the v2 addition. The forever-confined Front~C
+corollaries are true but vacuous; we say so in the section that states them and in
+the anti-overclaim table, rather than letting a kernel proof of an empty premise
+stand in for evidence about ants. The finite-window statements are the ones that
+constrain a real run, and they are the ones we headline.
+
+Two next steps are now concrete. The first is to formalize the CNF encoding of
+\lean{ConsistentWord}, so that the \LR{} sweep for \(P=14,\ldots,38\) becomes a Lean
+theorem rather than external evidence; that is a translation proof, not a new
+mathematical idea. The second is to push the complete-box sweep past \(38\), where
+the \(P=40\) proof was still growing when killed. The most valuable mathematical
+addition is still the one that is out of reach: a uniform recovery theorem for a
+fresh obstacle first visited during the transient. That is exactly the conjecture,
+and saying so is the point of the trust ledger.
+
+\appendix
+
+\section{Trust ledger}\label{app:ledger}
+
+\begin{table}[h]
+\centering
+\small
+\begin{tabular}{@{}p{4.3cm}rrp{1.2cm}p{5.2cm}@{}}
+\toprule
+Library / target & Roots & Lines & Class & Note \\
+\midrule
+\lean{LangtonsAnt} & 47 & --- & \K & default target; chains, recovery, bounded memory \\
+\lean{PeriodicWords} & 83 & --- & \K & \lean{-M1536}, \lean{-DwarningAsError=true}; serial chain \\
+\lean{FreshRecovery} & 33 & --- & \K & explicit target, \(\approx 15\) min; not in \lean{lake build} \\
+\lean{SingleBlackEarly} & \(2{,}454\) & \(30{,}474\) & \K & \(1\)--\(2\)\,GB per module; never plain \lean{lake build} \\
+\lean{SingleBlackFull} & 2 & --- & \K & requires \lean{SingleBlackEarly}; \(\ge 16\)\,GB \\
+\lean{PeriodicFastLib} & 1 & --- & \K/\N & \lean{precompileModules = true}; consumed by \lean{native_decide} \\
+\lean{PeriodicNative} & \(5{,}512\) & --- & \N & \(5{,}481\) native axioms; do not build locally \\
+\lean{PeriodicWordFast} & 1 & --- & \K & \lean{fastCheck_eq} proved equal to \lean{checkConsistentWord} \\
+\lean{audit-v02} & 3 & --- & \K & 41 headline theorems; non-vacuity witnesses; PASS \\
+\lean{sat-m1} (external) & --- & --- & \LR & 13 diagonal periods, \lean{cake_lpr} \\
+\bottomrule
+\end{tabular}
+\caption{Per-library trust ledger. Repository totals: \(10{,}835\) Lean files,
+\(149\) hand-written root modules (\(36{,}187\) lines), \(2{,}454\) generated
+single-black certificates, \(5{,}512\) generated native blocks.}
+\label{tab:ledger}
+\end{table}
+
+The \(839\) \texttt{\#print axioms} obligations are distributed across eight audit
+scripts: \lean{ProofAudit.lean} (235), \lean{Checks20261123.lean} (489),
+\lean{BrainstormChecks} (33), \lean{PeriodicWordChecks} (28),
+\lean{CacheDichotomyChecks} (19), \lean{UnitDiagonalChecks} (15),
+\lean{GrowthChecks} (13), \lean{FreshPhaseChecks} (7). The v0.2 audit gate adds
+\(41\) selected \texttt{\#print axioms} obligations in \lean{Audit.lean} and
+\lean{NonVacuityWitnesses.lean}; its report is \lean{audit_report_v02.md}, and its
+verdict is \textsc{pass}. The earlier per-round logs remain the provenance for the
+front declarations; we do not present a single consolidated \lean{Audit/All.lean}
+with \(1{,}221\) lines, because that count belonged to the v1 counting rule and is
+superseded by Table~\ref{tab:fronts}.
+
+\section{Rejected statements}\label{app:rejected}
+
+The artifact ships, as a first-class appendix, the list of statements that were
+considered and rejected --- with the theorem or countermodel that rejects them. Three
+are worth repeating here because they shape the paper's claims.
+
+\begin{enumerate}[leftmargin=1.6em,itemsep=2pt]
+\item \emph{``The affine route to a rank bound.''} The route through
+  \lean{A217.affine_slope_le} was falsified by probes; it is replaced by the finite
+  bridge \lean{rankEta_window_bound}. The paper cites the replacement, not the route.
+\item \emph{``One tight edge suffices for the SCC conflict.''} Falsified by probes;
+  replaced by \lean{qwalk_beta_cycle_constant}, which requires a budget-\(0\)
+  \emph{closed walk}.
+\item \emph{``Confinement at horizon \(N\) gives \(\mathrm{mult}\le 2\).''} False; the
+  correct horizon is \(N+2\) (\lean{mult_le_two_of_theta_confined}), and the
+  counterexample is recorded in the same module.
+\item \emph{``Forever confinement is an available hypothesis, so the
+  \(\mathrm{mult}=0\) corollaries constrain real runs.''} False as an evidential
+  claim: \lean{rank2_confined_core_false} proves the premise unsatisfiable from
+  \lean{escapes_finite_set}. The finite-window statements survive; the
+  forever-confined corollaries do not.
+\item \emph{``The \(P=14,\ldots,38\) LRAT sweep is an all-drift replacement for
+  \lean{native_decide}.''} False: it covers diagonal drift only. The native theorem
+  covers all drifts at \(P\le37\), and the two evidence rows are complementary.
+\end{enumerate}
+
+\paragraph{Acknowledgements.} We thank Ke for the independent formalization
+of the single-black-cell case, and the maintainers of Lean 4, CaDiCaL and
+\lean{cake_lpr}.
+
+\paragraph{Artifact and DOI.} Concept DOI:
+\url{https://doi.org/10.5281/zenodo.24973140}. v0.1.1 version DOI:
+\url{https://doi.org/10.5281/zenodo.24973141}. Code release:
+\url{https://github.com/Aether-254/langtonsant/releases/tag/v0.1.1-2026-12-08}.
+
+\end{document}
