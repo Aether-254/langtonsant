@@ -1,0 +1,26 @@
+'LangtonsAnt.CaseI98.a98_spec' does not depend on any axioms
+'LangtonsAnt.CaseI98.b98_spec' does not depend on any axioms
+'LangtonsAnt.CaseI98.cap98_spec' does not depend on any axioms
+'LangtonsAnt.CaseI98.k98_r0' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.CaseI98.k98_r1' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.CaseI98.k98_r2' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.CaseI98.k98_r3' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.CaseI98.k98_eq1_ge' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.CaseI98.k98_eq1_le' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.CaseI98.ci98_band1_succ_not_band1' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.CaseI98.ci98_band1_inhabited' does not depend on any axioms
+'LangtonsAnt.CaseI98.ci98_band1_keep_count_zero' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.CaseI98.pred98_clause_count' does not depend on any axioms
+'LangtonsAnt.CaseI98.ci98_E_b1_r1_t4' does not depend on any axioms
+'LangtonsAnt.CaseI98.ci98_E_b1_r2_t4' does not depend on any axioms
+'LangtonsAnt.CaseI98.ci98_E_b1_r3_t4' does not depend on any axioms
+'LangtonsAnt.CaseI98.ci98_W_b1_r1_t4' does not depend on any axioms
+'LangtonsAnt.CaseI98.ci98_W_b1_r2_t4' does not depend on any axioms
+'LangtonsAnt.CaseI98.ci98_W_b1_r3_t4' does not depend on any axioms
+'LangtonsAnt.CaseI98.ci98_N_b1_r2_t4' does not depend on any axioms
+'LangtonsAnt.CaseI98.ci98_N_b1_r3_t4' does not depend on any axioms
+'LangtonsAnt.CaseI98.ci98_N_b1_r4_t4' does not depend on any axioms
+'LangtonsAnt.CaseI98.ci98_S_b1_r2_t4' does not depend on any axioms
+'LangtonsAnt.CaseI98.ci98_S_b1_r3_t4' does not depend on any axioms
+'LangtonsAnt.CaseI98.ci98_S_b1_r4_t4' does not depend on any axioms
+'LangtonsAnt.CaseI98.ci98_N_b1_r4_t5' does not depend on any axioms

@@ -1,0 +1,11 @@
+COMMAND: /usr/local/bin/lean -M1536 -DwarningAsError=true scratch-codex/persist-b/S113LayerTableMinimalPeriodSelfContained.lean
+LEAN_PATH=/root/langtonsant/.lake/build/lib/lean:/root/langtonsant/scratch-codex/audit-v21/build:/root/langtonsant/scratch-codex/persist-a-width:/root/langtonsant/scratch-codex/persist-b:/root/langtonsant/scratch-codex/persist-bprime:/root/langtonsant/scratch-codex/persist-c:/root/langtonsant/scratch-codex/persist-d
+--- build stdout+stderr ---
+'LangtonsAnt.S113.s113_dirOf_evals' does not depend on any axioms
+'LangtonsAnt.S113.s113_period_one_impossible' does not depend on any axioms
+'LangtonsAnt.S113.s113_minimal_period_four' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S113.s113_minimal_c_two' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S113.s113_layerTable_residue' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S113.s113_layerTable_residue_function' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S113.s113_layerTable_matrix' does not depend on any axioms
+EXIT=0

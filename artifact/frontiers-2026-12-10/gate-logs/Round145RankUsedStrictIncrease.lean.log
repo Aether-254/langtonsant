@@ -1,0 +1,19 @@
+'LangtonsAnt.Round145.r145_strict_iff' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round145.r145_nondecreasing' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round145.r145_blank_twopt_28' does not depend on any axioms
+'LangtonsAnt.Round145.r145_blank_twopt_30' does not depend on any axioms
+'LangtonsAnt.Round145.r145_blank_twopt_38' does not depend on any axioms
+'LangtonsAnt.Round145.r145_blank_strict_28' does not depend on any axioms
+'LangtonsAnt.Round145.r145_blank_strict_30' does not depend on any axioms
+'LangtonsAnt.Round145.r145_blank_strict_38' does not depend on any axioms
+'LangtonsAnt.Round145.r145_blank_strictDec_true' does not depend on any axioms
+'LangtonsAnt.Round145.r145_blank_strictDec_iff' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round145.r145_blank_flat_at_others' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round145.r145_blank_reachDec_true' does not depend on any axioms
+'LangtonsAnt.Round145.r145_blank_reachDec_iff' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round145.r145_blank_prefix_reaches' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round145.r145_blank_rank_nine' does not depend on any axioms
+'LangtonsAnt.Round145.r145_blank_rank_ten' does not depend on any axioms
+'LangtonsAnt.Round145.r145_ladder_inhabited' does not depend on any axioms
+'LangtonsAnt.Round145.r145_rank_ten_inhabited' does not depend on any axioms
+'LangtonsAnt.Round145.r145_master' depends on axioms: [propext, Quot.sound]
