@@ -1,0 +1,5 @@
+'LangtonsAnt.StripFour.Tape.play_sound' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.StripFour.Tape.three_passes' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.StripFour.Tape.boardFor_play' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.StripFour.tall_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.StripFour.rectangle_tall_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

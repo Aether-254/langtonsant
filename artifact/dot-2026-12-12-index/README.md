@@ -17,7 +17,9 @@
   nonaxial 114 case left by the [earlier classifier](../dot-2026-12-12-period-116/).
   Its [first three-cell boundary](../dot-2026-12-12-profile-126/)
   imposes three exact cyclic traffic profiles at period 126,
-  without asserting that any is realizable.
+  without asserting that any is realizable. The [terminal-launch lemma](../dot-2026-12-12-periodic-terminal/)
+  transports complete crossing lists and limits every earlier return
+  to less than one period.
 
 * [Certified span twelve and thirteen](../dot-2026-12-12-certified-width-twelve/):
   113,906 projected frontier rows, all 890 Lean kernel chunks, and the
@@ -52,6 +54,8 @@
   finds the first such observation within a budget.
   [Certified examples](../dot-2026-12-12-axis-capture-sharp/) show
   that both constants are sharp for the directed northeast conclusion.
+  The [eight-entry extension](../dot-2026-12-12-axis-octet/) keeps the
+  18-column advance if either diagonal orientation is allowed.
 
 * [Certified fixed width](../dot-2026-12-12-certified-width-ten/):
   every finite-support orbit eventually contained in a diagonal strip

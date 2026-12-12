@@ -1,0 +1,4 @@
+'LangtonsAnt.FreshPieces.Octet.seed_before' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Octet.sparse_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Octet.rotated_sparse_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Octet.ninth_entry' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'LangtonsAnt.FreshPieces.Octet.choose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Octet.close' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Octet.Stash.single' depends on axioms: [propext, Classical.choice, Quot.sound]

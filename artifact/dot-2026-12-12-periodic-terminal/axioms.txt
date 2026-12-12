@@ -1,0 +1,8 @@
+'LangtonsAnt.FreshPieces.cutWindow_shift' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FreshPieces.all_far_cutTimes_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.all_far_eastEntries_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.east_return_shorter_than_period' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FreshPieces.last_crossing_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.earlier_crossing_returns_before_period' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
