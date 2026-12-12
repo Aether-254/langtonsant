@@ -1,0 +1,6 @@
+'LangtonsAnt.ExposedColumn.score_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.ExposedColumn.arrivals_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.ExposedColumn.arrival_quota' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.ExposedColumn.entries_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.ExposedColumn.entry_capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.ExposedColumn.first_record_capacity' depends on axioms: [propext, Classical.choice, Quot.sound]

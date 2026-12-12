@@ -163,4 +163,25 @@ theorem earlier_crossing_returns_before_period {s : State} {T P : Nat} {v : Poin
 #print axioms last_crossing_shift
 #print axioms earlier_crossing_returns_before_period
 
+/-- A cut event within a returning flight can only copy a previously
+completed source event. This is an ordering constraint, not just a
+bound on the total number of crossings. -/
+theorem nested_cut_event_has_earlier_source {s : State} {T P : Nat} {v : Point}
+    (h : HighwayFrom s T P v) (hm : 0<v.1) (hp : 0<P) {X : Int}
+    {a r j : Nat} (ha : T≤a+1) (hJ : T+P≤j) (hj : j<r)
+    (hwest : ¬East X (run s r))
+    (hf : ∀ i, a+1≤i → i<r → East X (run s i))
+    {d : Bool} (he : cutEvent s (X+v.1) d j=true) :
+    ∃ i<a, j=i+P ∧ cutEvent s X d i=true := by
+  have hr := east_return_shorter_than_period h hm hp ha X (Int.lt_of_not_ge hwest) hf
+  let i := j-P
+  have heq : j=i+P := by dsimp [i]; omega
+  have hI : T≤i := by dsimp [i]; omega
+  have hlt : i<a := by dsimp [i]; omega
+  refine ⟨i,hlt,heq,?_⟩
+  rw [heq,cutEvent_shift h X d hI] at he
+  exact he
+
+#print axioms nested_cut_event_has_earlier_source
+
 end LangtonsAnt.FreshPieces

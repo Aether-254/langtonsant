@@ -18,3 +18,8 @@ does not rule out any additional periods by itself.
 
 Run `bash check.sh <precompiled-LEAN_PATH>` with Lean 4.36.0
 and compiled `PeriodCutHistogram` and its dependencies.
+
+A displaced-cut crossing strictly inside an earlier returning eastern
+flight copies an event strictly before that flight's launch, provided the
+crossing lies in the translated time range. This is
+`nested_cut_event_has_earlier_source`.

@@ -19,3 +19,11 @@ past X are not constrained by this pass-count estimate.
 
 Run `bash check.sh <precompiled-LEAN_PATH>` with Lean 4.36.0
 and compiled `LangtonsAnt`.
+
+`ExposedPorts` separates arrivals by height: the difference of two
+negative prefix masses recovers the exact count at each even height.
+Starting fresh the count at height `h` is bounded by
+`min h (2*m-h+1)`. Up to the first record at `X+1`, the total
+entries equal the completed returns plus one, with
+`2 * entries ≤ m * (m+1) + 2`. These quotas are for a single exposed
+column before that record; they do not bound later returns.

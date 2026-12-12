@@ -7,7 +7,7 @@ out=$(mktemp -d); trap 'rm -rf -- "$out"' EXIT
 export LEAN_PATH="$out:$1"
 cp "$here/"*.lean "$out/"
 cd "$out"
-for f in ExposedMoment ExposedBallot; do
+for f in ExposedMoment ExposedBallot ExposedPorts; do
   lean -j1 -M1536 -DwarningAsError=true -o "$f.olean" "$f.lean" | tee "$f.log"
   ! grep -Eq 'sorryAx|ofReduceBool' "$f.log" || exit 1
   diff -u "$here/axioms-$f.txt" "$f.log"
