@@ -1,0 +1,2 @@
+'LangtonsAnt.AxialRails.word_width_cost_tight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.AxialRails.periodic_tail_width_cost_tight' depends on axioms: [propext, Classical.choice, Quot.sound]

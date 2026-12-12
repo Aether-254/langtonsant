@@ -27,6 +27,11 @@
   Its [hash-set implementation](../dot-2026-12-12-window-hash/) is
   verified to give exactly the same answers for every budget and seed.
 
+* [Sparse-cut capture](../dot-2026-12-12-axis-capture/) gives a
+  different standard-highway trigger: a fresh 18-column advance with
+  at most seven entries through the first cut. It assumes no
+  transverse bound, not even finite support in the western half-plane.
+
 * [Certified fixed width](../dot-2026-12-12-certified-width-ten/):
   every finite-support orbit eventually contained in a diagonal strip
   of span at most 11 is eventually the 104-step standard highway.
@@ -99,11 +104,14 @@
   must lie in the remaining angular sector 16/15 ≤ a/b ≤ 5/3.
   [Axial rectangles](../dot-2026-12-12-axial-nine/) exclude eventual
   confinement to nine rows or columns. The [axial traffic certificate](../dot-2026-12-12-axial-traffic/)
-  independently rules out any positive axial translating period below 140.
+  gives a lower bound of 140. The stronger [saturation certificate](../dot-2026-12-12-axial-saturation/)
+  raises this to 148 and gives a tighter transverse width cost.
 * [Square dwell](../dot-2026-12-12-box-dwell/) bounds the length of
   any finite path segment in a square of radius R by
   40(R+2)·4^R, even on arbitrary infinite boards. This gives a
-  uniform logarithmic lower bound on the largest visited radius.
+  uniform logarithmic lower bound on the largest visited radius. In
+  [three-column rectangles](../dot-2026-12-12-strip-occupancy/), the
+  dwell bound improves to 10H − 6 consecutive positions for height H ≥ 2.
 * [Five-cell floor](../dot-2026-12-12-low-five/) proves an eventual
   lower bound of five black cells; [Hamming escape](../dot-2026-12-12-hamming-four/)
   bounds approaches to any fixed board, even with infinite support.

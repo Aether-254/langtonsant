@@ -1,0 +1,3 @@
+'LangtonsAnt.FreshPieces.Seven.Rendezvous.sparse_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Seven.Rendezvous.suffix_sparse_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Seven.Rendezvous.rotated_sparse_cut' depends on axioms: [propext, Classical.choice, Quot.sound]

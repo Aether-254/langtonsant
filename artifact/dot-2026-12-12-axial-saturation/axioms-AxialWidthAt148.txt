@@ -1,0 +1,2 @@
+'LangtonsAnt.HighwayFrom.horizontal_height_at_148' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.HighwayFrom.vertical_width_at_148' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,7 @@
+import TwoAxialSaturation
+open LangtonsAnt
+#print axioms AxialRails.Search.Stream.bottomThirteen
+#print axioms AxialRails.frame_width_cost_tight
+#print axioms AxialRails.east_period_ge_148
+#print axioms ConsistentWord.twoCellAxial_period_ge_148
+#print axioms periodic_tail_twoCellAxial_period_ge_148
