@@ -77,15 +77,14 @@ private theorem sum_map_subset {a b : List Int} (hnd : a.Nodup) (hsub : a⊆b)
     simp only [List.map_cons,List.sum_cons] at heq ⊢
     omega
 
-/-- The first five and last three positive horizontal-cut multiplicities
-are disjoint in any candidate two-cell axial translation of period at
-most 104. The bound uses only the certified fresh eight-row obstruction. -/
-theorem short_cut_frame {P : Nat} {w : Nat → Bool}
-    (h : ConsistentWord P w) (hd : wordDrift P w=(2,0)) (hP : P≤104) :
+/-- First five and last three positive cuts of a two-cell axial word
+are disjoint and fit within the total period/4 budget. -/
+theorem cut_frame {P : Nat} {w : Nat → Bool}
+    (h : ConsistentWord P w) (hd : wordDrift P w=(2,0)) :
     ∃ l u : Int, u-l≥8 ∧ nCnt P w (l-1)=0 ∧ nCnt P w u=0 ∧
       (∀ y : Int, l≤y → y<u → 0<nCnt P w y) ∧
       ((List.range 5).map (fun j : Nat => nCnt P w (l+j))).sum +
-      ((List.range 3).map (fun j : Nat => nCnt P w (u-1-j))).sum ≤ 25 := by
+      ((List.range 3).map (fun j : Nat => nCnt P w (u-1-j))).sum ≤ P/4 := by
   have hp := pos_period_of_drift_two_zero hd
   let qs := (List.range P).map (fun j => (wordPos w j).2)
   have hne : qs≠[] := List.ne_nil_of_mem (List.mem_map.mpr ⟨0,List.mem_range.mpr hp,rfl⟩)
@@ -155,11 +154,24 @@ theorem short_cut_frame {P : Nat} {w : Nat → Bool}
     Int.add_zero,Int.sub_zero] at htot ⊢
   norm_cast
   rw [show u-1-1=u-2 by omega,show u-1-2=u-3 by omega]
-  have hm : P%8=4 := (h.twoCellAxial_period_and_growth_mod_eight (by rw [hd]; exact Or.inl ⟨Or.inl rfl,rfl⟩)).1
-  have h100 : P≤100 := by omega
-  have hdiv : P/4 ≤ 25 := Nat.div_le_div_right h100
   omega
 
+/-- The first five and last three positive horizontal-cut multiplicities
+are disjoint in any candidate two-cell axial translation of period at
+most 104. The bound uses only the certified fresh eight-row obstruction. -/
+theorem short_cut_frame {P : Nat} {w : Nat → Bool}
+    (h : ConsistentWord P w) (hd : wordDrift P w=(2,0)) (hP : P≤104) :
+    ∃ l u : Int, u-l≥8 ∧ nCnt P w (l-1)=0 ∧ nCnt P w u=0 ∧
+      (∀ y : Int, l≤y → y<u → 0<nCnt P w y) ∧
+      ((List.range 5).map (fun j : Nat => nCnt P w (l+j))).sum +
+      ((List.range 3).map (fun j : Nat => nCnt P w (u-1-j))).sum ≤ 25 := by
+  obtain ⟨l,u,hu,hl,hr,hz,hm⟩ := cut_frame h hd
+  have hmod : P%8=4 := (h.twoCellAxial_period_and_growth_mod_eight (by rw [hd]; exact Or.inl ⟨Or.inl rfl,rfl⟩)).1
+  have h100 : P≤100 := by omega
+  have hdiv : P/4≤25 := Nat.div_le_div_right h100
+  exact ⟨l,u,hu,hl,hr,hz,Nat.le_trans hm hdiv⟩
+
+#print axioms cut_frame
 #print axioms short_cut_frame
 
 end LangtonsAnt.TwoCellAxial

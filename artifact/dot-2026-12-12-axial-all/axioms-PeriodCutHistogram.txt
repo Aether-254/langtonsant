@@ -1,0 +1,2 @@
+'LangtonsAnt.FreshPieces.cut_histogram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.exact_phase_cut_histogram' depends on axioms: [propext, Classical.choice, Quot.sound]

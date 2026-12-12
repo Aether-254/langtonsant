@@ -1,1 +1,2 @@
+'LangtonsAnt.TwoCellAxial.cut_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
 'LangtonsAnt.TwoCellAxial.short_cut_frame' depends on axioms: [propext, Classical.choice, Quot.sound]

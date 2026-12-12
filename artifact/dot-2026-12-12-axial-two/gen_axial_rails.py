@@ -1,0 +1,178 @@
+"""Generate small positive-cycle witnesses for the finite timed-row search.
+
+This script is not a trusted solver. A bad guess makes a Lean theorem fail:
+every branch and every edge number is rechecked in the kernel.
+"""
+from collections import Counter, deque
+from pathlib import Path
+from time import monotonic
+import sys
+
+def expand(f, g, k, p, r):
+    enter, leave, old = g
+    es = []
+    for off, bits in [(0,p),(k,r)]:
+        es += [(off+i,off+i+1,1,0) for i in range(len(bits)-1)]
+    def add(xs,ys,c,d):
+        for i,j in zip(xs,ys):
+            es.extend([(i,j,c,d),(j,i,-c,-d)])
+    def pick(bits, off, d, alt=False):
+        return [off+i for i,b in enumerate(bits) if (b ^ (i%2 if alt else 0)) == d]
+    for bits,off,src in [(p,0,leave),(r,k,enter)]:
+        xs=pick(bits,off,1);ys=[i+2*k for i in src]
+        add(xs,ys,0,0)
+        if bits and len(xs)<len(ys): es.append((off+len(bits)-1,ys[len(xs)],1,0))
+    for bit in [1,0]:
+        c,d = (0,-1) if f == bit else (1,1)
+        xs=pick(p,0,bit,True);ys=pick(r,k,bit,True)
+        add(xs,ys,c,d)
+        if p and len(xs)<len(ys):es.append((len(p)-1,ys[len(xs)],1+c,d))
+        if r and len(ys)<len(xs):es.append((k+len(r)-1,xs[len(ys)],1-c,-d))
+    es += [(i+2*k,j+2*k,c,d) for i,j,c,d in old]
+    return pick(p,0,0),pick(r,k,0),es
+
+def weight(arcs,cycle,m):
+    return sum(arcs[i][2]+arcs[i][3]*m for i in cycle)
+
+def cycle_at(es,m):
+    if not es:return None
+    n=max(max(i,j) for i,j,c,d in es)+1
+    edges=[[] for i in range(n)]
+    for z,(i,j,c,d) in enumerate(es):
+        edges[i].append((j,c+d*m,z))
+    q=deque(range(n));waiting=[1]*n
+    times=[0]*n;paths=[[] for i in range(n)];seen=[0]*n
+    while q:
+        i=q.popleft();waiting[i]=0
+        for j,w,z in edges[i]:
+            if times[i]+w>times[j]:
+                if ((seen[i]>>j)&1) or i==j:
+                    seq=paths[i]+[z]
+                    first=next(t for t,idx in enumerate(seq) if es[idx][0]==j)
+                    seq=seq[first:]
+                    assert weight(es,seq,m)>0
+                    return seq
+                times[j]=times[i]+w
+                paths[j]=paths[i]+[z]
+                seen[j]=seen[i] | (1<<i)
+                if not waiting[j]:
+                    q.append(j);waiting[j]=1
+    return None
+
+def contradiction(es):
+    for m in (1000000,4):
+        w=cycle_at(es,m)
+        if not w:return None
+        if weight(es,w,4)>0 and sum(es[z][3] for z in w)>=0:
+            return w
+    return None
+
+class Node:
+    def __init__(self, kind, *kids):
+        self.kind=kind
+        self.kids=kids
+        self.cost=1+sum(z.cost for z in kids)
+        self.leaf=int(isinstance(kind,list))+sum(z.leaf for z in kids)
+
+class Search:
+    def __init__(self,f):
+        self.f=f
+        self.calls=Counter()
+        self.ok=Counter()
+        self.start=monotonic()
+    def choose(self,g,h,budget,n,history):
+        if n+h>budget:
+            return Node('count')
+        return Node('fork',self.row(g,h,budget,n,[],[],history),
+            self.choose(g,h,budget,n+1,history))
+    def row(self,g,h,budget,n,p,r,history):
+        a=len(g[0]);k=a+n
+        self.calls[h]+=1
+        if any(bits.count(1)>a or bits.count(0)>n for bits in (p,r)):
+            return Node('count')
+        if len(p)==len(r)==k:
+            if sum(b^(i%2) for i,b in enumerate(p))!=sum(b^(i%2) for i,b in enumerate(r)):
+                return Node('count')
+        if len(p)==len(r):
+            g2=expand(self.f,g,k,p,r)
+            w=contradiction(g2[2])
+            if w:return Node(w)
+            if len(r)==k:
+                self.ok[h]+=1
+                if h==0:
+                    print('UNRESOLVED',self.f,history,n,p,r,g2,flush=True)
+                    raise RuntimeError('check problem')
+                return Node('step',self.choose(g2,h-1,budget-n,1,history+[n]))
+            return Node('fork',*(self.row(g,h,budget,n,p+[b],r,history) for b in (0,1)))
+        w=contradiction(expand(self.f,g,k,p,r)[2])
+        if w:return Node(w)
+        return Node('fork',*(self.row(g,h,budget,n,p,r+[b],history) for b in (0,1)))
+    def run(self):
+        root=self.choose(([],[],[]),4 if self.f else 2,12,1,[])
+        print('bottom' if self.f else 'top',root.cost,root.leaf,self.calls,self.ok,
+              round(monotonic()-self.start,2),flush=True)
+        return root
+
+def render(z):
+    if z.kind=='count':return '.count'
+    if z.kind=='fork':return f'(.fork {render(z.kids[0])} {render(z.kids[1])})'
+    if z.kind=='step':return f'(.step {render(z.kids[0])})'
+    assert len(z.kind)<=48 and max(z.kind)<255
+    code=sum((x+1)<<(8*i) for i,x in enumerate(z.kind))
+    return f'(.cycle 0x{code:x})'
+
+def emit(f,chunk=240,limit=0):
+    root=Search(f).run()
+    name='bottom' if f else 'top'
+    job=f'.choose {"true" if f else "false"} root {4 if f else 2} 12 1'
+    lines=[f"""import AxialRailSearch
+
+/-!
+# Timed-rail {name} traffic certificate
+
+Generated by the accompanying Python script. Every node is kernel checked.
+-/
+
+namespace LangtonsAnt.AxialRails.Search
+
+set_option maxRecDepth 8192
+set_option maxHeartbeats 8000000
+set_option Elab.async false
+"""]
+    prefix=name[0]
+    next_id=0
+    done=0
+    checked=0
+    def walk(z,job):
+        nonlocal next_id,done,checked
+        if limit and checked>=limit:return None
+        n=next_id;next_id+=1
+        j=f'{prefix}j{n}'
+        p=f'{prefix}p{n}'
+        lines.append(f'private def {j} : Job := {job}')
+        if z.cost<=chunk:
+            lines.append(f'private theorem {p} : Closed {j} := verified {j} {render(z)} (by decide +kernel)')
+            checked+=z.cost;done+=1
+        elif z.kind=='fork':
+            left=walk(z.kids[0],'branch false '+j)
+            right=walk(z.kids[1],'branch true '+j)
+            if not left or not right:return None
+            lines.append(f'private theorem {p} : Closed {j} := closed_fork (j:={j}) {left} {right}')
+        elif z.kind=='step':
+            kid=walk(z.kids[0],'descend '+j)
+            if not kid:return None
+            lines.append(f'private theorem {p} : Closed {j} := closed_step (j:={j}) {kid}')
+        else:raise ValueError(z.kind)
+        return p
+    p=walk(root,job)
+    if p:lines.append(f'\ntheorem {name} : Closed ({job}) := {p}')
+    lines.append('\nend LangtonsAnt.AxialRails.Search\n')
+    filename='CheckRail.lean' if limit else 'AxialRail'+name.title()+'.lean'
+    Path(filename).write_text('\n'.join(lines))
+    print(filename,'proof pieces',done,'nodes checked',checked,'total jobs',next_id)
+
+if __name__=='__main__':
+    if len(sys.argv)==1:
+        emit(False);emit(True)
+    else:
+        emit(*map(int,sys.argv[1:]))
