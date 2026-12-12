@@ -1,0 +1,2 @@
+'LangtonsAnt.RankPorts.WideSight.Work.join' depends on axioms: [propext]
+'LangtonsAnt.RankPorts.WideSight.Work.dive' depends on axioms: [propext, Classical.choice, Quot.sound]
