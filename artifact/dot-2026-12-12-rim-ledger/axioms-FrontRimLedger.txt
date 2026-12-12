@@ -1,0 +1,14 @@
+'LangtonsAnt.WhiteBarrier.RecordCorner.first_rank_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.WhiteBarrier.RecordCorner.record_rim_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.WhiteBarrier.RecordCorner.rank_zero_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.WhiteBarrier.RecordCorner.all_inward_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.WhiteBarrier.RecordCorner.inward_ledger' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.WhiteBarrier.RecordCorner.front_ledger' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.WhiteBarrier.RecordCorner.record_residue_injective' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.WhiteBarrier.RecordCorner.record_in_each_residue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.WhiteBarrier.RecordCorner.front_residue_coverage' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.WhiteBarrier.RecordCorner.standard_inward' depends on axioms: [propext, Classical.choice, Quot.sound]
