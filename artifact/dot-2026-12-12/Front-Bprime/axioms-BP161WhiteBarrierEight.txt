@@ -1,0 +1,4 @@
+'LangtonsAnt.WhiteBarrier.Eight.safe1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.WhiteBarrier.Eight.safe2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.WhiteBarrier.Eight.barrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.WhiteBarrier.Eight.width_gt_eight' depends on axioms: [propext, Classical.choice, Quot.sound]

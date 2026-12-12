@@ -1,0 +1,25 @@
+import CaseIDiagonalSharp
+#print axioms LangtonsAnt.CaseIDiagonalSharp.d_next
+#print axioms LangtonsAnt.CaseIDiagonalSharp.g_dvd_two_a
+#print axioms LangtonsAnt.CaseIDiagonalSharp.d_invariant
+#print axioms LangtonsAnt.CaseIDiagonalSharp.d_bounds
+#print axioms LangtonsAnt.CaseIDiagonalSharp.x_last
+#print axioms LangtonsAnt.CaseIDiagonalSharp.down_read
+#print axioms LangtonsAnt.CaseIDiagonalSharp.across_read
+#print axioms LangtonsAnt.CaseIDiagonalSharp.down_bit
+#print axioms LangtonsAnt.CaseIDiagonalSharp.across_bit
+#print axioms LangtonsAnt.CaseIDiagonalSharp.south_pose
+#print axioms LangtonsAnt.CaseIDiagonalSharp.across_pose
+#print axioms LangtonsAnt.CaseIDiagonalSharp.last_west
+#print axioms LangtonsAnt.CaseIDiagonalSharp.last_north
+#print axioms LangtonsAnt.CaseIDiagonalSharp.zig_depth
+#print axioms LangtonsAnt.CaseIDiagonalSharp.zig_pose
+#print axioms LangtonsAnt.CaseIDiagonalSharp.zig_attains
+#print axioms LangtonsAnt.CaseIDiagonalSharp.descent_parity
+#print axioms LangtonsAnt.CaseIDiagonalSharp.drift_parity
+#print axioms LangtonsAnt.CaseIDiagonalSharp.window_word_iff
+#print axioms LangtonsAnt.CaseIDiagonalSharp.family18_t4
+#print axioms LangtonsAnt.CaseIDiagonalSharp.y_above_last
+#print axioms LangtonsAnt.CaseIDiagonalSharp.prior_two
+#print axioms LangtonsAnt.CaseIDiagonalSharp.nodup_single
+#print axioms LangtonsAnt.CaseIDiagonalSharp.zig_not_consistent

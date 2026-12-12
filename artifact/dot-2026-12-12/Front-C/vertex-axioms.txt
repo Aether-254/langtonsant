@@ -1,0 +1,3 @@
+'LangtonsAnt.Round155.vertexRevisits_eq_rank_add_edgeRevisits' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round155.rankOne_vertexRevisits_le_two' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round155.rankOne_vertexRevisit_bound_sharp' depends on axioms: [propext, Quot.sound]

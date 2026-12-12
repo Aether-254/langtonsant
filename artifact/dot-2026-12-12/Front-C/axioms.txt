@@ -1,0 +1,15 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'LangtonsAnt.Round154.r154_repeat_arc' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round154.r154_rank_step' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round154.r154_rank_le_step' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round154.r154_rank_zero_simple' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round154.r154_no_double_from_simple' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round154.r154_repeat_is_first_old_source' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round154.r154_next_firstEdge' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round154.r154_global_corridor' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round154.r154_edge_budget' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round154.r154_rank_one_undirected' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round154.r154_rank_one_directed' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round154.r154_N11_first_edge' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round154.r154_sharp_witness' does not depend on any axioms
+PASS: 13 declarations, all audited; no Classical.choice

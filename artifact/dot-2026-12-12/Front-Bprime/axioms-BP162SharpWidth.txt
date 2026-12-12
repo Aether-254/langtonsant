@@ -1,0 +1,6 @@
+'LangtonsAnt.WhiteBarrier.escapes_ten_levels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.WhiteBarrier.ten_le_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.WhiteBarrier.ten_le_width_diag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.WhiteBarrier.diagonal_width_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.WhiteBarrier.standard_strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.WhiteBarrier.finite_support_strip_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]

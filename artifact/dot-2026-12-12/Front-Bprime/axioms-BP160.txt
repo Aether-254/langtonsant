@@ -1,0 +1,6 @@
+'LangtonsAnt.WhiteBarrier.Six.cert1' depends on axioms: [propext]
+'LangtonsAnt.WhiteBarrier.Six.cert2' depends on axioms: [propext]
+'LangtonsAnt.WhiteBarrier.Six.barrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.WhiteBarrier.Six.width_gt_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.WhiteBarrier.Six.noSpanSix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.WhiteBarrier.Six.noSpanFour' depends on axioms: [propext, Classical.choice, Quot.sound]

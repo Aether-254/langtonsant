@@ -1,0 +1,18 @@
+'LangtonsAnt.CaseIDiagonalBarrier.fence_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.CaseIDiagonalBarrier.residue_eq' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.CaseIDiagonalBarrier.depth_gate' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.CaseIDiagonalBarrier.diagonal_barrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.CaseIDiagonalBarrier.residue_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.CaseIDiagonalBarrier.bezout_nat' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.CaseIDiagonalBarrier.high_residue' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.CaseIDiagonalBarrier.walk_depth_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.CaseIDiagonalBarrier.repeated_descent' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.CaseIDiagonalBarrier.repeated_depth_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.CaseIDiagonalBarrier.repeat_level' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.CaseIDiagonalBarrier.period_depth_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.CaseIDiagonalBarrier.coprime_gap' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.CaseIDiagonalBarrier.ladder_gap' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.CaseIDiagonalBarrier.ladder_depth_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.CaseIDiagonalBarrier.caseI110_q8_full_linear_excess' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

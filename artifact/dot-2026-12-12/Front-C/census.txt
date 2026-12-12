@@ -1,0 +1,4 @@
+realizable11: 3056
+r10=rev10=1: 576
+firstEdge10 violations: 0
+corridor11 violations: 0

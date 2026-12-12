@@ -1,0 +1,7 @@
+'LangtonsAnt.A324.words_complete' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A324.push_nodup' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A324.words_nodup' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A324.list_nodup' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A324.list_spec' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A324.length_le' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A324.interface' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,3 @@
+'LangtonsAnt.WhiteBarrier.tight_extrema' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.WhiteBarrier.tight_strip_axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.WhiteBarrier.tight_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]

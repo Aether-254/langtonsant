@@ -1,0 +1,57 @@
+'LangtonsAnt.PersistA.MergedInterlacing.walk_even' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.PersistA.MergedInterlacing.walk_odd' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.PersistA.MergedInterlacing.mass_forward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.PersistA.MergedInterlacing.mass_zero_of_last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.PersistA.MergedInterlacing.last_or_next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.PersistA.MergedInterlacing.mass_skip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.PersistA.MergedInterlacing.mass_next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.PersistA.MergedInterlacing.localLaw_iff_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.PersistA.MergedInterlacing.boundary_iff_localLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.PersistA.MergedInterlacing.consistentWord_iff_localLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.PersistA.MergedInterlacing.adjacent_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.PersistA.MergedInterlacing.skew_step_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.PersistA.MergedInterlacing.skew_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.PersistA.MergedInterlacing.localSkew_walk' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.PersistA.MergedInterlacing.occupied_skew' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.PersistA.MergedInterlacing.merged_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.PersistA.MergedInterlacing.scan_last' does not depend on any axioms
+'LangtonsAnt.PersistA.MergedInterlacing.scan_hit' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.PersistA.MergedInterlacing.scan_next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.PersistA.MergedInterlacing.localLaw_iff_scan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.PersistA.MergedInterlacing.firstBoard_on_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.PersistA.MergedInterlacing.legal_firstBoard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.PersistA.MergedInterlacing.checkReads_iff' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.PersistA.MergedInterlacing.checkSide_iff' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.PersistA.MergedInterlacing.checkSides_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.PersistA.MergedInterlacing.checkMerged_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.PersistA.MergedInterlacing.stdHighwaySE_checkMerged' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.PersistA.MergedInterlacing.Separation.geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.PersistA.MergedInterlacing.Separation.legal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.PersistA.MergedInterlacing.Separation.strict_of_pairs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.PersistA.MergedInterlacing.Separation.strict_both' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.PersistA.MergedInterlacing.Separation.switches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.PersistA.MergedInterlacing.Separation.black_has_forward' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.PersistA.MergedInterlacing.Separation.anchors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.PersistA.MergedInterlacing.Separation.adjacent_failure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.PersistA.MergedInterlacing.Separation.not_consistent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.PersistA.MergedInterlacing.Separation.rejected' depends on axioms: [propext, Classical.choice, Quot.sound]
+true
+false
