@@ -34,6 +34,20 @@
   translating period 56. [Period-104 trail arithmetic](../dot-2026-12-12-trail-clock/)
   imposes additional growth and direction constraints.
 
+* [Span-12 rim constraints](../dot-2026-12-12-span-twelve-rims/) and
+  [projected closure](../dot-2026-12-12-projected-control/) prove the
+  finite checks-to-trajectory bridge for wider strips. This does not
+  by itself discharge a width-twelve roster.
+* [Finer rate and geometry](../dot-2026-12-12-rate/) give a quantitative
+  sublinear bound on every nonperiodic finite-board trajectory.
+  [Motif and mean-code bounds](../dot-2026-12-12-mean/) bound drift and
+  period in diagonal strips; [dwell](../dot-2026-12-12-dwell/) bounds
+  finite time in terms of the actual endpoint board differences.
+* [Recurrence geometry](../dot-2026-12-12-returns/) and
+  [particle traffic](../dot-2026-12-12-traffic/) constrain revisits on
+  arbitrary boards. [Three-column retreats](../dot-2026-12-12-strip-retreat/)
+  force a deeper retreat in every four successive fresh record gaps.
+
 ## What remains open
 
 The general finite-support highway conjecture is **not proved**.
