@@ -1,0 +1,8 @@
+'LangtonsAnt.Twelve.Energy.Certified.AsymStream.view_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Twelve.Energy.Certified.AsymStream.query_eq_asymFast' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Twelve.Energy.Certified.AsymStream.seek_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Twelve.Energy.Certified.AsymStream.seek_standard' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

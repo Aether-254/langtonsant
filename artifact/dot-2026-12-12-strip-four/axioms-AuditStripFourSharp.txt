@@ -1,0 +1,2 @@
+'LangtonsAnt.StripFour.witness_checked' depends on axioms: [propext]
+'LangtonsAnt.StripFour.crossings_sharp' depends on axioms: [propext, Quot.sound]

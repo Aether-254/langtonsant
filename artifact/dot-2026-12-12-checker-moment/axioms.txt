@@ -1,0 +1,7 @@
+'LangtonsAnt.BlackMoment.checker_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BlackMoment.checker_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BlackMoment.weighted_second_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BlackMoment.checker_standard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BlackMoment.weighted_standard_second_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BlackMoment.population_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BlackMoment.standard_checker_populations' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,8 @@
+'LangtonsAnt.StripFour.closed' does not depend on any axioms
+'LangtonsAnt.StripFour.compatible' does not depend on any axioms
+'LangtonsAnt.StripFour.Pass.sound' depends on axioms: [propext]
+'LangtonsAnt.StripFour.passage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.StripFour.accepted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.StripFour.crossings' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.StripFour.rectangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.StripFour.escape' depends on axioms: [propext, Classical.choice, Quot.sound]

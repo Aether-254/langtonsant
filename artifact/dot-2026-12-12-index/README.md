@@ -29,7 +29,9 @@
   This improves the earlier [55/56-column certificate](../dot-2026-12-12-tight-window/).
   The [asymmetric refinement](../dot-2026-12-12-asymmetric-window/)
   reduces the span-thirteen advance to 17 and the span-fourteen
-  lower/upper rim windows to 24/18 columns, respectively.
+  lower/upper rim windows to 24/18 columns, respectively. The
+  [exact asymmetric streaming detector](../dot-2026-12-12-asym-stream/)
+  checks this criterion without replaying earlier prefixes.
   [Streaming search](../dot-2026-12-12-window-stream/) finds the first
   accepting observation within a time budget without replaying each prefix.
   Its [hash-set implementation](../dot-2026-12-12-window-hash/) is
@@ -125,6 +127,9 @@
   [three-column rectangles](../dot-2026-12-12-strip-occupancy/), the
   dwell bound improves to linear in H. The [exact capacity](../dot-2026-12-12-strip-sharp/)
   is 10H − 12 − (H mod 2) for H ≥ 3, with finite-board witnesses.
+  [Four columns](../dot-2026-12-12-strip-four/) still give a linear
+  dwell bound, a sharp 21-crossing cap at each cut, and eventual
+  one-ended escape under permanent four-column confinement.
 * [Five-cell floor](../dot-2026-12-12-low-five/) proves an eventual
   lower bound of five black cells; [Hamming escape](../dot-2026-12-12-hamming-four/)
   bounds approaches to any fixed board, even with infinite support.
@@ -140,7 +145,9 @@
   distance from half the ant position. [Quadratic upper growth](../dot-2026-12-12-moment-escape/)
   of either coordinate moment is equivalent to a translating tail. In
   all finite-support orbits, the [black centroid's limiting velocity](../dot-2026-12-12-centroid-velocity/)
-  is exactly half the ant's, including when both are zero.
+  is exactly half the ant's, including when both are zero. The
+  [checkerboard-resolved law](../dot-2026-12-12-checker-moment/) gives
+  signed moments and an exact 8/4 split of standard period growth.
 
 ## What remains open
 

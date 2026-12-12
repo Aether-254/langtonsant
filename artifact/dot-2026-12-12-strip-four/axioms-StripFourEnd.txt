@@ -1,0 +1,4 @@
+'LangtonsAnt.StripFour.cut_quiet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.StripFour.eventual_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.StripFour.one_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.StripFour.eventual_one_end' depends on axioms: [propext, Classical.choice, Quot.sound]
