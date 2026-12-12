@@ -1,0 +1,2 @@
+import PassagePacked
+#eval LangtonsAnt.FinitePassage.blankExampleCheck

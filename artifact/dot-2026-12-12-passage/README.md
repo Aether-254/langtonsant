@@ -4,7 +4,7 @@
 Start west of vertical cut X with an initially white east half-plane from X
 onward. Let a second cut Y be strictly east of X. At a time when the ant is
 east of both cuts, compare the two finite lists of east-entry heights x+y
-(measured just before crossing). Equal lists certify a translating diagonal
+(measured at the arrival cell just after crossing). Equal lists certify a translating diagonal
 tail with displacement (Y-X, X-Y), periodic reads, and start plus one full
 period no later than the observation horizon.
 

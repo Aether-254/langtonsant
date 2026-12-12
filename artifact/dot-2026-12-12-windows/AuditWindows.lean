@@ -1,0 +1,16 @@
+import PassageDiagonalWindows
+
+#print axioms LangtonsAnt.FinitePassage.periodic_unshift
+#print axioms LangtonsAnt.FinitePassage.periodic_unrotate
+#print axioms LangtonsAnt.FinitePassage.fresh_window_bound
+#print axioms LangtonsAnt.FinitePassage.record_window_bound
+#print axioms LangtonsAnt.FinitePassage.no_bursts_of_nonperiodic
+#print axioms LangtonsAnt.FinitePassage.bursts_of_positive
+#print axioms LangtonsAnt.FinitePassage.bursts_iff_periodic
+#print axioms LangtonsAnt.FinitePassage.highway_iff_bursts_and_classification
+#print axioms LangtonsAnt.FinitePassage.transverse_lower
+#print axioms LangtonsAnt.FinitePassage.diagonal_tail_of_cancellation
+#print axioms LangtonsAnt.FinitePassage.cancellation_of_diagonal_tail
+#print axioms LangtonsAnt.FinitePassage.strip_iff_bursts_and_cancellation
+#print axioms LangtonsAnt.FinitePassage.highway_iff_window_tests_and_diagonal_classification
+

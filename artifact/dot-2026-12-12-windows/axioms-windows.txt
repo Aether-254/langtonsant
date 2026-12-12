@@ -1,0 +1,17 @@
+'LangtonsAnt.FinitePassage.periodic_unshift' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.periodic_unrotate' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.fresh_window_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.record_window_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.no_bursts_of_nonperiodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.bursts_of_positive' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.bursts_iff_periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.highway_iff_bursts_and_classification' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.transverse_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.diagonal_tail_of_cancellation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.cancellation_of_diagonal_tail' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.strip_iff_bursts_and_cancellation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.highway_iff_window_tests_and_diagonal_classification' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
