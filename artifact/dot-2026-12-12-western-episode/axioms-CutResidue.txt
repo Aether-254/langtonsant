@@ -1,0 +1,4 @@
+'LangtonsAnt.DiagonalStrip.Ports.edge_pair_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.DiagonalStrip.Ports.edgeResidue_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.DiagonalStrip.Ports.even_entry_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.DiagonalStrip.Ports.two_entry_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

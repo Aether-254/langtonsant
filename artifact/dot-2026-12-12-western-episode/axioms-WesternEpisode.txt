@@ -1,0 +1,2 @@
+'LangtonsAnt.Twelve.Western.episode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Twelve.Western.return_mask' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,1 @@
+'LangtonsAnt.Twelve.floor_west_returns_two' depends on axioms: [propext, Classical.choice, Quot.sound]
