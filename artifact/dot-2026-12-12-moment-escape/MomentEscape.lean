@@ -81,35 +81,45 @@ private theorem value_bound (b : List Point) (f : Point → Int) (R : Nat)
     simp only [value,List.map_cons,List.sum_cons,List.length_cons,Nat.add_mul,Nat.one_mul] at *
     exact Nat.le_trans (Int.natAbs_add_le _ _) (by omega)
 
-theorem subquadratic_of_nonperiodic
+theorem mean_sublinear_of_nonperiodic
     (s : FiniteState) (f : Point → Int) (hf : ∀ p, (f p).natAbs≤driftL1 p)
-    (h : ¬PeriodicTail s.toState) : Subquadratic (moment s f) := by
+    (h : ¬PeriodicTail s.toState) :
+    ∀ D : Nat, ∃ U : Nat, ∀ n≥U, D*(moment s f n).natAbs ≤ n*(s.run n).black.length := by
   intro D
-  obtain ⟨B,hB⟩ := (sublinear_iff_nonperiodic s.finiteSupport).2 h (2*D)
-  obtain ⟨P,hP⟩ := bound_finite_times (fun j => (2*D)*radius s.toState j) B
-  obtain ⟨Q,hQ⟩ := bound_finite_list s.black (fun p => (2*D)*(f p).natAbs)
+  obtain ⟨B,hB⟩ := (sublinear_iff_nonperiodic s.finiteSupport).2 h D
+  obtain ⟨P,hP⟩ := bound_finite_times (fun j => D*radius s.toState j) B
+  obtain ⟨Q,hQ⟩ := bound_finite_list s.black (fun p => D*(f p).natAbs)
   refine ⟨P+Q+s.black.length,fun n hn => ?_⟩
-  have hsites (p : Point) (hp : p∈(s.run n).black) : (2*D)*(f p).natAbs≤n := by
+  have hsites (p : Point) (hp : p∈(s.run n).black) : D*(f p).natAbs≤n := by
     rcases black_source s n p hp with he|⟨i,hi,hei⟩
     · exact Nat.le_trans (hQ p he) (by omega)
     · have hpos : (run s.toState i).pos=p := by rw [← FiniteState.toState_run]; exact hei
-      have hm := Nat.mul_le_mul_left (2*D) (hf p)
+      have hm := Nat.mul_le_mul_left D (hf p)
       have hr : driftL1 p=radius s.toState i := by simp [radius,hpos]
       rw [hr] at hm
       by_cases hsmall : i<B
       · exact Nat.le_trans hm (Nat.le_trans (hP i hsmall) (by omega))
       · exact Nat.le_trans hm (Nat.le_trans (hB i (by omega)) (by omega))
-  have hg := value_bound (s.run n).black (fun p => ((2*D : Nat):Int)*f p) n
+  have hg := value_bound (s.run n).black (fun p => (D:Int)*f p) n
     (fun p hp => by simpa only [Int.natAbs_mul,Int.natAbs_natCast] using hsites p hp)
   rw [value_scale,Int.natAbs_mul,Int.natAbs_natCast] at hg
+  simpa only [moment,Nat.mul_comm n] using hg
+
+theorem subquadratic_of_nonperiodic
+    (s : FiniteState) (f : Point → Int) (hf : ∀ p, (f p).natAbs≤driftL1 p)
+    (h : ¬PeriodicTail s.toState) : Subquadratic (moment s f) := by
+  intro D
+  obtain ⟨U,hU⟩ := mean_sublinear_of_nonperiodic s f hf h (2*D)
+  refine ⟨U+s.black.length,fun n hn => ?_⟩
+  have hg := hU n (by omega)
   have hnl : (s.run n).black.length≤2*n := by
     have := count_le s n
     omega
-  have hnn := Nat.le_trans hg (Nat.mul_le_mul_right n hnl)
-  simp only [Nat.mul_assoc] at hnn
-  change D*(value f (s.run n).black).natAbs ≤ n*n
+  have hnn := Nat.le_trans hg (Nat.mul_le_mul_left n hnl)
+  rw [Nat.mul_assoc 2 D _,Nat.mul_left_comm n 2 n] at hnn
   omega
 
+#print axioms mean_sublinear_of_nonperiodic
 #print axioms subquadratic_of_nonperiodic
 
 theorem not_subquadratic_of_translation {s : FiniteState} (hd : s.black.Nodup) {T P : Nat} {v : Point}

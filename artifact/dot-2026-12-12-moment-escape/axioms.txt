@@ -1,3 +1,4 @@
+'LangtonsAnt.BlackMoment.mean_sublinear_of_nonperiodic' depends on axioms: [propext, Classical.choice, Quot.sound]
 'LangtonsAnt.BlackMoment.subquadratic_of_nonperiodic' depends on axioms: [propext, Classical.choice, Quot.sound]
 'LangtonsAnt.BlackMoment.not_subquadratic_of_translation' depends on axioms: [propext, Classical.choice, Quot.sound]
 'LangtonsAnt.BlackMoment.subquadratic_iff_nonperiodic' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -138,7 +138,9 @@
 * [Black-cell moments](../dot-2026-12-12-black-moment/) have exact quadratic
   evolution on translating tails, and the black centroid stays a bounded
   distance from half the ant position. [Quadratic upper growth](../dot-2026-12-12-moment-escape/)
-  of either coordinate moment is equivalent to a translating tail.
+  of either coordinate moment is equivalent to a translating tail. In
+  all finite-support orbits, the [black centroid's limiting velocity](../dot-2026-12-12-centroid-velocity/)
+  is exactly half the ant's, including when both are zero.
 
 ## What remains open
 

@@ -1,0 +1,5 @@
+'LangtonsAnt.BlackMoment.periodic_centroid_velocity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BlackMoment.nonperiodic_centroid_velocity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BlackMoment.centroid_velocity_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BlackMoment.centroid_coordinate_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BlackMoment.centroid_velocity_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
