@@ -1,0 +1,4 @@
+'LangtonsAnt.FinitePassage.finite_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.finite_passage_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.guard_propagates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.finite_passage' depends on axioms: [propext, Classical.choice, Quot.sound]
