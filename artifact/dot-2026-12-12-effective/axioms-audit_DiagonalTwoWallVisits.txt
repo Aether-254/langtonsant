@@ -1,0 +1,18 @@
+'LangtonsAnt.DiagonalStrip.visitTimes_half_turn' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.DiagonalStrip.visit_bound_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.DiagonalStrip.columnTimes_length_le_two_walls' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.DiagonalStrip.eastEntryTimes_length_le_two_walls' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.DiagonalStrip.highway_period_le_of_two_walls' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.DiagonalStrip.highway_period_le_of_tail_two_walls' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.DiagonalStrip.twoWallColumnVisitBound_ten' does not depend on any axioms
+'LangtonsAnt.DiagonalStrip.mem_parityColumnTimes' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.DiagonalStrip.parityColumnTimes_length_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.DiagonalStrip.eastEntry_parities' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.DiagonalStrip.eastEntryTimes_length_le_smaller_parity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.DiagonalStrip.twoWallEntryBound_ten' does not depend on any axioms

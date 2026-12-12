@@ -1,0 +1,2 @@
+'LangtonsAnt.DiagonalStrip.words_length_eq' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.DiagonalStrip.eventual_strip_bounded_drift' depends on axioms: [propext, Classical.choice, Quot.sound]

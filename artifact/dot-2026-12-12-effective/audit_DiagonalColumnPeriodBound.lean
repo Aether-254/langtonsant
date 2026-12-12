@@ -1,0 +1,7 @@
+import DiagonalColumnPeriodBound
+#print axioms LangtonsAnt.DiagonalStrip.x_le_xstart_add_time
+#print axioms LangtonsAnt.DiagonalStrip.x_period_blocks
+#print axioms LangtonsAnt.DiagonalStrip.sample_phase_in_columns
+#print axioms LangtonsAnt.DiagonalStrip.period_le_of_column_visits
+#print axioms LangtonsAnt.DiagonalStrip.highway_period_le_of_strip
+#print axioms LangtonsAnt.DiagonalStrip.highway_period_le_of_tail_strip

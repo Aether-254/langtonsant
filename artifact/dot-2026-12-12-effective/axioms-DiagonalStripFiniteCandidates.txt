@@ -1,0 +1,4 @@
+'LangtonsAnt.DiagonalStrip.span_ten_period_explicit' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.DiagonalStrip.driftLimit_eq' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.DiagonalStrip.eventual_strip_effective_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.DiagonalStrip.eventual_strip_finite_word' depends on axioms: [propext, Classical.choice, Quot.sound]

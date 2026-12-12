@@ -1,0 +1,6 @@
+'LangtonsAnt.DiagonalStrip.x_le_xstart_add_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.DiagonalStrip.x_period_blocks' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.DiagonalStrip.sample_phase_in_columns' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.DiagonalStrip.period_le_of_column_visits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.DiagonalStrip.highway_period_le_of_strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.DiagonalStrip.highway_period_le_of_tail_strip' depends on axioms: [propext, Classical.choice, Quot.sound]

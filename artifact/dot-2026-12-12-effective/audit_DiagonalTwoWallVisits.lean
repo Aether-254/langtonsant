@@ -1,0 +1,13 @@
+import DiagonalTwoWallVisits
+#print axioms LangtonsAnt.DiagonalStrip.visitTimes_half_turn
+#print axioms LangtonsAnt.DiagonalStrip.visit_bound_lower
+#print axioms LangtonsAnt.DiagonalStrip.columnTimes_length_le_two_walls
+#print axioms LangtonsAnt.DiagonalStrip.eastEntryTimes_length_le_two_walls
+#print axioms LangtonsAnt.DiagonalStrip.highway_period_le_of_two_walls
+#print axioms LangtonsAnt.DiagonalStrip.highway_period_le_of_tail_two_walls
+#print axioms LangtonsAnt.DiagonalStrip.twoWallColumnVisitBound_ten
+#print axioms LangtonsAnt.DiagonalStrip.mem_parityColumnTimes
+#print axioms LangtonsAnt.DiagonalStrip.parityColumnTimes_length_le
+#print axioms LangtonsAnt.DiagonalStrip.eastEntry_parities
+#print axioms LangtonsAnt.DiagonalStrip.eastEntryTimes_length_le_smaller_parity
+#print axioms LangtonsAnt.DiagonalStrip.twoWallEntryBound_ten

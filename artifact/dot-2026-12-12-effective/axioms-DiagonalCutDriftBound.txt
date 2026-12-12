@@ -1,0 +1,4 @@
+'LangtonsAnt.EastExcursionReplay.finite_range_collision_bounded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.EastExcursionReplay.east_pumping_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
