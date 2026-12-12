@@ -2,6 +2,14 @@
 
 ## What is proved
 
+* [Certified span twelve and thirteen](../dot-2026-12-12-certified-width-twelve/):
+  113,906 projected frontier rows, all 890 Lean kernel chunks, and the
+  combined theorem certify standard behavior for every finite-support
+  orbit with eventual diagonal span at most thirteen. The finite
+  transient is arbitrary. This supersedes the narrower strip
+  classification, while the short thirteen-column detector below remains
+  the shorter observation when the observed span is eleven.
+
 * [Certified fixed width](../dot-2026-12-12-certified-width-ten/):
   every finite-support orbit eventually contained in a diagonal strip
   of span at most 11 is eventually the 104-step standard highway.
@@ -37,7 +45,8 @@
 * [Span-12 rim constraints](../dot-2026-12-12-span-twelve-rims/) and
   [projected closure](../dot-2026-12-12-projected-control/) prove the
   finite checks-to-trajectory bridge for wider strips. This does not
-  by itself discharge a width-twelve roster.
+  by itself discharge a width-twelve roster; the separate certificate above
+  checks that roster.
 * [Finer rate and geometry](../dot-2026-12-12-rate/) give a quantitative
   sublinear bound on every nonperiodic finite-board trajectory.
   [Motif and mean-code bounds](../dot-2026-12-12-mean/) bound drift and
@@ -48,12 +57,18 @@
   arbitrary boards. [Three-column retreats](../dot-2026-12-12-strip-retreat/)
   force a deeper retreat in every four successive fresh record gaps.
 
+* [Positive two-coordinate drift](../dot-2026-12-12-oblique/) is
+  equivalent to uniformly bounded horizontal and vertical orbit chords.
+  [Four-cell axial exclusion](../dot-2026-12-12-axial-period/) shows that
+  every translating tail of period 104 has diagonal drift; it does not
+  establish uniqueness of all such read words.
+
 ## What remains open
 
 The general finite-support highway conjecture is **not proved**.
 One exact reformulation is that the verified window detector eventually
 accepts every finite configuration. Another is universal positive upper
-speed plus span-ten diagonal confinement for every translating tail.
+speed plus span-thirteen diagonal confinement for every translating tail.
 In particular, no argument here establishes that a general finite
 orbit enters a diagonal strip, or rules out all wider and non-diagonal
 periodic tails.
