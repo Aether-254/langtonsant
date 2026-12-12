@@ -132,7 +132,12 @@
 * [Narrow rational strips](../dot-2026-12-12-tilt-standard/) of
   normalized width strictly below fourteen lead to the standard highway:
   the [mirrored certificate](../dot-2026-12-12-mirror/) excludes all
-  unequal normals in that range, including the earlier remaining sector.
+  unequal normals in that range. The new [wall-endpoint bound](../dot-2026-12-12-wall-endpoint/)
+  rules out genuinely unequal normals at width 14 itself. The
+  [rational gap](../dot-2026-12-12-gap/) raises their lower bound to 14.4,
+  with only two possible normal ratios at equality. It also reduces
+  both span-fourteen rim intervals to 18 columns. The diagonal
+  span-fourteen case itself remains open.
   [Three-to-one normals](../dot-2026-12-12-triple/) require normalized
   width at least 26; the [short-period orientation bridge](../dot-2026-12-12-oblique-normalize/)
   lists exactly which signed drift shapes still need checking.
