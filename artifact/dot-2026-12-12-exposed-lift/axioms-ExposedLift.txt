@@ -1,0 +1,8 @@
+'LangtonsAnt.ExposedColumn.Lift.Guard.entry_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.ExposedColumn.Lift.record_fourteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.ExposedColumn.Lift.Guard.lag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.ExposedColumn.Lift.Guard.exposed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.ExposedColumn.Lift.Guard.capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.ExposedColumn.Lift.Guard.ports' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.ExposedColumn.Lift.Guard.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.ExposedColumn.Lift.Guard.fourteen' depends on axioms: [propext, Classical.choice, Quot.sound]
