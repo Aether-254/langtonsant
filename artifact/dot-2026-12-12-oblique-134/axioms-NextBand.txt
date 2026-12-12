@@ -1,0 +1,3 @@
+'LangtonsAnt.MidPeriod.nonstandard_cases_below_148' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.MidPeriod.period_below_136_of_certificates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.MidPeriod.period_below_128_of_certificates' depends on axioms: [propext, Classical.choice, Quot.sound]
