@@ -58,16 +58,47 @@ theorem summary_exact (m : Columns) (x L H : Int) (n : Nat) :
     · intro h
       exact ⟨h x (by omega) (by omega),fun j hj hj' => h j (by omega) (by omega)⟩
 
+/-- A strict four-field tuple rather than a function carrying deferred
+updates. In the executable each point is recorded immediately. -/
+structure FourColumns where
+  north : Columns
+  east : Columns
+  south : Columns
+  west : Columns
+
+def FourColumns.get (m : FourColumns) : Direction → Columns
+  | .north => m.north
+  | .east => m.east
+  | .south => m.south
+  | .west => m.west
+
+def FourColumns.build (f : Direction → Columns) : FourColumns :=
+  ⟨f .north, f .east, f .south, f .west⟩
+
+theorem FourColumns.get_build (f : Direction → Columns) (r : Direction) :
+    (FourColumns.build f).get r = f r := by
+  cases r <;> rfl
+
 structure Observer where
   head : FiniteState
-  columns : Direction → Columns
+  seen : FourColumns
+
+def Observer.columns (o : Observer) (r : Direction) : Columns := o.seen.get r
 
 def Observer.init (s : FiniteState) : Observer :=
-  ⟨s, fun r => push ∅ (rotatePoint r s.pos)⟩
+  ⟨s, FourColumns.build (fun r => push ∅ (rotatePoint r s.pos))⟩
 
 def Observer.next (o : Observer) : Observer :=
   let u := o.head.step
-  ⟨u, fun r => push (o.columns r) (rotatePoint r u.pos)⟩
+  ⟨u, FourColumns.build (fun r => push (o.columns r) (rotatePoint r u.pos))⟩
+
+theorem Observer.init_columns (s : FiniteState) (r : Direction) :
+    (Observer.init s).columns r = push ∅ (rotatePoint r s.pos) :=
+  FourColumns.get_build _ _
+
+theorem Observer.next_columns (o : Observer) (r : Direction) :
+    o.next.columns r = push (o.columns r) (rotatePoint r o.head.step.pos) :=
+  FourColumns.get_build _ _
 
 def observe (s : FiniteState) : Nat → Observer
   | 0 => Observer.init s
@@ -88,13 +119,11 @@ theorem observe_columns (s : FiniteState) (n : Nat) (r : Direction) (x L H : Int
         L≤weight (run (rotateState r s.toState) i).pos ∧ weight (run (rotateState r s.toState) i).pos≤H := by
   induction n with
   | zero =>
-    change Bounded (push ∅ (rotatePoint r s.pos))[x]? L H ↔ _
-    rw [push_at,Std.HashMap.getElem?_empty]
+    rw [observe,Observer.init_columns,push_at,Std.HashMap.getElem?_empty]
     simp only [Bounded,true_and,Nat.le_zero,forall_eq,run_zero]
     rfl
   | succ n ih =>
-    change Bounded (push ((observe s n).columns r) (rotatePoint r (observe s n).head.step.pos))[x]? L H ↔ _
-    rw [push_at,ih]
+    rw [observe,Observer.next_columns,push_at,ih]
     have hpos : rotatePoint r (observe s n).head.step.pos = (run (rotateState r s.toState) (n+1)).pos := by
       rw [rotate_run]
       exact congrArg (fun q : State => rotatePoint r q.pos) (observe_head s (n+1))
