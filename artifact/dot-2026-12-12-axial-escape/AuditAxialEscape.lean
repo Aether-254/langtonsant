@@ -1,0 +1,30 @@
+import AxialEscape
+
+#print axioms LangtonsAnt.AxialCurrent.incoming_step
+#print axioms LangtonsAnt.AxialCurrent.port_balance
+#print axioms LangtonsAnt.AxialCurrent.port_adjacent
+#print axioms LangtonsAnt.AxialCurrent.port_axes
+#print axioms LangtonsAnt.AxialCurrent.color_charge
+#print axioms LangtonsAnt.AxialCurrent.west_le_east
+#print axioms LangtonsAnt.AxialCurrent.row_step
+#print axioms LangtonsAnt.AxialCurrent.Walls.right
+#print axioms LangtonsAnt.AxialCurrent.Walls.above
+#print axioms LangtonsAnt.AxialCurrent.Walls.east_base
+#print axioms LangtonsAnt.AxialCurrent.Walls.north_base
+#print axioms LangtonsAnt.AxialCurrent.row_bound
+#print axioms LangtonsAnt.AxialCurrent.Walls.polynomial
+#print axioms LangtonsAnt.AxialCurrent.port_step
+#print axioms LangtonsAnt.AxialCurrent.HotPath.start
+#print axioms LangtonsAnt.AxialCurrent.HotPath.finish
+#print axioms LangtonsAnt.AxialCurrent.geometric
+#print axioms LangtonsAnt.AxialCurrent.hot_path_of_many_visits
+#print axioms LangtonsAnt.AxialCurrent.Walls.no_hot_path
+#print axioms LangtonsAnt.AxialCurrent.Walls.geometric
+#print axioms LangtonsAnt.AxialCurrent.no_visits
+#print axioms LangtonsAnt.AxialCurrent.upper_walls
+#print axioms LangtonsAnt.AxialCurrent.upper_polynomial
+#print axioms LangtonsAnt.AxialCurrent.visits_halfturn
+#print axioms LangtonsAnt.AxialCurrent.Box.local_time
+#print axioms LangtonsAnt.AxialCurrent.Box.total_of_local
+#print axioms LangtonsAnt.AxialCurrent.Box.duration
+#print axioms LangtonsAnt.AxialCurrent.window_escape
