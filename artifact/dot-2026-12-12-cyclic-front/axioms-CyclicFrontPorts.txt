@@ -1,0 +1,5 @@
+'LangtonsAnt.WhiteBarrier.RecordCorner.record_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.WhiteBarrier.RecordCorner.front_record_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.WhiteBarrier.RecordCorner.front_test_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.WhiteBarrier.RecordCorner.exactly_drift_records' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.WhiteBarrier.RecordCorner.standard_fronts' depends on axioms: [propext, Classical.choice, Quot.sound]
