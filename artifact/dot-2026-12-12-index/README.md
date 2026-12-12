@@ -72,8 +72,11 @@
 * [Positive two-coordinate drift](../dot-2026-12-12-oblique/) is
   equivalent to uniformly bounded horizontal and vertical orbit chords.
   [Four-cell axial exclusion](../dot-2026-12-12-axial-period/) shows that
-  every translating tail of period 104 has diagonal drift; it does not
-  establish uniqueness of all such read words.
+  every translating tail of period 104 has diagonal drift. The completed
+  [period-104 classification](../dot-2026-12-12-period-classified/) further
+  proves that every such finite-support tail is standard, and every
+  consistent 104-step word is a cyclic phase of the standard word.
+  The existence of a 104-period tail for every input remains open.
 
 ## What remains open
 
