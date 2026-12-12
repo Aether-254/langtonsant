@@ -1,0 +1,6 @@
+import TwoAxialTraffic
+open LangtonsAnt
+#print axioms AxialRails.Search.Stream.topTwenty
+#print axioms ConsistentWord.twoCellAxial_cut_bound
+#print axioms ConsistentWord.twoCellAxial_period_ge_140
+#print axioms periodic_tail_twoCellAxial_period_ge_140

@@ -1,0 +1,4 @@
+'LangtonsAnt.AxialRails.Search.Stream.topTwenty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.ConsistentWord.twoCellAxial_cut_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.ConsistentWord.twoCellAxial_period_ge_140' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.periodic_tail_twoCellAxial_period_ge_140' depends on axioms: [propext, Classical.choice, Quot.sound]
