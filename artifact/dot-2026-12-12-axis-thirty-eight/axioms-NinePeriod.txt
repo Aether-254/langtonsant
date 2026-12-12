@@ -1,0 +1,2 @@
+'LangtonsAnt.HighwayFrom.seventy_six_le_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.ConsistentWord.seventy_six_le_period' depends on axioms: [propext, Classical.choice, Quot.sound]

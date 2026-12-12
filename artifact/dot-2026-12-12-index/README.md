@@ -2,6 +2,13 @@
 
 ## What is proved
 
+* [Minimum positive period 104](../dot-2026-12-12-minimum-period/):
+  every finite-support translating tail or eventually periodic read
+  sequence has positive period at least 104. The blank board attains
+  104. Together with the period-104 classification below this verifies
+  both the minimum and the standard form at equality, not universal
+  eventual periodicity.
+
 * [Certified span twelve and thirteen](../dot-2026-12-12-certified-width-twelve/):
   113,906 projected frontier rows, all 890 Lean kernel chunks, and the
   combined theorem certify standard behavior for every finite-support
@@ -51,7 +58,11 @@
   genuinely oblique tails of period at most 105 to (3,1) up to symmetry,
   at periods 90, 94, 98 or 102 using the 30-clock. The 34-clock
   leaves only [period 102](../dot-2026-12-12-oblique-short/) and
-  forces exactly nine entries at each sufficiently far cut. [Period-104 trail arithmetic](../dot-2026-12-12-trail-clock/)
+  forces exactly nine entries at each sufficiently far cut.
+  The [38-clock](../dot-2026-12-12-axis-thirty-eight/) excludes even
+  that remaining oblique case, and the
+  [short diagonal port check](../dot-2026-12-12-short-diagonal/) reduces
+  smaller diagonal periods to the already certified narrow strips. [Period-104 trail arithmetic](../dot-2026-12-12-trail-clock/)
   imposes additional growth and direction constraints.
 
 * [Span-12 rim constraints](../dot-2026-12-12-span-twelve-rims/) and

@@ -1,0 +1,4 @@
+'LangtonsAnt.FreshPieces.Nine.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Nine.ten_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Nine.fresh_delay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Nine.fresh_rate' depends on axioms: [propext, Classical.choice, Quot.sound]

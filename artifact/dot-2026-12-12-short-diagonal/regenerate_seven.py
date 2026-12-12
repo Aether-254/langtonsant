@@ -1,0 +1,118 @@
+#!/usr/bin/env python3
+"""Recreate and compare the two partitions of the seven-cut exclusions.
+
+Run after building RankedSeven. Every generated leaf is checked by Lean.
+"""
+import argparse
+from functools import cache
+from pathlib import Path
+import subprocess
+import tempfile
+
+
+TRAVERSE = """open LangtonsAnt.RankPorts Packed Seven
+set_option maxRecDepth 4096
+def strNat (l : List Nat) : String := String.intercalate "," (l.map toString)
+def costs (q : Bool) (is : List Nat) : Nat → Cursor → IO Unit
+| 0, _ => throw <| IO.userError "unexpected survivor"
+| n+1, c => do
+  let opts := Seven.options q c
+  let mut sz := []
+  for (z,i) in opts.zipIdx do
+    let m := close (raw (two z.1 z.2))
+    sz := m.length :: sz
+    if consistent m then
+      let b := Seven.next q c z m
+      costs q (is ++ [i]) n b
+  IO.println s!"T {strNat is};{strNat sz.reverse}"
+
+def main : IO Unit := do
+  costs true [0] 7 start
+  costs false [1] 7 start
+"""
+
+
+def collect(command, header, entry, tree):
+    with tempfile.TemporaryDirectory() as work:
+        path = Path(work) / 'Traverse.lean'
+        path.write_text(header + TRAVERSE + entry, encoding='utf-8')
+        result = subprocess.run(command + ['-j1', '--run', str(path)],
+                                check=True, text=True, stdout=subprocess.PIPE)
+        for line in result.stdout.splitlines():
+            if line.startswith('T '):
+                key, sizes = line[2:].split(';')
+                tree[tuple(map(int, key.split(',')))] = [
+                    int(x)**2 + 40 for x in sizes.split(',') if x]
+
+
+def proof_text(tree, tag, limit):
+    @cache
+    def mass(key):
+        if key not in tree:
+            return 0
+        return 90 + sum(c + mass(key+(i,)) for i, c in enumerate(tree[key]))
+
+    def emit(key):
+        if mass(key) <= limit:
+            return 'l'
+
+        def loop(i, j):
+            if sum(tree[key][k] + mass(key+(k,)) for k in range(i, j)) <= limit:
+                return 'l'
+            if j == i+1:
+                return '(d '+emit(key+(i,))+')'
+            k = (i+j)//2
+            return '(b '+str(k-i)+' '+loop(i,k)+' '+loop(k,j)+')'
+
+        return '(n '+loop(0,len(tree[key]))+')'
+
+    name = ['SevenTop','SevenBottom'][tag]
+    proof = emit((tag,))
+    return 'Ranked'+name+'.lean', f"""import RankedSeven
+
+/-! Mechanical partition of the conjunction only. The kernel checks
+each leaf directly and internal nodes cover both halves. -/
+namespace LangtonsAnt.RankPorts.Seven
+set_option maxHeartbeats 1000000000
+set_option maxRecDepth 8192
+set_option quotPrecheck false
+local notation "l" => (by decide +kernel)
+local notation "b " k:arg x:arg y:arg => divide k x y
+local notation "d " t:arg => descend (by decide +kernel) t
+local notation "n " t:arg => node t
+
+theorem {name[0].lower()+name[1:]} :
+    verify {str(tag==0).lower()} 7 start = true :=
+  {proof}
+
+end LangtonsAnt.RankPorts.Seven
+"""
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--direct', action='store_true',
+                        help='invoke lean directly using the caller’s LEAN_PATH')
+    parser.add_argument('--output', type=Path,
+                        help='write sources here; if omitted, compare to the current directory')
+    parser.add_argument('--limit', type=int, default=2100,
+                        help='heuristic per-leaf cost, used only to partition the proof')
+    args = parser.parse_args()
+    if args.limit < 1000:
+        parser.error('use a cost limit of at least 1000')
+    command = ['lean'] if args.direct else ['lake', 'env', 'lean']
+    data = {}
+    collect(command, 'import RankedSeven\n', '', data)
+    print(f'{len(data)} prefixes, {sum(map(len,data.values()))} matrix checks')
+    outputs = dict(proof_text(data, tag, args.limit) for tag in range(2))
+    for filename, text in outputs.items():
+        if args.output:
+            args.output.mkdir(exist_ok=True, parents=True)
+            (args.output / filename).write_text(text, encoding='utf-8')
+        elif Path(filename).read_text(encoding='utf-8') != text:
+            raise SystemExit('mismatch: '+filename)
+        print(filename, 'OK')
+
+
+if __name__ == '__main__':
+    main()

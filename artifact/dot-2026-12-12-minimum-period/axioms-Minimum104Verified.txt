@@ -1,0 +1,5 @@
+'LangtonsAnt.Period104Certified.oblique102_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Period104Certified.no_smaller_translation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Period104Certified.no_smaller_consistent_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Period104Certified.no_smaller_read_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Period104Certified.minimum_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
