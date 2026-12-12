@@ -1,0 +1,2 @@
+'LangtonsAnt.FinitePassage.finite_background_passage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.periodic_background_pumping' depends on axioms: [propext, Classical.choice, Quot.sound]
