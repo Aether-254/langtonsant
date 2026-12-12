@@ -1,0 +1,49 @@
+# Verification map: finite-support Langton ant progress
+
+## What is proved
+
+* [Certified fixed width](../dot-2026-12-12-certified-width-ten/):
+  every finite-support orbit eventually contained in a diagonal strip
+  of span at most 11 is eventually the 104-step standard highway.
+  Width-ten classification uses all 922 kernel-checked roster chunks
+  and a successful final proof. Parity trimming gives the span-11 case.
+* [Finite window detector](../dot-2026-12-12-certified-width-ten/CertifiedWidthTen.lean):
+  a verified executable observation certificate is sound and complete
+  for standard finite configurations. Searching successively later
+  observation times terminates on standard inputs; universal acceptance
+  is not claimed.
+* [Upper speed and periodicity](../dot-2026-12-12-speed/):
+  positive upper speed is equivalent to a translating tail; every
+  nonperiodic finite-support orbit has sublinear radial displacement.
+  [Asymptotic velocity](../dot-2026-12-12-velocity/) exists, is rational
+  and is nonzero exactly for translating tails.
+* [Geometric capture tests](../dot-2026-12-12-slabs/):
+  thin fresh observed slabs and bounded oblique tubes characterize
+  nonaxial translation; [finite passage](../dot-2026-12-12-passage/)
+  supplies a reusable finite-prefix witness.
+* [Exact board trace](../dot-2026-12-12-board-trace/):
+  the boards along any ant trajectory form an induced Hamming path;
+  a finite cover of board differences, together with the initial pose
+  and board, reconstructs the current pose and bounds displacement.
+* [General speed bounds](../dot-2026-12-12-record-gates/) and the
+  [prefix clock](../dot-2026-12-12-prefix-clock/) constrain axial and
+  oblique drift. In particular the latter gives minimum positive
+  translating period 56. [Period-104 trail arithmetic](../dot-2026-12-12-trail-clock/)
+  imposes additional growth and direction constraints.
+
+## What remains open
+
+The general finite-support highway conjecture is **not proved**.
+One exact reformulation is that the verified window detector eventually
+accepts every finite configuration. Another is universal positive upper
+speed plus span-ten diagonal confinement for every translating tail.
+In particular, no argument here establishes that a general finite
+orbit enters a diagonal strip, or rules out all wider and non-diagonal
+periodic tails.
+
+Here span means upper minus lower transverse coordinate; span 10 has
+11 possible lattice levels. The checks use Lean 4.36.0. Older folders
+often state a sound conditional reduction before the later full width
+certificate, and keep executable evidence distinct from kernel theorems.
+Generated tables can be reproduced locally rather than inferred from
+a printed checker outcome.
