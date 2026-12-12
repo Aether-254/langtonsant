@@ -1,0 +1,33 @@
+import ObliqueExamples
+
+#print axioms LangtonsAnt.Oblique.Cone.rank
+#print axioms LangtonsAnt.Oblique.Rank.half_turn
+#print axioms LangtonsAnt.Oblique.upper_visits
+#print axioms LangtonsAnt.Oblique.two_wall_visits
+#print axioms LangtonsAnt.Oblique.Cone.columns
+#print axioms LangtonsAnt.Oblique.Cone.escapes
+#print axioms LangtonsAnt.Oblique.entry_bound
+#print axioms LangtonsAnt.Oblique.Cone.origin
+#print axioms LangtonsAnt.Oblique.Cone.trace
+#print axioms LangtonsAnt.Oblique.replay_equal_of_common
+#print axioms LangtonsAnt.Oblique.blocks_length
+#print axioms LangtonsAnt.Oblique.Cone.pump
+#print axioms LangtonsAnt.Oblique.Cone.period
+#print axioms LangtonsAnt.Oblique.Cone.effective
+#print axioms LangtonsAnt.Oblique.effective_tail
+#print axioms LangtonsAnt.Oblique.Tube.cone
+#print axioms LangtonsAnt.Oblique.Tube.tangent
+#print axioms LangtonsAnt.Oblique.Tube.effective
+#print axioms LangtonsAnt.Oblique.Tube.period
+#print axioms LangtonsAnt.Oblique.tube_of_translation
+#print axioms LangtonsAnt.Oblique.narrow_iff
+#print axioms LangtonsAnt.Oblique.narrow_iff_rational
+#print axioms LangtonsAnt.Oblique.nonaxial_iff
+#print axioms LangtonsAnt.Oblique.Grid.close
+#print axioms LangtonsAnt.Oblique.Grid.order
+#print axioms LangtonsAnt.Oblique.Chords.orientation
+#print axioms LangtonsAnt.Oblique.chords_iff
+#print axioms LangtonsAnt.Oblique.Chords.effective
+#print axioms LangtonsAnt.Oblique.Tube.primitive
+#print axioms LangtonsAnt.Oblique.examples
+#print axioms LangtonsAnt.Oblique.tube_two_one
