@@ -1,0 +1,3 @@
+'LangtonsAnt.WhiteBarrier.RecordDelay.verify_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.WhiteBarrier.RecordDelay.next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.WhiteBarrier.RecordDelay.arrivals' depends on axioms: [propext, Classical.choice, Quot.sound]
