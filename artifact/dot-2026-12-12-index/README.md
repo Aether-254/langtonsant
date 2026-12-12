@@ -67,6 +67,8 @@
   have at least ten entries by then. In [short three-column traffic](../dot-2026-12-12-short-traffic/)
   this excludes the nine-entry profile at period 126 and gives the
   full list of arithmetic candidates through period 134.
+  The [nine-entry streaming search](../dot-2026-12-12-nonet-online/)
+  has a checked one-black-cell example at step 1,775.
 
 * [Certified fixed width](../dot-2026-12-12-certified-width-ten/):
   every finite-support orbit eventually contained in a diagonal strip
@@ -211,6 +213,12 @@
   This arithmetic roster does not assert that any nonstandard candidate
   exists. The same packet connects future canonical span certificates
   to the physical diagonal-strip theorem for any equal-component drift.
+  The [oblique exclusion](../dot-2026-12-12-oblique-134/) removes both
+  signed 3:1 orientations through 137; other than standard 104, only
+  (signed) equal-component candidates remain in this range. The
+  [narrow-cut certificate](../dot-2026-12-12-eleven/) additionally gives
+  12 fresh launches in rank span 32; its [saturation consequence](../dot-2026-12-12-narrow-traffic/)
+  makes all three east counts exactly 12 at period 138 within that scope.
 
 ## What remains open
 

@@ -1,0 +1,3 @@
+'LangtonsAnt.FreshPieces.phase_at_least_twelve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.phase_twelve_at_138' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.narrow_phase_profiles' depends on axioms: [propext, Classical.choice, Quot.sound]

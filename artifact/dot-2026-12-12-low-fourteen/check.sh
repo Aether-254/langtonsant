@@ -27,7 +27,7 @@ done
 # Optional: use a prebuilt singleton family, never build it implicitly.
 if [[ "${LOW_FOURTEEN_RELEASE:-0}" == 1 ]]; then
   test -f "$repo/.lake/build/lib/lean/SingleBlackTheorem.olean" || {
-    echo 'Full bridge requires a prior lake build +SingleBlackTheorem' >&2
+    echo 'Full bridge requires prebuilt SingleBlackTheorem.olean; see lakefile.toml for bounded build instructions' >&2
     exit 2
   }
   cat > ReleaseFourteen.lean <<'LEAN'

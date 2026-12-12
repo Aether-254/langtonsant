@@ -1,0 +1,4 @@
+'LangtonsAnt.FreshPieces.CutSearch.tally_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.CutSearch.example_detected_of_observation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
