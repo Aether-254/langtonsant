@@ -12,7 +12,9 @@
   that the sharp minimum is only two.
 
 * [Short-period classification below 120](../dot-2026-12-12-clock42-corollaries/):
-  only 104 is possible, and the orbit is standard. The
+  only 104 is possible, and the orbit is standard. There are
+  [exactly 104 distinct consistent short words](../dot-2026-12-12-short-roster/),
+  all cyclic shifts of the standard word. The
   [42-clock](../dot-2026-12-12-axis-forty-two/) removes the last
   nonaxial 114 case left by the [earlier classifier](../dot-2026-12-12-period-116/).
   Its [first three-cell boundary](../dot-2026-12-12-profile-126/)
