@@ -1,0 +1,4 @@
+'LangtonsAnt.MidPeriod.shape_below_148' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.MidPeriod.rotate_three_one' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.MidPeriod.word_of_three_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.MidPeriod.period_below_of_certificates' depends on axioms: [propext, Classical.choice, Quot.sound]

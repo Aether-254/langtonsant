@@ -175,6 +175,12 @@
   on a translating tail, and the [variance numerator](../dot-2026-12-12-black-variance/)
   is exactly quartic.
 
+* [Drift shapes below period 148](../dot-2026-12-12-mid-period/) reduce
+  to signed component magnitudes (2,2), (3,1) up to exchange, or (3,3).
+  This arithmetic roster does not assert that any nonstandard candidate
+  exists. The same packet connects future canonical span certificates
+  to the physical diagonal-strip theorem for any equal-component drift.
+
 ## What remains open
 
 The general finite-support highway conjecture is **not proved**.
