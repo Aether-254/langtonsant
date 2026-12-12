@@ -1,0 +1,7 @@
+'LangtonsAnt.StripTile.inward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.StripLadder.Leg.ladder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.StripLadder.side_return' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.StripLadder.Ladder.retrace' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.StripLadder.Ladder.white_tip' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.StripLadder.Ladder.middle' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.StripLadder.Ladder.no_repeat' depends on axioms: [propext, Quot.sound]
