@@ -27,6 +27,9 @@
   assumption. For a nonstandard span-fourteen diagonal translating
   tail, both rims must occur in every block of 25 horizontal residues.
   This improves the earlier [55/56-column certificate](../dot-2026-12-12-tight-window/).
+  The [asymmetric refinement](../dot-2026-12-12-asymmetric-window/)
+  reduces the span-thirteen advance to 17 and the span-fourteen
+  lower/upper rim windows to 24/18 columns, respectively.
   [Streaming search](../dot-2026-12-12-window-stream/) finds the first
   accepting observation within a time budget without replaying each prefix.
   Its [hash-set implementation](../dot-2026-12-12-window-hash/) is
@@ -38,6 +41,8 @@
   transverse bound, not even finite support in the western half-plane.
   The [streaming variant](../dot-2026-12-12-axis-capture-online/)
   finds the first such observation within a budget.
+  [Certified examples](../dot-2026-12-12-axis-capture-sharp/) show
+  that both constants are sharp for the directed northeast conclusion.
 
 * [Certified fixed width](../dot-2026-12-12-certified-width-ten/):
   every finite-support orbit eventually contained in a diagonal strip

@@ -1,0 +1,4 @@
+'LangtonsAnt.Twelve.Energy.Certified.hashed_seek_17_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Twelve.Energy.Certified.conjecture_iff_hashed_17' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

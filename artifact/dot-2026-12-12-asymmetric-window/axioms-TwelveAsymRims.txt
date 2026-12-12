@@ -1,0 +1,8 @@
+'LangtonsAnt.Twelve.Energy.Certified.asymmetric_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Twelve.Energy.Certified.asymmetric_rims' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Twelve.Energy.Certified.asymmetric_ink_before' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Twelve.Energy.Certified.asymmetric_ink' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Twelve.Energy.Certified.asymmetric_residues' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Twelve.Energy.Certified.asymmetric_periodic_counts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

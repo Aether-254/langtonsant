@@ -1,0 +1,7 @@
+'LangtonsAnt.FreshPieces.Seven.Rendezvous.eight_not_northeast' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FreshPieces.Seven.Rendezvous.eighteen_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Seven.Rendezvous.seventeen_not_northeast' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,2 @@
+'LangtonsAnt.Twelve.Energy.Sloped.gate_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Twelve.Energy.Sloped.timed_launch' depends on axioms: [propext, Classical.choice, Quot.sound]

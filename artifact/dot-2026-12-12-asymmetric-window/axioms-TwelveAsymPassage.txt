@@ -1,0 +1,1 @@
+'LangtonsAnt.Twelve.Energy.Sloped.passage' depends on axioms: [propext, Classical.choice, Quot.sound]

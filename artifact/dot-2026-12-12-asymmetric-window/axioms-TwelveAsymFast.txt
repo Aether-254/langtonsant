@@ -1,0 +1,7 @@
+'LangtonsAnt.Twelve.Energy.Certified.asymFast_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Twelve.Energy.Certified.asymFast_of_fast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Twelve.Energy.Certified.asymFast_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Twelve.Energy.Certified.asymFast_eventually' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Twelve.Energy.Certified.asymFast_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Twelve.Energy.Certified.fast_thirteen_17_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Twelve.Energy.Certified.conjecture_iff_asymFast' depends on axioms: [propext, Classical.choice, Quot.sound]
