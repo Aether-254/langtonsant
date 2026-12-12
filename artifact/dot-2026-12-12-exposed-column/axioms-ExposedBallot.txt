@@ -1,0 +1,4 @@
+'LangtonsAnt.ExposedColumn.language_iff' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.ExposedColumn.language_nodup' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.ExposedColumn.endpoint_mem' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.ExposedColumn.sizes' depends on axioms: [propext]

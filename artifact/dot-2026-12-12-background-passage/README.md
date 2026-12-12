@@ -19,3 +19,10 @@ an arbitrary orbit enters such a band.
 
 Run `bash check.sh <precompiled-LEAN_PATH>` with Lean 4.36.0 and
 compiled `FinitePassage` and `StripFourEnd`.
+
+The independent witness packet also shows why finite support matters.
+A full infinite black row gives period four with horizontal
+displacement two and confinement to two rows. The infinite checkerboard
+gives period two with displacement (1,1). The latter is the smallest
+positive translating period on arbitrary boards; the finite-support
+lower bound 104 does not apply to either example.

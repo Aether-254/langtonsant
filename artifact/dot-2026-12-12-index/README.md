@@ -7,7 +7,9 @@
   sequence has positive period at least 104. The blank board attains
   104. Together with the period-104 classification below this verifies
   both the minimum and the standard form at equality, not universal
-  eventual periodicity.
+  eventual periodicity. Without finite support, a checked
+  [infinite checkerboard](../dot-2026-12-12-background-passage/) shows
+  that the sharp minimum is only two.
 
 * [Short-period classification below 120](../dot-2026-12-12-clock42-corollaries/):
   only 104 is possible, and the orbit is standard. The
@@ -33,6 +35,8 @@
   The [asymmetric refinement](../dot-2026-12-12-asymmetric-window/)
   reduces the span-thirteen advance to 17 and the span-fourteen
   lower/upper rim windows to 24/18 columns, respectively. The
+  [exposed-column ballot law](../dot-2026-12-12-exposed-column/) gives
+  separate constraints before the next record, not full span-14 closure. The
   [exact asymmetric streaming detector](../dot-2026-12-12-asym-stream/)
   checks this criterion without replaying earlier prefixes.
   [Streaming search](../dot-2026-12-12-window-stream/) finds the first
@@ -133,10 +137,10 @@
   [Four columns](../dot-2026-12-12-strip-four/) still give a linear
   dwell bound, a sharp 21-crossing cap at each cut, and eventual
   one-ended escape under permanent four-column confinement.
-* [Eight-cell floor](../dot-2026-12-12-low-eight/) proves that on any
-  orbit, every sufficiently late board has at least eight black cells
-  outside any prescribed finite set. The earlier five-cell floor and
-  conditional six-cell versions are superseded. [Hamming escape](../dot-2026-12-12-hamming-four/)
+* [Twelve-cell floor](../dot-2026-12-12-low-twelve/) proves that on any
+  orbit, every sufficiently late board has at least twelve black cells
+  outside any prescribed finite set. It strengthens the earlier
+  [eight-cell floor](../dot-2026-12-12-low-eight/). [Hamming escape](../dot-2026-12-12-hamming-four/)
   bounds approaches to any fixed board, even with infinite support.
   [Two-cell excursions](../dot-2026-12-12-hamming-lane/) show that
   Hamming distance two itself places no uniform bound on elapsed time.
