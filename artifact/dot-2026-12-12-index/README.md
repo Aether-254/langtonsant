@@ -167,6 +167,10 @@
   bound 24⌊H²/4⌋+4H−2 positions in H rows; a distinct queried-row budget
   gives a second quadratic bound without prescribed height. The all-white
   threshold is exactly 55 positions.
+  For arbitrary widths, the [robust five-column core](../dot-2026-12-12-strip-leak/)
+  gives a uniform rectangular residence bound with degree floor(W/2)
+  in the height H, and the transposed bound. It permits arbitrary
+  initial boards.
 * [Twelve-cell floor](../dot-2026-12-12-low-twelve/) proves that on any
   orbit, every sufficiently late board has at least twelve black cells
   outside any prescribed finite set. The [thirteen-cell floor](../dot-2026-12-12-low-thirteen/)
