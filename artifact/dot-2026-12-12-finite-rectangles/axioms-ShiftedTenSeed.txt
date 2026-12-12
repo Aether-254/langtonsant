@@ -1,0 +1,1 @@
+'LangtonsAnt.WidthTen.shifted_ten_seed' depends on axioms: [propext, Classical.choice, Quot.sound]

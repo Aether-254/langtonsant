@@ -1,0 +1,4 @@
+'LangtonsAnt.WidthTen.timedRight_of_chunks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.WidthTen.finite_crossing_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.WidthTen.finite_crossing_standard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.WidthTen.finite_crossing_of_chunks' depends on axioms: [propext, Classical.choice, Quot.sound]

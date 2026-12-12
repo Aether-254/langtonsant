@@ -1,0 +1,4 @@
+'LangtonsAnt.WidthTen.rectangle_eleven_standard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.WidthTen.rectangle_eleven_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.WidthTen.rectangle_vertical_twelve_standard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.WidthTen.nonstandard_rectangle_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
