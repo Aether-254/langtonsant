@@ -1,0 +1,10 @@
+depth 0 frontier 1 visited 6
+depth 8 frontier 1317 visited 5060
+depth 16 frontier 47015 visited 214667
+depth 24 frontier 118448 visited 1046951
+depth 32 frontier 54036 visited 1668962
+depth 40 frontier 10297 visited 1829488
+depth 48 frontier 770 visited 1849824
+depth 56 frontier 33 visited 1850992
+closed candidates=1851015; outcomes={ wall := 4462012, west := 4784222, seed := 8841, timeout := 0 }
+checkSet: true
