@@ -55,7 +55,9 @@
   [Certified examples](../dot-2026-12-12-axis-capture-sharp/) show
   that both constants are sharp for the directed northeast conclusion.
   The [eight-entry extension](../dot-2026-12-12-axis-octet/) keeps the
-  18-column advance if either diagonal orientation is allowed.
+  18-column advance if either diagonal orientation is allowed. Its
+  [streaming checker](../dot-2026-12-12-octet-online/) finds the first
+  qualifying observation in one trajectory simulation.
 
 * [Certified fixed width](../dot-2026-12-12-certified-width-ten/):
   every finite-support orbit eventually contained in a diagonal strip
@@ -127,6 +129,9 @@
   normalized width strictly below fourteen lead to the standard highway:
   the [mirrored certificate](../dot-2026-12-12-mirror/) excludes all
   unequal normals in that range, including the earlier remaining sector.
+  [Three-to-one normals](../dot-2026-12-12-triple/) require normalized
+  width at least 26; the [short-period orientation bridge](../dot-2026-12-12-oblique-normalize/)
+  lists exactly which signed drift shapes still need checking.
   [Axial rectangles](../dot-2026-12-12-axial-nine/) exclude eventual
   confinement to nine rows or columns. The [axial traffic certificate](../dot-2026-12-12-axial-traffic/)
   gives a lower bound of 140. The stronger [saturation certificate](../dot-2026-12-12-axial-saturation/)
@@ -144,7 +149,9 @@
 * [Twelve-cell floor](../dot-2026-12-12-low-twelve/) proves that on any
   orbit, every sufficiently late board has at least twelve black cells
   outside any prescribed finite set. It strengthens the earlier
-  [eight-cell floor](../dot-2026-12-12-low-eight/). [Hamming escape](../dot-2026-12-12-hamming-four/)
+  [eight-cell floor](../dot-2026-12-12-low-eight/).
+  [Sharp local frontier examples](../dot-2026-12-12-frontier-sharp/)
+  delimit the fresh-region charging method at the first four depths. [Hamming escape](../dot-2026-12-12-hamming-four/)
   bounds approaches to any fixed board, even with infinite support.
   [Two-cell excursions](../dot-2026-12-12-hamming-lane/) show that
   Hamming distance two itself places no uniform bound on elapsed time.

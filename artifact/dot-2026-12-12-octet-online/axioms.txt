@@ -1,0 +1,5 @@
+'LangtonsAnt.FreshPieces.CutSearch.queryWith_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.CutSearch.seek_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.CutSearch.witness_of_sparse_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.CutSearch.octet_seek_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.CutSearch.seek_complete' depends on axioms: [propext, Classical.choice, Quot.sound]

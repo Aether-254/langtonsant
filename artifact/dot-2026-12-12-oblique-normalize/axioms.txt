@@ -1,0 +1,5 @@
+'LangtonsAnt.ConsistentWord.realize_rotated_drift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.no_threeOne_tail_of_words' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.no_threeDiagonal_tail_of_words' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.short_odd_half_period_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.no_short_odd_half_period_of_words' depends on axioms: [propext, Classical.choice, Quot.sound]
