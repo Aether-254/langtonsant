@@ -1,0 +1,29 @@
+import MotifGrowth
+
+#print axioms LangtonsAnt.S120.Motif.follows_different
+#print axioms LangtonsAnt.S120.Motif.not_banned
+#print axioms LangtonsAnt.S120.Motif.clean_window
+#print axioms LangtonsAnt.S120.Motif.holds_all
+#print axioms LangtonsAnt.S120.Motif.check_sound
+#print axioms LangtonsAnt.S120.Motif.verify_sound
+#print axioms LangtonsAnt.S120.Motif.table_height
+#print axioms LangtonsAnt.S120.Motif.table_checked
+#print axioms LangtonsAnt.S120.Motif.tag_step
+#print axioms LangtonsAnt.S120.Motif.step
+#print axioms LangtonsAnt.S120.Motif.financed
+#print axioms LangtonsAnt.S120.Motif.slice_bound
+#print axioms LangtonsAnt.S120.Motif.flow_cap
+#print axioms LangtonsAnt.S120.Motif.period_half
+#print axioms LangtonsAnt.S120.Motif.period_cap
+#print axioms LangtonsAnt.S120.Motif.span_8
+#print axioms LangtonsAnt.S120.Motif.span_10
+#print axioms LangtonsAnt.S120.Motif.span_12
+#print axioms LangtonsAnt.S120.Motif.span_14
+#print axioms LangtonsAnt.S120.Motif.span_16
+#print axioms LangtonsAnt.S120.Motif.span_18
+#print axioms LangtonsAnt.S120.Motif.span_20
+#print axioms LangtonsAnt.S120.Motif.span_22
+#print axioms LangtonsAnt.S120.Motif.span_24
+#print axioms LangtonsAnt.S120.Motif.envelope_rec
+#print axioms LangtonsAnt.S120.Motif.envelope_growth
+#print axioms LangtonsAnt.S120.Motif.period_growth
