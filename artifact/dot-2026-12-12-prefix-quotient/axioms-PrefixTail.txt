@@ -1,0 +1,4 @@
+'LangtonsAnt.DiagonalStrip.Fresh.Prefix.tail_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.DiagonalStrip.Fresh.Prefix.codes_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.DiagonalStrip.Fresh.Prefix.Tail.pump' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.DiagonalStrip.Fresh.Prefix.compress_east' depends on axioms: [propext, Classical.choice, Quot.sound]

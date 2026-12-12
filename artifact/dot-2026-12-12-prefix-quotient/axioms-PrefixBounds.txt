@@ -1,0 +1,3 @@
+'LangtonsAnt.DiagonalStrip.Fresh.Prefix.compress_strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.DiagonalStrip.Fresh.Prefix.compressed_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.DiagonalStrip.Fresh.Prefix.hundredfold' does not depend on any axioms
