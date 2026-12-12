@@ -1,0 +1,30 @@
+'LangtonsAnt.DiagonalStrip.Fresh.charge_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.DiagonalStrip.Fresh.edge_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.DiagonalStrip.Fresh.loads_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.DiagonalStrip.Fresh.visits_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.DiagonalStrip.Fresh.Cone.safe_of_block' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.DiagonalStrip.Fresh.Cone.safe2_2' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.DiagonalStrip.Fresh.Cone.safe3_2' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.DiagonalStrip.Fresh.Cone.safe3_3' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.DiagonalStrip.Fresh.Cone.safe4_3' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.DiagonalStrip.Fresh.Cone.safe4_4' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.DiagonalStrip.Fresh.Cone.paid_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.DiagonalStrip.Fresh.symbol_quota' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.DiagonalStrip.Fresh.ticket_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.DiagonalStrip.Fresh.quotas_ten_zero' does not depend on any axioms
+'LangtonsAnt.DiagonalStrip.Fresh.quotas_ten_one' does not depend on any axioms
+'LangtonsAnt.DiagonalStrip.Fresh.filled_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.DiagonalStrip.Fresh.pad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.DiagonalStrip.Fresh.padded_replay_injective' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.DiagonalStrip.Fresh.east_strip_quota' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.DiagonalStrip.Fresh.eventual_strip_quota' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.DiagonalStrip.Fresh.quota_ten' does not depend on any axioms
+'LangtonsAnt.DiagonalStrip.Fresh.fresh_entries' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.DiagonalStrip.Fresh.pulse_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.DiagonalStrip.Fresh.fresh_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.DiagonalStrip.Fresh.east_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.DiagonalStrip.Fresh.coefficient_ten' does not depend on any axioms
+'LangtonsAnt.DiagonalStrip.Fresh.period_of_eventual_strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.DiagonalStrip.Fresh.span_ten_any_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.DiagonalStrip.Fresh.effective_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.DiagonalStrip.Fresh.periodCap_ten' does not depend on any axioms
