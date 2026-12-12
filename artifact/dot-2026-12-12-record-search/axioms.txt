@@ -1,0 +1,17 @@
+'LangtonsAnt.DiagonalStrip.Fresh.Search.normalized_white' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.DiagonalStrip.Fresh.Search.seed_of_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.DiagonalStrip.Fresh.Search.Follows.step' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.DiagonalStrip.Fresh.Search.Follows.forced' does not depend on any axioms
+'LangtonsAnt.DiagonalStrip.Fresh.Search.Follows.possible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.DiagonalStrip.Fresh.Search.scan_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.DiagonalStrip.Fresh.Search.bounded_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.DiagonalStrip.Fresh.Search.bounded_counterexample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.DiagonalStrip.Fresh.Search.full_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.DiagonalStrip.Fresh.Search.bounded_iff_of_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.DiagonalStrip.Fresh.Search.width_ten_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.DiagonalStrip.Fresh.Search.standard_record_phase' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.DiagonalStrip.Fresh.Search.bounded_regression' depends on axioms: [propext, Classical.choice, Quot.sound]
