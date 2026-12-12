@@ -1,0 +1,4 @@
+'LangtonsAnt.WidthTen.trim_strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.WidthTen.trim_odd_strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.WidthTen.standard_of_eleven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.WidthTen.nonstandard_oscillation' depends on axioms: [propext, Classical.choice, Quot.sound]
