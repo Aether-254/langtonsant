@@ -22,6 +22,8 @@
   assumption. For a nonstandard span-fourteen diagonal translating
   tail, both rims must occur in every block of 25 horizontal residues.
   This improves the earlier [55/56-column certificate](../dot-2026-12-12-tight-window/).
+  [Streaming search](../dot-2026-12-12-window-stream/) finds the first
+  accepting observation within a time budget without replaying each prefix.
 
 * [Certified fixed width](../dot-2026-12-12-certified-width-ten/):
   every finite-support orbit eventually contained in a diagonal strip
@@ -92,7 +94,8 @@
 * [Narrow rational strips](../dot-2026-12-12-tilt-standard/) of
   normalized width at most twelve also lead to the standard highway.
   [Axial rectangles](../dot-2026-12-12-axial-nine/) exclude eventual
-  confinement to nine rows or columns.
+  confinement to nine rows or columns. The [axial traffic certificate](../dot-2026-12-12-axial-traffic/)
+  independently rules out any positive axial translating period below 140.
 * [Square dwell](../dot-2026-12-12-box-dwell/) bounds the length of
   any finite path segment in a square of radius R by
   40(R+2)·4^R, even on arbitrary infinite boards. This gives a
@@ -100,6 +103,8 @@
 * [Five-cell floor](../dot-2026-12-12-low-five/) proves an eventual
   lower bound of five black cells; [Hamming escape](../dot-2026-12-12-hamming-four/)
   bounds approaches to any fixed board, even with infinite support.
+  [Two-cell excursions](../dot-2026-12-12-hamming-lane/) show that
+  Hamming distance two itself places no uniform bound on elapsed time.
 
 ## What remains open
 

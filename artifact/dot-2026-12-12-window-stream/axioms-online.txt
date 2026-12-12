@@ -1,0 +1,4 @@
+'LangtonsAnt.WideWindow.Online.observe_summary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.WideWindow.Online.view_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.WideWindow.Online.query_eq_fast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.WideWindow.Online.seek_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
