@@ -1,0 +1,35 @@
+import RecordThirtyFive
+
+#print axioms LangtonsAnt.RecordFront.Gated.slot_inj
+#print axioms LangtonsAnt.RecordFront.Gated.agree_put
+#print axioms LangtonsAnt.RecordFront.Gated.agree_flip
+#print axioms LangtonsAnt.RecordFront.Gated.move_box
+#print axioms LangtonsAnt.RecordFront.Gated.check_sound
+#print axioms LangtonsAnt.RecordFront.Gated.disabled
+#print axioms LangtonsAnt.RecordFront.Gated.entry_table
+#print axioms LangtonsAnt.RecordFront.Gated.upward_displacement
+#print axioms LangtonsAnt.RecordFront.Gated.reentry
+#print axioms LangtonsAnt.RecordFront.Gated.enabled_sound
+#print axioms LangtonsAnt.RecordFront.Gated.valid_of_check
+#print axioms LangtonsAnt.RecordFront.Gated.valid_split
+#print axioms LangtonsAnt.RecordFront.Gated.thirtyFive
+#print axioms LangtonsAnt.RecordFront.Gated.launch_delay
+#print axioms LangtonsAnt.RecordFront.Gated.launch_speed
+#print axioms LangtonsAnt.RecordFront.Gated.half_plane_speed
+#print axioms LangtonsAnt.RecordFront.Gated.oriented_speed
+#print axioms LangtonsAnt.RecordFront.Gated.highway_speed
+#print axioms LangtonsAnt.RecordFront.Gated.eventually_bounded_speed
+#print axioms LangtonsAnt.RecordFront.Gated.finite_support_cone
+#print axioms LangtonsAnt.RecordFront.white_half_plane_bound35
+#print axioms LangtonsAnt.RecordFront.finite_support_speed_limit35
+#print axioms LangtonsAnt.HighwayFrom.thirtyFive_mul_driftL1_le
+#print axioms LangtonsAnt.ConsistentWord.thirtyFive_mul_driftL1_le
+#print axioms LangtonsAnt.ConsistentWord.thirtyFive_mul_diagonal_le
+#print axioms LangtonsAnt.HighwayFrom.y_clock
+#print axioms LangtonsAnt.HighwayFrom.short_drift
+#print axioms LangtonsAnt.HighwayFrom.three_period_lower
+#print axioms LangtonsAnt.HighwayFrom.short_diagonal
+#print axioms LangtonsAnt.HighwayFrom.below_seventy
+#print axioms LangtonsAnt.HighwayFrom.drift_at_104
+#print axioms LangtonsAnt.ConsistentWord.drift_at_104
+#print axioms LangtonsAnt.ConsistentWord.odd_diagonal_period_lower
