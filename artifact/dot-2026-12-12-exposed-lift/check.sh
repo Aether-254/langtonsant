@@ -7,7 +7,7 @@ out=$(mktemp -d); trap 'rm -rf -- "$out"' EXIT
 export LEAN_PATH="$out:$1"
 cp "$here/"*.lean "$out/"
 cd "$out"
-for m in ExposedLift ExposedFrontier ExposedPacked; do
+for m in ExposedLift ExposedFrontier ExposedPacked ExposedGrammar; do
   lean -j1 -M2000 -DwarningAsError=true -o "$m.olean" "$m.lean" | tee "$m.log"
   ! grep -Eq 'sorryAx|ofReduceBool' "$m.log" || exit 1
   diff -u "$here/axioms-$m.txt" "$m.log"

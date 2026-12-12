@@ -30,3 +30,9 @@ and `LocalFront` with their dependencies.
 using `SubbandMask`. Extracting the low 15 bits of an active column,
 or of a suffix shifted to that column, gives a member of the checked
 codebook. No condition is placed on bits in subsequent columns.
+
+`ExposedGrammar` identifies exactly the 428 packed codes with the
+local single-column return grammar. The maximum of 21 returns is
+attained within that grammar (code 0x54a8). This checks the local
+description's exactness; it does not assert that those grammatical
+traces can be supplied by a physical western trajectory.

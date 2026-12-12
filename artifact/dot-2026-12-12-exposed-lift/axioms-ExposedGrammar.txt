@@ -1,0 +1,5 @@
+'LangtonsAnt.ExposedColumn.Lift.Grammar.checked' depends on axioms: [propext]
+'LangtonsAnt.ExposedColumn.Lift.Grammar.closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.ExposedColumn.Lift.Grammar.exact_codes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.ExposedColumn.Lift.Grammar.length_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.ExposedColumn.Lift.Grammar.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
