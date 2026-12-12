@@ -1,0 +1,147 @@
+=== attempt 2026-12-10T03:54:34+0800 md5_before=66452e22880f88e1fc7727c02be25352 EXIT=0 wall=1.52s errors=0 memcap=0 sorryAx=0 verdict=PASS_PARTIAL ===
+'LangtonsAnt.Round137.r137_dir_horizontal_toggle' depends on axioms: [propext]
+'LangtonsAnt.Round137.r137_dir_horizontal_of_sub' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round137.r137_same_pos_even_sep' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round137.r137_same_arc_even_sep' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round137.r137_same_edge_implies_same_arc' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round137.r137_edge_revisit_even_sep' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round137.r137_rank_one_EupTo_eq_VupTo' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round137.r137_rank_one_revisit_eq_excess' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round137.r137_rank_one_counterexample_obstruction_sharpened' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Round137.r137_exists_two_of_two_le_length' depends on axioms: [propext]
+'LangtonsAnt.Round137.r137_counterexample_repeat_arc_even_sep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Round137.r137_rank_zero_witness' does not depend on any axioms
+'LangtonsAnt.Round137.r137_rank_one_witness' does not depend on any axioms
+'LangtonsAnt.Round137.r137_blank_even_sep_witness' does not depend on any axioms
+'LangtonsAnt.Round137.r137_rank_one_word_master' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== attempt 2026-12-10T03:56:01+0800 md5_before=66452e22880f88e1fc7727c02be25352 EXIT=0 wall=1.47s errors=0 memcap=0 sorryAx=0 verdict=PASS_PARTIAL ===
+'LangtonsAnt.Round137.r137_dir_horizontal_toggle' depends on axioms: [propext]
+'LangtonsAnt.Round137.r137_dir_horizontal_of_sub' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round137.r137_same_pos_even_sep' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round137.r137_same_arc_even_sep' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round137.r137_same_edge_implies_same_arc' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round137.r137_edge_revisit_even_sep' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round137.r137_rank_one_EupTo_eq_VupTo' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round137.r137_rank_one_revisit_eq_excess' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round137.r137_rank_one_counterexample_obstruction_sharpened' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Round137.r137_exists_two_of_two_le_length' depends on axioms: [propext]
+'LangtonsAnt.Round137.r137_counterexample_repeat_arc_even_sep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Round137.r137_rank_zero_witness' does not depend on any axioms
+'LangtonsAnt.Round137.r137_rank_one_witness' does not depend on any axioms
+'LangtonsAnt.Round137.r137_blank_even_sep_witness' does not depend on any axioms
+'LangtonsAnt.Round137.r137_rank_one_word_master' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== attempt 2026-12-10T03:56:35+0800 md5_before=66452e22880f88e1fc7727c02be25352 EXIT=0 wall=1.57s errors=0 memcap=0 sorryAx=0 verdict=PASS_PARTIAL ===
+'LangtonsAnt.Round137.r137_dir_horizontal_toggle' depends on axioms: [propext]
+'LangtonsAnt.Round137.r137_dir_horizontal_of_sub' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round137.r137_same_pos_even_sep' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round137.r137_same_arc_even_sep' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round137.r137_same_edge_implies_same_arc' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round137.r137_edge_revisit_even_sep' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round137.r137_rank_one_EupTo_eq_VupTo' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round137.r137_rank_one_revisit_eq_excess' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round137.r137_rank_one_counterexample_obstruction_sharpened' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Round137.r137_exists_two_of_two_le_length' depends on axioms: [propext]
+'LangtonsAnt.Round137.r137_counterexample_repeat_arc_even_sep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Round137.r137_rank_zero_witness' does not depend on any axioms
+'LangtonsAnt.Round137.r137_rank_one_witness' does not depend on any axioms
+'LangtonsAnt.Round137.r137_blank_even_sep_witness' does not depend on any axioms
+'LangtonsAnt.Round137.r137_rank_one_word_master' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== attempt 2026-12-10T03:57:18+0800 md5_before=66452e22880f88e1fc7727c02be25352 EXIT=0 wall=2.37s errors=0 memcap=0 sorryAx=0 verdict=PASS_PARTIAL ===
+'LangtonsAnt.Round137.r137_dir_horizontal_toggle' depends on axioms: [propext]
+'LangtonsAnt.Round137.r137_dir_horizontal_of_sub' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round137.r137_same_pos_even_sep' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round137.r137_same_arc_even_sep' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round137.r137_same_edge_implies_same_arc' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round137.r137_edge_revisit_even_sep' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round137.r137_rank_one_EupTo_eq_VupTo' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round137.r137_rank_one_revisit_eq_excess' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round137.r137_rank_one_counterexample_obstruction_sharpened' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Round137.r137_exists_two_of_two_le_length' depends on axioms: [propext]
+'LangtonsAnt.Round137.r137_counterexample_repeat_arc_even_sep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Round137.r137_rank_zero_witness' does not depend on any axioms
+'LangtonsAnt.Round137.r137_rank_one_witness' does not depend on any axioms
+'LangtonsAnt.Round137.r137_blank_even_sep_witness' does not depend on any axioms
+'LangtonsAnt.Round137.r137_rank_one_word_master' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== attempt 2026-12-10T03:58:03+0800 md5_before=66452e22880f88e1fc7727c02be25352 EXIT=0 wall=1.42s errors=0 memcap=0 sorryAx=0 verdict=PASS_PARTIAL ===
+'LangtonsAnt.Round137.r137_dir_horizontal_toggle' depends on axioms: [propext]
+'LangtonsAnt.Round137.r137_dir_horizontal_of_sub' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round137.r137_same_pos_even_sep' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round137.r137_same_arc_even_sep' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round137.r137_same_edge_implies_same_arc' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round137.r137_edge_revisit_even_sep' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round137.r137_rank_one_EupTo_eq_VupTo' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round137.r137_rank_one_revisit_eq_excess' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round137.r137_rank_one_counterexample_obstruction_sharpened' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Round137.r137_exists_two_of_two_le_length' depends on axioms: [propext]
+'LangtonsAnt.Round137.r137_counterexample_repeat_arc_even_sep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Round137.r137_rank_zero_witness' does not depend on any axioms
+'LangtonsAnt.Round137.r137_rank_one_witness' does not depend on any axioms
+'LangtonsAnt.Round137.r137_blank_even_sep_witness' does not depend on any axioms
+'LangtonsAnt.Round137.r137_rank_one_word_master' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== attempt 2026-12-10T03:58:44+0800 md5_before=66452e22880f88e1fc7727c02be25352 EXIT=0 wall=1.37s errors=0 memcap=0 sorryAx=0 verdict=PASS_PARTIAL ===
+'LangtonsAnt.Round137.r137_dir_horizontal_toggle' depends on axioms: [propext]
+'LangtonsAnt.Round137.r137_dir_horizontal_of_sub' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round137.r137_same_pos_even_sep' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round137.r137_same_arc_even_sep' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round137.r137_same_edge_implies_same_arc' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round137.r137_edge_revisit_even_sep' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round137.r137_rank_one_EupTo_eq_VupTo' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round137.r137_rank_one_revisit_eq_excess' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round137.r137_rank_one_counterexample_obstruction_sharpened' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Round137.r137_exists_two_of_two_le_length' depends on axioms: [propext]
+'LangtonsAnt.Round137.r137_counterexample_repeat_arc_even_sep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Round137.r137_rank_zero_witness' does not depend on any axioms
+'LangtonsAnt.Round137.r137_rank_one_witness' does not depend on any axioms
+'LangtonsAnt.Round137.r137_blank_even_sep_witness' does not depend on any axioms
+'LangtonsAnt.Round137.r137_rank_one_word_master' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== attempt 2026-12-10T03:59:05+0800 md5_before=66452e22880f88e1fc7727c02be25352 EXIT=0 wall=1.12s errors=0 memcap=0 sorryAx=0 verdict=PASS_PARTIAL ===
+'LangtonsAnt.Round137.r137_dir_horizontal_toggle' depends on axioms: [propext]
+'LangtonsAnt.Round137.r137_dir_horizontal_of_sub' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round137.r137_same_pos_even_sep' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round137.r137_same_arc_even_sep' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round137.r137_same_edge_implies_same_arc' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round137.r137_edge_revisit_even_sep' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round137.r137_rank_one_EupTo_eq_VupTo' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round137.r137_rank_one_revisit_eq_excess' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round137.r137_rank_one_counterexample_obstruction_sharpened' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Round137.r137_exists_two_of_two_le_length' depends on axioms: [propext]
+'LangtonsAnt.Round137.r137_counterexample_repeat_arc_even_sep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Round137.r137_rank_zero_witness' does not depend on any axioms
+'LangtonsAnt.Round137.r137_rank_one_witness' does not depend on any axioms
+'LangtonsAnt.Round137.r137_blank_even_sep_witness' does not depend on any axioms
+'LangtonsAnt.Round137.r137_rank_one_word_master' depends on axioms: [propext, Classical.choice, Quot.sound]
+

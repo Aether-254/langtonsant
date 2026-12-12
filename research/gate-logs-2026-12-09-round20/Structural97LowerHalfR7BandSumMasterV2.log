@@ -1,0 +1,13 @@
+'LangtonsAnt.Structural97.s97_band_seven_cap_class' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural97.s97_band_seven_b_dvd_seven' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural97.s97_band_seven_a_dvd_seven' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural97.s97_band_seven_no_gcd_one' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural97.s97_band_to_cap_class_map_complete' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural97.s97_seven_band_classification_master' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Structural97.s97_band_seven_degenerate_caveat' does not depend on any axioms
+'LangtonsAnt.Structural97.witness_cap2_37_15' does not depend on any axioms
+'LangtonsAnt.Structural97.witness_cap3_41_17' does not depend on any axioms
+'LangtonsAnt.Structural97.witness_cap9_53_23' does not depend on any axioms
+'LangtonsAnt.Structural97.witness_band7_77_35' does not depend on any axioms

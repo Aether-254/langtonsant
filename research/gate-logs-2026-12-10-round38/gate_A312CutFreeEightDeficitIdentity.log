@@ -1,0 +1,16 @@
+'LangtonsAnt.A312.a312_deficit_eq_176' depends on axioms: [propext]
+'LangtonsAnt.A312.a312_a311_deficit_count_identity' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A312.a312_k6_obstruction_matches_6' does not depend on any axioms
+'LangtonsAnt.A312.a312_k6_obstruction_not_1' does not depend on any axioms
+'LangtonsAnt.A312.a312_k6_obstruction_not_2' does not depend on any axioms
+'LangtonsAnt.A312.a312_k6_obstruction_not_3' does not depend on any axioms
+'LangtonsAnt.A312.a312_k6_obstruction_not_4' does not depend on any axioms
+'LangtonsAnt.A312.a312_k6_obstruction_k6_fails_k_le4_pass' does not depend on any axioms
+'LangtonsAnt.A312.a312_k6_obstruction_cutFree5_true' does not depend on any axioms
+'LangtonsAnt.A312.a312_k6_obstruction_cutFree7_false' does not depend on any axioms
+'LangtonsAnt.A312.a312_k6_obstruction_cutFree8_false' does not depend on any axioms
+'LangtonsAnt.A312.a312_cut_word_L12_not_cutFree' does not depend on any axioms
+'LangtonsAnt.A312.a312_cutFree_word_L12_cutFree' does not depend on any axioms
+'LangtonsAnt.A312.a312_cut_word_L12_not_mem' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A312.a312_cutFree_word_L12_mem' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A312.a312_honesty_boundary_holds' depends on axioms: [propext, Quot.sound]

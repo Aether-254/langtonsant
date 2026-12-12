@@ -1,0 +1,15 @@
+'LangtonsAnt.S114.s114_dirOf_0_ne_1' does not depend on any axioms
+'LangtonsAnt.S114.s114_period_one_excluded_P' does not depend on any axioms
+'LangtonsAnt.S114.s114_period_three_excluded' does not depend on any axioms
+'LangtonsAnt.S114.s114_minimal_period_P' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S114.s114_layerTable_c_one_witness' does not depend on any axioms
+'LangtonsAnt.S114.s114_layerTable_minimal_c' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S114.s114_layerTable_two_values' does not depend on any axioms
+'LangtonsAnt.S114.s114_layerTable_not_constant' does not depend on any axioms
+'LangtonsAnt.S114.s114_periodP_true_of_period' does not depend on any axioms
+'LangtonsAnt.S114.s114_periodP_false_of_ne' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S114.s114_periodC_true_of_period' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S114.s114_periodC_false_of_ne' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S114.s114_minimalPeriodP_eq_four' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S114.s114_minimalPeriodC_eq_two' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S114.s114_minimal_period_pair' depends on axioms: [propext, Quot.sound]

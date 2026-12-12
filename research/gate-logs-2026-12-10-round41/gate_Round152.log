@@ -1,0 +1,17 @@
+'LangtonsAnt.Round152.r152_rUsedUpTo_sharp' does not depend on any axioms
+'LangtonsAnt.Round152.r152_EupTo_sharp' does not depend on any axioms
+'LangtonsAnt.Round152.r152_VupTo_sharp' does not depend on any axioms
+'LangtonsAnt.Round152.r152_revisitCount_sharp' does not depend on any axioms
+'LangtonsAnt.Round152.r152_undMult_sharp' does not depend on any axioms
+'LangtonsAnt.Round152.r152_exists_rUsedUpTo_sharp' does not depend on any axioms
+'LangtonsAnt.Round152.r152_exists_EupTo_sharp' does not depend on any axioms
+'LangtonsAnt.Round152.r152_exists_VupTo_sharp' does not depend on any axioms
+'LangtonsAnt.Round152.r152_exists_revisitCount_sharp' does not depend on any axioms
+'LangtonsAnt.Round152.r152_exists_undMult_sharp' does not depend on any axioms
+'LangtonsAnt.Round152.r152_undMult_threshold_blank' does not depend on any axioms
+'LangtonsAnt.Round152.r152_undMult_threshold_sb' does not depend on any axioms
+'LangtonsAnt.Round152.r152_undMult_threshold_tb' does not depend on any axioms
+'LangtonsAnt.Round152.r152_undMult_threshold_tbd' does not depend on any axioms
+'LangtonsAnt.Round152.r152_undMult_step_exact' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round152.r152_undMult_step_witness' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round152.r152_rank_used_lipschitz_sharp_master' depends on axioms: [propext, Quot.sound]

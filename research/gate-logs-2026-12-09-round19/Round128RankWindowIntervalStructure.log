@@ -1,0 +1,12 @@
+'LangtonsAnt.Round128.undMult_bridge' does not depend on any axioms
+'LangtonsAnt.Round128.rUsedUpTo_mono' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round128.rUsedUpTo_increment' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round128.mult_succ' depends on axioms: [propext]
+'LangtonsAnt.Round128.undMult_mono' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round128.rUsedUpTo_interval' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round128.peak_in_window_attained_at_top' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round128.blank_rank_four_window_bounds' does not depend on any axioms
+'LangtonsAnt.Round128.twoBlack_rank_three_window_bounds' does not depend on any axioms
+'LangtonsAnt.Round128.blank_rank_four_window_arithmetic' does not depend on any axioms
+'LangtonsAnt.Round128.staircase_structure_and_cap_three_refutation' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round128.round128_rank_window_interval_master' depends on axioms: [propext, Quot.sound]

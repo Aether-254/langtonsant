@@ -1,0 +1,19 @@
+'LangtonsAnt.S100.s100_iter_succ' does not depend on any axioms
+'LangtonsAnt.S100.s100_iter_add' does not depend on any axioms
+'LangtonsAnt.S100.s100_right3_eq_left' does not depend on any axioms
+'LangtonsAnt.S100.s100_turn_comm' does not depend on any axioms
+'LangtonsAnt.S100.s100_dirOf_step_false' does not depend on any axioms
+'LangtonsAnt.S100.s100_dirOf_step_true' does not depend on any axioms
+'LangtonsAnt.S100.s100_wordTrace_snd_eq_dirOf' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S100.s100_wordTrace_snd_count' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S100.s100_candidateGeom_eq_heading_and_rest' does not depend on any axioms
+'LangtonsAnt.S100.s100_prunePrefix_eq_heading_and_rest' does not depend on any axioms
+'LangtonsAnt.S100.s100_headingConj_congr_count' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S100.s100_candidateGeom_congr_count_drift' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S100.s100_prunePrefix_congr_positional' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S100.s100_eval_std_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S100.s100_eval_std_heading' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S100.s100_eval_masked_count_2842' depends on axioms: [propext]
+'LangtonsAnt.S100.s100_eval_masked_heading_2842' depends on axioms: [propext]
+'LangtonsAnt.S100.s100_eval_same_count_same_heading' depends on axioms: [propext]
+'LangtonsAnt.S100.s100_eval_diff_count_diff_heading' depends on axioms: [propext]

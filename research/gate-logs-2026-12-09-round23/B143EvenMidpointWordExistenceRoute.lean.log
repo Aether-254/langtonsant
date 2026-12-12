@@ -1,0 +1,9 @@
+'LangtonsAnt.B143.even_midpoint_iff_north_eq_east' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.B143.even_midpoint_iff_south_eq_west' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.B143.even_midpoint_iff_balanced_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.B143.even_midpoint_voltage_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.B143.even_midpoint_northCount' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.B143.even_midpoint_forced_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.B143.witness_midpoint_system_midpoint' does not depend on any axioms
+'LangtonsAnt.B143.witness_midpoint_system_forced_counts' does not depend on any axioms
+'LangtonsAnt.B143.witness_midpoint_system_valid_and_slack_zero' does not depend on any axioms

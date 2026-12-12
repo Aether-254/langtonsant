@@ -1,0 +1,22 @@
+QUARANTINED 2026-12-09 19:55 (+08:00) by Lead (round 20:00 heartbeat).
+
+File: CaseI80FourteenthFamilyLinearExcessV2.lean (229,966 B, 19:39)
+Origin: delegate-authored attempt at the Fam14 (7t-1, 6t-1) full linear excess law.
+
+Lead gate (independent, /usr/local/bin/lean -M1536 -DwarningAsError=true):
+  EXIT=1, 101 error lines of which 100 are
+  "(kernel) excessive memory consumption detected" (first at l.244:79),
+  58 '#print axioms' targets, 0 axiom-free, 0 sorryAx, no .olean produced.
+Log: research/gate-logs-2026-12-09-round20/CaseI80FourteenthFamilyLinearExcessV2.log
+
+Why quarantined and not retried here: the V2 "proven recipe" (split the giant
+phi80_step into eight per-(heading,colour) lemmas and reassemble by rcases/cases)
+was ALREADY applied in this file and still blew the 1536 MB cap 100 times.
+The failure is in kernel whnf of the reassembled potential recurrence, not in
+the case split granularity. Any further attempt must decompose FINER than
+per-(heading,colour): per-offset-class standalone lemmas with precomputed linear
+facts, and must avoid long `simp only [...]` chains that unfold phi80.
+
+Standing rule reaffirmed: a frontier dir (persist-*/) may contain only modules
+that compile clean. A .olean must never outlive a source that does not compile.
+Nothing was deleted; nothing here is counted in any theorem total.

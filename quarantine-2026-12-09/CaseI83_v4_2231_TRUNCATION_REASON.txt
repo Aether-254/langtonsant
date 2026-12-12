@@ -1,0 +1,22 @@
+CaseI83Fam14StepClosures.lean — version written 2026-12-09 22:31:34 — QUARANTINED
+=================================================================================
+Found by audit v26 (lane F8) and confirmed by the Lead from the filesystem:
+  sha256 prefix 8bd6d4ba4ad28587   size 238,533 B   4,502 lines   mtime 22:31:34
+  mtime unchanged for >9 min when quarantined (dead write, not an in-flight save)
+
+DEFECTS (both, independently fatal):
+1. TRUNCATED mid-proof: opens 2 `namespace`, closes 0 `end`, last line is a
+   dangling `· omega`.  The file cannot parse, so it is not a candidate at all.
+2. ZERO `#print axioms` in real code -> un-auditable even if it parsed.
+
+RELATION TO THE EARLIER VERSIONS.  This is the FIFTH artifact under this name:
+  20:43 (266,755 B, sha a0ff0033..., 100 mem errors at -M1536)   -> FAILED_MEMCAP
+  20:44/20:56 (same bytes, -M2600 probe: 12 genuine proof errors) -> FAILED_M2600
+  22:16 (237,779 B, sha 564f9dcb..., 100 mem errors, 210 s)       -> v3_2216.FAILED_MEMCAP
+  22:31 (this file, truncated)                                    -> TRUNCATED
+None produced a `.olean` (`ls`-verified at every step).  Nothing was deleted.
+
+REDUNDANCY, unchanged: the family it targets (the 15th, `(7t-1,6t-1)`, q = 5) is
+proved in full at -M1536 by CaseI82Fam14ClosureCaseSplit.lean (22:15 version,
+Lead gate round 22: EXIT=0, 115 s, 0 memory errors, 12 prints / 4 axiom-free).
+The lane should stop writing this name.

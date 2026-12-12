@@ -1,0 +1,13 @@
+=== GATE AUDIT: BP159SpanFourM3P34Cert ===
+DATE: 2026-12-11T22:57:19+08:00
+SRC: /root/langtonsant/scratch-codex/persist-bprime/BP159SpanFourM3P34Cert.lean
+LINES: 277
+SRC_MD5: c89e59d192514b8314c823fb437294b8
+OLEAN_MD5: ac38325cbccd4cad39d160d26eceef53
+THEOREM_COUNT: 47
+PRINT_AXIOMS_COUNT: 47
+FORBIDDEN_SCAN:
+4:  (ZERO `native_decide`, ZERO `Lean.ofReduceBool`, ZERO `sorry`, ZERO `private theorem`).
+BUILD_LOG_AXIOM_SUMMARY:
+47
+  CLEAN (0 sorryAx/ofReduceBool/error/warning in build log)

@@ -1,0 +1,38 @@
+'LangtonsAnt.Structural93.Eres93_11' does not depend on any axioms
+'LangtonsAnt.Structural93.Wres93_11' does not depend on any axioms
+'LangtonsAnt.Structural93.F93_11' does not depend on any axioms
+'LangtonsAnt.Structural93.S93_11' does not depend on any axioms
+'LangtonsAnt.Structural93.X93_11' does not depend on any axioms
+'LangtonsAnt.Structural93.b_odd_of_mod14_11' depends on axioms: [propext]
+'LangtonsAnt.Structural93.b_not_seven_of_mod14_11' depends on axioms: [propext]
+'LangtonsAnt.Structural93.F93_11_E' does not depend on any axioms
+'LangtonsAnt.Structural93.F93_11_W' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural93.F93_11_0' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural93.F93_11_2' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural93.F93_11_4' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural93.F93_11_8' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural93.F93_11_10' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural93.F93_11_12' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural93.eres93_11_to_wres93_11_of_ne_eonly' does not depend on any axioms
+'LangtonsAnt.Structural93.eres93_11_not_boundary' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural93.shift_add_11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Structural93.shift_sub_11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Structural93.shift_add_11_v' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Structural93.shift_sub_11_v' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Structural93.X93_11_cap_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Structural93.root_mem93_11' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural93.north_black_not_residue_boundary_93' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural93.south_white_not_residue_boundary_93' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural93.south_black_east_not_wrap_93' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural93.closure93_11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Structural93.recurrence93_11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Structural93.no_drift_of_depth93_11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Structural93.lower_half_r7_odd_band_eleven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Structural93.fiftyseven_twentyfive_depth_onehundredthirtyseven' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Structural93.eightyfive_thirtynine_depth_twohundredseven' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Structural93.band_eleven_arithmetic_witnesses' does not depend on any axioms
+'LangtonsAnt.Structural93.witness_root_57_25' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,15 @@
+ROUND_RESOLVED=35 (source=flag)
+SIGMA_REMEASURE archive=research/gate-logs-2026-12-10-round35 modules=7
+SIGMA_RULE: Σ printed and Σ zero-axiom are sums of the ARCHIVED LOGS; Σ lines is `wc -l` (newline bytes) of the SOURCE files.  A cell that cannot be measured prints — and REFUSES the Σ -- an unmeasured cell is not a zero.
+SIGMA_ITEM module=A306RefuteCutFreeCountingObligation    printed=8      zero_axiom=1      lines=269    [MEASURED]
+SIGMA_ITEM module=A307CutFreeWindowWidthSharp            printed=43     zero_axiom=14     lines=753    [MEASURED]
+SIGMA_ITEM module=S113LayerTableMinimalPeriodSelfContained printed=7      zero_axiom=3      lines=195    [MEASURED]
+SIGMA_ITEM module=Round145RankUsedStrictIncrease         printed=19     zero_axiom=12     lines=395    [MEASURED]
+SIGMA_ITEM module=CaseI99Family19Q9ClauseTable           printed=99     zero_axiom=95     lines=911    [MEASURED]
+SIGMA_ITEM module=BP149VoltageBinomialTotal              printed=19     zero_axiom=5      lines=351    [MEASURED]
+SIGMA_ITEM module=CaseI100Family20Prefix                 printed=42     zero_axiom=10     lines=976    [MEASURED]
+SIGMA_PRINTED=237
+SIGMA_ZERO_AXIOM=140
+SIGMA_LINES=3850
+SIGMA_REFUSED=0
+SIGMA_VERDICT=MEASURED

@@ -1,0 +1,10 @@
+'LangtonsAnt.BP145.bp145_popcount_le_N' depends on axioms: [propext]
+'LangtonsAnt.BP145.bp145_natAbs_le_of_bounds' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP145.bp145_Q_abs_le' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP145.bp145_Q_slack' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP145.bp145_Q_slack_ge_two_off_extreme' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP145.bp145_Q_step' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP145.bp145_Q_step_requested_form_false' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP145.bp145_witness_mixed' does not depend on any axioms
+'LangtonsAnt.BP145.bp145_witness_white' does not depend on any axioms
+'LangtonsAnt.BP145.bp145_witness_black' does not depend on any axioms

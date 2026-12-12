@@ -1,0 +1,22 @@
+=== LEAD GATE round23 Structural99UpperR9RemainingBands.lean (scratch-codex/persist-d) ===
+EXIT=0 wall=8s mem_errors=0 errors=0 sorryAx=0
+axiom_lines=17 axiomfree=4
+-- axiom sets --
+     11 [propext, Quot.sound]
+      2 [propext]
+-- forbidden tokens in SOURCE (code lines only, crude) --
+45:`opaque`, no `native_decide`, no `Lean.ofReduceBool`, no `unsafe`, no
+46:`implemented_by`, no Mathlib.  `decide` is used only on closed numerals.
+-- tail --
+'LangtonsAnt.Structural99Remaining.three_dvd_b_of_mod18_3' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural99Remaining.s99_band_one_cap_class' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural99Remaining.s99_band_ten_cap_class' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural99Remaining.s99_band_three_cap_class' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural99Remaining.s99_no_gcd_one' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural99Remaining.s99_no_consistent_word_even' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural99Remaining.s99_band_to_cap_class_map_complete' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural99Remaining.s99_upper_r9_master' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural99Remaining.s99_degenerate_caveat' does not depend on any axioms
+'LangtonsAnt.Structural99Remaining.witness_r9_29_10' does not depend on any axioms
+'LangtonsAnt.Structural99Remaining.witness_r9_31_11' does not depend on any axioms
+'LangtonsAnt.Structural99Remaining.witness_r9_43_17' does not depend on any axioms

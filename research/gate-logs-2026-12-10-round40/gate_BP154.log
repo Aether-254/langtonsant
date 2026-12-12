@@ -1,0 +1,16 @@
+# LEAD-GATE BP154BallotFirstPassage 2026-12-10T21:23:01+08:00 lean -M1536 -DwarningAsError=true
+EXIT=0 wall=2s
+'LangtonsAnt.BP154.bp154_Q_zero' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP154.bp154_Q_cons_false' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP154.bp154_Q_cons_true' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP154.bp154_firstReach_false_iff' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP154.bp154_firstReach_true_iff' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP154.bp154_eq_true_iff_eq' depends on axioms: [propext]
+'LangtonsAnt.BP154.bp154_prefixFirstPassage_succ' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP154.bp154_countP_le_of_imp' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP154.bp154_prefixFirstPassage_le_voltageFiber' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP154.bp154_prefixFirstPassage_pos_implies' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP154.bp154_witness_prefix_3_1' depends on axioms: [propext]
+'LangtonsAnt.BP154.bp154_witness_prefix_4_2' depends on axioms: [propext]
+'LangtonsAnt.BP154.bp154_witness_prefix_5_3' depends on axioms: [propext]
+'LangtonsAnt.BP154.bp154_witness_fiber_4_2' depends on axioms: [propext]

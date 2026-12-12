@@ -1,0 +1,12 @@
+'LangtonsAnt.S97.s97_s5_rank_even_of_white_s0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S97.s97_white_s0_rankParity_kill' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S97.s97_residual_s5_rank_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S97.s97_s1_white_of_black_s0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S97.s97_s1_rank_even_of_black_s0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S97.s97_upper_gate_rank_odd' depends on axioms: [propext]
+'LangtonsAnt.S97.s97_upper_C0_rank_even' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S97.s97_rankParity_iff_lower_gate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S97.s97_blackV_obligation_iff_not_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S97.s97_rankParity_kill_open' does not depend on any axioms
+'LangtonsAnt.S97.s97_stdHighway_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S97.s97_arithmetic_witnesses' does not depend on any axioms

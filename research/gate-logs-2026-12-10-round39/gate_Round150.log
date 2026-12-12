@@ -1,0 +1,23 @@
+'LangtonsAnt.Round150.r150_corridor_global_open_eq_r137' does not depend on any axioms
+'LangtonsAnt.Round150.r150_monotone_step' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round150.r150_nondecreasing' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round150.r150_nondecreasing_multi' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round150.r150_rank_zero_tree_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Round150.r150_rank_zero_revisit_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Round150.r150_rank_one_envelope_of_revisit_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Round150.r150_corridor_conditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Round150.r150_N10_cell_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Round150.r150_N10_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Round150.r150_revisit_succ_firstEdge_false' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round150.r150_VupTo_eq_freshLand_false' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round150.r150_N11_counterexample_confines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Round150.r150_N11_cell_empty_of_step_obstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Round150.r150_N11_cell_empty_conditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Round150.r150_N10_rank_one_witness' does not depend on any axioms
+'LangtonsAnt.Round150.r150_corridor_antecedent_inhabited' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round150.r150_conclusion_sharp' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round150.r150_corridor_symbolic_master' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,15 @@
+'LangtonsAnt.Round151.r151_rank_step' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round151.r151_EupTo_step' depends on axioms: [propext]
+'LangtonsAnt.Round151.r151_VupTo_step' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round151.r151_revisitCount_step' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round151.r151_mult_succ' depends on axioms: [propext]
+'LangtonsAnt.Round151.r151_undMult_step' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round151.r151_N11_step_obstruction_eq_firstEdge' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round151.r151_N11_step_obstruction_eq_firstEdge_propext' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round151.r151_rank_zero_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Round151.r151_envelope_of_revisit_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Round151.r151_envelope_of_global_revisit_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Round151.r151_tbBoard_N10_N11_witness' does not depend on any axioms
+'LangtonsAnt.Round151.r151_corridor_eleven_step_law_master' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Round151.r151_N11_step_obstruction_firstEdge' does not depend on any axioms
+'LangtonsAnt.Round151.r151_rank_one_envelope_unconditional_open' does not depend on any axioms

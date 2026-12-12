@@ -1,0 +1,8 @@
+'LangtonsAnt.Round127.undMult_bridge' does not depend on any axioms
+'LangtonsAnt.Round127.rankCapThree_four_false' does not depend on any axioms
+'LangtonsAnt.Round127.rankCapThree_four_false'' does not depend on any axioms
+'LangtonsAnt.Round127.rankCapThree_false_of_ge_four' does not depend on any axioms
+'LangtonsAnt.Round127.rankCapThree_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Round127.surviving_rank_two_dominated_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Round127.surviving_horizon_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Round127.round127_rank_cap_ledger' depends on axioms: [propext, Classical.choice, Quot.sound]

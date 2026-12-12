@@ -1,0 +1,12 @@
+'LangtonsAnt.CaseI85.X85_r0hi' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.CaseI85.X85_r1lo' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.CaseI85.X85_r6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.CaseI85.c85_r6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.CaseI85.case85_E_b1_r6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.CaseI85.case85_W_b0_r1' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.CaseI85.case85_S_b0_r6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.CaseI85.caseI85_step_open' does not depend on any axioms
+'LangtonsAnt.CaseI85.caseI85_no_drift_open' does not depend on any axioms
+'LangtonsAnt.CaseI85.caseI85_q6_full_linear_excess_open' does not depend on any axioms
+'LangtonsAnt.CaseI85.a84_ext_spec' does not depend on any axioms
+'LangtonsAnt.CaseI85.b84_ext_spec' does not depend on any axioms

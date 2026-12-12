@@ -1,0 +1,80 @@
+# A304CutFreeClosedFormEight — Lane P1, round 34, Front A
+
+## Status
+
+- `FILE=scratch-codex/persist-a-width/A304CutFreeClosedFormEight.lean`
+- `LANE=P1` (single owned file; no other file created/modified/renamed; no git, no `lake build`)
+- `EXIT=0` (compiled under the 2-slot flock wrapper `/usr/local/bin/lean`, `-M1536 -DwarningAsError=true`)
+- `printed=25/25` (every `theorem` has exactly one `#print axioms` line; the 3 `def`s are DATA, not `def : Prop`: `a304_extend : … → a296_Word (L+1)`, `a304_pop : a296_Word (L+1) → … × Bool`, `a304_row : … → Row`)
+- `zero-axiom lines=2` (`a304_toList_length`, `a304_toBlock_eq`); `depends-on-axioms lines=23`
+- `md5=a3c91201954d524d31eb50b8bbd9eb1b`
+- 0 error, 0 warning, 0 memory error (no "maximum memory" memcap).
+- Axioms per theorem: only `[]`, `[propext]`, or `[propext, Quot.sound]`.
+  - `sorryAx = 0`, `Lean.ofReduceBool = 0`, `Classical.choice = 0`,
+    `Lean.trustCompiler = 0`, `native_decide = 0`, custom `axiom = 0`,
+    `private theorem = 0`, `sorry`/`admit = 0`.
+- No `def : Prop` obligations at all (round-33 fake-obligation rule honored).
+
+## Main theorem — is it really `∀ L ≥ 8`, not finite points?
+
+YES. The doubling law is proved as a genuine `∀` statement:
+
+    a304_doubling : ∀ L, 8 ≤ L →
+      (a296_cutFreeList 5 (L+1)).length = 2 * (a296_cutFreeList 5 L).length
+
+and the closed form
+
+    a304_cutFree_count_closed : ∀ L, 8 ≤ L →
+      (a296_cutFreeList 5 L).length = 43 * 2 ^ (L - 6)
+
+(equivalently `a304_cutFree_count_general : … = 172 * 2 ^ (L - 8)`). These are
+not a finite table; the `L = 8..12` entries are only a `decide`/symbolic
+consistency cross-check (`a304_consistency_table`).
+
+## How the doubling is proved (the required bijection/decomposition, not `decide`)
+
+The bijection is the "append a last bit" pair, built explicitly:
+
+- `a304_extend w b = w.push b` and `a304_pop w = (w.pop, w.back)`.
+- Two-sided inverse: `a304_pop_extend`, `a304_extend_pop`;
+  injectivity `a304_extend_injective`; surjectivity `a304_extend_surjective`.
+- The structural fact that makes it land on the cut-free subset is
+  append-invariance (`a304_cutFreeBelowDec_push`): for `L ≥ 8` the cut-free
+  decision below 5 depends only on the first 8 bits, so
+  `a296_cutFreeBelowDec 5 (w.push b) = a296_cutFreeBelowDec 5 w`.
+- Hence `a304_mem_cutFree_extend_iff` (extend `w` by `b` is cut-free iff `w`
+  is) and `a304_two_extensions` (each cut-free word has exactly two distinct
+  cut-free extensions, one per last bit).
+- The exact `List`-level decomposition `a304_cutFreeList_succ_eq`:
+
+      a296_cutFreeList 5 (L+1)
+        = (a296_cutFreeList 5 L).map (·.push false)
+          ++ (a296_cutFreeList 5 L).map (·.push true)
+
+  and `a304_doubling` is the pure `List.length_append`/`List.length_map`
+  computation over that disjoint union.
+
+The only `decide` leaves are the base-8 census cross-check (`a304_sanity_L8_decide`,
+256 words) and single-word witnesses; the recurrence is symbolic.
+
+## Why `+1` works for `L ≥ 8` (and where it fails)
+
+The width window is `{1,2,3,4}`. Once `L ≥ 8` both parity halves have ≥ 4 bits,
+so the appended bit is a free suffix that never enters the width-2/width-4
+prefix conditions — hence exact `×2`. The unique break is `7 → 8` (`172 ≠ 2·96`,
+A302's `a302_doubling_breaks_at_seven`), the step where the width-4 condition
+first becomes live; it is outside `L ≥ 8` and does not contradict the recurrence.
+
+## Explicit nonempty witnesses (zero-axiom inhabitation)
+
+- `L = 8`, cut-free: `#v[false,false,false,false,false,false,false,false]` (`a304_cutFree_witness_L8`).
+- `L = 8`, NOT cut-free: `#v[true,true,false,false,false,false,false,false]` (matched width-2 prefix; `a304_nonCutFree_witness_L8`).
+- `L = 12`, cut-free: the all-`false` length-12 word (`a304_cutFree_witness_L12`).
+
+## What this does NOT license
+
+It does NOT prove the density of any richer word→block map, does NOT prove a
+`C < 2` counting law (`a296_cutFreeCountingObligation` remains OPEN and is false
+at the rate level for THIS uniform transport), does NOT give a closed form for
+any `n ≠ 5`, and asserts nothing about the ant's trajectory — all statements are
+closed-block combinatorics over the uniform transport `a296_toBlock`.

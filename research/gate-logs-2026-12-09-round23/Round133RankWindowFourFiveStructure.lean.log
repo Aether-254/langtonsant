@@ -1,0 +1,29 @@
+'LangtonsAnt.Round133.r133_rank7_interval' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round133.r133_rank13_interval' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round133.r133_interval_boundaries' does not depend on any axioms
+'LangtonsAnt.Round133.r133_rank_increment' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round133.r133_boundary_plus_one' does not depend on any axioms
+'LangtonsAnt.Round133.r133_interval_adjacency' does not depend on any axioms
+'LangtonsAnt.Round133.cex133_rank' does not depend on any axioms
+'LangtonsAnt.Round133.cex133_undMult' does not depend on any axioms
+'LangtonsAnt.Round133.cex133_directed' does not depend on any axioms
+'LangtonsAnt.Round133.cex133_window_consistency' does not depend on any axioms
+'LangtonsAnt.Round133.r133_rank_le_five_not_impl_mult_le_five' does not depend on any axioms
+'LangtonsAnt.Round133.r133_rank_le_five_undMult_ge_six' does not depend on any axioms
+'LangtonsAnt.Round133.round133_universal_rank5_cap5_false' does not depend on any axioms
+'LangtonsAnt.Round133.r133_window_finite' does not depend on any axioms
+'LangtonsAnt.Round133.r133_master' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round133.r133_rank7_interval' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round133.r133_rank13_interval' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round133.r133_interval_boundaries' does not depend on any axioms
+'LangtonsAnt.Round133.r133_rank_increment' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round133.r133_boundary_plus_one' does not depend on any axioms
+'LangtonsAnt.Round133.r133_interval_adjacency' does not depend on any axioms
+'LangtonsAnt.Round133.cex133_rank' does not depend on any axioms
+'LangtonsAnt.Round133.cex133_undMult' does not depend on any axioms
+'LangtonsAnt.Round133.cex133_directed' does not depend on any axioms
+'LangtonsAnt.Round133.r133_rank_le_five_not_impl_mult_le_five' does not depend on any axioms
+'LangtonsAnt.Round133.r133_rank_le_five_undMult_ge_six' does not depend on any axioms
+'LangtonsAnt.Round133.round133_universal_rank5_cap5_false' does not depend on any axioms
+'LangtonsAnt.Round133.r133_window_finite' does not depend on any axioms
+'LangtonsAnt.Round133.r133_master' depends on axioms: [propext, Quot.sound]

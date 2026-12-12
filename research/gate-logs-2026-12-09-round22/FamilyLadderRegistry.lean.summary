@@ -1,0 +1,5 @@
+=== LEAD GATE round22 FamilyLadderRegistry.lean (after Lead doc fix to registryNote) ===
+EXIT=0 wall=83s mem_errors=0 errors=0 sorryAx=0
+print_targets=10 axiomfree=1
+      1 depends on axioms: [propext]
+      8 depends on axioms: [propext, Quot.sound]

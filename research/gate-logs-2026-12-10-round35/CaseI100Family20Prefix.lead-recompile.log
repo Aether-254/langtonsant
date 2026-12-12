@@ -1,0 +1,42 @@
+'LangtonsAnt.CaseI100.phi100_reduce' depends on axioms: [propext]
+'LangtonsAnt.CaseI100.k100_r0' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.CaseI100.k100_r1' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.CaseI100.k100_r2' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.CaseI100.k100_r3' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.CaseI100.m100_nonneg' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.CaseI100.m100_le' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.CaseI100.m100_even' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.CaseI100.X100_low' depends on axioms: [propext]
+'LangtonsAnt.CaseI100.c100_low' depends on axioms: [propext]
+'LangtonsAnt.CaseI100.X100_r1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.CaseI100.c100_r1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.CaseI100.X100_r2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.CaseI100.c100_r2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.CaseI100.X100_r3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.CaseI100.c100_r3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.CaseI100.X100_r4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.CaseI100.c100_r4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.CaseI100.X100_r5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.CaseI100.c100_r5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.CaseI100.pred100_clause_count' does not depend on any axioms
+'LangtonsAnt.CaseI100.caseI100_clause_count' does not depend on any axioms
+'LangtonsAnt.CaseI100.caseI100_E_b1_r1_witness_ht' does not depend on any axioms
+'LangtonsAnt.CaseI100.caseI100_E_b1_r1_witness_hk' does not depend on any axioms
+'LangtonsAnt.CaseI100.caseI100_E_b1_r1_witness_h1' does not depend on any axioms
+'LangtonsAnt.CaseI100.caseI100_E_b1_r1_witness_h2' does not depend on any axioms
+'LangtonsAnt.CaseI100.caseI100_E_b1_r1_inhabited' does not depend on any axioms
+'LangtonsAnt.CaseI100.case100_E_b1_r1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.CaseI100.case100_E_b1_r2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.CaseI100.case100_E_b1_r3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.CaseI100.case100_W_b1_r1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.CaseI100.case100_W_b1_r2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.CaseI100.case100_W_b1_r3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.CaseI100.case100_N_b1_r2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.CaseI100.case100_N_b1_r3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.CaseI100.case100_N_b1_r4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.CaseI100.case100_S_b1_r2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.CaseI100.case100_S_b1_r3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.CaseI100.case100_S_b1_r4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.CaseI100.a100_spec' does not depend on any axioms
+'LangtonsAnt.CaseI100.b100_spec' does not depend on any axioms
+'LangtonsAnt.CaseI100.c100_params_spec' does not depend on any axioms

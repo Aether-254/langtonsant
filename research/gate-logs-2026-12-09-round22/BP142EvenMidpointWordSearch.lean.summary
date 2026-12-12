@@ -1,0 +1,11 @@
+=== LEAD GATE round22 BP142EvenMidpointWordSearch.lean (scratch-codex/persist-bprime) ===
+EXIT=1 wall=117s mem_errors=8 errors=9 sorryAx=2
+print_targets=15 axiomfree=0
+      1 depends on axioms: [LangtonsAnt.BP142.no_midpoint_P12]
+      2 depends on axioms: [propext, Classical.choice, Quot.sound]
+      7 depends on axioms: [propext, Quot.sound]
+      1 depends on axioms: [propext, sorryAx, Quot.sound]
+      1 depends on axioms: [sorryAx, LangtonsAnt.BP142.b142_master]
+ Quot.sound,
+ LangtonsAnt.BP142.candidate_208_slack]
+'LangtonsAnt.BP142.b142_master' depends on axioms: [sorryAx, LangtonsAnt.BP142.b142_master]

@@ -1,0 +1,17 @@
+=== attempt 2026-12-10T09:53:38+0800 md5_before=8869aef73303c306bbcbf9022b6649ec EXIT=0 errors=0 memcap=0 sorryAx=0 private=0 verdict=PASS ===
+'LangtonsAnt.BP144.bp144_popcount_succ' depends on axioms: [propext]
+'LangtonsAnt.BP144.bp144_leftCount_inc_sum' depends on axioms: [propext]
+'LangtonsAnt.BP144.bp144_totalLeft_succ' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP144.bp144_popcount_eq_totalLeft' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP144.bp144_Q_eq_popcount' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP144.bp144_Q_parity' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP144.bp144_Q_eq_N_iff_popcount_zero' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP144.bp144_Q_eq_negN_iff_popcount_eq_N' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP144.bp144_Q_extremes_iff' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP144.bp144_Q_iff_popcount' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP144.bp144_Q_not_count_free' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP144.bp144_Q_determined_by_popcount' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP144.bp144_witness_mixed' does not depend on any axioms
+'LangtonsAnt.BP144.bp144_witness_white' does not depend on any axioms
+'LangtonsAnt.BP144.bp144_witness_black' does not depend on any axioms
+

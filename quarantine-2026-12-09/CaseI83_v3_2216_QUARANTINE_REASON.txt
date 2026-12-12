@@ -1,0 +1,34 @@
+CaseI83Fam14StepClosures.lean — version written 2026-12-09 22:16 — QUARANTINED
+================================================================================
+Action: moved out of scratch-codex/persist-d/ to quarantine-2026-12-09/ by the
+Lead at round 22 (2026-12-09 22:2x). Verified with `ls`: no `.olean` ever
+existed for this version (LEAN writes no `.olean` on a failing elaboration), so
+no stale artifact is left behind.
+
+LEAD GATE (this file, as delivered):
+  /usr/local/bin/lean -M1536 -DwarningAsError=true -o ... CaseI83Fam14StepClosures.lean
+  EXIT=1   wall=210 s   100 x "(kernel) excessive memory consumption"
+  (first at l.244:79, last at l.536:75, then "maximum number of errors (100)")
+  errors=101   sorryAx=0   `#print axioms` targets in source = 0   axiom-free=0
+  log: quarantine-2026-12-09/CaseI83Fam14StepClosures.v3_2216.FAILED_MEMCAP.log
+
+WHY QUARANTINED, not kept:
+1. It does not elaborate at the campaign's standing memory cap, so it is not a
+   theorem and cannot be cited as one.
+2. It carries ZERO `#print axioms` commands, i.e. it is un-auditable even in
+   principle (round-20 structural finding: no `lean_lib` glob covers
+   `scratch-codex`, so an unprinted module in a frontier dir is
+   indistinguishable from a proved one to any glob-based audit).
+3. It is REDUNDANT: the same family (the 15th, `(7t-1, 6t-1)`, q = 5) is
+   already proved in full by CaseI82Fam14ClosureCaseSplit.lean, 22:07/22:15
+   version, which PASSES at -M1536 (Lead gate round 22: EXIT=0, 115 s, 0
+   memory errors, 12 prints / 4 axiom-free, fresh 8.2 MB `.olean`).
+4. This is the THIRD failing attempt at the same 56/54-class giant
+   (20:43 -> 20:56 -> 22:16), all three with the 100-memory-error signature.
+   The lesson already recorded in round 21 stands: the memory-safe shape is
+   bounded per-band batches with their own `#print axioms`, not one giant
+   `rcases`/`cases` wall.
+
+Nothing was deleted. The 20:44 version remains as
+CaseI83Fam14StepClosures.FAILED_MEMCAP.lean (266,755 B) and its -M2600 probe
+log (12 genuine proof errors) as CaseI83Fam14StepClosures.FAILED_M2600.log.

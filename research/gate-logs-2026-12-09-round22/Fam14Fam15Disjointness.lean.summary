@@ -1,0 +1,7 @@
+=== LEAD GATE round22 Fam14Fam15Disjointness.lean (scratch-codex/persist-d) ===
+EXIT=0 wall=10s mem_errors=0 errors=0 sorryAx=0
+print_targets=9 axiomfree=2
+      7 depends on axioms: [propext, Quot.sound]
+'caseI80_fam14_iff_ladder14' depends on axioms: [propext, Quot.sound]
+'caseI81_fam14_iff_ladder15' depends on axioms: [propext, Quot.sound]
+'registry' does not depend on any axioms

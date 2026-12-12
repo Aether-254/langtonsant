@@ -1,0 +1,87 @@
+S103SurvivorPopcountParity -- Lead gate, round 30
+================================================
+GATE_TOOL=manual-by-lead
+module:  scratch-codex/persist-b/S103SurvivorPopcountParity.lean
+lines:   236
+md5:     a066a87d5887b4ff65a872339f8cfa79
+lane:    round-30 P1 (pi / aeon/deepseek-v4-pro)
+gated:   2026-12-10 09:2x (+08:00), recompiled by Lead
+
+EXIT=0
+printed=14/total=14
+def:Prop=0
+private=0
+sorryAx_in_log=0
+axiom_decl=0            (the two `no sorry / no native_decide` hits are header prose, l.57-58)
+md5 stable: yes
+
+per-theorem #print axioms
+--------------------------
+s103_right4_eq_id                          []
+s103_iter_mul4                             []
+s103_dirOf_mod4                            [propext, Quot.sound]
+s103_dirOf_north_iff                       [propext, Quot.sound]
+s103_heading_north_iff                     [propext, Quot.sound]
+s103_candidateGeom_popcount_even           [propext, Quot.sound]
+s103_odd_weight_not_candidateGeom          [propext, Quot.sound]
+s103_eval_24_mod4                          []
+s103_eval_2842_count_even                  [propext]
+s103_eval_2842_candidateGeom               [propext]
+s103_eval_zero_count_even                  []
+s103_eval_zero_not_candidateGeom           []
+s103_even_weight_candidateGeom_witness     [propext]
+s103_even_weight_not_candidateGeom_witness []
+No Classical.choice anywhere. No inherited axiom from any earlier module's theorem:
+every row is this file's own reasoning.
+
+VERDICT: PASS
+--------------
+
+WHY THIS IS A COMPOSITION AND NOT A RESTATEMENT (checked, not assumed)
+----------------------------------------------------------------------
+1. `s103_iter_mul4` is an induction (`s100_iter_add`, `s103_right4_eq_id`), not a `decide`.
+2. `s103_dirOf_mod4` uses the division algorithm (`N = 4*(N/4) + N%4`, `omega`) plus that
+   induction -- a genuine period-4 lemma about the normal form.
+3. `s103_dirOf_north_iff` is a four-way case split on `N % 4` with the impossible residues
+   discharged by `cases`.
+4. `s103_heading_north_iff` rewrites with S100's `s100_wordTrace_snd_eq_dirOf` and then applies
+   3 -- this is the actual composition the round was dispatched for.
+5. `s103_candidateGeom_popcount_even` consumes S100's `s100_candidateGeom_eq_heading_and_rest`
+   (`:189`, an `rfl` split), extracts the heading conjunct with `Bool.and_eq_true`, recovers
+   `(wordTrace w P).2 = .north` by `of_decide_eq_true`, applies 4, and closes with `omega`
+   under `hP : P % 4 = 0`. Four distinct modules' facts meet here; nothing is assumed.
+
+NON-VACUITY, BOTH DIRECTIONS
+----------------------------
+s103_even_weight_candidateGeom_witness      : (24, S87.maskWord 0x2842), count 4 (even),
+                                              candidateGeom = true     <-- hypothesis inhabited
+s103_even_weight_not_candidateGeom_witness  : (24, fun _ => false), count 0 (even),
+                                              candidateGeom = false    <-- parity is NOT sufficient
+The second witness is the one that matters for honesty: it blocks "even popcount => candidateGeom",
+which is the misreading this theorem invites.
+
+WHAT IT SETTLES
+---------------
+S101 measured, in the kernel, that all 1,444 of S93's P=24 survivors have even popcount with
+zero odd -- 1,444 for 1,444. Round 29 could only say "measured, as predicted", because nobody had
+composed the normal form with the pruner. This file is that composition, in general form
+(`P % 4 = 0`, not just `P = 24`). The measurement is now explained and the necessary condition is
+a theorem -- F10's §7 U7 is closed, and its "must not swap the two words" warning no longer binds.
+
+WHAT IT DOES NOT SETTLE, AND THE ONE-LINE GAP LEFT OPEN
+-------------------------------------------------------
+* Drift and phase stay positional, so the 2^24 enumeration is still exponential. This removes a
+  constant factor (it pre-filters the odd-weight half when P is even), not the exponential.
+* `S87.survivorComplete 24 12`, `s93_no_consistent_word_24` and `¬ ConsistentWord 24 w` are
+  untouched and OPEN.
+* The file states the result for `candidateGeom`, not for `prunePrefix`. Because S100:194 proves
+  `prunePrefix P k w = headingConj && driftConj && phaseConj` **by `rfl`**, the `prunePrefix`
+  version is now a two-`Bool.and_eq_true` corollary -- available, cheap, and NOT yet written.
+  That corollary is the natural round-31 one-liner; it is named here so no future round claims
+  S103 proved it.
+
+DEPENDENCY NOTE
+---------------
+`S100`'s `.olean` was absent, so the lane built it once with `lean -o` under the same `-M1536`
+flock. `S100`'s source md5 is unchanged at `4cf0c1270fbe8dd0d05249976296bd69`, and `S87`'s at
+`3e8ba85f7980e20e36e8281907c432f9`. No source was edited to make an import succeed.

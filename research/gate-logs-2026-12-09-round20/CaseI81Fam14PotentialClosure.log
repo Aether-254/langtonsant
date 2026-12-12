@@ -1,0 +1,10 @@
+'LangtonsAnt.CaseI81.k81_r0' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.CaseI81.m81_nonneg' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.CaseI81.m81_even' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.CaseI81.X81_le' depends on axioms: [propext]
+'LangtonsAnt.CaseI81.X81_r5' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.CaseI81.c81_r5' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.CaseI81.caseI81_fam14_disjoint_all_available' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.CaseI81.witness_t4' does not depend on any axioms
+'LangtonsAnt.CaseI81.witness_t5' does not depend on any axioms
+'LangtonsAnt.CaseI81.witness_excess_law_t4_8' does not depend on any axioms

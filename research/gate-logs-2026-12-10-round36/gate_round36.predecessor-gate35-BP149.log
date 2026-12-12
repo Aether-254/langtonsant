@@ -1,0 +1,19 @@
+------------------------------------------------------------------------------
+MODULE BP149VoltageBinomialTotal
+  source      scratch-codex/persist-bprime/BP149VoltageBinomialTotal.lean  md5=c6609c167af7202cfc9ace3fb702dee2  [search(scratch-codex)]
+  log         research/gate-logs-2026-12-10-round35/BP149VoltageBinomialTotal.lean.log  size=2665 md5=d4baeffcb5da2615219a19fa12657daf
+  printed     19  = 14 `depends on axioms` + 5 `does not depend on any axioms`
+  zero_axiom  5 of 19 rows (rounded to `[]`)
+  naive_count 14  <-- the round-30 defect; it cannot see zero-axiom rows (under by 5)
+  sorryAx     1  (log bytes only)
+  targets     19  (`^#print axioms` in de-commented source; theorems=19)
+  declaration research/gate-logs-2026-12-10-round35/BP149VoltageBinomialTotal.lean.summary  [decl-dir(research/gate-logs-2026-12-10-round35)] exit_spelling=EXIT:
+  def:Prop    none
+  DEF_PROP all=0 bare=0 fake=0  <- recounted, never declared
+  DEF_PROP_DETAIL all=0 = param_real=0 + bare_real=0 + fake=0 (fake_param=0)
+  witnesses   bp149_witness_Q_zero=[], bp149_witness_fiber_table=[], bp149_witness_fiber_total_4=[], bp149_witness_voltage_total_4['propext']
+  BASIS (EXIT=0(declared), printed=19/19, inhabited_witness=4(axiom_free=3))
+  ! SORRYAX_IN_LOG=1 (log only; a `sorry` in the source is a separate axis)
+  VERDICT_INPUT fake_obligation=0 -> none
+  VERDICT_INPUT stated_obligation=0 -> none
+  MODULE_VERDICT BP149VoltageBinomialTotal = FAIL

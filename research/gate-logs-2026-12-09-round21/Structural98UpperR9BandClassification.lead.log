@@ -1,0 +1,20 @@
+'LangtonsAnt.Structural98.d98' does not depend on any axioms
+'LangtonsAnt.Structural98.m98' does not depend on any axioms
+'LangtonsAnt.Structural98.cap98' does not depend on any axioms
+'LangtonsAnt.Structural98.b_odd_of_mod18_5' depends on axioms: [propext]
+'LangtonsAnt.Structural98.b_odd_of_mod18_7' depends on axioms: [propext]
+'LangtonsAnt.Structural98.b_even_of_mod18_8' depends on axioms: [propext]
+'LangtonsAnt.Structural98.a_odd_of_emod_nine' depends on axioms: [propext]
+'LangtonsAnt.Structural98.gcd_nine_b_of_mod18_5' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural98.three_dvd_b_of_mod18_6' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural98.three_dvd_a_of_emod_nine' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural98.s98_no_gcd_one' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural98.s98_band_five_cap_class' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural98.s98_band_to_cap_class_map_complete' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural98.s98_upper_r9_band_master' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural98.upper_r9_structural58_depth_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Structural98.s98_degenerate_caveat' does not depend on any axioms
+'LangtonsAnt.Structural98.witness_upper_r9_19_5' does not depend on any axioms
+'LangtonsAnt.Structural98.witness_upper_r9_23_7' does not depend on any axioms
+'LangtonsAnt.Structural98.witness_upper_r9_25_8' does not depend on any axioms
+EXIT=0 wall=1s

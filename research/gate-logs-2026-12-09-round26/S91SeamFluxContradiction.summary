@@ -1,0 +1,12 @@
+=== S91SeamFluxContradiction (scratch-codex/persist-b) ===
+md5_before=dc66ace45099dc810525c6b5164552ed md5_after=dc66ace45099dc810525c6b5164552ed stable=yes
+EXIT=0 wall=1s lines=250
+errors=0 memcap=0
+forbidden_source=0
+--- #print axioms ---
+'LangtonsAnt.S91.s91_residual_even_midpoint_iff_m_le_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S91.s91_residual_layer_balance_via_b145' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S91.s91_residual_not_even_midpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S91.s91_m_le_three_arith_nonvacuous' does not depend on any axioms
+'LangtonsAnt.S91.s91_layer_balance_predicate_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S91.s91_residual_word_open' does not depend on any axioms

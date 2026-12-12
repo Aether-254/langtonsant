@@ -1,0 +1,21 @@
+=== LEAD GATE round23 BP142OddMidpointWordProbe.lean (scratch-codex/persist-bprime) ===
+EXIT=0 wall=26s mem_errors=0 errors=0 sorryAx=0
+axiom_lines=16 axiomfree=4
+-- axiom sets --
+     12 [propext, Classical.choice, Quot.sound]
+-- forbidden tokens in SOURCE (code lines only, crude) --
+70:  no `native_decide`, no `Lean.ofReduceBool`, no `unsafe`, no
+71:  `implemented_by`.  Closed-numeral facts are `decide`; the structural odd-`m`
+-- tail --
+'LangtonsAnt.BP142.w104_s1_census' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BP142.w208_s0_census' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BP142.w208_s1_census' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BP142.w312_s0_census' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BP142.w312_s1_census' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BP142.w104_s0_census_arithmetic' does not depend on any axioms
+'LangtonsAnt.BP142.w208_s0_census_arithmetic' does not depend on any axioms
+'LangtonsAnt.BP142.w312_s0_census_arithmetic' does not depend on any axioms
+'LangtonsAnt.BP142.odd_m_arithmetic' does not depend on any axioms
+'LangtonsAnt.BP142.w104_s0_not_midpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BP142.std_family_no_even_midpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BP142.midpoint_word_open_or_refuted' depends on axioms: [propext, Classical.choice, Quot.sound]

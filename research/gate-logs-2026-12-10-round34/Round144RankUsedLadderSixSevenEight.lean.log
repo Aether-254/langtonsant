@@ -1,0 +1,31 @@
+'LangtonsAnt.Round144.r144_monotone_step' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round144.r144_nondecreasing' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round144.r144_monotone' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round144.r144_blank_threshold_six' does not depend on any axioms
+'LangtonsAnt.Round144.r144_blank_threshold_seven' does not depend on any axioms
+'LangtonsAnt.Round144.r144_blank_threshold_eight' does not depend on any axioms
+'LangtonsAnt.Round144.r144_sb_threshold_six' does not depend on any axioms
+'LangtonsAnt.Round144.r144_sb_threshold_seven' does not depend on any axioms
+'LangtonsAnt.Round144.r144_sb_threshold_eight' does not depend on any axioms
+'LangtonsAnt.Round144.r144_tb_threshold_six' does not depend on any axioms
+'LangtonsAnt.Round144.r144_tb_threshold_seven' does not depend on any axioms
+'LangtonsAnt.Round144.r144_tb_threshold_eight' does not depend on any axioms
+'LangtonsAnt.Round144.r144_tbd_threshold_six' does not depend on any axioms
+'LangtonsAnt.Round144.r144_tbd_threshold_seven' does not depend on any axioms
+'LangtonsAnt.Round144.r144_tbd_threshold_eight' does not depend on any axioms
+'LangtonsAnt.Round144.r144_firstReachDec_iff' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round144.r144_firstReach_blank_six' does not depend on any axioms
+'LangtonsAnt.Round144.r144_firstReach_blank_seven' does not depend on any axioms
+'LangtonsAnt.Round144.r144_firstReach_blank_eight' does not depend on any axioms
+'LangtonsAnt.Round144.r144_firstReach_sb_six' does not depend on any axioms
+'LangtonsAnt.Round144.r144_firstReach_sb_seven' does not depend on any axioms
+'LangtonsAnt.Round144.r144_firstReach_sb_eight' does not depend on any axioms
+'LangtonsAnt.Round144.r144_firstReach_tb_six' does not depend on any axioms
+'LangtonsAnt.Round144.r144_firstReach_tb_seven' does not depend on any axioms
+'LangtonsAnt.Round144.r144_firstReach_tb_eight' does not depend on any axioms
+'LangtonsAnt.Round144.r144_firstReach_tbd_six' does not depend on any axioms
+'LangtonsAnt.Round144.r144_firstReach_tbd_seven' does not depend on any axioms
+'LangtonsAnt.Round144.r144_firstReach_tbd_eight' does not depend on any axioms
+'LangtonsAnt.Round144.r144_step_by_one_witness' does not depend on any axioms
+'LangtonsAnt.Round144.r144_ladder_inhabited' does not depend on any axioms
+'LangtonsAnt.Round144.r144_master' depends on axioms: [propext, Quot.sound]

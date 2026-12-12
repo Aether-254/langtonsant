@@ -1,0 +1,9 @@
+=== S88SeamUnconditionalAttemptA (scratch-codex/persist-b) ===
+md5_before=f8d5e6bc0e8817182df7c85875e6f399 md5_after=f8d5e6bc0e8817182df7c85875e6f399 stable=yes
+EXIT=0 wall=4s lines=240
+errors=0 memcap=0
+forbidden_source=2
+--- #print axioms ---
+'LangtonsAnt.S88.s88_residual_gap_three_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S88.s88_seam_refuted_stdHighway' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S88.s88_stdHighway_consistent_witness' depends on axioms: [propext, Classical.choice, Quot.sound]

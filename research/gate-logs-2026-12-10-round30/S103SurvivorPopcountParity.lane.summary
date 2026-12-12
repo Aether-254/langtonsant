@@ -1,0 +1,41 @@
+S103SurvivorPopcountParity summary (round-30 lane P1, Front B)
+
+EXIT=0
+printed=14/total=14
+def:Prop=0
+private=0
+sorryAx_in_log=0
+md5=a066a87d5887b4ff65a872339f8cfa79
+
+axiom table (one row per theorem):
+  s103_right4_eq_id                    : (none)
+  s103_iter_mul4                       : (none)
+  s103_dirOf_mod4                      : propext, Quot.sound
+  s103_dirOf_north_iff                 : propext, Quot.sound
+  s103_heading_north_iff               : propext, Quot.sound
+  s103_candidateGeom_popcount_even     : propext, Quot.sound
+  s103_odd_weight_not_candidateGeom    : propext, Quot.sound
+  s103_eval_24_mod4                    : (none)
+  s103_eval_2842_count_even            : propext
+  s103_eval_2842_candidateGeom         : propext
+  s103_eval_zero_count_even            : (none)
+  s103_eval_zero_not_candidateGeom     : (none)
+  s103_even_weight_candidateGeom_witness       : propext
+  s103_even_weight_not_candidateGeom_witness   : (none)
+
+TIER: KERNEL — all 14 theorems are pure Lean-kernel (rfl / cases / omega /
+  decide +kernel).  No theorem is TIER: EVIDENCE (no census import, no Python
+  data, no `S93.survivors24` membership assumption is used anywhere).
+
+inhabited witnesses:
+  s103_even_weight_candidateGeom_witness   : (24, S87.maskWord 0x2842), count 4 even, candidateGeom true
+  s103_even_weight_not_candidateGeom_witness : (24, fun _ => false), count 0 even, candidateGeom false
+
+decide chunk size (measured): every decide +kernel is a single P=24 word
+  (one 24-step trace), no chunking needed; the file compiles under -M1536.
+
+CEILING: the heading conjunct of `candidateGeom` is now *equivalent* (under
+  P % 4 = 0) to `s100_countTrue w P % 2 = 0`, which pre-filters the odd-weight
+  half of the words for free — but drift/phase stay positional, so the 2^24
+  enumeration is still exponential and this removes a constant factor, not the
+  exponential.

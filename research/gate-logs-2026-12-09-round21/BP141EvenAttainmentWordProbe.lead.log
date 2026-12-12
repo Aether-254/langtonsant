@@ -1,0 +1,13 @@
+'LangtonsAnt.BP141.w208_consistent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BP141.w208_drift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BP141.w208_slack_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BP141.w208_even_offmid_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BP141.even_offmid_slack_min_two_iff_attaining_set' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.BP141.even_offmid_min_two_realised_by_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BP141.w104_not_midpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BP141.w208_not_midpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BP141.even_midpoint_abstract_realised' does not depend on any axioms
+'LangtonsAnt.BP141.even_midpoint_open_or_refuted' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0 wall=40s

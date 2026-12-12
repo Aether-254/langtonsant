@@ -1,0 +1,10 @@
+'LangtonsAnt.S83.s83_sharp_period_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S83.s83_period_residue_mod_four' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S83.s83_four_mul_add_thirteen_odd' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S83.s83_four_mul_add_fifteen_odd' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S83.s83_period_ne_four_m_thirteen' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S83.s83_period_ne_four_m_fifteen' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S83.s83_sixteen_off_span_six_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S83.s83_sixteen_fails_without_hypothesis' does not depend on any axioms
+'LangtonsAnt.S83.s83_witness_highway' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S83.s83_witness_arithmetic' does not depend on any axioms

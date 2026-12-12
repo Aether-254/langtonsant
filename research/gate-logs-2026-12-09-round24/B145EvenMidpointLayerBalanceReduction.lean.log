@@ -1,0 +1,7 @@
+'LangtonsAnt.B145.b145_layer_balance_iff_arc_count' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.B145.b145_layer_balance_iff_arc_count_consistent' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.B145.b145_stdHighway_layer_balanced_at_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.B145.b145_stdHighway_not_layer_balanced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.B145.b145_stdHighway_genuine_refutation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.B145.b145_midpoint_system_layer_balance' does not depend on any axioms
+'LangtonsAnt.B145.b145_midpoint_system_witness' does not depend on any axioms

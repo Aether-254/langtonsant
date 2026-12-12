@@ -1,0 +1,17 @@
+=== B146PortVoltageWindowInduction (scratch-codex/persist-bprime) ===
+md5_before=fa899e50602b9c1a26e306b41a6efa6b md5_after=fa899e50602b9c1a26e306b41a6efa6b stable=yes
+EXIT=0 wall=12s lines=285
+errors=0 memcap=0
+forbidden_source=3
+--- #print axioms ---
+'LangtonsAnt.B146.window_step' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.B146.b146_window_step_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.B146.b146_window_induction' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.B146.b146_std_window_k3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.B146.b146_std_window_k3_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.B146.b146_std_window_k5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.B146.b146_std_window_k5_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.B146.b146_std_highway_unbounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.B146.b146_std_highway_unbounded_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.B146.b146_induction_needs_legality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.B146.b146_full_lower_bound_open_unfold' does not depend on any axioms

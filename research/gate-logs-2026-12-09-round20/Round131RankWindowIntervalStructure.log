@@ -1,0 +1,20 @@
+'LangtonsAnt.Round131.r131_rUsedUpTo_monotone' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round131.r131_rank1_interval' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round131.r131_interval_boundaries' does not depend on any axioms
+'LangtonsAnt.Round131.r131_rank4_window_peak_le_four' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round131.r131_rank4_window_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Round131.r131_boundary_survival' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round131.r131_witness_rank4_at_lo' does not depend on any axioms
+'LangtonsAnt.Round131.r131_witness_rank4_at_hi' does not depend on any axioms
+'LangtonsAnt.Round131.r131_witness_rank5_window' does not depend on any axioms
+'LangtonsAnt.Round131.r131_witness_directed_split' does not depend on any axioms
+'LangtonsAnt.Round131.r131_master' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Round131.r131_rUsedUpTo_monotone' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round131.r131_window_rank_intervals' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round131.r131_rank4_window_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Round131.r131_boundary_survival' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round131.r131_witness_rank4_at_lo' does not depend on any axioms
+'LangtonsAnt.Round131.r131_witness_rank4_at_hi' does not depend on any axioms
+'LangtonsAnt.Round131.r131_witness_rank5_window' does not depend on any axioms
+'LangtonsAnt.Round131.r131_witness_directed_split' does not depend on any axioms
+'LangtonsAnt.Round131.r131_master' depends on axioms: [propext, Classical.choice, Quot.sound]

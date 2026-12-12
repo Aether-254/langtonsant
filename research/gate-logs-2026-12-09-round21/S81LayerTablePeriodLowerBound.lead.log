@@ -1,0 +1,11 @@
+'LangtonsAnt.S81.s81_layer_period_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S81.s81_layer_period_lower_bound_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S81.s81_layer_window_structure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S81.s81_period_implies_five_layers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S81.s81_layer_period_master' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S81.s81_highwaySE_hypotheses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S81.s81_highwaySE_phase9_hypotheses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S81.s81_highwaySE_layer_period_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S81.s81_highwaySE_phase9_layer_period_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S81.s81_arithmetic_witnesses' does not depend on any axioms
+EXIT=0 wall=3s

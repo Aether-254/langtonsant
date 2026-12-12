@@ -1,0 +1,16 @@
+=== LEAD GATE round22 CaseI83Fam14StepClosures.lean (scratch-codex/persist-d) ===
+EXIT=1 wall=210s
+mem_errors=100
+errors=101
+sorryAx=0
+print_targets=0
+print_emitted=
+axiomfree=0
+-- axiom sets --
+-- tail --
+CaseI83Fam14StepClosures.lean:533:94: error: (kernel) excessive memory consumption detected
+CaseI83Fam14StepClosures.lean:533:105: error: (kernel) excessive memory consumption detected
+CaseI83Fam14StepClosures.lean:534:62: error: (kernel) excessive memory consumption detected
+CaseI83Fam14StepClosures.lean:535:74: error: (kernel) excessive memory consumption detected
+CaseI83Fam14StepClosures.lean:536:75: error: (kernel) excessive memory consumption detected
+CaseI83Fam14StepClosures.lean:526:8: error: maximum number of errors (100; from option `maxErrors`) reached, exiting

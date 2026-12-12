@@ -1,0 +1,42 @@
+=== Round137RankUsedWordDescent (scratch-codex/persist-c) ===
+GATE_TOOL=gate_round28.py
+file=scratch-codex/persist-c/Round137RankUsedWordDescent.lean
+md5_before=66452e22880f88e1fc7727c02be25352 md5_after=66452e22880f88e1fc7727c02be25352
+stable=yes
+MD5_STABLE=yes
+EXIT=0
+wall_monotonic=1.12s
+log_bytes=1404 log_lines=19
+lines=416 bytes=18752 crlf=0 bom=no
+errors=0 warnings=0 memcap=0 maxerrors=0
+forbidden_source=3
+SORRYAX_IN_LOG=0 sorryax_declarations=0
+sorries_in_source=0 custom_axioms_in_source=0
+--- #print axioms ---
+'LangtonsAnt.Round137.r137_dir_horizontal_toggle' depends on axioms: [propext]
+'LangtonsAnt.Round137.r137_dir_horizontal_of_sub' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round137.r137_same_pos_even_sep' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round137.r137_same_arc_even_sep' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round137.r137_same_edge_implies_same_arc' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round137.r137_edge_revisit_even_sep' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round137.r137_rank_one_EupTo_eq_VupTo' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round137.r137_rank_one_revisit_eq_excess' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round137.r137_rank_one_counterexample_obstruction_sharpened' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Round137.r137_exists_two_of_two_le_length' depends on axioms: [propext]
+'LangtonsAnt.Round137.r137_counterexample_repeat_arc_even_sep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Round137.r137_rank_zero_witness' does not depend on any axioms
+'LangtonsAnt.Round137.r137_rank_one_witness' does not depend on any axioms
+'LangtonsAnt.Round137.r137_blank_even_sep_witness' does not depend on any axioms
+'LangtonsAnt.Round137.r137_rank_one_word_master' depends on axioms: [propext, Classical.choice, Quot.sound]
+--- static (source, comments/strings blanked) ---
+theorems_declared=15 defs_prop=2 prints=15
+theorems_printed=15 defs_prop_printed=0 UNPRINTED=2
+abbrev_prop_declared=0 abbrev_data_declared=2 defs_data_declared=0 other_decls=0
+print_directives_parsed=15 print_targets_distinct=15 print_rows=15
+rows_unbacked=0 axiom_free_rows=3
+unprinted_theorems=-
+unprinted_defs_prop=r137_rank_one_envelope_unconditional_open,r137_unicyclic_revisit_le_one_open
+private_theorems=0 private_theorems_printed=0 forbidden_code_hits=0
+--- verdict ---
+GATE_VERDICT=PASS_PARTIAL
+reason=UNPRINTED def:Prop=2 (open obligation with no axiom row): r137_rank_one_envelope_unconditional_open, r137_unicyclic_revisit_le_one_open

@@ -1,0 +1,1147 @@
+==================================================================================
+BP142 -- span 6 at m in {1,2}: stronger prune, extended envelope
+==================================================================================
+model  : ConsistentWord P w , wordDrift = diagDrift m , span = 6
+rank   : w i = (rank_i mod 2 == 1) in the SameClass lane (layer, x mod m)
+new P6 : pin the rank once the future v-horizon can no longer pass it
+         (consequence of S57.class_color_alternates + class_rank_zero_white)
+
+[M] mirrors: literal priorPhases vs class/rank form
+     exhaustive over ALL 2^P words, P<=12 : 8190 checked, 8190 agree
+     random words P in {14..104}          : 3200 checked, 3200 agree
+     104 certified highway rotations      : 104/104 agree; 104 consistent, 25 diagonal
+     (1.8s)
+
+[S6] P6 never fires on a prefix of a certified ConsistentWord
+     25 certified diagonal ConsistentWords scanned; P6 fires = 0
+
+[SS] re-run over the already-exhausted envelope; P6 survivors must be a subset of the old-pruned survivors, with the same decisions
+        m=1 P=6   old=0       new=0      subset=True hits 0/0
+        m=1 P=10  old=0       new=0      subset=True hits 0/0
+        m=1 P=14  old=0       new=0      subset=True hits 0/0
+        m=1 P=18  old=16      new=0      subset=True hits 0/0
+        m=1 P=22  old=58      new=7      subset=True hits 0/0
+        m=1 P=26  old=172     new=7      subset=True hits 0/0
+        m=1 P=30  old=391     new=14     subset=True hits 0/0
+        m=1 P=34  old=856     new=36     subset=True hits 0/0
+        m=1 P=38  old=1638    new=52     subset=True hits 0/0
+        m=1 P=42  old=2846    new=105    subset=True hits 0/0
+        m=1 P=46  old=4685    new=151    subset=True hits 0/0
+        m=1 P=50  old=7023    new=215    subset=True hits 0/0
+        m=1 P=54  old=10079   new=276    subset=True hits 0/0
+        m=1 P=58  old=13704   new=352    subset=True hits 0/0
+        m=2 P=8   old=0       new=0      subset=True hits 0/0
+        m=2 P=12  old=0       new=0      subset=True hits 0/0
+        m=2 P=16  old=8       new=0      subset=True hits 0/0
+        m=2 P=20  old=94      new=1      subset=True hits 0/0
+        m=2 P=24  old=436     new=6      subset=True hits 0/0
+        m=2 P=28  old=1310    new=13     subset=True hits 0/0
+        m=2 P=32  old=3376    new=26     subset=True hits 0/0
+        m=2 P=36  old=7702    new=61     subset=True hits 0/0
+        m=2 P=40  old=16560   new=132    subset=True hits 0/0
+        m=2 P=44  old=34360   new=261    subset=True hits 0/0
+        m=2 P=48  old=68936   new=448    subset=True hits 0/0
+        m=2 P=52  old=133715  new=844    subset=True hits 0/0
+     -> 26 cells, subset holds everywhere: True ; totals old=307965 new=3007 hits 0/0  (562.6s)
+
+[E] extended span-6 envelope (P6-pruned), m in {1,2}
+     --- m = 1 (P = 2 mod 4), target P <= 82 ---
+        m=1 P=6   raw=0             survivors=0       pruned6=0        CONSISTENT=0  exact 0.0s
+        m=1 P=10  raw=0             survivors=0       pruned6=0        CONSISTENT=0  exact 0.0s
+        m=1 P=14  raw=30            survivors=0       pruned6=8        CONSISTENT=0  exact 0.0s
+        m=1 P=18  raw=1008          survivors=0       pruned6=150      CONSISTENT=0  exact 0.0s
+        m=1 P=22  raw=20790         survivors=7       pruned6=827      CONSISTENT=0  exact 0.0s
+        m=1 P=26  raw=348420        survivors=7       pruned6=3277     CONSISTENT=0  exact 0.1s
+        m=1 P=30  raw=5225738       survivors=14      pruned6=10524    CONSISTENT=0  exact 0.1s
+        m=1 P=34  raw=73269728      survivors=36      pruned6=28502    CONSISTENT=0  exact 0.4s
+        m=1 P=38  raw=982559952     survivors=52      pruned6=70998    CONSISTENT=0  exact 0.8s
+        m=1 P=42  raw=12770715040   survivors=105     pruned6=166766   CONSISTENT=0  exact 1.7s
+        m=1 P=46  raw=162221245912  survivors=151     pruned6=376973   CONSISTENT=0  exact 3.8s
+        m=1 P=50  raw=2025078983064 survivors=215     pruned6=832849   CONSISTENT=0  exact 8.2s
+        m=1 P=54  raw=24939910868184 survivors=276     pruned6=1816033  CONSISTENT=0  exact 18.8s
+        m=1 P=58  raw=303864399485752 survivors=352     pruned6=3928171  CONSISTENT=0  exact 42.3s
+        m=1 P=62  raw=3670296247606230 survivors=434     pruned6=8459151  CONSISTENT=0  exact 98.5s
+        m=1 P=66  raw=44019943140995008 survivors=524     pruned6=18157006 CONSISTENT=0  exact 223.5s
+        m=1 P=70  raw=524883654516940192 survivors=622     pruned6=38874105 CONSISTENT=0  exact 482.4s
+        m=1 P=74  raw=6228281113467133320 survivors=728     pruned6=83060631 CONSISTENT=0  exact 1007.8s
+        m=1 P=78  raw=73605039633054829656 survivors=842     pruned6=177165032 CONSISTENT=0  exact 2102.0s
+        m=1 P=82  raw=866881407006301039280 survivors=964     pruned6=377304496 CONSISTENT=0  exact 4453.7s
+     --- m = 2 (P = 0 mod 4), target P <= 76 ---
+        m=2 P=8   raw=0             survivors=0       pruned6=0        CONSISTENT=0  exact 0.0s
+        m=2 P=12  raw=0             survivors=0       pruned6=3        CONSISTENT=0  exact 0.0s
+        m=2 P=16  raw=90            survivors=0       pruned6=87       CONSISTENT=0  exact 0.0s
+        m=2 P=20  raw=2912          survivors=1       pruned6=620      CONSISTENT=0  exact 0.0s
+        m=2 P=24  raw=59850         survivors=6       pruned6=2533     CONSISTENT=0  exact 0.0s
+        m=2 P=28  raw=1009470       survivors=13      pruned6=8587     CONSISTENT=0  exact 0.1s
+        m=2 P=32  raw=15277444      survivors=26      pruned6=25416    CONSISTENT=0  exact 0.3s
+        m=2 P=36  raw=216182960     survivors=61      pruned6=68934    CONSISTENT=0  exact 0.7s
+        m=2 P=40  raw=2924083782    survivors=132     pruned6=178301   CONSISTENT=0  exact 1.6s
+        m=2 P=44  raw=38302960470   survivors=261     pruned6=444646   CONSISTENT=0  exact 3.9s
+        m=2 P=48  raw=489966739372  survivors=448     pruned6=1081651  CONSISTENT=0  exact 9.6s
+        m=2 P=52  raw=6155031185220 survivors=844     pruned6=2583918  CONSISTENT=0  exact 23.6s
+        m=2 P=56  raw=76232312092846 survivors=1406    pruned6=6093913  CONSISTENT=0  exact 58.5s
+        m=2 P=60  raw=933562391503546 survivors=2327    pruned6=14223900 CONSISTENT=0  exact 145.5s
+        m=2 P=64  raw=11328695984509530 survivors=3747    pruned6=32951573 CONSISTENT=0  exact 362.3s
+        m=2 P=68  raw=136448009291900384 survivors=6020    pruned6=75855353 CONSISTENT=0  exact 869.9s
+        m=2 P=72  raw=1633302556941633730 survivors=9310    pruned6=173686782 CONSISTENT=0  exact 1977.4s
+        m=2 P=76  raw=19450202225409000288 survivors=14211   pruned6=395889173 CONSISTENT=0  exact 4350.1s
+
+==================================================================================
+[V] VERDICT
+==================================================================================
+  span-6 consistent words at m in {1,2} : 0
+  extended span-6 envelope              : m=1 P <= 82 ; m=2 P <= 76
+  => **NO** span-6 consistent word exists in the envelope.
+     This is NOT a theorem; envelope-bounded absence only.
+     m=1: covers EVERY span-6 ResidualGapThree case with k <= 17
+           (P = 4k + 14 <= 82, i.e. N <= 20), and every gap-four span-6 case with 4m+16 <= P <= 82
+     m=2: covers EVERY span-6 ResidualGapThree case with k <= 15
+           (P = 4k + 16 <= 76, i.e. N <= 18), and every gap-four span-6 case with 4m+16 <= P <= 76
+  trust: finite search only; no Lean run; nothing here is a theorem.
+  total wall time: 16821.7s
+
+===BEGIN MACHINE-READABLE SUMMARY (JSON)===
+{
+ "probe": "bp142_span_six_strong_prune.py",
+ "question": "is ResidualGapThree at span 6 inhabited for m in {1,2}?",
+ "trust_boundary": "finite search, not a theorem",
+ "prunes": {
+  "P1": "cell alternation",
+  "P2": "census residue 4N+2m=P",
+  "P4": "extremal budget",
+  "P5": "extremal rigidity",
+  "P6": "pointwise colour law / rank parity, pinned early"
+ },
+ "sections": {
+  "mirrors": {
+   "exhaustive_agree": 8190,
+   "exhaustive_total": 8190,
+   "random_agree": 3200,
+   "random_total": 3200,
+   "rotations_agree": 104,
+   "rotations_consistent": 104,
+   "rotations_diagonal": 25
+  },
+  "P6_positive_soundness": {
+   "diagonal_words": 25,
+   "fires": 0
+  },
+  "soundness_subset": {
+   "rows": [
+    {
+     "m": 1,
+     "P": 6,
+     "old_leaves": 0,
+     "new_leaves": 0,
+     "subset": true,
+     "old_hits": 0,
+     "new_hits": 0
+    },
+    {
+     "m": 1,
+     "P": 10,
+     "old_leaves": 0,
+     "new_leaves": 0,
+     "subset": true,
+     "old_hits": 0,
+     "new_hits": 0
+    },
+    {
+     "m": 1,
+     "P": 14,
+     "old_leaves": 0,
+     "new_leaves": 0,
+     "subset": true,
+     "old_hits": 0,
+     "new_hits": 0
+    },
+    {
+     "m": 1,
+     "P": 18,
+     "old_leaves": 16,
+     "new_leaves": 0,
+     "subset": true,
+     "old_hits": 0,
+     "new_hits": 0
+    },
+    {
+     "m": 1,
+     "P": 22,
+     "old_leaves": 58,
+     "new_leaves": 7,
+     "subset": true,
+     "old_hits": 0,
+     "new_hits": 0
+    },
+    {
+     "m": 1,
+     "P": 26,
+     "old_leaves": 172,
+     "new_leaves": 7,
+     "subset": true,
+     "old_hits": 0,
+     "new_hits": 0
+    },
+    {
+     "m": 1,
+     "P": 30,
+     "old_leaves": 391,
+     "new_leaves": 14,
+     "subset": true,
+     "old_hits": 0,
+     "new_hits": 0
+    },
+    {
+     "m": 1,
+     "P": 34,
+     "old_leaves": 856,
+     "new_leaves": 36,
+     "subset": true,
+     "old_hits": 0,
+     "new_hits": 0
+    },
+    {
+     "m": 1,
+     "P": 38,
+     "old_leaves": 1638,
+     "new_leaves": 52,
+     "subset": true,
+     "old_hits": 0,
+     "new_hits": 0
+    },
+    {
+     "m": 1,
+     "P": 42,
+     "old_leaves": 2846,
+     "new_leaves": 105,
+     "subset": true,
+     "old_hits": 0,
+     "new_hits": 0
+    },
+    {
+     "m": 1,
+     "P": 46,
+     "old_leaves": 4685,
+     "new_leaves": 151,
+     "subset": true,
+     "old_hits": 0,
+     "new_hits": 0
+    },
+    {
+     "m": 1,
+     "P": 50,
+     "old_leaves": 7023,
+     "new_leaves": 215,
+     "subset": true,
+     "old_hits": 0,
+     "new_hits": 0
+    },
+    {
+     "m": 1,
+     "P": 54,
+     "old_leaves": 10079,
+     "new_leaves": 276,
+     "subset": true,
+     "old_hits": 0,
+     "new_hits": 0
+    },
+    {
+     "m": 1,
+     "P": 58,
+     "old_leaves": 13704,
+     "new_leaves": 352,
+     "subset": true,
+     "old_hits": 0,
+     "new_hits": 0
+    },
+    {
+     "m": 2,
+     "P": 8,
+     "old_leaves": 0,
+     "new_leaves": 0,
+     "subset": true,
+     "old_hits": 0,
+     "new_hits": 0
+    },
+    {
+     "m": 2,
+     "P": 12,
+     "old_leaves": 0,
+     "new_leaves": 0,
+     "subset": true,
+     "old_hits": 0,
+     "new_hits": 0
+    },
+    {
+     "m": 2,
+     "P": 16,
+     "old_leaves": 8,
+     "new_leaves": 0,
+     "subset": true,
+     "old_hits": 0,
+     "new_hits": 0
+    },
+    {
+     "m": 2,
+     "P": 20,
+     "old_leaves": 94,
+     "new_leaves": 1,
+     "subset": true,
+     "old_hits": 0,
+     "new_hits": 0
+    },
+    {
+     "m": 2,
+     "P": 24,
+     "old_leaves": 436,
+     "new_leaves": 6,
+     "subset": true,
+     "old_hits": 0,
+     "new_hits": 0
+    },
+    {
+     "m": 2,
+     "P": 28,
+     "old_leaves": 1310,
+     "new_leaves": 13,
+     "subset": true,
+     "old_hits": 0,
+     "new_hits": 0
+    },
+    {
+     "m": 2,
+     "P": 32,
+     "old_leaves": 3376,
+     "new_leaves": 26,
+     "subset": true,
+     "old_hits": 0,
+     "new_hits": 0
+    },
+    {
+     "m": 2,
+     "P": 36,
+     "old_leaves": 7702,
+     "new_leaves": 61,
+     "subset": true,
+     "old_hits": 0,
+     "new_hits": 0
+    },
+    {
+     "m": 2,
+     "P": 40,
+     "old_leaves": 16560,
+     "new_leaves": 132,
+     "subset": true,
+     "old_hits": 0,
+     "new_hits": 0
+    },
+    {
+     "m": 2,
+     "P": 44,
+     "old_leaves": 34360,
+     "new_leaves": 261,
+     "subset": true,
+     "old_hits": 0,
+     "new_hits": 0
+    },
+    {
+     "m": 2,
+     "P": 48,
+     "old_leaves": 68936,
+     "new_leaves": 448,
+     "subset": true,
+     "old_hits": 0,
+     "new_hits": 0
+    },
+    {
+     "m": 2,
+     "P": 52,
+     "old_leaves": 133715,
+     "new_leaves": 844,
+     "subset": true,
+     "old_hits": 0,
+     "new_hits": 0
+    }
+   ],
+   "all_subset": true,
+   "old_survivors": 307965,
+   "new_survivors": 3007,
+   "old_hits": 0,
+   "new_hits": 0
+  },
+  "extended_envelope": {
+   "m=1": [
+    {
+     "m": 1,
+     "P": 6,
+     "nodes": 16,
+     "leaves": 0,
+     "span6_walks": 0,
+     "pruned6": 0,
+     "consistent": 0,
+     "leaves_per_window": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "complete": true,
+     "secs": 0.0
+    },
+    {
+     "m": 1,
+     "P": 10,
+     "nodes": 16,
+     "leaves": 0,
+     "span6_walks": 0,
+     "pruned6": 0,
+     "consistent": 0,
+     "leaves_per_window": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "complete": true,
+     "secs": 0.0
+    },
+    {
+     "m": 1,
+     "P": 14,
+     "nodes": 404,
+     "leaves": 0,
+     "span6_walks": 30,
+     "pruned6": 8,
+     "consistent": 0,
+     "leaves_per_window": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "complete": true,
+     "secs": 0.0
+    },
+    {
+     "m": 1,
+     "P": 18,
+     "nodes": 2254,
+     "leaves": 0,
+     "span6_walks": 1008,
+     "pruned6": 150,
+     "consistent": 0,
+     "leaves_per_window": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "complete": true,
+     "secs": 0.0
+    },
+    {
+     "m": 1,
+     "P": 22,
+     "nodes": 8534,
+     "leaves": 7,
+     "span6_walks": 20790,
+     "pruned6": 827,
+     "consistent": 0,
+     "leaves_per_window": [
+      0,
+      0,
+      0,
+      4,
+      0,
+      3,
+      0
+     ],
+     "complete": true,
+     "secs": 0.0
+    },
+    {
+     "m": 1,
+     "P": 26,
+     "nodes": 26190,
+     "leaves": 7,
+     "span6_walks": 348420,
+     "pruned6": 3277,
+     "consistent": 0,
+     "leaves_per_window": [
+      0,
+      3,
+      0,
+      2,
+      0,
+      2,
+      0
+     ],
+     "complete": true,
+     "secs": 0.1
+    },
+    {
+     "m": 1,
+     "P": 30,
+     "nodes": 70527,
+     "leaves": 14,
+     "span6_walks": 5225738,
+     "pruned6": 10524,
+     "consistent": 0,
+     "leaves_per_window": [
+      0,
+      2,
+      0,
+      6,
+      0,
+      6,
+      0
+     ],
+     "complete": true,
+     "secs": 0.1
+    },
+    {
+     "m": 1,
+     "P": 34,
+     "nodes": 174143,
+     "leaves": 36,
+     "span6_walks": 73269728,
+     "pruned6": 28502,
+     "consistent": 0,
+     "leaves_per_window": [
+      0,
+      16,
+      0,
+      12,
+      0,
+      8,
+      0
+     ],
+     "complete": true,
+     "secs": 0.4
+    },
+    {
+     "m": 1,
+     "P": 38,
+     "nodes": 408081,
+     "leaves": 52,
+     "span6_walks": 982559952,
+     "pruned6": 70998,
+     "consistent": 0,
+     "leaves_per_window": [
+      0,
+      22,
+      0,
+      19,
+      0,
+      11,
+      0
+     ],
+     "complete": true,
+     "secs": 0.8
+    },
+    {
+     "m": 1,
+     "P": 42,
+     "nodes": 925994,
+     "leaves": 105,
+     "span6_walks": 12770715040,
+     "pruned6": 166766,
+     "consistent": 0,
+     "leaves_per_window": [
+      0,
+      55,
+      0,
+      37,
+      0,
+      13,
+      0
+     ],
+     "complete": true,
+     "secs": 1.7
+    },
+    {
+     "m": 1,
+     "P": 46,
+     "nodes": 2057072,
+     "leaves": 151,
+     "span6_walks": 162221245912,
+     "pruned6": 376973,
+     "consistent": 0,
+     "leaves_per_window": [
+      0,
+      85,
+      0,
+      49,
+      0,
+      17,
+      0
+     ],
+     "complete": true,
+     "secs": 3.8
+    },
+    {
+     "m": 1,
+     "P": 50,
+     "nodes": 4508186,
+     "leaves": 215,
+     "span6_walks": 2025078983064,
+     "pruned6": 832849,
+     "consistent": 0,
+     "leaves_per_window": [
+      0,
+      139,
+      0,
+      58,
+      0,
+      18,
+      0
+     ],
+     "complete": true,
+     "secs": 8.2
+    },
+    {
+     "m": 1,
+     "P": 54,
+     "nodes": 9793585,
+     "leaves": 276,
+     "span6_walks": 24939910868184,
+     "pruned6": 1816033,
+     "consistent": 0,
+     "leaves_per_window": [
+      0,
+      188,
+      0,
+      68,
+      0,
+      20,
+      0
+     ],
+     "complete": true,
+     "secs": 18.8
+    },
+    {
+     "m": 1,
+     "P": 58,
+     "nodes": 21147862,
+     "leaves": 352,
+     "span6_walks": 303864399485752,
+     "pruned6": 3928171,
+     "consistent": 0,
+     "leaves_per_window": [
+      0,
+      252,
+      0,
+      78,
+      0,
+      22,
+      0
+     ],
+     "complete": true,
+     "secs": 42.3
+    },
+    {
+     "m": 1,
+     "P": 62,
+     "nodes": 45471598,
+     "leaves": 434,
+     "span6_walks": 3670296247606230,
+     "pruned6": 8459151,
+     "consistent": 0,
+     "leaves_per_window": [
+      0,
+      322,
+      0,
+      88,
+      0,
+      24,
+      0
+     ],
+     "complete": true,
+     "secs": 98.5
+    },
+    {
+     "m": 1,
+     "P": 66,
+     "nodes": 97461406,
+     "leaves": 524,
+     "span6_walks": 44019943140995008,
+     "pruned6": 18157006,
+     "consistent": 0,
+     "leaves_per_window": [
+      0,
+      400,
+      0,
+      98,
+      0,
+      26,
+      0
+     ],
+     "complete": true,
+     "secs": 223.5
+    },
+    {
+     "m": 1,
+     "P": 70,
+     "nodes": 208374329,
+     "leaves": 622,
+     "span6_walks": 524883654516940192,
+     "pruned6": 38874105,
+     "consistent": 0,
+     "leaves_per_window": [
+      0,
+      486,
+      0,
+      108,
+      0,
+      28,
+      0
+     ],
+     "complete": true,
+     "secs": 482.4
+    },
+    {
+     "m": 1,
+     "P": 74,
+     "nodes": 444591514,
+     "leaves": 728,
+     "span6_walks": 6228281113467133320,
+     "pruned6": 83060631,
+     "consistent": 0,
+     "leaves_per_window": [
+      0,
+      580,
+      0,
+      118,
+      0,
+      30,
+      0
+     ],
+     "complete": true,
+     "secs": 1007.8
+    },
+    {
+     "m": 1,
+     "P": 78,
+     "nodes": 946923655,
+     "leaves": 842,
+     "span6_walks": 73605039633054829656,
+     "pruned6": 177165032,
+     "consistent": 0,
+     "leaves_per_window": [
+      0,
+      682,
+      0,
+      128,
+      0,
+      32,
+      0
+     ],
+     "complete": true,
+     "secs": 2102.0
+    },
+    {
+     "m": 1,
+     "P": 82,
+     "nodes": 2013715501,
+     "leaves": 964,
+     "span6_walks": 866881407006301039280,
+     "pruned6": 377304496,
+     "consistent": 0,
+     "leaves_per_window": [
+      0,
+      792,
+      0,
+      138,
+      0,
+      34,
+      0
+     ],
+     "complete": true,
+     "secs": 4453.7
+    }
+   ],
+   "m=2": [
+    {
+     "m": 2,
+     "P": 8,
+     "nodes": 16,
+     "leaves": 0,
+     "span6_walks": 0,
+     "pruned6": 0,
+     "consistent": 0,
+     "leaves_per_window": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "complete": true,
+     "secs": 0.0
+    },
+    {
+     "m": 2,
+     "P": 12,
+     "nodes": 114,
+     "leaves": 0,
+     "span6_walks": 0,
+     "pruned6": 3,
+     "consistent": 0,
+     "leaves_per_window": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "complete": true,
+     "secs": 0.0
+    },
+    {
+     "m": 2,
+     "P": 16,
+     "nodes": 1063,
+     "leaves": 0,
+     "span6_walks": 90,
+     "pruned6": 87,
+     "consistent": 0,
+     "leaves_per_window": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "complete": true,
+     "secs": 0.0
+    },
+    {
+     "m": 2,
+     "P": 20,
+     "nodes": 4926,
+     "leaves": 1,
+     "span6_walks": 2912,
+     "pruned6": 620,
+     "consistent": 0,
+     "leaves_per_window": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     "complete": true,
+     "secs": 0.0
+    },
+    {
+     "m": 2,
+     "P": 24,
+     "nodes": 17393,
+     "leaves": 6,
+     "span6_walks": 59850,
+     "pruned6": 2533,
+     "consistent": 0,
+     "leaves_per_window": [
+      0,
+      2,
+      0,
+      4,
+      0,
+      0,
+      0
+     ],
+     "complete": true,
+     "secs": 0.0
+    },
+    {
+     "m": 2,
+     "P": 28,
+     "nodes": 52966,
+     "leaves": 13,
+     "span6_walks": 1009470,
+     "pruned6": 8587,
+     "consistent": 0,
+     "leaves_per_window": [
+      0,
+      2,
+      0,
+      11,
+      0,
+      0,
+      0
+     ],
+     "complete": true,
+     "secs": 0.1
+    },
+    {
+     "m": 2,
+     "P": 32,
+     "nodes": 145715,
+     "leaves": 26,
+     "span6_walks": 15277444,
+     "pruned6": 25416,
+     "consistent": 0,
+     "leaves_per_window": [
+      0,
+      8,
+      0,
+      14,
+      0,
+      4,
+      0
+     ],
+     "complete": true,
+     "secs": 0.3
+    },
+    {
+     "m": 2,
+     "P": 36,
+     "nodes": 380211,
+     "leaves": 61,
+     "span6_walks": 216182960,
+     "pruned6": 68934,
+     "consistent": 0,
+     "leaves_per_window": [
+      0,
+      37,
+      0,
+      20,
+      0,
+      4,
+      0
+     ],
+     "complete": true,
+     "secs": 0.7
+    },
+    {
+     "m": 2,
+     "P": 40,
+     "nodes": 962789,
+     "leaves": 132,
+     "span6_walks": 2924083782,
+     "pruned6": 178301,
+     "consistent": 0,
+     "leaves_per_window": [
+      0,
+      94,
+      0,
+      29,
+      0,
+      9,
+      0
+     ],
+     "complete": true,
+     "secs": 1.6
+    },
+    {
+     "m": 2,
+     "P": 44,
+     "nodes": 2378247,
+     "leaves": 261,
+     "span6_walks": 38302960470,
+     "pruned6": 444646,
+     "consistent": 0,
+     "leaves_per_window": [
+      0,
+      191,
+      0,
+      51,
+      0,
+      19,
+      0
+     ],
+     "complete": true,
+     "secs": 3.9
+    },
+    {
+     "m": 2,
+     "P": 48,
+     "nodes": 5774998,
+     "leaves": 448,
+     "span6_walks": 489966739372,
+     "pruned6": 1081651,
+     "consistent": 0,
+     "leaves_per_window": [
+      0,
+      337,
+      0,
+      85,
+      0,
+      26,
+      0
+     ],
+     "complete": true,
+     "secs": 9.6
+    },
+    {
+     "m": 2,
+     "P": 52,
+     "nodes": 13821264,
+     "leaves": 844,
+     "span6_walks": 6155031185220,
+     "pruned6": 2583918,
+     "consistent": 0,
+     "leaves_per_window": [
+      0,
+      635,
+      0,
+      167,
+      0,
+      42,
+      0
+     ],
+     "complete": true,
+     "secs": 23.6
+    },
+    {
+     "m": 2,
+     "P": 56,
+     "nodes": 32700272,
+     "leaves": 1406,
+     "span6_walks": 76232312092846,
+     "pruned6": 6093913,
+     "consistent": 0,
+     "leaves_per_window": [
+      0,
+      1074,
+      0,
+      273,
+      0,
+      59,
+      0
+     ],
+     "complete": true,
+     "secs": 58.5
+    },
+    {
+     "m": 2,
+     "P": 60,
+     "nodes": 76628032,
+     "leaves": 2327,
+     "span6_walks": 933562391503546,
+     "pruned6": 14223900,
+     "consistent": 0,
+     "leaves_per_window": [
+      0,
+      1794,
+      0,
+      453,
+      0,
+      80,
+      0
+     ],
+     "complete": true,
+     "secs": 145.5
+    },
+    {
+     "m": 2,
+     "P": 64,
+     "nodes": 178162417,
+     "leaves": 3747,
+     "span6_walks": 11328695984509530,
+     "pruned6": 32951573,
+     "consistent": 0,
+     "leaves_per_window": [
+      0,
+      2918,
+      0,
+      716,
+      0,
+      113,
+      0
+     ],
+     "complete": true,
+     "secs": 362.3
+    },
+    {
+     "m": 2,
+     "P": 68,
+     "nodes": 411448972,
+     "leaves": 6020,
+     "span6_walks": 136448009291900384,
+     "pruned6": 75855353,
+     "consistent": 0,
+     "leaves_per_window": [
+      0,
+      4721,
+      0,
+      1154,
+      0,
+      145,
+      0
+     ],
+     "complete": true,
+     "secs": 869.9
+    },
+    {
+     "m": 2,
+     "P": 72,
+     "nodes": 944829504,
+     "leaves": 9310,
+     "span6_walks": 1633302556941633730,
+     "pruned6": 173686782,
+     "consistent": 0,
+     "leaves_per_window": [
+      0,
+      7312,
+      0,
+      1810,
+      0,
+      188,
+      0
+     ],
+     "complete": true,
+     "secs": 1977.4
+    },
+    {
+     "m": 2,
+     "P": 76,
+     "nodes": 2158833931,
+     "leaves": 14211,
+     "span6_walks": 19450202225409000288,
+     "pruned6": 395889173,
+     "consistent": 0,
+     "leaves_per_window": [
+      0,
+      11213,
+      0,
+      2768,
+      0,
+      230,
+      0
+     ],
+     "complete": true,
+     "secs": 4350.1
+    }
+   ]
+  }
+ },
+ "extended_hits": [],
+ "answer": "NO (envelope only)",
+ "extended_envelope_P": {
+  "1": 82,
+  "2": 76
+ },
+ "runtime_secs": 16821.7
+}
+===END MACHINE-READABLE SUMMARY===

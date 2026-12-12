@@ -1,0 +1,36 @@
+CaseI87Fam16Q6SuccessorTable.lean — version written 2026-12-09 22:57 — QUARANTINED
+=================================================================================
+Action: moved out of scratch-codex/persist-d/ (the frontier) by the Lead at round 23
+(2026-12-09 23:0x). Filesystem action verified with `ls`; nothing deleted. No `.olean`
+ever existed for any version (LEAN writes no `.olean` on a failing elaboration).
+
+VERSION LINEAGE UNDER THIS NAME (four artifacts):
+  22:44  249,080 B, 13 `#print axioms` in source
+         -> LEAD GATE round23: EXIT=1, wall 74 s, 91 errors, **5 x sorryAx in the
+            emitted axiom sets** (`phi87_step` / `caseI87_class_covers` each depend on
+            `[sorryAx]` alone). Rejected for sorry, not for memory.
+  22:55  244,148 B -> rewritten while that gate was still running (race, not a result).
+  22:57  243,968 B, md5 09a6385e54196e6200d15668ece4df5b, 13 `#print axioms` in source
+         -> LEAD GATE round23: EXIT=1, wall 17 s, **100 x "(kernel) excessive memory
+            consumption detected"**, 101 errors, 0 prints emitted, axiom-free 0.
+         log: research/gate-logs-2026-12-09-round23/CaseI87Fam16Q6SuccessorTable.lean.log
+  (a 5th revision has NOT appeared; md5 stable over 60 s before quarantine.)
+
+WHY QUARANTINED AND NOT KEPT:
+1. It does not elaborate at the campaign's standing -M1536 cap, so it is not a theorem
+   and cannot be cited as one.
+2. This is the FOURTH module to die on the identical signature (CaseI80 V2, CaseI82
+   20:43, CaseI83 20:43/22:16, CaseI87 22:57): one 240-270 KB file closing a whole
+   successor-table class grid in a single `rcases`/`cases` staircase over the
+   potential/staircase definitions. That shape is now measured dead four times.
+   The memory-safe shape is the bounded per-class batch (as in CaseI80Fam14Cases at
+   -M1875 and the in-flight CaseI88 per-class lane), each batch carrying its own
+   `#print axioms`.
+3. The live lane for this family is `CaseI88Fam16Q6PerClassStepClosures.lean`, which
+   imports nothing from this module (verified: 0 occurrences of `CaseI87` in it), so
+   this quarantine breaks no work in flight.
+
+NOT CLAIMED / NOT RETRACTED: no Lean claim is retracted by this quarantine. The 16th
+family (Fam16, q = 6) remains a declared PARTIAL: prefix machinery only
+(`CaseI84SixteenthFamilyPrefix`, Lead-gated EXIT=0 at round 22), step closures OPEN.
+Nothing was deleted.

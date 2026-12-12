@@ -1,0 +1,8 @@
+'LangtonsAnt.A306.a306_pow_succ_mul' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A306.a306_binom' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A306.a306_add_one_pow_ge' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A306.a306_exists_L_gt' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A306.a306_cutFreeCountingObligation_false' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A306.a306_sharp_threshold' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A306.a306_refutation_instance_L8' does not depend on any axioms
+'LangtonsAnt.A306.a306_refutation_inhabited' depends on axioms: [propext]

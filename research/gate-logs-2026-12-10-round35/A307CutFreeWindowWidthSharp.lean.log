@@ -1,0 +1,53 @@
+# gate log — scratch-codex/persist-a-width/A307CutFreeWindowWidthSharp.lean
+
+command:
+  LEAN_PATH="/root/langtonsant/.lake/build/lib/lean:/root/langtonsant/scratch-codex/audit-v21/build:/root/langtonsant/scratch-codex/persist-a-width:/root/langtonsant/scratch-codex/persist-b:/root/langtonsant/scratch-codex/persist-bprime:/root/langtonsant/scratch-codex/persist-c:/root/langtonsant/scratch-codex/persist-d"
+  /usr/local/bin/lean -M1536 -DwarningAsError=true scratch-codex/persist-a-width/A307CutFreeWindowWidthSharp.lean
+
+EXIT = 0
+errors = 0, warnings = 0, memcap = 0
+
+# ---- full `#print axioms` output (43 theorems, 1:1) ----
+'LangtonsAnt.A307.a307_exists_cons_four' depends on axioms: [propext]
+'LangtonsAnt.A307.a307_exists_cons_eight' depends on axioms: [propext]
+'LangtonsAnt.A307.a307_toList_length' does not depend on any axioms
+'LangtonsAnt.A307.a307_evOd_od_length_le_half' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A307.a307_evOd_ev_length_le_half' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A307.a307_evOd_cons_eight' depends on axioms: [propext]
+'LangtonsAnt.A307.a307_cnt_pair_eq_one' does not depend on any axioms
+'LangtonsAnt.A307.a307_decide_congr' depends on axioms: [propext]
+'LangtonsAnt.A307.a307_toBlock_eq' does not depend on any axioms
+'LangtonsAnt.A307.a307_prefBlock_uniform' depends on axioms: [propext]
+'LangtonsAnt.A307.a307_prefixMatchedDec_iff_uniform' depends on axioms: [propext]
+'LangtonsAnt.A307.a307_matchAt_uniform_iff' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A307.a307_matchAt_uniform_odd_impossible' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A307.a307_matchAt_uniform_two_iff' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A307.a307_matchAt_uniform_four_iff' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A307.a307_pref_row_eq_row2' depends on axioms: [propext]
+'LangtonsAnt.A307.a307_pref_row_eq_row4' depends on axioms: [propext]
+'LangtonsAnt.A307.a307_match2List_eq_false_of_lt4' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A307.a307_match4List_eq_false_of_lt8' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A307.a307_not_matchAt_uniform_two_of_lt4' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A307.a307_not_matchAt_uniform_four_of_lt8' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A307.a307_match2_eq_prefixMatched' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A307.a307_match4_eq_prefixMatched' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A307.a307_prefixMatchedDec_one_false' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A307.a307_prefixMatchedDec_three_false' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A307.a307_cutFreeBelowDec_five_eq' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A307.a307_cutFreeDec_eq_cutFreeBelowDec' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A307.a307_match2List_take8_eq' depends on axioms: [propext]
+'LangtonsAnt.A307.a307_match4List_take8_eq' depends on axioms: [propext]
+'LangtonsAnt.A307.a307_cutFree_eq_prefix8' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A307.a307_cutFree_eq_of_prefix8_eq' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A307.a307_w1_agree_seven' does not depend on any axioms
+'LangtonsAnt.A307.a307_w1_not_cutFree' does not depend on any axioms
+'LangtonsAnt.A307.a307_w2_cutFree' does not depend on any axioms
+'LangtonsAnt.A307.a307_w1_w2_diff' does not depend on any axioms
+'LangtonsAnt.A307.a307_width_seven_not_enough_L8' does not depend on any axioms
+'LangtonsAnt.A307.a307_w1_10_agree_seven' does not depend on any axioms
+'LangtonsAnt.A307.a307_w1_10_not_cutFree' does not depend on any axioms
+'LangtonsAnt.A307.a307_w2_10_cutFree' does not depend on any axioms
+'LangtonsAnt.A307.a307_w1_10_w2_10_diff' does not depend on any axioms
+'LangtonsAnt.A307.a307_width_seven_not_enough_L10' does not depend on any axioms
+'LangtonsAnt.A307.a307_cutFree_witness_positive' does not depend on any axioms
+'LangtonsAnt.A307.a307_window_eight_sharp' depends on axioms: [propext, Quot.sound]

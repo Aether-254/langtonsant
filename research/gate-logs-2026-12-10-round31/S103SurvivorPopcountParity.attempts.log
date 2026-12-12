@@ -1,0 +1,16 @@
+=== attempt 2026-12-10T09:53:39+0800 md5_before=a066a87d5887b4ff65a872339f8cfa79 EXIT=0 errors=0 memcap=0 sorryAx=0 private=0 verdict=PASS ===
+'LangtonsAnt.S103.s103_right4_eq_id' does not depend on any axioms
+'LangtonsAnt.S103.s103_iter_mul4' does not depend on any axioms
+'LangtonsAnt.S103.s103_dirOf_mod4' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S103.s103_dirOf_north_iff' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S103.s103_heading_north_iff' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S103.s103_candidateGeom_popcount_even' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S103.s103_odd_weight_not_candidateGeom' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S103.s103_eval_24_mod4' does not depend on any axioms
+'LangtonsAnt.S103.s103_eval_2842_count_even' depends on axioms: [propext]
+'LangtonsAnt.S103.s103_eval_2842_candidateGeom' depends on axioms: [propext]
+'LangtonsAnt.S103.s103_eval_zero_count_even' does not depend on any axioms
+'LangtonsAnt.S103.s103_eval_zero_not_candidateGeom' does not depend on any axioms
+'LangtonsAnt.S103.s103_even_weight_candidateGeom_witness' depends on axioms: [propext]
+'LangtonsAnt.S103.s103_even_weight_not_candidateGeom_witness' does not depend on any axioms
+

@@ -1,0 +1,8 @@
+=== EXHAUSTING 100% OF m=2 exactSpan=6 (P=96..108, BP157 CEILING = 108) + m=5 P=54 (2026-12-11T23:03:57+08:00) ===
+DONE m=2 P=96 exactSpan=6 spanCap=6 N=23 L=[10,46] threads=4 tasks=279 nodes=1497171666 leaves=0 hits=0 time=21.338s
+DONE m=2 P=100 exactSpan=6 spanCap=6 N=24 L=[10,48] threads=4 tasks=279 nodes=1950420691 leaves=0 hits=0 time=33.624s
+DONE m=2 P=104 exactSpan=6 spanCap=6 N=25 L=[10,50] threads=4 tasks=279 nodes=2327670295 leaves=0 hits=0 time=34.264s
+DONE m=2 P=108 exactSpan=6 spanCap=6 N=26 L=[10,52] threads=4 tasks=279 nodes=2683254209 leaves=0 hits=0 time=41.691s
+--- m=5 all-span P=54 ---
+DONE m=5 P=54 exactSpan=0 spanCap=16 N=11 L=[13,21] threads=4 tasks=520 nodes=2184229706 leaves=17171974 hits=0 time=35.257s
+=== DONE (2026-12-11T23:06:43+08:00) ===

@@ -1,0 +1,85 @@
+A297CutFreeDensityThreePoints -- Lead gate, round 30
+===================================================
+GATE_TOOL=manual-by-lead
+module:  scratch-codex/persist-a-width/A297CutFreeDensityThreePoints.lean
+lines:   155
+md5:     36008f94bb33fa2f463b72dd4c586057
+lane:    round-30 P5 (pi / aeon/deepseek-v4-pro)
+gated:   2026-12-10 09:4x (+08:00), recompiled by Lead
+
+EXIT=0
+printed=11/total=11
+def:Prop=0
+private=0
+sorryAx_in_log=0
+axiom_decl=0
+md5 stable: yes
+
+per-theorem #print axioms
+--------------------------
+a297_cutFree_count_L6                    [propext]
+a297_L6_not_43                           [propext]
+a297_cutFree_count_L8                    [propext]
+a297_cutFree_count_L10                   [propext]
+a297_density_law_three_points            [propext]
+a297_density_law_three_points_map        [propext]
+a297_C_lower_bound_L10                   [propext, Quot.sound]
+a297_C_threshold_achieved_L10            []
+a297_C_threshold_not_below_L10           []
+a297_cutFree_witness_L6                  [propext, Quot.sound]
+a297_cutFree_omits_L6                    [propext, Quot.sound]
+
+VERDICT: PASS -- and the lane CORRECTED THE LEAD'S BRIEF AND A296's HEADER
+-------------------------------------------------------------------------
+
+THE CORRECTION, VERIFIED INDEPENDENTLY BY ME ON THREE COUNTS
+-----------------------------------------------------------
+My brief (repeating A296:244, which reads `L = 6, 8, 10 -> 43, 172, 688, i.e. 43*2^(L-6)`)
+asked the lane to prove `43` at `L = 6`. The kernel value is **48**.
+
+My own probe, `/tmp/lead_verify_a297c.lean`, enumerates masks 0..2^L-1, builds the word
+independently as `Vector.ofFn (fun i => Nat.testBit m i.1)`, and filters with A296's own
+`a296_cutFreeBelowDec` (which A296 already proved equivalent to `A295.CutFreeBelow`):
+
+    fresh L6 = 48      lib L6  = 48      (64 words)
+    fresh L8 = 172     lib L8  = 172     (256 words)
+    fresh L10 = 688    lib L10 = 688     (1024 words)
+    n=5, L7  = 96
+
+So A297's `a297_cutFree_count_L6 = 48` and its `a297_L6_not_43` (kernel refutation) are right,
+and **A296's `43` was never a count**. The arithmetic explains how the error was manufactured:
+172/256 = 43/64 and 688/1024 = 43/64, so `43` is the REDUCED NUMERATOR of the two later
+densities, not an `L = 6` count. A296's comment extrapolated the pattern backwards one row and
+produced a number that is true only as a fraction in lowest terms. This is the F10 error class --
+a plausible-looking sentence whose arithmetic was never checked -- and it survived round 29
+because nobody recomputed `L = 6`.
+
+CONSEQUENCE FOR A296's HEADLINE, AND FOR MY ROUND-29 ACCEPTANCE
+---------------------------------------------------------------
+A296 header:21-22 and :244 both say the density is `43/64 at every even L >= 6` with per-word
+growth rate exactly 2. Measured: `L = 6 -> 48/64 = 3/4`, `L = 8 -> 43/64`, `L = 10 -> 43/64`.
+The plateau is a TWO-POINT statement (`L = 8, 10`), not a law from `L = 6`, and the growth from
+`L = 6` to `L = 10` is 48 -> 688, not `43*16 = 688` by the claimed recurrence. My round-29
+correction of A296 (already recorded: "only L = 10 is a theorem") was too generous: the L = 6
+number it deferred to was itself wrong.
+
+WHAT THE FILE PROVES, AND THE HONEST SHAPE OF IT
+-------------------------------------------------
+`a297_density_law_three_points` and `..._map` (`[6,8,10].map ... = [48,172,688]`) are joint
+statements over three specific points -- NOT a `forall even L`. `a297_cutFree_count_L10` reuses
+A296's `a296_card_cutFree_5_10` rather than recomputing, and says so.
+`a297_C_lower_bound_L10 : forall C, 688 <= C^10 -> 2 <= C` is the sharp NAT threshold (since
+688^(1/10) ~ 1.922 lies in (1,2)), with both sides: `688 <= 2^10` proved and `NOT (688 <= 1^10)`
+proved. This is the correct direction my own brief had warned could be proved backwards, and the
+lane got it right.
+
+NON-VACUITY: `a297_cutFree_witness_L6` (all-false word is cut-free at L=6) and
+`a297_cutFree_omits_L6` (a concrete non-cut-free word) -- both directions inhabited.
+
+CEILING
+-------
+All three points are the SAME naive transport (`a296_toBlock`); a richer word->block map is
+untouched and unrefuted, so Front A's corridor is RELOCATED, not closed. The general `C < 2`
+obligation stays unproved, and no unqualified "C < 2 is false" appears anywhere.
+Dependency: A296's `.olean` was regenerated (`-o`) so the import resolves; A296's source md5 is
+unchanged at `356e00e71652c7ccdeda48055456dcdb`.

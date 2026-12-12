@@ -1,0 +1,7 @@
+MODULE Structural97LowerHalfR7BandSumMasterV2 DIR scratch-codex/persist-d EXIT=0 WALL=1s
+ERRORS=0
+PRINTS_FILE=11
+AXIOMFREE=5
+SORRYAX=0
+REDUCEBOOL=0
+MEMCAP=0

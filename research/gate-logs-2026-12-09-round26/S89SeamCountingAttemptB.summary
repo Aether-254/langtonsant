@@ -1,0 +1,13 @@
+=== S89SeamCountingAttemptB (scratch-codex/persist-b) ===
+md5_before=4611cb2a50cd22ec27c85608695d27e9 md5_after=4611cb2a50cd22ec27c85608695d27e9 stable=yes
+EXIT=0 wall=3s lines=339
+errors=0 memcap=0
+forbidden_source=0
+--- #print axioms ---
+'LangtonsAnt.S89.s89_layer_B1_phi_B1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S89.s89_layer_B1_subset_bottom_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S89.s89_seam_census_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S89.s89_decide_crosscheck_table' does not depend on any axioms
+'LangtonsAnt.S89.s89_std_highway_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S89.s89_arithmetic_witnesses' does not depend on any axioms
+'LangtonsAnt.S89.s89_seam_unconditional_open' does not depend on any axioms

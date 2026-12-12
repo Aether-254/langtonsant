@@ -1,0 +1,16 @@
+=== LEAD GATE round23 S84ResidualGapThreeObstruction.lean (scratch-codex/persist-b) ===
+EXIT=0 wall=0s mem_errors=0 errors=0 sorryAx=0
+axiom_lines=7 axiomfree=3
+-- axiom sets --
+      4 [propext, Classical.choice, Quot.sound]
+-- forbidden tokens in SOURCE (code lines only, crude) --
+74:  * No `sorry`, no `admit`, no custom `axiom`, no `opaque`, no `native_decide`,
+75:    no `Lean.ofReduceBool`, no `unsafe`, no `implemented_by`.  `decide` appears
+-- tail --
+'LangtonsAnt.S84.s84_span_six_residual_seam' does not depend on any axioms
+'LangtonsAnt.S84.s84_residual_iff_span_six_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S84.s84_residual_forces_black_v' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S84.s84_obstruction_three_up' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S84.s84_residue_condition_unbounded' does not depend on any axioms
+'LangtonsAnt.S84.s84_std_highway_standing_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S84.s84_arithmetic_witnesses' does not depend on any axioms

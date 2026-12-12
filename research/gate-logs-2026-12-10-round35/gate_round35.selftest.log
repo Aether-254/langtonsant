@@ -1,0 +1,929 @@
+======================================================================
+gate_round35.selftest.log -- round-35 lane F8 evidence
+generated 2026-12-10T13:59:46+08:00 on ArchLinux by the F8 lane itself
+tool   = scripts/gate_round35.py
+md5    = 4a5348a662455fe9972ee3b43baa1a8d
+lines  = 3261 (wc -l, newline bytes)
+bytes  = 150987
+python = Python 3.14.10 (main, Nov  4 2026, 18:21:50) [GCC 16.2.1 20260810]
+
+Every exit code below was taken with  cmd; echo $?  -- never through a
+pipe, and never after a command that could mask it.  Each section shows
+the exact command line, its full stdout+stderr, then EXIT=<n>.
+
+NOTE ON ORDERING (matters for reproducing ac35/all35): the four headline
+calls and all35 were run BEFORE this log file and gate_round35.summary.md
+were written into the same directory.  Re-running --all --round 35 now
+will additionally list 'gate_round35.selftest' as an EXTRA subject (it is
+not in the manifest; extras never affect the aggregate).
+======================================================================
+
+----------------------------------------------------------------------
+$ python3 scripts/gate_round35.py --selftest
+----------------------------------------------------------------------
+case=pos_b_zero_axiom_rows_are_counted kind=PASS expected=printed=5 n_ax=2 n_noax=3 got=printed=5 n_ax=2 n_noax=3
+case=pos_b_naive_counter_would_undercount kind=PASS expected=naive=2 shortfall=3 got=naive=2 shortfall=3
+case=pos_b_second_counter_agrees_with_first kind=PASS expected=char_scan=5 printed=5 got=char_scan=5 printed=5
+case=pos_b_zero_axiom_only_log_counts_three kind=PASS expected=printed=3 n_ax=0 n_noax=3 got=printed=3 n_ax=0 n_noax=3
+case=pos_b_zero_axiom_only_log_defeats_naive_zero kind=PASS expected=naive=0 printed=3 got=naive=0 printed=3
+case=neg_b_union_is_not_the_naive_counter kind=PASS expected=naive=0 union=3 char=3 got=naive=0 union=3 char=3
+case=pos_sorry_plain kind=PASS expected=hits=['sorry'] def:Prop=[] got=hits=['sorry'] def:Prop=[]
+case=pos_sorry_after_line_comment kind=PASS expected=hits=['sorry'] def:Prop=[] got=hits=['sorry'] def:Prop=[]
+case=pos_admit kind=PASS expected=hits=['admit'] def:Prop=[] got=hits=['admit'] def:Prop=[]
+case=pos_custom_axiom_decl kind=PASS expected=hits=['custom axiom decl'] def:Prop=[] got=hits=['custom axiom decl'] def:Prop=[]
+case=pos_native_decide kind=PASS expected=hits=['native_decide'] def:Prop=[] got=hits=['native_decide'] def:Prop=[]
+case=pos_ofReduceBool kind=PASS expected=hits=['Lean.ofReduceBool'] def:Prop=[] got=hits=['Lean.ofReduceBool'] def:Prop=[]
+case=pos_implemented_by kind=PASS expected=hits=['implemented_by'] def:Prop=[] got=hits=['implemented_by'] def:Prop=[]
+case=pos_trustCompiler_in_code kind=PASS expected=hits=['Lean.trustCompiler'] def:Prop=[] got=hits=['Lean.trustCompiler'] def:Prop=[]
+case=neg_trustCompiler_in_header_prose_is_not_a_hit kind=PASS expected=hits=[] def:Prop=[] got=hits=[] def:Prop=[]
+case=pos_private_theorem kind=PASS expected=hits=['private theorem'] def:Prop=[] got=hits=['private theorem'] def:Prop=[]
+case=pos_private_lemma kind=PASS expected=hits=['private lemma', 'private theorem'] def:Prop=[] got=hits=['private lemma', 'private theorem'] def:Prop=[]
+case=pos_string_literal_does_not_shield_real_sorry kind=PASS expected=hits=['sorry'] def:Prop=[] got=hits=['sorry'] def:Prop=[]
+case=pos_char_literal_does_not_eat_line kind=PASS expected=hits=['sorry'] def:Prop=[] got=hits=['sorry'] def:Prop=[]
+case=pos_defprop_parameterised_real kind=PASS expected=hits=[] def:Prop=['a298_MatchAtUniform'] got=hits=[] def:Prop=['a298_MatchAtUniform']
+case=pos_defprop_bare_real kind=PASS expected=hits=[] def:Prop=['s106_open'] got=hits=[] def:Prop=['s106_open']
+case=pos_defprop_multiline_params kind=PASS expected=hits=[] def:Prop=['two'] got=hits=[] def:Prop=['two']
+case=pos_fake_obligation_split_from_bare kind=PASS expected=DEF_PROP all=1 bare=0 fake=1 got=DEF_PROP all=1 bare=0 fake=1
+case=pos_fake_obligation_body_is_true kind=PASS expected=fake=True body=True got=fake=True body=True
+case=pos_fake_and_real_and_param_counted_separately kind=PASS expected=DEF_PROP all=4 bare=1 fake=2 got=DEF_PROP all=4 bare=1 fake=2
+case=pos_fake_param_does_not_inflate_real_param kind=PASS expected=param_real=1 fake_param=1 got=param_real=1 fake_param=1
+case=pos_fake_regression_caseI97_two_placeholders kind=PASS expected=fake=['caseI97_family18_unproved', 'caseI97_pred95_band1_defect_unfixed'] bare=0 got=fake=['caseI97_family18_unproved', 'caseI97_pred95_band1_defect_unfixed'] bare=0
+case=pos_fake_regression_caseI97_counts kind=PASS expected=DEF_PROP all=2 bare=0 fake=2 got=DEF_PROP all=2 bare=0 fake=2
+case=pos_sorryAx_from_log_only kind=PASS expected=sorryAx=1 printed=2 source_hits=[] got=sorryAx=1 printed=2 source_hits=[]
+case=pos_log_error_line_detected kind=PASS expected=errors=1 got=errors=1
+case=pos_clean_record_passes_with_witness kind=PASS expected=verdict=PASS printed=2 targets=2 reasons=[] got=verdict=PASS printed=2 targets=2 reasons=[]
+case=pos_a_missing_log_is_named_with_path kind=PASS expected=verdict=MISSING_LOG names_module=True both_paths=True got=verdict=MISSING_LOG names_module=True both_paths=True
+case=pos_a_missing_log_is_not_reported_as_a_failure kind=PASS expected=verdict=MISSING_LOG missing_log=True failure_reasons=0 severity=2 got=verdict=MISSING_LOG missing_log=True failure_reasons=0 severity=2
+case=neg_a_archive_check_complete_is_zero kind=PASS expected=missing=0 empty=0 complete=True got=missing=0 empty=0 complete=True
+case=pos_a_archive_check_counts_missing_and_empty kind=PASS expected=missing=1 empty=1 states=['OK', 'MISSING_LOG', 'EMPTY_LOG'] got=missing=1 empty=1 states=['OK', 'MISSING_LOG', 'EMPTY_LOG']
+case=pos_md5_drift_is_FAIL kind=PASS expected=verdict=FAIL md5_drift=True got=verdict=FAIL md5_drift=True
+case=pos_no_declaration_is_REJECTED kind=PASS expected=verdict=REJECTED no_declaration=True got=verdict=REJECTED no_declaration=True
+case=pos_summary_without_EXIT_line_is_REJECTED kind=PASS expected=verdict=REJECTED no_exit_declared=True got=verdict=REJECTED no_exit_declared=True
+case=pos_EXIT_nonzero_is_FAIL kind=PASS expected=verdict=FAIL exit_reason=True got=verdict=FAIL exit_reason=True
+case=pos_exit_spelling_equals_is_declared kind=PASS expected=exit=0 no_exit_reason=False got=exit=0 no_exit_reason=False
+case=pos_exit_spelling_colon_is_declared kind=PASS expected=exit=0 no_exit_reason=False got=exit=0 no_exit_reason=False
+case=pos_printed_below_targets_is_FAIL kind=PASS expected=verdict=FAIL printed=2 targets=3 unprinted=True got=verdict=FAIL printed=2 targets=3 unprinted=True
+case=pos_zero_axiom_drift_is_REJECTED kind=PASS expected=verdict=REJECTED drift_reason=True got=verdict=REJECTED drift_reason=True
+case=pos_parameterised_obligation_is_FLAG_ONLY kind=PASS expected=verdict=PASS stated_flag=True verdict_inputs=0/1 got=verdict=PASS stated_flag=True verdict_inputs=0/1
+case=neg_real_obligation_never_downgrades_the_verdict kind=PASS expected=verdict_in_verdict_enum=True is_partial=False got=verdict_in_verdict_enum=True is_partial=False
+case=neg_real_bare_obligation_is_flag_not_partial kind=PASS expected=verdict=PASS flags=1 fake=0 got=verdict=PASS flags=1 fake=0
+case=pos_fake_obligation_is_its_own_reason kind=PASS expected=verdict=PASS_PARTIAL fake_reason=True DEF_PROP all=1 bare=0 fake=1 verdict_input=1/0 got=verdict=PASS_PARTIAL fake_reason=True DEF_PROP all=1 bare=0 fake=1 verdict_input=1/0
+case=pos_no_witness_row_is_PARTIAL kind=PASS expected=verdict=PASS_PARTIAL witnesses=0 got=verdict=PASS_PARTIAL witnesses=0
+case=pos_ledger_measures_wc_lines_not_split kind=PASS expected=lines=3 bytes=6 got=lines=3 bytes=6
+case=pos_ledger_no_trailing_newline_is_one_less kind=PASS expected=wc_lines=1 split_pieces=2 got=wc_lines=1 split_pieces=2
+case=pos_ledger_exact_match kind=PASS expected=status=MATCH mismatch=0 rc=0 got=status=MATCH mismatch=0 rc=0
+case=pos_ledger_mismatch_measured_vs_expected kind=PASS expected=statuses=['MATCH', 'MISMATCH', 'MISMATCH'] mismatch=2 rc=1 got=statuses=['MATCH', 'MISMATCH', 'MISMATCH'] mismatch=2 rc=1
+case=neg_ledger_missing_file_is_never_a_match kind=PASS expected=status=MISMATCH why=FILE_MISSING got=status=MISMATCH why=FILE_MISSING
+case=neg_ledger_no_expected_is_not_a_mismatch kind=PASS expected=status=NO_EXPECTED mismatch=0 rc=0 got=status=NO_EXPECTED mismatch=0 rc=0
+case=pos_ledger_manifest_parses_both_forms kind=PASS expected=rows=[('ledger/one.lean', 287), ('ledger/two.lean', None)] got=rows=[('ledger/one.lean', 287), ('ledger/two.lean', None)]
+case=pos_real_bp146_measured_line_count kind=PASS expected=lines=248 got=lines=248
+case=neg_real_bp146_refutes_the_ledger_claim_of_287 kind=PASS expected=status=MISMATCH rc=1 delta=-39 got=status=MISMATCH rc=1 delta=-39
+case=pos_real_bp146_matches_its_measured_248 kind=PASS expected=status=MATCH mismatch=0 got=status=MATCH mismatch=0
+case=pos_d_fixmove_moves_once_then_zero kind=PASS expected=run1=2 run2=0 doc_kept=True manifest_kept=True got=run1=2 run2=0 doc_kept=True manifest_kept=True
+case=neg_d_fixmove_second_run_leaves_digest_identical kind=PASS expected=run2_moved=0 digests_equal=True remaining=0 got=run2_moved=0 digests_equal=True remaining=0
+case=pos_ast_finds_subprocess_in_compile_helper kind=PASS expected=findings=1 helper=compile_module outside=0 got=findings=1 helper=compile_module outside=0
+case=pos_ast_flags_subprocess_outside_helper kind=PASS expected=outside=1 got=outside=1
+case=pos_ast_finds_network_imports kind=PASS expected=network=['socket', 'urllib'] got=network=['socket', 'urllib']
+case=neg_block_comment_sorry kind=PASS expected=hits=[] def:Prop=[] got=hits=[] def:Prop=[]
+case=neg_nested_block_comment kind=PASS expected=hits=[] def:Prop=[] got=hits=[] def:Prop=[]
+case=neg_line_comment kind=PASS expected=hits=[] def:Prop=[] got=hits=[] def:Prop=[]
+case=neg_docstring_header_like_the_real_modules kind=PASS expected=hits=[] def:Prop=[] got=hits=[] def:Prop=[]
+case=neg_string_literal_sorry kind=PASS expected=hits=[] def:Prop=[] got=hits=[] def:Prop=[]
+case=neg_identifier_containing_sorry kind=PASS expected=hits=[] def:Prop=[] got=hits=[] def:Prop=[]
+case=neg_def_nat_and_arrow_not_prop kind=PASS expected=hits=[] def:Prop=[] got=hits=[] def:Prop=[]
+case=neg_defprop_inside_comment kind=PASS expected=hits=[] def:Prop=[] got=hits=[] def:Prop=[]
+case=neg_fake_detector_does_not_overreach kind=PASS expected=DEF_PROP all=4 bare=4 fake=0 got=DEF_PROP all=4 bare=4 fake=0
+case=neg_fake_detector_ignores_comments_and_placeholder_prose kind=PASS expected=DEF_PROP all=1 bare=1 fake=0 got=DEF_PROP all=1 bare=1 fake=0
+case=neg_fake_body_not_glued_onto_next_declaration kind=PASS expected=body=True got=body=True
+case=neg_olean_present_is_not_evidence kind=PASS expected=verdict=MISSING_LOG missing_log=True olean_mentions=0 got=verdict=MISSING_LOG missing_log=True olean_mentions=0
+case=neg_olean_and_log_are_different_records kind=PASS expected=state=MISSING_LOG got=state=MISSING_LOG
+case=neg_missing_log_is_never_borrowed_from_a_sibling_round kind=PASS expected=missing=1 state=MISSING_LOG got=missing=1 state=MISSING_LOG
+case=neg_lane_claim_is_not_observation kind=PASS expected=printed=2 verdict=REJECTED drift=True got=printed=2 verdict=REJECTED drift=True
+case=neg_clean_log_no_sorryAx_no_error kind=PASS expected=sorryAx=0 printed=2 errors=0 got=sorryAx=0 printed=2 errors=0
+case=neg_stripper_exact kind=PASS expected=code_clean=True kept_def=True kept_theorem=True block=1 line=2 string=1 char=1 got=code_clean=True kept_def=True kept_theorem=True block=1 line=2 string=1 char=1
+case=neg_stripper_preserves_offsets kind=PASS expected=len_equal=True newlines_at_same_offsets=True got=len_equal=True newlines_at_same_offsets=True
+case=neg_ast_no_subprocess_in_this_tool kind=PASS expected=parsed=True findings=0 subprocess_imported=False got=parsed=True findings=0 subprocess_imported=False
+case=neg_ast_no_subprocess_outside_a_compile_helper kind=PASS expected=outside=0 got=outside=0
+case=neg_ast_no_network_import_in_this_tool kind=PASS expected=network=[] got=network=[]
+case=neg_md5_of_this_tool_stable_across_two_reads kind=PASS expected=md5=4a5348a662455fe9972ee3b43baa1a8d got=md5=4a5348a662455fe9972ee3b43baa1a8d
+case=neg_reg_parameterised_a298_MatchAtUniform kind=PASS expected=line=66 type=Prop params=True fake=False got=line=66 type=Prop params=True fake=False
+case=neg_reg_bare_s106_open kind=PASS expected=line=199 type=Prop params=False fake=False got=line=199 type=Prop params=False fake=False
+case=neg_reg_bare_caseI97_family18_unproved kind=PASS expected=line=208 type=Prop params=False fake=True got=line=208 type=Prop params=False fake=True
+case=neg_reg_bare_caseI97_pred95_band1_defect_unfixed kind=PASS expected=line=212 type=Prop params=False fake=True got=line=212 type=Prop params=False fake=True
+case=neg_real_targets_match_declaration_A297CutFreeDensityThreePoints kind=PASS expected=recounted=11 declared=11 hits=[] got=recounted=11 declared=11 hits=[]
+case=neg_real_targets_match_declaration_A298CutFreeMatchCriterion kind=PASS expected=recounted=15 declared=15 hits=[] got=recounted=15 declared=15 hits=[]
+case=neg_real_targets_match_declaration_A299CutFreeThreeQuarterBound kind=PASS expected=recounted=18 declared=18 hits=[] got=recounted=18 declared=18 hits=[]
+case=neg_real_targets_match_declaration_BP144TurnAnglePopcountIdentity kind=PASS expected=recounted=15 declared=15 hits=[] got=recounted=15 declared=15 hits=[]
+case=neg_real_targets_match_declaration_BP145PortVoltageSlackBound kind=PASS expected=recounted=10 declared=10 hits=[] got=recounted=10 declared=10 hits=[]
+case=neg_real_targets_match_declaration_Round140RankUsedFiniteWindowGate kind=PASS expected=recounted=12 declared=12 hits=[] got=recounted=12 declared=12 hits=[]
+case=neg_real_targets_match_declaration_Round141RankUsedPerWordThreshold kind=PASS expected=recounted=10 declared=10 hits=[] got=recounted=10 declared=10 hits=[]
+case=neg_real_targets_match_declaration_S103SurvivorPopcountParity kind=PASS expected=recounted=14 declared=14 hits=[] got=recounted=14 declared=14 hits=[]
+case=neg_real_targets_match_declaration_S104TraceDriftConcatSplit kind=PASS expected=recounted=39 declared=39 hits=[] got=recounted=39 declared=39 hits=[]
+case=neg_real_targets_match_declaration_S106CandidateGeomParityResidueTwo kind=PASS expected=recounted=12 declared=12 hits=[] got=recounted=12 declared=12 hits=[]
+case=pos_ast_lines_is_wc_l kind=PASS expected=lines=3261 bytes=150987 got=lines=3261 bytes=150987
+case=neg_round34_lines_was_one_too_many kind=PASS expected=delta=1 got=delta=1
+case=pos_defprop_arity_aware_counts kind=PASS expected=all=5 param_real=3 bare_real=1 fake=1 got=all=5 param_real=3 bare_real=1 fake=1
+case=neg_arity_and_fake_are_independent_axes kind=PASS expected=fake_param=1 fake_bare=0 got=fake_param=1 fake_bare=0
+case=pos_decl_found_under_lean_summary_spelling kind=PASS expected=verdict=PASS decl=LeanSum.lean.summary no_decl_reason=False got=verdict=PASS decl=LeanSum.lean.summary no_decl_reason=False
+case=neg_lean_summary_is_one_subject_not_two kind=PASS expected=kinds=['DOC', 'LOG', 'SUMMARY'] subjects=1 got=kinds=['DOC', 'LOG', 'SUMMARY'] subjects=1
+case=pos_fixmove_dry_run_reports_work_but_moves_nothing kind=PASS expected=eligible=1 dir_unchanged=True stray_present=True got=eligible=1 dir_unchanged=True stray_present=True
+case=neg_fixmove_dry_run_is_the_default_in_main kind=PASS expected=rc=0 dir_unchanged=True stray_present=True got=rc=0 dir_unchanged=True stray_present=True
+case=pos_artifact_mutation_detected kind=PASS expected=clean=True m1_detected=True m2_detected=True m3_detected=True m4_detected=True m5_detected=True m6_detected=True got=clean=True m1_detected=True m2_detected=True m3_detected=True m4_detected=True m5_detected=True m6_detected=True
+SELFTEST_POS=59/59
+SELFTEST_NEG=49/49
+SELFTEST_PASS=108/108
+SELFTEST_FORMAT=PASS=108/DENOM=108 (denominator is P+N=59+49=108, not the numerator)
+SELFTEST_CASES=108 POSITIVE=59 NEGATIVE=49 DISTINCT_NAMES=108
+SELFTEST_RECORDS_PER_CASE=1 (records=108 cases=108 distinct=108)
+ARTIFACT_CHECK literal_expectation_cases_all_pass=True (107/108 expectations written as literals; exempt=['pos_artifact_mutation_detected'])
+ARTIFACT_CHECK two_independent_counters_agree_on_archive=yes (18 files)
+ARTIFACT_CHECK real_file_controls_use_declared_targets=10/10
+ARTIFACT_PROBE clean_record=PASS{}
+ARTIFACT_PROBE mutant_dropped_zero_axiom_row=FAIL{UNPRINTED_TARGETS printed=1 targets=2;UNPRINTED_BY_NAME ['witness_one'];PRINTED_DRIFT decl}
+ARTIFACT_PROBE mutant_planted_sorry_in_code=FAIL{SOURCE_FORBIDDEN sorry at line 1}
+ARTIFACT_PROBE mutant_declared_EXIT_1=FAIL{EXIT_DECLARED_NONZERO 1}
+ARTIFACT_PROBE mutant_unshaped_row=FAIL{UNSHAPED_LOG_ROWS=1 (quoted-name lines matching neither row shape);UNPRINTED_TARGETS print}
+ARTIFACT_PROBE mutant_planted_fake_obligation=PASS_PARTIAL{DEF_PROP all=1 bare=0 fake=1 FAKE_OBLIGATION n=1 names=['planted_fake'] (body is literally}
+ARTIFACT_PROBE mutant_planted_real_obligation=PASS{DEF_PROP all=1 bare=1 fake=0 DEF_PROP_STATED n=1 parameterised=[] bare=['planted_real'] (r}
+SELFTEST_ENCODES_ARTIFACT=0
+AST_AUDIT tool=scripts/gate_round35.py md5=4a5348a662455fe9972ee3b43baa1a8d lines=3261 bytes=150987
+AST_AUDIT_LINES_RULE: lines = count of `\n` BYTES = `wc -l` (round 34 printed 3262 here, from `len(src.split(chr(10)))`)
+AST_AUDIT_PARSED=True SUBPROCESS_IMPORTED=False NETWORK_IMPORTS=none
+AST_AUDIT_SUBPROCESS_CALLS=0 AST_AUDIT_OUTSIDE_COMPILE_HELPER=0 (0/0 is the only acceptable answer)
+AST_AUDIT_CONTROLLED_EXCEPTION=none (there is no exception: this tool never imports `subprocess` at all, so it cannot start a compiler even by accident)
+AST_AUDIT_NETWORK=none (no socket/urllib/http/requests/ssl import; every input is a local file)
+SELFTEST_SCOPE: did not compile anything; does not claim any theorem is true; no `.olean` was consulted as evidence.
+SELFTEST=OK
+EXIT=0
+
+----------------------------------------------------------------------
+$ python3 scripts/gate_round35.py --all --round 34
+----------------------------------------------------------------------
+==============================================================================
+GATE_ROUND35 AUDIT -- round=34 (read-only, no Lean run)
+REPO=/root/langtonsant
+ARCHIVE=research/gate-logs-2026-12-10-round34 (exists=yes)
+DECL_DIRS=research/gate-logs-2026-12-10-round34, scratch-codex/persist-a-width, scratch-codex/persist-b, scratch-codex/persist-bprime, scratch-codex/persist-c, scratch-codex/persist-d (declarations only; EXIT is never observed)
+PRINTED_RULE: lines matching 'depends on axioms' OR 'does not depend on any axioms'
+TARGETS_RULE: lines matching '^#print axioms' in the comment-stripped source
+==============================================================================
+ARCHIVE_FILES=15
+ARCHIVE_BY_KIND {'DOC': 1, 'LOG': 7, 'SUMMARY': 7}
+ARCHIVE_SUBJECTS=7 ['A304CutFreeClosedFormEight', 'A304bCutFreeTransferMatrix', 'A305CutFreeEqualityRegion', 'BP148PortVoltageFiberCardinality', 'CaseI98Family19ClauseTable', 'Round144RankUsedLadderSixSevenEight', 'S112CandidateGeomResidueZeroCriterion']
+ARCHIVE_LOG_SUBJECTS=7 ['A304CutFreeClosedFormEight', 'A304bCutFreeTransferMatrix', 'A305CutFreeEqualityRegion', 'BP148PortVoltageFiberCardinality', 'CaseI98Family19ClauseTable', 'Round144RankUsedLadderSixSevenEight', 'S112CandidateGeomResidueZeroCriterion']
+------------------------------------------------------------------------------
+MANIFEST (round 34, 7 modules)
+------------------------------------------------------------------------------
+MODULE A304CutFreeClosedFormEight
+  source      scratch-codex/persist-a-width/A304CutFreeClosedFormEight.lean  md5=a3c91201954d524d31eb50b8bbd9eb1b  [manifest(scratch-codex/persist-a-width/A304CutFreeClosedFormEight.lean)]
+  log         research/gate-logs-2026-12-10-round34/A304CutFreeClosedFormEight.lean.log  size=1944 md5=4bb241ef33ec4db92faa31ba76ca70e6
+  printed     25  = 23 `depends on axioms` + 2 `does not depend on any axioms`
+  zero_axiom  2 of 25 rows (rounded to `[]`)
+  naive_count 23  <-- the round-30 defect; it cannot see zero-axiom rows (under by 2)
+  sorryAx     0  (log bytes only)
+  targets     25  (`^#print axioms` in de-commented source; theorems=25)
+  declaration research/gate-logs-2026-12-10-round34/A304CutFreeClosedFormEight.lean.summary  [decl-dir(research/gate-logs-2026-12-10-round34)] exit_spelling=EXIT=
+  def:Prop    none
+  DEF_PROP all=0 bare=0 fake=0  <- recounted, never declared
+  DEF_PROP_DETAIL all=0 = param_real=0 + bare_real=0 + fake=0 (fake_param=0)
+  witnesses   a304_cutFree_witness_L12['propext', 'Quot.sound'], a304_cutFree_witness_L8['propext', 'Quot.sound'], a304_nonCutFree_witness_L8['propext', 'Quot.sound']
+  BASIS (EXIT=0(declared), printed=25/25, inhabited_witness=3(axiom_free=0))
+  VERDICT_INPUT fake_obligation=0 -> none
+  VERDICT_INPUT stated_obligation=0 -> none
+  MODULE_VERDICT A304CutFreeClosedFormEight = PASS
+------------------------------------------------------------------------------
+MODULE A304bCutFreeTransferMatrix
+  source      scratch-codex/persist-a-width/A304bCutFreeTransferMatrix.lean  md5=a76ac017ae8d960e39bada7e095768aa  [manifest(scratch-codex/persist-a-width/A304bCutFreeTransferMatrix.lean)]
+  log         research/gate-logs-2026-12-10-round34/A304bCutFreeTransferMatrix.lean.log  size=5027 md5=2e2e7ab29995474614ffb0b909f87589
+  printed     63  = 58 `depends on axioms` + 5 `does not depend on any axioms`
+  zero_axiom  5 of 63 rows (rounded to `[]`)
+  naive_count 58  <-- the round-30 defect; it cannot see zero-axiom rows (under by 5)
+  sorryAx     0  (log bytes only)
+  targets     63  (`^#print axioms` in de-commented source; theorems=63)
+  declaration research/gate-logs-2026-12-10-round34/A304bCutFreeTransferMatrix.lean.summary  [decl-dir(research/gate-logs-2026-12-10-round34)] exit_spelling=EXIT=
+  def:Prop    a304b_MatchAtUniform(parameterised), a304b_C_lt_2_not_licensed(bare)
+  DEF_PROP all=2 bare=1 fake=0  <- recounted, never declared
+  DEF_PROP_DETAIL all=2 = param_real=1 + bare_real=1 + fake=0 (fake_param=0)
+  witnesses   a304b_cutFree_witness_L8['propext', 'Quot.sound'], a304b_run_inhabited=[]
+  BASIS (EXIT=0(declared), printed=63/63, inhabited_witness=2(axiom_free=1))
+  VERDICT_INPUT fake_obligation=0 -> none
+  VERDICT_INPUT stated_obligation=2 -> FLAG only, verdict unchanged
+  * FLAG DEF_PROP_STATED n=2 parameterised=['a304b_MatchAtUniform'] bare=['a304b_C_lt_2_not_licensed'] (real `def ... : Prop` statements: a FLAG only, verdict UNCHANGED -- an unasserted obligation is the record being honest about what it did not prove, not a fitness defect; DEF_PROP all=2 bare=1 fake=0)
+  MODULE_VERDICT A304bCutFreeTransferMatrix = PASS
+------------------------------------------------------------------------------
+MODULE A305CutFreeEqualityRegion
+  source      scratch-codex/persist-a-width/A305CutFreeEqualityRegion.lean  md5=f95bfbb4179971fd35f984aaded41b60  [manifest(scratch-codex/persist-a-width/A305CutFreeEqualityRegion.lean)]
+  log         research/gate-logs-2026-12-10-round34/A305CutFreeEqualityRegion.lean.log  size=3902 md5=965049a1544e603165d86271888d3b1e
+  printed     47  = 44 `depends on axioms` + 3 `does not depend on any axioms`
+  zero_axiom  3 of 47 rows (rounded to `[]`)
+  naive_count 44  <-- the round-30 defect; it cannot see zero-axiom rows (under by 3)
+  sorryAx     0  (log bytes only)
+  targets     47  (`^#print axioms` in de-commented source; theorems=47)
+  declaration research/gate-logs-2026-12-10-round34/A305CutFreeEqualityRegion.lean.summary  [decl-dir(research/gate-logs-2026-12-10-round34)] exit_spelling=EXIT:
+  def:Prop    a305_MatchAtUniform(parameterised), a305_C_lt_2_not_licensed(bare), a305_all_L_equality_not_licensed(bare)
+  DEF_PROP all=3 bare=2 fake=0  <- recounted, never declared
+  DEF_PROP_DETAIL all=3 = param_real=1 + bare_real=2 + fake=0 (fake_param=0)
+  witnesses   a305_cutFree_witness_L7['propext', 'Quot.sound'], a305_nonCutFree_witness_L7['propext', 'Quot.sound']
+  BASIS (EXIT=0(declared), printed=47/47, inhabited_witness=2(axiom_free=0))
+  VERDICT_INPUT fake_obligation=0 -> none
+  VERDICT_INPUT stated_obligation=3 -> FLAG only, verdict unchanged
+  * FLAG DEF_PROP_STATED n=3 parameterised=['a305_MatchAtUniform'] bare=['a305_C_lt_2_not_licensed', 'a305_all_L_equality_not_licensed'] (real `def ... : Prop` statements: a FLAG only, verdict UNCHANGED -- an unasserted obligation is the record being honest about what it did not prove, not a fitness defect; DEF_PROP all=3 bare=2 fake=0)
+  MODULE_VERDICT A305CutFreeEqualityRegion = PASS
+------------------------------------------------------------------------------
+MODULE S112CandidateGeomResidueZeroCriterion
+  source      scratch-codex/persist-b/S112CandidateGeomResidueZeroCriterion.lean  md5=ba1bd81e9a99ddbebafae0c911888f00  [manifest(scratch-codex/persist-b/S112CandidateGeomResidueZeroCriterion.lean)]
+  log         research/gate-logs-2026-12-10-round34/S112CandidateGeomResidueZeroCriterion.lean.log  size=1101 md5=edc37eed5d87f5eb84b69402ab4181a1
+  printed     14  = 8 `depends on axioms` + 6 `does not depend on any axioms`
+  zero_axiom  6 of 14 rows (rounded to `[]`)
+  naive_count 8  <-- the round-30 defect; it cannot see zero-axiom rows (under by 6)
+  sorryAx     0  (log bytes only)
+  targets     14  (`^#print axioms` in de-commented source; theorems=14)
+  declaration research/gate-logs-2026-12-10-round34/S112CandidateGeomResidueZeroCriterion.lean.summary  [decl-dir(research/gate-logs-2026-12-10-round34)] exit_spelling=EXIT=
+  def:Prop    none
+  DEF_PROP all=0 bare=0 fake=0  <- recounted, never declared
+  DEF_PROP_DETAIL all=0 = param_real=0 + bare_real=0 + fake=0 (fake_param=0)
+  witnesses   s112_even_candidateGeom_witness['propext'], s112_even_not_candidateGeom_witness=[]
+  BASIS (EXIT=0(declared), printed=14/14, inhabited_witness=2(axiom_free=1))
+  VERDICT_INPUT fake_obligation=0 -> none
+  VERDICT_INPUT stated_obligation=0 -> none
+  MODULE_VERDICT S112CandidateGeomResidueZeroCriterion = PASS
+------------------------------------------------------------------------------
+MODULE BP148PortVoltageFiberCardinality
+  source      scratch-codex/persist-bprime/BP148PortVoltageFiberCardinality.lean  md5=0d23e8967383cfc90903120af54f4f17  [manifest(scratch-codex/persist-bprime/BP148PortVoltageFiberCardinality.lean)]
+  log         research/gate-logs-2026-12-10-round34/BP148PortVoltageFiberCardinality.lean.log  size=2144 md5=aefcf12ce9c7a5f7b3f08b500644a514
+  printed     27  = 21 `depends on axioms` + 6 `does not depend on any axioms`
+  zero_axiom  6 of 27 rows (rounded to `[]`)
+  naive_count 21  <-- the round-30 defect; it cannot see zero-axiom rows (under by 6)
+  sorryAx     0  (log bytes only)
+  targets     27  (`^#print axioms` in de-commented source; theorems=27)
+  declaration research/gate-logs-2026-12-10-round34/BP148PortVoltageFiberCardinality.lean.summary  [decl-dir(research/gate-logs-2026-12-10-round34)] exit_spelling=EXIT=
+  def:Prop    none
+  DEF_PROP all=0 bare=0 fake=0  <- recounted, never declared
+  DEF_PROP_DETAIL all=0 = param_real=0 + bare_real=0 + fake=0 (fake_param=0)
+  witnesses   bp148_witness_Q_extremes=[], bp148_witness_binomial_4_2=[], bp148_witness_fiber_2_1=[], bp148_witness_fiber_4_2=[], bp148_witness_voltage_2_0['propext']
+  BASIS (EXIT=0(declared), printed=27/27, inhabited_witness=5(axiom_free=4))
+  VERDICT_INPUT fake_obligation=0 -> none
+  VERDICT_INPUT stated_obligation=0 -> none
+  MODULE_VERDICT BP148PortVoltageFiberCardinality = PASS
+------------------------------------------------------------------------------
+MODULE Round144RankUsedLadderSixSevenEight
+  source      scratch-codex/persist-c/Round144RankUsedLadderSixSevenEight.lean  md5=48f32e6019fcdfa0baae9f73dcebfc66  [manifest(scratch-codex/persist-c/Round144RankUsedLadderSixSevenEight.lean)]
+  log         research/gate-logs-2026-12-10-round34/Round144RankUsedLadderSixSevenEight.lean.log  size=2428 md5=4d134f344781ae8938a03338b7f3a4a9
+  printed     31  = 5 `depends on axioms` + 26 `does not depend on any axioms`
+  zero_axiom  26 of 31 rows (rounded to `[]`)
+  naive_count 5  <-- the round-30 defect; it cannot see zero-axiom rows (under by 26)
+  sorryAx     0  (log bytes only)
+  targets     31  (`^#print axioms` in de-commented source; theorems=31)
+  declaration research/gate-logs-2026-12-10-round34/Round144RankUsedLadderSixSevenEight.lean.summary  [decl-dir(research/gate-logs-2026-12-10-round34)] exit_spelling=EXIT=
+  def:Prop    r144_blank_asymptotic_open(bare), r144_blank_linear_lower_open(bare)
+  DEF_PROP all=2 bare=2 fake=0  <- recounted, never declared
+  DEF_PROP_DETAIL all=2 = param_real=0 + bare_real=2 + fake=0 (fake_param=0)
+  witnesses   r144_ladder_inhabited=[], r144_step_by_one_witness=[]
+  BASIS (EXIT=0(declared), printed=31/31, inhabited_witness=2(axiom_free=2))
+  VERDICT_INPUT fake_obligation=0 -> none
+  VERDICT_INPUT stated_obligation=2 -> FLAG only, verdict unchanged
+  * FLAG DEF_PROP_STATED n=2 parameterised=[] bare=['r144_blank_asymptotic_open', 'r144_blank_linear_lower_open'] (real `def ... : Prop` statements: a FLAG only, verdict UNCHANGED -- an unasserted obligation is the record being honest about what it did not prove, not a fitness defect; DEF_PROP all=2 bare=2 fake=0)
+  MODULE_VERDICT Round144RankUsedLadderSixSevenEight = PASS
+------------------------------------------------------------------------------
+MODULE CaseI98Family19ClauseTable
+  source      scratch-codex/persist-d/CaseI98Family19ClauseTable.lean  md5=4b604cbc940c4e4423895c7d718eba2b  [manifest(scratch-codex/persist-d/CaseI98Family19ClauseTable.lean)]
+  log         research/gate-logs-2026-12-10-round34/CaseI98Family19ClauseTable.lean.log  size=1821 md5=37795501dd46c50cca38add78a508e43
+  printed     26  = 8 `depends on axioms` + 18 `does not depend on any axioms`
+  zero_axiom  18 of 26 rows (rounded to `[]`)
+  naive_count 8  <-- the round-30 defect; it cannot see zero-axiom rows (under by 18)
+  sorryAx     0  (log bytes only)
+  targets     26  (`^#print axioms` in de-commented source; theorems=26)
+  declaration research/gate-logs-2026-12-10-round34/CaseI98Family19ClauseTable.summary  [decl-dir(research/gate-logs-2026-12-10-round34)] exit_spelling=EXIT=
+  def:Prop    none
+  DEF_PROP all=0 bare=0 fake=0  <- recounted, never declared
+  DEF_PROP_DETAIL all=0 = param_real=0 + bare_real=0 + fake=0 (fake_param=0)
+  witnesses   ci98_band1_inhabited=[]
+  BASIS (EXIT=0(declared), printed=26/26, inhabited_witness=1(axiom_free=1))
+  VERDICT_INPUT fake_obligation=0 -> none
+  VERDICT_INPUT stated_obligation=0 -> none
+  MODULE_VERDICT CaseI98Family19ClauseTable = PASS
+------------------------------------------------------------------------------
+TABLE (round 34)
+  A304CutFreeClosedFormEight             PASS          exit=0        printed=25        targets=25    zero_ax=2   naive=23  defProp=0(param=0 bare=0 fake=0) witness=3(afree=0) md5ok=yes
+  A304bCutFreeTransferMatrix             PASS          exit=0        printed=63        targets=63    zero_ax=5   naive=58  defProp=2(param=1 bare=1 fake=0) witness=2(afree=1) md5ok=n/a
+  A305CutFreeEqualityRegion              PASS          exit=0        printed=47        targets=47    zero_ax=3   naive=44  defProp=3(param=1 bare=2 fake=0) witness=2(afree=0) md5ok=yes
+  S112CandidateGeomResidueZeroCriterion  PASS          exit=0        printed=14        targets=14    zero_ax=6   naive=8   defProp=0(param=0 bare=0 fake=0) witness=2(afree=1) md5ok=n/a
+  BP148PortVoltageFiberCardinality       PASS          exit=0        printed=27        targets=27    zero_ax=6   naive=21  defProp=0(param=0 bare=0 fake=0) witness=5(afree=4) md5ok=yes
+  Round144RankUsedLadderSixSevenEight    PASS          exit=0        printed=31        targets=31    zero_ax=26  naive=5   defProp=2(param=0 bare=2 fake=0) witness=2(afree=2) md5ok=n/a
+  CaseI98Family19ClauseTable             PASS          exit=0        printed=26        targets=26    zero_ax=18  naive=8   defProp=0(param=0 bare=0 fake=0) witness=1(afree=1) md5ok=yes
+------------------------------------------------------------------------------
+DEF_PROP (round-35 axis: fake is a VERDICT INPUT, stated is a FLAG)
+DEF_PROP_ITEM module=A304CutFreeClosedFormEight             DEF_PROP all=0 bare=0 fake=0
+DEF_PROP_ITEM module=A304bCutFreeTransferMatrix             DEF_PROP all=2 bare=1 fake=0
+DEF_PROP_ITEM module=A305CutFreeEqualityRegion              DEF_PROP all=3 bare=2 fake=0
+DEF_PROP_ITEM module=S112CandidateGeomResidueZeroCriterion  DEF_PROP all=0 bare=0 fake=0
+DEF_PROP_ITEM module=BP148PortVoltageFiberCardinality       DEF_PROP all=0 bare=0 fake=0
+DEF_PROP_ITEM module=Round144RankUsedLadderSixSevenEight    DEF_PROP all=2 bare=2 fake=0
+DEF_PROP_ITEM module=CaseI98Family19ClauseTable             DEF_PROP all=0 bare=0 fake=0
+DEF_PROP all=7 bare=5 fake=0
+DEF_PROP_MANIFEST_DETAIL all=7 = param_real=2 + bare_real=5 + fake=0 (fake_param=0); fake is a `:= True` placeholder, never an open question
+DEF_PROP_VERDICT_SPLIT fake_verdict_input=0 stated_flag_input=7 (fake -> PASS_PARTIAL; stated -> FLAG, verdict unchanged)
+FLAG_ITEM module=A304bCutFreeTransferMatrix DEF_PROP_STATED n=2 parameterised=['a304b_MatchAtUniform'] bare=['a304b_C_lt_2_not_licensed'] (real `def ... : Prop` statements: a FLAG only, verdict UNCHANGED -- an unasserted obligation is the record being honest about what it did not prove, not a fitness defect; DEF_PROP all=2 bare=1 fake=0)
+FLAG_ITEM module=A305CutFreeEqualityRegion DEF_PROP_STATED n=3 parameterised=['a305_MatchAtUniform'] bare=['a305_C_lt_2_not_licensed', 'a305_all_L_equality_not_licensed'] (real `def ... : Prop` statements: a FLAG only, verdict UNCHANGED -- an unasserted obligation is the record being honest about what it did not prove, not a fitness defect; DEF_PROP all=3 bare=2 fake=0)
+FLAG_ITEM module=Round144RankUsedLadderSixSevenEight DEF_PROP_STATED n=2 parameterised=[] bare=['r144_blank_asymptotic_open', 'r144_blank_linear_lower_open'] (real `def ... : Prop` statements: a FLAG only, verdict UNCHANGED -- an unasserted obligation is the record being honest about what it did not prove, not a fitness defect; DEF_PROP all=2 bare=2 fake=0)
+------------------------------------------------------------------------------
+ARCHIVE_COMPLETENESS
+MISSING_LOG=0
+MISSING_LOG_MODULES=[]
+RECORD_COMPLETE=yes
+AGGREGATE_7: all_pass=7 partial=0 rejected=0 failed=0
+GATE_VERDICT=ALL_PASS
+------------------------------------------------------------------------------
+INPUT_SNAPSHOT (21 files consulted; re-verify with md5sum):
+  4bb241ef33ec4db92faa31ba76ca70e6  research/gate-logs-2026-12-10-round34/A304CutFreeClosedFormEight.lean.log
+  ddbcc394800a4d1099c963ddf84ea18d  research/gate-logs-2026-12-10-round34/A304CutFreeClosedFormEight.lean.summary
+  2e2e7ab29995474614ffb0b909f87589  research/gate-logs-2026-12-10-round34/A304bCutFreeTransferMatrix.lean.log
+  e808f8929cf69a2264144c243e8ce154  research/gate-logs-2026-12-10-round34/A304bCutFreeTransferMatrix.lean.summary
+  965049a1544e603165d86271888d3b1e  research/gate-logs-2026-12-10-round34/A305CutFreeEqualityRegion.lean.log
+  9b49c6fe3706217b15da9425c55848f7  research/gate-logs-2026-12-10-round34/A305CutFreeEqualityRegion.lean.summary
+  aefcf12ce9c7a5f7b3f08b500644a514  research/gate-logs-2026-12-10-round34/BP148PortVoltageFiberCardinality.lean.log
+  535deab08b5208662cc5456965747c38  research/gate-logs-2026-12-10-round34/BP148PortVoltageFiberCardinality.lean.summary
+  37795501dd46c50cca38add78a508e43  research/gate-logs-2026-12-10-round34/CaseI98Family19ClauseTable.lean.log
+  e4f41d3c5a65b3cd09943d57bc00e210  research/gate-logs-2026-12-10-round34/CaseI98Family19ClauseTable.summary
+  4d134f344781ae8938a03338b7f3a4a9  research/gate-logs-2026-12-10-round34/Round144RankUsedLadderSixSevenEight.lean.log
+  c1f786b3cf3a5fbb4758a2e8d4bc54c7  research/gate-logs-2026-12-10-round34/Round144RankUsedLadderSixSevenEight.lean.summary
+  edc37eed5d87f5eb84b69402ab4181a1  research/gate-logs-2026-12-10-round34/S112CandidateGeomResidueZeroCriterion.lean.log
+  dbaed05bcd3289bf4dd9ec8bbf9b6c63  research/gate-logs-2026-12-10-round34/S112CandidateGeomResidueZeroCriterion.lean.summary
+  a3c91201954d524d31eb50b8bbd9eb1b  scratch-codex/persist-a-width/A304CutFreeClosedFormEight.lean
+  a76ac017ae8d960e39bada7e095768aa  scratch-codex/persist-a-width/A304bCutFreeTransferMatrix.lean
+  f95bfbb4179971fd35f984aaded41b60  scratch-codex/persist-a-width/A305CutFreeEqualityRegion.lean
+  ba1bd81e9a99ddbebafae0c911888f00  scratch-codex/persist-b/S112CandidateGeomResidueZeroCriterion.lean
+  0d23e8967383cfc90903120af54f4f17  scratch-codex/persist-bprime/BP148PortVoltageFiberCardinality.lean
+  48f32e6019fcdfa0baae9f73dcebfc66  scratch-codex/persist-c/Round144RankUsedLadderSixSevenEight.lean
+  4b604cbc940c4e4423895c7d718eba2b  scratch-codex/persist-d/CaseI98Family19ClauseTable.lean
+INPUT_SNAPSHOT_MD5=6a8c484602a69f4aac184a281cb0e578
+------------------------------------------------------------------------------
+AST_AUDIT tool=scripts/gate_round35.py md5=4a5348a662455fe9972ee3b43baa1a8d lines=3261 bytes=150987
+AST_AUDIT_LINES_RULE: lines = count of `\n` BYTES = `wc -l` (round 34 printed 3262 here, from `len(src.split(chr(10)))`)
+AST_AUDIT_PARSED=True SUBPROCESS_IMPORTED=False NETWORK_IMPORTS=none
+AST_AUDIT_SUBPROCESS_CALLS=0 AST_AUDIT_OUTSIDE_COMPILE_HELPER=0 (0/0 is the only acceptable answer)
+AST_AUDIT_CONTROLLED_EXCEPTION=none (there is no exception: this tool never imports `subprocess` at all, so it cannot start a compiler even by accident)
+AST_AUDIT_NETWORK=none (no socket/urllib/http/requests/ssl import; every input is a local file)
+SCOPE: byte-level audit of a gate RECORD. Nothing was compiled; no theorem is claimed true; no `.olean` was consulted; the Lead's transcribed numbers are never reused -- every count on this page was re-derived from bytes by this run.
+LEDGER_NOTE: line counts a human copied are checkable only by `--ledger-remeasure`; this audit does not re-measure the source line counts of modules, it audits records.
+EXIT=0
+
+----------------------------------------------------------------------
+$ python3 scripts/gate_round35.py --all --round 33
+----------------------------------------------------------------------
+==============================================================================
+GATE_ROUND35 AUDIT -- round=33 (read-only, no Lean run)
+REPO=/root/langtonsant
+ARCHIVE=research/gate-logs-2026-12-10-round33 (exists=yes)
+DECL_DIRS=research/gate-logs-2026-12-10-round33, scratch-codex/persist-a-width, scratch-codex/persist-b, scratch-codex/persist-bprime, scratch-codex/persist-c, scratch-codex/persist-d (declarations only; EXIT is never observed)
+PRINTED_RULE: lines matching 'depends on axioms' OR 'does not depend on any axioms'
+TARGETS_RULE: lines matching '^#print axioms' in the comment-stripped source
+==============================================================================
+ARCHIVE_FILES=7
+ARCHIVE_BY_KIND {'LOG': 7}
+ARCHIVE_SUBJECTS=7 ['A302CutFreeDoublingBreak', 'A303CutFreeAsymptoticRatio', 'BP147PortVoltageNoSublinear', 'CaseI97BandOneNoSelfLoop', 'Round143RankUsedBlankUnbounded', 'S110CandidateGeomDriveConjunct', 'S111LayerTableShiftOrbit']
+ARCHIVE_LOG_SUBJECTS=7 ['A302CutFreeDoublingBreak', 'A303CutFreeAsymptoticRatio', 'BP147PortVoltageNoSublinear', 'CaseI97BandOneNoSelfLoop', 'Round143RankUsedBlankUnbounded', 'S110CandidateGeomDriveConjunct', 'S111LayerTableShiftOrbit']
+------------------------------------------------------------------------------
+MANIFEST (round 33, 7 modules)
+------------------------------------------------------------------------------
+MODULE A302CutFreeDoublingBreak
+  source      scratch-codex/persist-a-width/A302CutFreeDoublingBreak.lean  md5=3aaeeba697da365e5d3b49e5d700a9ff  [manifest(scratch-codex/persist-a-width/A302CutFreeDoublingBreak.lean)]
+  log         research/gate-logs-2026-12-10-round33/A302CutFreeDoublingBreak.lean.log  size=2814 md5=c614f9e9fca8eb8a8e3c906b9a169749
+  printed     36  = 30 `depends on axioms` + 6 `does not depend on any axioms`
+  zero_axiom  6 of 36 rows (rounded to `[]`)
+  naive_count 30  <-- the round-30 defect; it cannot see zero-axiom rows (under by 6)
+  sorryAx     0  (log bytes only)
+  targets     36  (`^#print axioms` in de-commented source; theorems=36)
+  declaration scratch-codex/persist-a-width/A302CutFreeDoublingBreak.summary  [decl-dir(scratch-codex/persist-a-width)] exit_spelling=EXIT=
+  def:Prop    a302_MatchAtUniform(parameterised), a302_C_lt_2_not_licensed(bare)
+  DEF_PROP all=2 bare=1 fake=0  <- recounted, never declared
+  DEF_PROP_DETAIL all=2 = param_real=1 + bare_real=1 + fake=0 (fake_param=0)
+  witnesses   a302_cutFree_witness_L6['propext', 'Quot.sound'], a302_cutFree_witness_L7['propext', 'Quot.sound'], a302_cutFree_witness_L8['propext', 'Quot.sound'], a302_k4_satisfied_L7_witness=[], a302_nonCutFree_witness_L6['propext', 'Quot.sound'], a302_nonCutFree_witness_L7['propext', 'Quot.sound'], a302_nonCutFree_witness_L8['propext', 'Quot.sound']
+  BASIS (EXIT=0(declared), printed=36/36, inhabited_witness=7(axiom_free=1))
+  VERDICT_INPUT fake_obligation=0 -> none
+  VERDICT_INPUT stated_obligation=2 -> FLAG only, verdict unchanged
+  * FLAG DEF_PROP_STATED n=2 parameterised=['a302_MatchAtUniform'] bare=['a302_C_lt_2_not_licensed'] (real `def ... : Prop` statements: a FLAG only, verdict UNCHANGED -- an unasserted obligation is the record being honest about what it did not prove, not a fitness defect; DEF_PROP all=2 bare=1 fake=0)
+  MODULE_VERDICT A302CutFreeDoublingBreak = PASS
+------------------------------------------------------------------------------
+MODULE A303CutFreeAsymptoticRatio
+  source      scratch-codex/persist-a-width/A303CutFreeAsymptoticRatio.lean  md5=98a6f6692ff38ec6b49b65de643357f2  [manifest(scratch-codex/persist-a-width/A303CutFreeAsymptoticRatio.lean)]
+  log         research/gate-logs-2026-12-10-round33/A303CutFreeAsymptoticRatio.lean.log  size=3279 md5=f709bc3fa2d77c59e92e69e3d046ce23
+  printed     41  = 38 `depends on axioms` + 3 `does not depend on any axioms`
+  zero_axiom  3 of 41 rows (rounded to `[]`)
+  naive_count 38  <-- the round-30 defect; it cannot see zero-axiom rows (under by 3)
+  sorryAx     0  (log bytes only)
+  targets     41  (`^#print axioms` in de-commented source; theorems=41)
+  declaration scratch-codex/persist-a-width/A303CutFreeAsymptoticRatio.summary  [decl-dir(scratch-codex/persist-a-width)] exit_spelling=EXIT=
+  def:Prop    none
+  DEF_PROP all=0 bare=0 fake=0  <- recounted, never declared
+  DEF_PROP_DETAIL all=0 = param_real=0 + bare_real=0 + fake=0 (fake_param=0)
+  witnesses   a303_cutFree_witness_L12['propext', 'Quot.sound'], a303_cutFree_witness_L8['propext', 'Quot.sound'], a303_nonCutFree_witness_L12['propext', 'Quot.sound'], a303_nonCutFree_witness_L8['propext', 'Quot.sound']
+  BASIS (EXIT=0(declared), printed=41/41, inhabited_witness=4(axiom_free=0))
+  VERDICT_INPUT fake_obligation=0 -> none
+  VERDICT_INPUT stated_obligation=0 -> none
+  MODULE_VERDICT A303CutFreeAsymptoticRatio = PASS
+------------------------------------------------------------------------------
+MODULE BP147PortVoltageNoSublinear
+  source      scratch-codex/persist-bprime/BP147PortVoltageNoSublinear.lean  md5=51809aed43058298d97cbef45c1c2c36  [manifest(scratch-codex/persist-bprime/BP147PortVoltageNoSublinear.lean)]
+  log         research/gate-logs-2026-12-10-round33/BP147PortVoltageNoSublinear.lean.log  size=1858 md5=59ce64162b3679c9e7ea5a688c9d3ffb
+  printed     23  = 20 `depends on axioms` + 3 `does not depend on any axioms`
+  zero_axiom  3 of 23 rows (rounded to `[]`)
+  naive_count 20  <-- the round-30 defect; it cannot see zero-axiom rows (under by 3)
+  sorryAx     0  (log bytes only)
+  targets     23  (`^#print axioms` in de-commented source; theorems=23)
+  declaration scratch-codex/persist-bprime/BP147PortVoltageNoSublinear.summary  [decl-dir(scratch-codex/persist-bprime)] exit_spelling=EXIT=
+  def:Prop    none
+  DEF_PROP all=0 bare=0 fake=0  <- recounted, never declared
+  DEF_PROP_DETAIL all=0 = param_real=0 + bare_real=0 + fake=0 (fake_param=0)
+  witnesses   bp147_witness_Q_N=[], bp147_witness_Q_negN=[], bp147_witness_zero=[]
+  BASIS (EXIT=0(declared), printed=23/23, inhabited_witness=3(axiom_free=3))
+  VERDICT_INPUT fake_obligation=0 -> none
+  VERDICT_INPUT stated_obligation=0 -> none
+  MODULE_VERDICT BP147PortVoltageNoSublinear = PASS
+------------------------------------------------------------------------------
+MODULE CaseI97BandOneNoSelfLoop
+  source      scratch-codex/persist-d/CaseI97BandOneNoSelfLoop.lean  md5=fb24175f72a74becd2969de0eca61f06  [manifest(scratch-codex/persist-d/CaseI97BandOneNoSelfLoop.lean)]
+  log         research/gate-logs-2026-12-10-round33/CaseI97BandOneNoSelfLoop.lean.log  size=970 md5=5e4bc05f38c25808017476b2689f84c5
+  printed     13  = 10 `depends on axioms` + 3 `does not depend on any axioms`
+  zero_axiom  3 of 13 rows (rounded to `[]`)
+  naive_count 10  <-- the round-30 defect; it cannot see zero-axiom rows (under by 3)
+  sorryAx     0  (log bytes only)
+  targets     13  (`^#print axioms` in de-commented source; theorems=13)
+  declaration scratch-codex/persist-d/CaseI97BandOneNoSelfLoop.summary  [decl-dir(scratch-codex/persist-d)] exit_spelling=EXIT=
+  def:Prop    caseI97_family18_unproved(fake), caseI97_pred95_band1_defect_unfixed(fake)
+  DEF_PROP all=2 bare=0 fake=2  <- recounted, never declared
+  DEF_PROP_DETAIL all=2 = param_real=0 + bare_real=0 + fake=2 (fake_param=0)
+  witnesses   ci97_band1_inhabited=[]
+  BASIS (EXIT=0(declared), printed=13/13, inhabited_witness=1(axiom_free=1))
+  ! FAKE_OBLIGATION n=2 names=['caseI97_family18_unproved', 'caseI97_pred95_band1_defect_unfixed'] (body is literally `True`: a placeholder, NOT an open question; this IS a verdict input; DEF_PROP all=2 bare=0 fake=2)
+  VERDICT_INPUT fake_obligation=2 -> PASS_PARTIAL (verdict-affecting)
+  VERDICT_INPUT stated_obligation=0 -> none
+  MODULE_VERDICT CaseI97BandOneNoSelfLoop = PASS_PARTIAL
+------------------------------------------------------------------------------
+MODULE Round143RankUsedBlankUnbounded
+  source      scratch-codex/persist-c/Round143RankUsedBlankUnbounded.lean  md5=4b552b20d2f1a347b009ac637ce3b77e  [manifest(scratch-codex/persist-c/Round143RankUsedBlankUnbounded.lean)]
+  log         research/gate-logs-2026-12-10-round33/Round143RankUsedBlankUnbounded.lean.log  size=1189 md5=bcf9bc4120b8885a3bef409d0405332e
+  printed     15  = 5 `depends on axioms` + 10 `does not depend on any axioms`
+  zero_axiom  10 of 15 rows (rounded to `[]`)
+  naive_count 5  <-- the round-30 defect; it cannot see zero-axiom rows (under by 10)
+  sorryAx     0  (log bytes only)
+  targets     15  (`^#print axioms` in de-commented source; theorems=15)
+  declaration scratch-codex/persist-c/Round143RankUsedBlankUnbounded.summary  [decl-dir(scratch-codex/persist-c)] exit_spelling=EXIT=
+  def:Prop    r143_blank_linear_lower_open(bare), r143_asymptotic_open(bare)
+  DEF_PROP all=2 bare=2 fake=0  <- recounted, never declared
+  DEF_PROP_DETAIL all=2 = param_real=0 + bare_real=2 + fake=0 (fake_param=0)
+  witnesses   r143_blank_witness_eight=[], r143_blank_witness_five=[], r143_blank_witness_four=[], r143_blank_witness_seven=[], r143_blank_witness_six=[], r143_step_by_one_witness=[], r143_step_zero_witness=[]
+  BASIS (EXIT=0(declared), printed=15/15, inhabited_witness=7(axiom_free=7))
+  VERDICT_INPUT fake_obligation=0 -> none
+  VERDICT_INPUT stated_obligation=2 -> FLAG only, verdict unchanged
+  * FLAG DEF_PROP_STATED n=2 parameterised=[] bare=['r143_blank_linear_lower_open', 'r143_asymptotic_open'] (real `def ... : Prop` statements: a FLAG only, verdict UNCHANGED -- an unasserted obligation is the record being honest about what it did not prove, not a fitness defect; DEF_PROP all=2 bare=2 fake=0)
+  MODULE_VERDICT Round143RankUsedBlankUnbounded = PASS
+------------------------------------------------------------------------------
+MODULE S110CandidateGeomDriveConjunct
+  source      scratch-codex/persist-b/S110CandidateGeomDriveConjunct.lean  md5=b1d76523172a8d58c12157266a2d7b85  [manifest(scratch-codex/persist-b/S110CandidateGeomDriveConjunct.lean)]
+  log         research/gate-logs-2026-12-10-round33/S110CandidateGeomDriveConjunct.lean.log  size=3356 md5=e77dec56c0676f072d9906147459862d
+  printed     43  = 34 `depends on axioms` + 9 `does not depend on any axioms`
+  zero_axiom  9 of 43 rows (rounded to `[]`)
+  naive_count 34  <-- the round-30 defect; it cannot see zero-axiom rows (under by 9)
+  sorryAx     0  (log bytes only)
+  targets     43  (`^#print axioms` in de-commented source; theorems=43)
+  declaration scratch-codex/persist-b/S110CandidateGeomDriveConjunct.summary  [decl-dir(scratch-codex/persist-b)] exit_spelling=EXIT=
+  def:Prop    s110_driftPhase(parameterised)
+  DEF_PROP all=1 bare=0 fake=0  <- recounted, never declared
+  DEF_PROP_DETAIL all=1 = param_real=1 + bare_real=0 + fake=0 (fake_param=0)
+  witnesses   s110_witness_residue0['propext'], s110_witness_residue2['propext']
+  BASIS (EXIT=0(declared), printed=43/43, inhabited_witness=2(axiom_free=0))
+  VERDICT_INPUT fake_obligation=0 -> none
+  VERDICT_INPUT stated_obligation=1 -> FLAG only, verdict unchanged
+  * FLAG DEF_PROP_STATED n=1 parameterised=['s110_driftPhase'] bare=[] (real `def ... : Prop` statements: a FLAG only, verdict UNCHANGED -- an unasserted obligation is the record being honest about what it did not prove, not a fitness defect; DEF_PROP all=1 bare=0 fake=0)
+  * FLAG DEF_PROP_CONVENTION declared=1 matched=ALL all=1 bare=0 fake=0 (the lane counted parameterised predicate defs too; FLAG only, verdict unchanged; not a drift)
+  MODULE_VERDICT S110CandidateGeomDriveConjunct = PASS
+------------------------------------------------------------------------------
+MODULE S111LayerTableShiftOrbit
+  source      scratch-codex/persist-b/S111LayerTableShiftOrbit.lean  md5=acc15488685dd352a31f00e389453c60  [manifest(scratch-codex/persist-b/S111LayerTableShiftOrbit.lean)]
+  log         research/gate-logs-2026-12-10-round33/S111LayerTableShiftOrbit.lean.log  size=1078 md5=e98142fc7c3bf7b69c19b7d22d9a5a1b
+  printed     14  = 7 `depends on axioms` + 7 `does not depend on any axioms`
+  zero_axiom  7 of 14 rows (rounded to `[]`)
+  naive_count 7  <-- the round-30 defect; it cannot see zero-axiom rows (under by 7)
+  sorryAx     0  (log bytes only)
+  targets     14  (`^#print axioms` in de-commented source; theorems=14)
+  declaration scratch-codex/persist-b/S111LayerTableShiftOrbit.summary  [decl-dir(scratch-codex/persist-b)] exit_spelling=EXIT=
+  def:Prop    none
+  DEF_PROP all=0 bare=0 fake=0  <- recounted, never declared
+  DEF_PROP_DETAIL all=0 = param_real=0 + bare_real=0 + fake=0 (fake_param=0)
+  witnesses   s111_diagonal_witness=[]
+  BASIS (EXIT=0(declared), printed=14/14, inhabited_witness=1(axiom_free=1))
+  VERDICT_INPUT fake_obligation=0 -> none
+  VERDICT_INPUT stated_obligation=0 -> none
+  MODULE_VERDICT S111LayerTableShiftOrbit = PASS
+------------------------------------------------------------------------------
+TABLE (round 33)
+  A302CutFreeDoublingBreak               PASS          exit=0        printed=36        targets=36    zero_ax=6   naive=30  defProp=2(param=1 bare=1 fake=0) witness=7(afree=1) md5ok=yes
+  A303CutFreeAsymptoticRatio             PASS          exit=0        printed=41        targets=41    zero_ax=3   naive=38  defProp=0(param=0 bare=0 fake=0) witness=4(afree=0) md5ok=yes
+  BP147PortVoltageNoSublinear            PASS          exit=0        printed=23        targets=23    zero_ax=3   naive=20  defProp=0(param=0 bare=0 fake=0) witness=3(afree=3) md5ok=n/a
+  CaseI97BandOneNoSelfLoop               PASS_PARTIAL  exit=0        printed=13        targets=13    zero_ax=3   naive=10  defProp=2(param=0 bare=0 fake=2) witness=1(afree=1) md5ok=n/a
+  Round143RankUsedBlankUnbounded         PASS          exit=0        printed=15        targets=15    zero_ax=10  naive=5   defProp=2(param=0 bare=2 fake=0) witness=7(afree=7) md5ok=n/a
+  S110CandidateGeomDriveConjunct         PASS          exit=0        printed=43        targets=43    zero_ax=9   naive=34  defProp=1(param=1 bare=0 fake=0) witness=2(afree=0) md5ok=yes
+  S111LayerTableShiftOrbit               PASS          exit=0        printed=14        targets=14    zero_ax=7   naive=7   defProp=0(param=0 bare=0 fake=0) witness=1(afree=1) md5ok=yes
+------------------------------------------------------------------------------
+DEF_PROP (round-35 axis: fake is a VERDICT INPUT, stated is a FLAG)
+DEF_PROP_ITEM module=A302CutFreeDoublingBreak               DEF_PROP all=2 bare=1 fake=0
+DEF_PROP_ITEM module=A303CutFreeAsymptoticRatio             DEF_PROP all=0 bare=0 fake=0
+DEF_PROP_ITEM module=BP147PortVoltageNoSublinear            DEF_PROP all=0 bare=0 fake=0
+DEF_PROP_ITEM module=CaseI97BandOneNoSelfLoop               DEF_PROP all=2 bare=0 fake=2
+DEF_PROP_ITEM module=Round143RankUsedBlankUnbounded         DEF_PROP all=2 bare=2 fake=0
+DEF_PROP_ITEM module=S110CandidateGeomDriveConjunct         DEF_PROP all=1 bare=0 fake=0
+DEF_PROP_ITEM module=S111LayerTableShiftOrbit               DEF_PROP all=0 bare=0 fake=0
+DEF_PROP all=7 bare=3 fake=2
+DEF_PROP_MANIFEST_DETAIL all=7 = param_real=2 + bare_real=3 + fake=2 (fake_param=0); fake is a `:= True` placeholder, never an open question
+DEF_PROP_VERDICT_SPLIT fake_verdict_input=2 stated_flag_input=5 (fake -> PASS_PARTIAL; stated -> FLAG, verdict unchanged)
+FLAG_ITEM module=A302CutFreeDoublingBreak DEF_PROP_STATED n=2 parameterised=['a302_MatchAtUniform'] bare=['a302_C_lt_2_not_licensed'] (real `def ... : Prop` statements: a FLAG only, verdict UNCHANGED -- an unasserted obligation is the record being honest about what it did not prove, not a fitness defect; DEF_PROP all=2 bare=1 fake=0)
+FLAG_ITEM module=Round143RankUsedBlankUnbounded DEF_PROP_STATED n=2 parameterised=[] bare=['r143_blank_linear_lower_open', 'r143_asymptotic_open'] (real `def ... : Prop` statements: a FLAG only, verdict UNCHANGED -- an unasserted obligation is the record being honest about what it did not prove, not a fitness defect; DEF_PROP all=2 bare=2 fake=0)
+FLAG_ITEM module=S110CandidateGeomDriveConjunct DEF_PROP_STATED n=1 parameterised=['s110_driftPhase'] bare=[] (real `def ... : Prop` statements: a FLAG only, verdict UNCHANGED -- an unasserted obligation is the record being honest about what it did not prove, not a fitness defect; DEF_PROP all=1 bare=0 fake=0)
+FLAG_ITEM module=S110CandidateGeomDriveConjunct DEF_PROP_CONVENTION declared=1 matched=ALL all=1 bare=0 fake=0 (the lane counted parameterised predicate defs too; FLAG only, verdict unchanged; not a drift)
+------------------------------------------------------------------------------
+ARCHIVE_COMPLETENESS
+MISSING_LOG=0
+MISSING_LOG_MODULES=[]
+RECORD_COMPLETE=yes
+AGGREGATE_7: all_pass=6 partial=1 rejected=0 failed=0
+GATE_VERDICT=PARTIAL_PRESENT
+------------------------------------------------------------------------------
+INPUT_SNAPSHOT (21 files consulted; re-verify with md5sum):
+  c614f9e9fca8eb8a8e3c906b9a169749  research/gate-logs-2026-12-10-round33/A302CutFreeDoublingBreak.lean.log
+  f709bc3fa2d77c59e92e69e3d046ce23  research/gate-logs-2026-12-10-round33/A303CutFreeAsymptoticRatio.lean.log
+  59ce64162b3679c9e7ea5a688c9d3ffb  research/gate-logs-2026-12-10-round33/BP147PortVoltageNoSublinear.lean.log
+  5e4bc05f38c25808017476b2689f84c5  research/gate-logs-2026-12-10-round33/CaseI97BandOneNoSelfLoop.lean.log
+  bcf9bc4120b8885a3bef409d0405332e  research/gate-logs-2026-12-10-round33/Round143RankUsedBlankUnbounded.lean.log
+  e77dec56c0676f072d9906147459862d  research/gate-logs-2026-12-10-round33/S110CandidateGeomDriveConjunct.lean.log
+  e98142fc7c3bf7b69c19b7d22d9a5a1b  research/gate-logs-2026-12-10-round33/S111LayerTableShiftOrbit.lean.log
+  3aaeeba697da365e5d3b49e5d700a9ff  scratch-codex/persist-a-width/A302CutFreeDoublingBreak.lean
+  3bd8efea6d0c44833ddf2e98a716d010  scratch-codex/persist-a-width/A302CutFreeDoublingBreak.summary
+  98a6f6692ff38ec6b49b65de643357f2  scratch-codex/persist-a-width/A303CutFreeAsymptoticRatio.lean
+  3b60635a90c8dd83abedfaf9b5c2e216  scratch-codex/persist-a-width/A303CutFreeAsymptoticRatio.summary
+  b1d76523172a8d58c12157266a2d7b85  scratch-codex/persist-b/S110CandidateGeomDriveConjunct.lean
+  f279320ebcd553584f80e19817183f41  scratch-codex/persist-b/S110CandidateGeomDriveConjunct.summary
+  acc15488685dd352a31f00e389453c60  scratch-codex/persist-b/S111LayerTableShiftOrbit.lean
+  a49c775b97db0807f011729ad51aeb26  scratch-codex/persist-b/S111LayerTableShiftOrbit.summary
+  51809aed43058298d97cbef45c1c2c36  scratch-codex/persist-bprime/BP147PortVoltageNoSublinear.lean
+  bc7d26c6c10936009487138d4e104183  scratch-codex/persist-bprime/BP147PortVoltageNoSublinear.summary
+  4b552b20d2f1a347b009ac637ce3b77e  scratch-codex/persist-c/Round143RankUsedBlankUnbounded.lean
+  b813bb11e90bd3a43f082bab669b2b0d  scratch-codex/persist-c/Round143RankUsedBlankUnbounded.summary
+  fb24175f72a74becd2969de0eca61f06  scratch-codex/persist-d/CaseI97BandOneNoSelfLoop.lean
+  ca9ad2f15ea2a6ad0130268d7c9d78d2  scratch-codex/persist-d/CaseI97BandOneNoSelfLoop.summary
+INPUT_SNAPSHOT_MD5=5c9ffdc0e6260643a4f7e6ece4be1eaa
+------------------------------------------------------------------------------
+AST_AUDIT tool=scripts/gate_round35.py md5=4a5348a662455fe9972ee3b43baa1a8d lines=3261 bytes=150987
+AST_AUDIT_LINES_RULE: lines = count of `\n` BYTES = `wc -l` (round 34 printed 3262 here, from `len(src.split(chr(10)))`)
+AST_AUDIT_PARSED=True SUBPROCESS_IMPORTED=False NETWORK_IMPORTS=none
+AST_AUDIT_SUBPROCESS_CALLS=0 AST_AUDIT_OUTSIDE_COMPILE_HELPER=0 (0/0 is the only acceptable answer)
+AST_AUDIT_CONTROLLED_EXCEPTION=none (there is no exception: this tool never imports `subprocess` at all, so it cannot start a compiler even by accident)
+AST_AUDIT_NETWORK=none (no socket/urllib/http/requests/ssl import; every input is a local file)
+SCOPE: byte-level audit of a gate RECORD. Nothing was compiled; no theorem is claimed true; no `.olean` was consulted; the Lead's transcribed numbers are never reused -- every count on this page was re-derived from bytes by this run.
+LEDGER_NOTE: line counts a human copied are checkable only by `--ledger-remeasure`; this audit does not re-measure the source line counts of modules, it audits records.
+EXIT=1
+
+----------------------------------------------------------------------
+$ python3 scripts/gate_round35.py --archive-check --round 34
+----------------------------------------------------------------------
+ROUND_RESOLVED=34 (source=flag)
+ARCHIVE_CHECK archive=research/gate-logs-2026-12-10-round34 modules=7
+ARCHIVE_EXISTS=yes
+ARCHIVE_CHECK_RULE: a module's log is `<M>.log` or `<M>.lean.log` in the archive; bytes are never borrowed from another round, and a missing record is NEVER back-filled
+LOG_OK module=A304CutFreeClosedFormEight path=research/gate-logs-2026-12-10-round34/A304CutFreeClosedFormEight.lean.log size=1944
+LOG_OK module=A304bCutFreeTransferMatrix path=research/gate-logs-2026-12-10-round34/A304bCutFreeTransferMatrix.lean.log size=5027
+LOG_OK module=A305CutFreeEqualityRegion path=research/gate-logs-2026-12-10-round34/A305CutFreeEqualityRegion.lean.log size=3902
+LOG_OK module=S112CandidateGeomResidueZeroCriterion path=research/gate-logs-2026-12-10-round34/S112CandidateGeomResidueZeroCriterion.lean.log size=1101
+LOG_OK module=BP148PortVoltageFiberCardinality path=research/gate-logs-2026-12-10-round34/BP148PortVoltageFiberCardinality.lean.log size=2144
+LOG_OK module=Round144RankUsedLadderSixSevenEight path=research/gate-logs-2026-12-10-round34/Round144RankUsedLadderSixSevenEight.lean.log size=2428
+LOG_OK module=CaseI98Family19ClauseTable path=research/gate-logs-2026-12-10-round34/CaseI98Family19ClauseTable.lean.log size=1821
+LOG_PRESENT=7
+LOG_EMPTY=0
+MISSING_LOG=0
+MISSING_DECL=0 (informational; a missing `<M>.summary` or `<M>.lean.summary` is NOT a missing log)
+ARCHIVE_CHECK_VERDICT=COMPLETE
+EXIT=0
+
+----------------------------------------------------------------------
+$ python3 scripts/gate_round35.py --archive-check --round 35
+----------------------------------------------------------------------
+ROUND_RESOLVED=35 (source=flag)
+ARCHIVE_CHECK archive=research/gate-logs-2026-12-10-round35 modules=7
+ARCHIVE_EXISTS=yes
+ARCHIVE_CHECK_RULE: a module's log is `<M>.log` or `<M>.lean.log` in the archive; bytes are never borrowed from another round, and a missing record is NEVER back-filled
+MISSING_LOG_ITEM module=A306RefuteCutFreeCountingObligation expected=research/gate-logs-2026-12-10-round35/A306RefuteCutFreeCountingObligation.log alt=research/gate-logs-2026-12-10-round35/A306RefuteCutFreeCountingObligation.lean.log
+MISSING_LOG_ITEM module=A307CutFreeWindowWidthSharp expected=research/gate-logs-2026-12-10-round35/A307CutFreeWindowWidthSharp.log alt=research/gate-logs-2026-12-10-round35/A307CutFreeWindowWidthSharp.lean.log
+LOG_OK module=S113LayerTableMinimalPeriodSelfContained path=research/gate-logs-2026-12-10-round35/S113LayerTableMinimalPeriodSelfContained.lean.log size=1036
+MISSING_LOG_ITEM module=Round145RankUsedStrictIncrease expected=research/gate-logs-2026-12-10-round35/Round145RankUsedStrictIncrease.log alt=research/gate-logs-2026-12-10-round35/Round145RankUsedStrictIncrease.lean.log
+MISSING_LOG_ITEM module=CaseI99Family19Q9ClauseTable expected=research/gate-logs-2026-12-10-round35/CaseI99Family19Q9ClauseTable.log alt=research/gate-logs-2026-12-10-round35/CaseI99Family19Q9ClauseTable.lean.log
+MISSING_LOG_ITEM module=BP149VoltageBinomialTotal expected=research/gate-logs-2026-12-10-round35/BP149VoltageBinomialTotal.log alt=research/gate-logs-2026-12-10-round35/BP149VoltageBinomialTotal.lean.log
+MISSING_LOG_ITEM module=CaseI100Family20Prefix expected=research/gate-logs-2026-12-10-round35/CaseI100Family20Prefix.log alt=research/gate-logs-2026-12-10-round35/CaseI100Family20Prefix.lean.log
+LOG_PRESENT=1
+LOG_EMPTY=0
+MISSING_LOG=6
+MISSING_DECL=6 (informational; a missing `<M>.summary` or `<M>.lean.summary` is NOT a missing log)
+ARCHIVE_CHECK_VERDICT=INCOMPLETE
+EXIT=1
+
+----------------------------------------------------------------------
+$ python3 scripts/gate_round35.py --module S113LayerTableMinimalPeriodSelfContained --round 35
+----------------------------------------------------------------------
+------------------------------------------------------------------------------
+MODULE S113LayerTableMinimalPeriodSelfContained
+  source      scratch-codex/persist-b/S113LayerTableMinimalPeriodSelfContained.lean  md5=25adef0a1839b1ddda944f88861c56f9  [search(scratch-codex)]
+  log         research/gate-logs-2026-12-10-round35/S113LayerTableMinimalPeriodSelfContained.lean.log  size=1036 md5=228423dac51cb5b24c947feebdb99268
+  printed     7  = 4 `depends on axioms` + 3 `does not depend on any axioms`
+  zero_axiom  3 of 7 rows (rounded to `[]`)
+  naive_count 4  <-- the round-30 defect; it cannot see zero-axiom rows (under by 3)
+  sorryAx     0  (log bytes only)
+  targets     7  (`^#print axioms` in de-commented source; theorems=7)
+  declaration research/gate-logs-2026-12-10-round35/S113LayerTableMinimalPeriodSelfContained.summary  [decl-dir(research/gate-logs-2026-12-10-round35)] exit_spelling=EXIT:
+  def:Prop    none
+  DEF_PROP all=0 bare=0 fake=0  <- recounted, never declared
+  DEF_PROP_DETAIL all=0 = param_real=0 + bare_real=0 + fake=0 (fake_param=0)
+  witnesses   none
+  BASIS (EXIT=0(declared), printed=7/7, inhabited_witness=0(axiom_free=0))
+  ! WITNESS_ABSENT no inhabited-witness row in the log (non-vacuity not shown by this record)
+  VERDICT_INPUT fake_obligation=0 -> none
+  VERDICT_INPUT stated_obligation=0 -> none
+  MODULE_VERDICT S113LayerTableMinimalPeriodSelfContained = PASS_PARTIAL
+EXIT=0
+
+----------------------------------------------------------------------
+$ python3 scripts/gate_round35.py --all --round 35
+----------------------------------------------------------------------
+==============================================================================
+GATE_ROUND35 AUDIT -- round=35 (read-only, no Lean run)
+REPO=/root/langtonsant
+ARCHIVE=research/gate-logs-2026-12-10-round35 (exists=yes)
+DECL_DIRS=research/gate-logs-2026-12-10-round35, scratch-codex/persist-a-width, scratch-codex/persist-b, scratch-codex/persist-bprime, scratch-codex/persist-c, scratch-codex/persist-d (declarations only; EXIT is never observed)
+PRINTED_RULE: lines matching 'depends on axioms' OR 'does not depend on any axioms'
+TARGETS_RULE: lines matching '^#print axioms' in the comment-stripped source
+==============================================================================
+ARCHIVE_FILES=6
+ARCHIVE_BY_KIND {'DOC': 3, 'LOG': 2, 'SUMMARY': 1}
+ARCHIVE_SUBJECTS=2 ['S113LayerTableMinimalPeriodSelfContained', 'S113LayerTableMinimalPeriodSelfContained.lead-recompile']
+ARCHIVE_LOG_SUBJECTS=2 ['S113LayerTableMinimalPeriodSelfContained', 'S113LayerTableMinimalPeriodSelfContained.lead-recompile']
+------------------------------------------------------------------------------
+MANIFEST (round 35, 7 modules)
+------------------------------------------------------------------------------
+MODULE A306RefuteCutFreeCountingObligation
+  source      UNRESOLVED
+  log         MISSING_LOG  expected=/root/langtonsant/research/gate-logs-2026-12-10-round35/A306RefuteCutFreeCountingObligation.log
+  declaration ABSENT
+  def:Prop    none
+  witnesses   none
+  BASIS (EXIT=absent(declared), printed=MISSING/None, inhabited_witness=0(axiom_free=0))
+  ! MISSING_LOG module=A306RefuteCutFreeCountingObligation expected=research/gate-logs-2026-12-10-round35/A306RefuteCutFreeCountingObligation.log alt=research/gate-logs-2026-12-10-round35/A306RefuteCutFreeCountingObligation.lean.log (no log bytes in this archive; nothing was audited on the printed/targets axis; a missing record is never back-filled)
+  ! SOURCE_UNRESOLVED (no manifest path, no declaration path, no search hit)
+  ! NO_DECLARATION no `<M>.summary` and no `<M>.lean.summary` in research/gate-logs-2026-12-10-round35, scratch-codex/persist-a-width, scratch-codex/persist-b, scratch-codex/persist-bprime, scratch-codex/persist-c, scratch-codex/persist-d (both spellings are tried, as for the log)
+  MODULE_VERDICT A306RefuteCutFreeCountingObligation = MISSING_LOG
+------------------------------------------------------------------------------
+MODULE A307CutFreeWindowWidthSharp
+  source      UNRESOLVED
+  log         MISSING_LOG  expected=/root/langtonsant/research/gate-logs-2026-12-10-round35/A307CutFreeWindowWidthSharp.log
+  declaration ABSENT
+  def:Prop    none
+  witnesses   none
+  BASIS (EXIT=absent(declared), printed=MISSING/None, inhabited_witness=0(axiom_free=0))
+  ! MISSING_LOG module=A307CutFreeWindowWidthSharp expected=research/gate-logs-2026-12-10-round35/A307CutFreeWindowWidthSharp.log alt=research/gate-logs-2026-12-10-round35/A307CutFreeWindowWidthSharp.lean.log (no log bytes in this archive; nothing was audited on the printed/targets axis; a missing record is never back-filled)
+  ! SOURCE_UNRESOLVED (no manifest path, no declaration path, no search hit)
+  ! NO_DECLARATION no `<M>.summary` and no `<M>.lean.summary` in research/gate-logs-2026-12-10-round35, scratch-codex/persist-a-width, scratch-codex/persist-b, scratch-codex/persist-bprime, scratch-codex/persist-c, scratch-codex/persist-d (both spellings are tried, as for the log)
+  MODULE_VERDICT A307CutFreeWindowWidthSharp = MISSING_LOG
+------------------------------------------------------------------------------
+MODULE S113LayerTableMinimalPeriodSelfContained
+  source      scratch-codex/persist-b/S113LayerTableMinimalPeriodSelfContained.lean  md5=25adef0a1839b1ddda944f88861c56f9  [manifest(scratch-codex/persist-b/S113LayerTableMinimalPeriodSelfContained.lean)]
+  log         research/gate-logs-2026-12-10-round35/S113LayerTableMinimalPeriodSelfContained.lean.log  size=1036 md5=228423dac51cb5b24c947feebdb99268
+  printed     7  = 4 `depends on axioms` + 3 `does not depend on any axioms`
+  zero_axiom  3 of 7 rows (rounded to `[]`)
+  naive_count 4  <-- the round-30 defect; it cannot see zero-axiom rows (under by 3)
+  sorryAx     0  (log bytes only)
+  targets     7  (`^#print axioms` in de-commented source; theorems=7)
+  declaration research/gate-logs-2026-12-10-round35/S113LayerTableMinimalPeriodSelfContained.summary  [decl-dir(research/gate-logs-2026-12-10-round35)] exit_spelling=EXIT:
+  def:Prop    none
+  DEF_PROP all=0 bare=0 fake=0  <- recounted, never declared
+  DEF_PROP_DETAIL all=0 = param_real=0 + bare_real=0 + fake=0 (fake_param=0)
+  witnesses   none
+  BASIS (EXIT=0(declared), printed=7/7, inhabited_witness=0(axiom_free=0))
+  ! WITNESS_ABSENT no inhabited-witness row in the log (non-vacuity not shown by this record)
+  VERDICT_INPUT fake_obligation=0 -> none
+  VERDICT_INPUT stated_obligation=0 -> none
+  MODULE_VERDICT S113LayerTableMinimalPeriodSelfContained = PASS_PARTIAL
+------------------------------------------------------------------------------
+MODULE Round145RankUsedStrictIncrease
+  source      scratch-codex/persist-c/Round145RankUsedStrictIncrease.lean  md5=5b4235c8e203e5e7466a7b0dc3fe6709  [manifest(scratch-codex/persist-c/Round145RankUsedStrictIncrease.lean)]
+  log         MISSING_LOG  expected=/root/langtonsant/research/gate-logs-2026-12-10-round35/Round145RankUsedStrictIncrease.log
+  targets     19  (`^#print axioms` in de-commented source; theorems=19)
+  declaration ABSENT
+  def:Prop    r145_blank_unbounded_open(bare)
+  DEF_PROP all=1 bare=1 fake=0  <- recounted, never declared
+  DEF_PROP_DETAIL all=1 = param_real=0 + bare_real=1 + fake=0 (fake_param=0)
+  witnesses   none
+  BASIS (EXIT=absent(declared), printed=MISSING/19, inhabited_witness=0(axiom_free=0))
+  ! MISSING_LOG module=Round145RankUsedStrictIncrease expected=research/gate-logs-2026-12-10-round35/Round145RankUsedStrictIncrease.log alt=research/gate-logs-2026-12-10-round35/Round145RankUsedStrictIncrease.lean.log (no log bytes in this archive; nothing was audited on the printed/targets axis; a missing record is never back-filled)
+  ! NO_DECLARATION no `<M>.summary` and no `<M>.lean.summary` in research/gate-logs-2026-12-10-round35, scratch-codex/persist-a-width, scratch-codex/persist-b, scratch-codex/persist-bprime, scratch-codex/persist-c, scratch-codex/persist-d (both spellings are tried, as for the log)
+  VERDICT_INPUT fake_obligation=0 -> none
+  VERDICT_INPUT stated_obligation=1 -> FLAG only, verdict unchanged
+  * FLAG DEF_PROP_STATED n=1 parameterised=[] bare=['r145_blank_unbounded_open'] (real `def ... : Prop` statements: a FLAG only, verdict UNCHANGED -- an unasserted obligation is the record being honest about what it did not prove, not a fitness defect; DEF_PROP all=1 bare=1 fake=0)
+  MODULE_VERDICT Round145RankUsedStrictIncrease = MISSING_LOG
+------------------------------------------------------------------------------
+MODULE CaseI99Family19Q9ClauseTable
+  source      UNRESOLVED
+  log         MISSING_LOG  expected=/root/langtonsant/research/gate-logs-2026-12-10-round35/CaseI99Family19Q9ClauseTable.log
+  declaration ABSENT
+  def:Prop    none
+  witnesses   none
+  BASIS (EXIT=absent(declared), printed=MISSING/None, inhabited_witness=0(axiom_free=0))
+  ! MISSING_LOG module=CaseI99Family19Q9ClauseTable expected=research/gate-logs-2026-12-10-round35/CaseI99Family19Q9ClauseTable.log alt=research/gate-logs-2026-12-10-round35/CaseI99Family19Q9ClauseTable.lean.log (no log bytes in this archive; nothing was audited on the printed/targets axis; a missing record is never back-filled)
+  ! SOURCE_UNRESOLVED (no manifest path, no declaration path, no search hit)
+  ! NO_DECLARATION no `<M>.summary` and no `<M>.lean.summary` in research/gate-logs-2026-12-10-round35, scratch-codex/persist-a-width, scratch-codex/persist-b, scratch-codex/persist-bprime, scratch-codex/persist-c, scratch-codex/persist-d (both spellings are tried, as for the log)
+  MODULE_VERDICT CaseI99Family19Q9ClauseTable = MISSING_LOG
+------------------------------------------------------------------------------
+MODULE BP149VoltageBinomialTotal
+  source      UNRESOLVED
+  log         MISSING_LOG  expected=/root/langtonsant/research/gate-logs-2026-12-10-round35/BP149VoltageBinomialTotal.log
+  declaration ABSENT
+  def:Prop    none
+  witnesses   none
+  BASIS (EXIT=absent(declared), printed=MISSING/None, inhabited_witness=0(axiom_free=0))
+  ! MISSING_LOG module=BP149VoltageBinomialTotal expected=research/gate-logs-2026-12-10-round35/BP149VoltageBinomialTotal.log alt=research/gate-logs-2026-12-10-round35/BP149VoltageBinomialTotal.lean.log (no log bytes in this archive; nothing was audited on the printed/targets axis; a missing record is never back-filled)
+  ! SOURCE_UNRESOLVED (no manifest path, no declaration path, no search hit)
+  ! NO_DECLARATION no `<M>.summary` and no `<M>.lean.summary` in research/gate-logs-2026-12-10-round35, scratch-codex/persist-a-width, scratch-codex/persist-b, scratch-codex/persist-bprime, scratch-codex/persist-c, scratch-codex/persist-d (both spellings are tried, as for the log)
+  MODULE_VERDICT BP149VoltageBinomialTotal = MISSING_LOG
+------------------------------------------------------------------------------
+MODULE CaseI100Family20Prefix
+  source      UNRESOLVED
+  log         MISSING_LOG  expected=/root/langtonsant/research/gate-logs-2026-12-10-round35/CaseI100Family20Prefix.log
+  declaration ABSENT
+  def:Prop    none
+  witnesses   none
+  BASIS (EXIT=absent(declared), printed=MISSING/None, inhabited_witness=0(axiom_free=0))
+  ! MISSING_LOG module=CaseI100Family20Prefix expected=research/gate-logs-2026-12-10-round35/CaseI100Family20Prefix.log alt=research/gate-logs-2026-12-10-round35/CaseI100Family20Prefix.lean.log (no log bytes in this archive; nothing was audited on the printed/targets axis; a missing record is never back-filled)
+  ! SOURCE_UNRESOLVED (no manifest path, no declaration path, no search hit)
+  ! NO_DECLARATION no `<M>.summary` and no `<M>.lean.summary` in research/gate-logs-2026-12-10-round35, scratch-codex/persist-a-width, scratch-codex/persist-b, scratch-codex/persist-bprime, scratch-codex/persist-c, scratch-codex/persist-d (both spellings are tried, as for the log)
+  MODULE_VERDICT CaseI100Family20Prefix = MISSING_LOG
+------------------------------------------------------------------------------
+TABLE (round 35)
+  A306RefuteCutFreeCountingObligation    MISSING_LOG   exit=-        printed=MISSING   targets=-     zero_ax=0   naive=0   defProp=0(param=0 bare=0 fake=0) witness=0(afree=0) md5ok=n/a
+  A307CutFreeWindowWidthSharp            MISSING_LOG   exit=-        printed=MISSING   targets=-     zero_ax=0   naive=0   defProp=0(param=0 bare=0 fake=0) witness=0(afree=0) md5ok=n/a
+  S113LayerTableMinimalPeriodSelfContained PASS_PARTIAL  exit=0        printed=7         targets=7     zero_ax=3   naive=4   defProp=0(param=0 bare=0 fake=0) witness=0(afree=0) md5ok=yes
+  Round145RankUsedStrictIncrease         MISSING_LOG   exit=-        printed=MISSING   targets=19    zero_ax=0   naive=0   defProp=1(param=0 bare=1 fake=0) witness=0(afree=0) md5ok=n/a
+  CaseI99Family19Q9ClauseTable           MISSING_LOG   exit=-        printed=MISSING   targets=-     zero_ax=0   naive=0   defProp=0(param=0 bare=0 fake=0) witness=0(afree=0) md5ok=n/a
+  BP149VoltageBinomialTotal              MISSING_LOG   exit=-        printed=MISSING   targets=-     zero_ax=0   naive=0   defProp=0(param=0 bare=0 fake=0) witness=0(afree=0) md5ok=n/a
+  CaseI100Family20Prefix                 MISSING_LOG   exit=-        printed=MISSING   targets=-     zero_ax=0   naive=0   defProp=0(param=0 bare=0 fake=0) witness=0(afree=0) md5ok=n/a
+------------------------------------------------------------------------------
+DEF_PROP (round-35 axis: fake is a VERDICT INPUT, stated is a FLAG)
+DEF_PROP_ITEM module=A306RefuteCutFreeCountingObligation    DEF_PROP all=0 bare=0 fake=0
+DEF_PROP_ITEM module=A307CutFreeWindowWidthSharp            DEF_PROP all=0 bare=0 fake=0
+DEF_PROP_ITEM module=S113LayerTableMinimalPeriodSelfContained DEF_PROP all=0 bare=0 fake=0
+DEF_PROP_ITEM module=Round145RankUsedStrictIncrease         DEF_PROP all=1 bare=1 fake=0
+DEF_PROP_ITEM module=CaseI99Family19Q9ClauseTable           DEF_PROP all=0 bare=0 fake=0
+DEF_PROP_ITEM module=BP149VoltageBinomialTotal              DEF_PROP all=0 bare=0 fake=0
+DEF_PROP_ITEM module=CaseI100Family20Prefix                 DEF_PROP all=0 bare=0 fake=0
+DEF_PROP all=1 bare=1 fake=0
+DEF_PROP_MANIFEST_DETAIL all=1 = param_real=0 + bare_real=1 + fake=0 (fake_param=0); fake is a `:= True` placeholder, never an open question
+DEF_PROP_VERDICT_SPLIT fake_verdict_input=0 stated_flag_input=1 (fake -> PASS_PARTIAL; stated -> FLAG, verdict unchanged)
+FLAG_ITEM module=Round145RankUsedStrictIncrease DEF_PROP_STATED n=1 parameterised=[] bare=['r145_blank_unbounded_open'] (real `def ... : Prop` statements: a FLAG only, verdict UNCHANGED -- an unasserted obligation is the record being honest about what it did not prove, not a fitness defect; DEF_PROP all=1 bare=1 fake=0)
+------------------------------------------------------------------------------
+ARCHIVE_COMPLETENESS
+MISSING_LOG_ITEM module=A306RefuteCutFreeCountingObligation expected=research/gate-logs-2026-12-10-round35/A306RefuteCutFreeCountingObligation.log alt=research/gate-logs-2026-12-10-round35/A306RefuteCutFreeCountingObligation.lean.log
+MISSING_LOG_ITEM module=A307CutFreeWindowWidthSharp expected=research/gate-logs-2026-12-10-round35/A307CutFreeWindowWidthSharp.log alt=research/gate-logs-2026-12-10-round35/A307CutFreeWindowWidthSharp.lean.log
+MISSING_LOG_ITEM module=Round145RankUsedStrictIncrease expected=research/gate-logs-2026-12-10-round35/Round145RankUsedStrictIncrease.log alt=research/gate-logs-2026-12-10-round35/Round145RankUsedStrictIncrease.lean.log
+MISSING_LOG_ITEM module=CaseI99Family19Q9ClauseTable expected=research/gate-logs-2026-12-10-round35/CaseI99Family19Q9ClauseTable.log alt=research/gate-logs-2026-12-10-round35/CaseI99Family19Q9ClauseTable.lean.log
+MISSING_LOG_ITEM module=BP149VoltageBinomialTotal expected=research/gate-logs-2026-12-10-round35/BP149VoltageBinomialTotal.log alt=research/gate-logs-2026-12-10-round35/BP149VoltageBinomialTotal.lean.log
+MISSING_LOG_ITEM module=CaseI100Family20Prefix expected=research/gate-logs-2026-12-10-round35/CaseI100Family20Prefix.log alt=research/gate-logs-2026-12-10-round35/CaseI100Family20Prefix.lean.log
+MISSING_LOG=6
+MISSING_LOG_MODULES=['A306RefuteCutFreeCountingObligation', 'A307CutFreeWindowWidthSharp', 'Round145RankUsedStrictIncrease', 'CaseI99Family19Q9ClauseTable', 'BP149VoltageBinomialTotal', 'CaseI100Family20Prefix']
+RECORD_COMPLETE=no
+AGGREGATE_7: all_pass=0 partial=1 rejected=6 failed=0
+GATE_VERDICT=REJECTED_PRESENT
+------------------------------------------------------------------------------
+EXTRA_SUBJECTS_PRESENT_NOT_IN_MANIFEST=1 ['S113LayerTableMinimalPeriodSelfContained.lead-recompile']
+  S113LayerTableMinimalPeriodSelfContained.lead-recompile REJECTED      exit=-        printed=7         targets=-     zero_ax=3   naive=4   defProp=0(param=0 bare=0 fake=0) witness=0(afree=0) md5ok=n/a
+------------------------------------------------------------------------------
+INPUT_SNAPSHOT (5 files consulted; re-verify with md5sum):
+  9f73a1c17b3164caf303d679c4d04c91  research/gate-logs-2026-12-10-round35/S113LayerTableMinimalPeriodSelfContained.lead-recompile.log
+  228423dac51cb5b24c947feebdb99268  research/gate-logs-2026-12-10-round35/S113LayerTableMinimalPeriodSelfContained.lean.log
+  67aa554ddcc1fa0f3be960948f65866f  research/gate-logs-2026-12-10-round35/S113LayerTableMinimalPeriodSelfContained.summary
+  25adef0a1839b1ddda944f88861c56f9  scratch-codex/persist-b/S113LayerTableMinimalPeriodSelfContained.lean
+  5b4235c8e203e5e7466a7b0dc3fe6709  scratch-codex/persist-c/Round145RankUsedStrictIncrease.lean
+INPUT_SNAPSHOT_MD5=7ed9bc8fb941eb13fcc66f3dcd05eb37
+------------------------------------------------------------------------------
+AST_AUDIT tool=scripts/gate_round35.py md5=4a5348a662455fe9972ee3b43baa1a8d lines=3261 bytes=150987
+AST_AUDIT_LINES_RULE: lines = count of `\n` BYTES = `wc -l` (round 34 printed 3262 here, from `len(src.split(chr(10)))`)
+AST_AUDIT_PARSED=True SUBPROCESS_IMPORTED=False NETWORK_IMPORTS=none
+AST_AUDIT_SUBPROCESS_CALLS=0 AST_AUDIT_OUTSIDE_COMPILE_HELPER=0 (0/0 is the only acceptable answer)
+AST_AUDIT_CONTROLLED_EXCEPTION=none (there is no exception: this tool never imports `subprocess` at all, so it cannot start a compiler even by accident)
+AST_AUDIT_NETWORK=none (no socket/urllib/http/requests/ssl import; every input is a local file)
+SCOPE: byte-level audit of a gate RECORD. Nothing was compiled; no theorem is claimed true; no `.olean` was consulted; the Lead's transcribed numbers are never reused -- every count on this page was re-derived from bytes by this run.
+LEDGER_NOTE: line counts a human copied are checkable only by `--ledger-remeasure`; this audit does not re-measure the source line counts of modules, it audits records.
+EXIT=1
+
+----------------------------------------------------------------------
+$ python3 scripts/gate_round35.py --fix-move --round 35 --manifest <7 round-35 module names>
+----------------------------------------------------------------------
+FIX_MOVE_MODE=DRY_RUN (default; pass --apply to move)
+FIX_MOVE archive=research/gate-logs-2026-12-10-round35 dry_run=True subjects=7
+ARCHIVE_ENTRIES=6
+MOVE_ELIGIBLE=1
+  WOULD_MOVE S113LayerTableMinimalPeriodSelfContained.lead-recompile.log -> research/gate-logs-2026-12-10-round35/_misfiled/S113LayerTableMinimalPeriodSelfContained.lead-recompile.log md5=9f73a1c17b3164caf303d679c4d04c91 BYTES_PRESERVED=yes
+MISFILED_REMAINING=1 (dry run: nothing was moved, so this is the same as MOVE_ELIGIBLE)
+DIR_DIGEST_BEFORE=79303fa2d430f6f1d16576d291bfcf74
+DIR_DIGEST_AFTER =79303fa2d430f6f1d16576d291bfcf74
+DIR_UNCHANGED=yes
+FIX_MOVE_RULE: run this command twice; the second run must print MOVE_ELIGIBLE=0 and the same DIR_DIGEST_AFTER; a DRY_RUN must print DIR_UNCHANGED=yes as well
+EXIT=0
+
+----------------------------------------------------------------------
+$ cat /tmp/ledger35.txt   # the ledger used by the next call
+----------------------------------------------------------------------
+# path  expected_lines
+scripts/gate_round35.py 3261
+scratch-codex/persist-a-width/A304CutFreeClosedFormEight.lean 500
+scratch-codex/persist-b/S113LayerTableMinimalPeriodSelfContained.lean
+
+----------------------------------------------------------------------
+$ python3 scripts/gate_round35.py --ledger-remeasure --manifest /tmp/ledger35.txt
+----------------------------------------------------------------------
+LEDGER_MANIFEST path=../../tmp/ledger35.txt entries=3
+ROUND_RESOLVED=35 (source=default)
+LEDGER_REMEASURE files=3
+LEDGER_RULE: lines = newline BYTES (`wc -l`); `expected` comes from the ledger, never from the file; expected=- means the ledger did not state a count
+LEDGER_SCOPE: --ledger-remeasure reads BYTES ONLY: newline count (`wc -l` semantics), byte size and md5.  It is a transcription check, never a mathematical one: no file measured here is evidence for any theorem.
+scripts/gate_round35.py lines=3261 expected=3261 md5=4a5348a662455fe9972ee3b43baa1a8d MATCH
+  ledger_bytes=150987 delta=+0
+scratch-codex/persist-a-width/A304CutFreeClosedFormEight.lean lines=441 expected=500 md5=a3c91201954d524d31eb50b8bbd9eb1b MISMATCH
+  ledger_bytes=20438 delta=-59
+scratch-codex/persist-b/S113LayerTableMinimalPeriodSelfContained.lean lines=195 expected=- md5=25adef0a1839b1ddda944f88861c56f9 NO_EXPECTED
+  ledger_bytes=9570 delta=n/a
+LEDGER_MATCH=1
+LEDGER_NO_EXPECTED=1 (informational; not a mismatch)
+LEDGER_MISMATCH=1
+LEDGER_VERDICT=MISMATCH
+EXIT=1
+
+----------------------------------------------------------------------
+$ cp -r research/gate-logs-2026-12-10-round35 /tmp/fix35
+$ python3 scripts/gate_round35.py --fix-move --archive /tmp/fix35  \
+      --manifest <7 round-35 module names> --min-age 0
+----------------------------------------------------------------------
+FIX_MOVE_MODE=DRY_RUN (default; pass --apply to move)
+FIX_MOVE archive=../../tmp/fix35 dry_run=True subjects=7
+ARCHIVE_ENTRIES=6
+MOVE_ELIGIBLE=1
+  WOULD_MOVE S113LayerTableMinimalPeriodSelfContained.lead-recompile.log -> ../../tmp/fix35/_misfiled/S113LayerTableMinimalPeriodSelfContained.lead-recompile.log md5=9f73a1c17b3164caf303d679c4d04c91 BYTES_PRESERVED=yes
+MISFILED_REMAINING=1 (dry run: nothing was moved, so this is the same as MOVE_ELIGIBLE)
+DIR_DIGEST_BEFORE=79303fa2d430f6f1d16576d291bfcf74
+DIR_DIGEST_AFTER =79303fa2d430f6f1d16576d291bfcf74
+DIR_UNCHANGED=yes
+FIX_MOVE_RULE: run this command twice; the second run must print MOVE_ELIGIBLE=0 and the same DIR_DIGEST_AFTER; a DRY_RUN must print DIR_UNCHANGED=yes as well
+EXIT=0
+
+----------------------------------------------------------------------
+$ cp -r research/gate-logs-2026-12-10-round35 /tmp/fix35
+$ python3 scripts/gate_round35.py --fix-move --archive /tmp/fix35 --apply \
+      --manifest <7 round-35 module names> --min-age 0
+----------------------------------------------------------------------
+FIX_MOVE_MODE=APPLY
+FIX_MOVE archive=../../tmp/fix35 dry_run=False subjects=7
+ARCHIVE_ENTRIES=6
+MOVE_ELIGIBLE=1
+  MOVED S113LayerTableMinimalPeriodSelfContained.lead-recompile.log -> ../../tmp/fix35/_misfiled/S113LayerTableMinimalPeriodSelfContained.lead-recompile.log md5=9f73a1c17b3164caf303d679c4d04c91 BYTES_PRESERVED=yes
+MISFILED_REMAINING=0
+DIR_DIGEST_BEFORE=79303fa2d430f6f1d16576d291bfcf74
+DIR_DIGEST_AFTER =1e45c7235b77dbc5f2188f36c46af7ad
+DIR_UNCHANGED=NO
+FIX_MOVE_RULE: run this command twice; the second run must print MOVE_ELIGIBLE=0 and the same DIR_DIGEST_AFTER; a DRY_RUN must print DIR_UNCHANGED=yes as well
+EXIT=0
+
+----------------------------------------------------------------------
+$ cp -r research/gate-logs-2026-12-10-round35 /tmp/fix35
+$ python3 scripts/gate_round35.py --fix-move --archive /tmp/fix35 --apply \
+      --manifest <7 round-35 module names> --min-age 0
+----------------------------------------------------------------------
+FIX_MOVE_MODE=APPLY
+FIX_MOVE archive=../../tmp/fix35 dry_run=False subjects=7
+ARCHIVE_ENTRIES=6
+MOVE_ELIGIBLE=0
+MISFILED_REMAINING=0
+DIR_DIGEST_BEFORE=1e45c7235b77dbc5f2188f36c46af7ad
+DIR_DIGEST_AFTER =1e45c7235b77dbc5f2188f36c46af7ad
+DIR_UNCHANGED=yes
+FIX_MOVE_RULE: run this command twice; the second run must print MOVE_ELIGIBLE=0 and the same DIR_DIGEST_AFTER; a DRY_RUN must print DIR_UNCHANGED=yes as well
+EXIT=0
+
+----------------------------------------------------------------------
+real archive contents AFTER every command above (proves nothing moved):
+----------------------------------------------------------------------
+a304_transport_reuse.py
+LEAD_INDEPENDENT_CHECK.md
+README.md
+S113LayerTableMinimalPeriodSelfContained.lead-recompile.log
+S113LayerTableMinimalPeriodSelfContained.lean.log
+S113LayerTableMinimalPeriodSelfContained.summary
+
+SCOPE: this tool compiled nothing, ran no Lean, consulted no .olean as
+evidence, and decides no mathematics.  'PASS' below means 'the archived
+record is internally consistent and auditable', never 'the theorem is
+true'.  The tool itself never starts a process (AST_AUDIT_SUBPROCESS_CALLS=0)
+and does no network I/O (NETWORK_IMPORTS=none).

@@ -1,0 +1,27 @@
+------------------------------------------------------------------------------
+MODULE S113LayerTableMinimalPeriodSelfContained
+  source      scratch-codex/persist-b/S113LayerTableMinimalPeriodSelfContained.lean  md5=25adef0a1839b1ddda944f88861c56f9  [search(scratch-codex)]
+  log         research/gate-logs-2026-12-10-round35/S113LayerTableMinimalPeriodSelfContained.lean.log  size=1036 md5=228423dac51cb5b24c947feebdb99268
+  printed     7  = 4 `depends on axioms` + 3 `does not depend on any axioms`
+  zero_axiom  3 of 7 rows (rounded to `[]`)
+  naive_count 4  <-- the round-30 defect; it cannot see zero-axiom rows (under by 3)
+  sorryAx     0  (log bytes only)
+  targets     7  (`^#print axioms` in de-commented source; theorems=7)
+  declaration research/gate-logs-2026-12-10-round35/S113LayerTableMinimalPeriodSelfContained.summary  [decl-dir(research/gate-logs-2026-12-10-round35)] exit_spelling=EXIT:
+  def:Prop    none
+  DEF_PROP all=0 bare=0 fake=0  <- recounted, never declared
+  DEF_PROP_DETAIL all=0 = param_real=0 + bare_real=0 + fake=0 (fake_param=0)
+  witnesses   s113_dirOf_evals=[], s113_layerTable_matrix=[], s113_period_one_impossible=[]  [0-axiom AND structurally inhabited]
+  WITNESS_STRUCT candidates=3 zero_axiom=3 (TYPE-read, not name-read)
+  WITNESS_CAND line=93    axiom_free=True  kinds=closed_eval                  name=s113_dirOf_evals
+    type=s100_dirOf 0 = .north ∧ s100_dirOf 1 = .east ∧ s100_dirOf 2 = .south ∧ s100_dirOf 3 = .west
+  WITNESS_CAND line=104   axiom_free=True  kinds=exists_head                  name=s113_period_one_impossible
+    type=∃ N, s100_dirOf (N + 1) ≠ s100_dirOf N
+  WITNESS_CAND line=166   axiom_free=True  kinds=closed_eval                  name=s113_layerTable_matrix
+    type=[s113_layerTable_reduced 0 0, s113_layerTable_reduced 0 1, s113_layerTable_reduced 1 0, s113_layerTable_reduced 1 1, s113_layerTable_reduced 2 0, s113
+  WITNESS_NAME_ONLY_RECLASSIFIED n=0 names=[] (the legacy name regex matched, but the TYPE states no inhabitant or the row is not 0-axiom: NOT counted)
+  WITNESS_STRUCT_ONLY_RECLASSIFIED n=3 names=['s113_dirOf_evals', 's113_layerTable_matrix', 's113_period_one_impossible'] (structurally inhabited at 0 axioms, no witness word in the name: NOW counted)
+  BASIS (EXIT=0(declared), printed=7/7, inhabited_witness=3(axiom_free=3))
+  VERDICT_INPUT fake_obligation=0 -> none
+  VERDICT_INPUT stated_obligation=0 -> none
+  MODULE_VERDICT S113LayerTableMinimalPeriodSelfContained = PASS

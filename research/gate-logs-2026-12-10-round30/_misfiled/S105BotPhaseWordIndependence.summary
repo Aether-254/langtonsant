@@ -1,0 +1,74 @@
+S105BotPhaseWordIndependence -- Lead gate, round 30
+==================================================
+GATE_TOOL=manual-by-lead
+module:   scratch-codex/persist-b/S105BotPhaseWordIndependence.lean
+lines:    212
+md5:      d0baa9e4302f732ac17428c20acce790
+lane:     round-30 P3 (pi / aeon/deepseek-v4-pro)
+gated:    2026-12-10 09:1x (+08:00), recompiled by Lead
+
+EXIT=0
+printed=11/total=11
+def:Prop=0          (no `def ... : Prop` at all; s105_botLayerOf/s105_botCount/s105_wA are data)
+private=0
+sorryAx_in_log=0
+axiom_decl=0
+md5 stable: yes
+
+per-theorem #print axioms (Lead's own run; identical to the lane's table)
+--------------------------------------------------------------------------
+s105_botLayer_eq_botLayerOf        []                          <-- `rfl`
+s105_botPhaseCount_eq_botCount     []                          <-- `rfl`
+s105_botPhaseCount_congr_arcMult   []                          <-- unfold + rw, DEFINITIONAL
+s105_botLayerOf_perm               [propext, Quot.sound]       <-- real List proof
+s105_botCount_perm                 [propext, Quot.sound]       <-- real List proof
+s105_botPhaseCount_perm            [propext, Quot.sound]       <-- real List proof
+s105_wA_botPhase                   []                          <-- decide on a closed-form word
+s105_wA_decides_one                []                          <-- decide
+s105_wA_not_decides_two            []                          <-- decide
+s105_m_dependence                  []                          <-- from the two above
+s105_exists_word_decides           []                          <-- inhabited witness
+
+VERDICT: PASS_PARTIAL
+----------------------
+The audit axes are clean: 11/11 printed, 0 private, 0 `def:Prop`, 0 sorryAx, and the two
+`#print LangtonsAnt.S102.s102_*` lines show the definitions came from S102 by import, not by a
+renamed copy. S102's source is byte-unchanged (`e82d1d12...`); the lane added only
+`S102BotOccupiedArcWordDecision.olean` (needed for the import, produced with `lean -o`, NOT
+`lake build`).
+
+WHERE THE PARTIAL IS
+--------------------
+1. The headline theorem is DEFINITIONAL. `s102_botPhaseCount` (S102:145) is defined as
+   `((s102_arcMult P w).filter (·.1 = s102_botLayer P w)).length`, so "equal arc records give
+   equal phase counts" is `unfold; rw [h]` -- it cannot fail. This is the S98 `rw`-twice shape,
+   and the campaign's named failure mode. The file is HONEST about it ("This is literally the
+   S102 definition", header l.28-30), which is why this is a PARTIAL and not a rejection:
+   disclosure of a definitional result is not inflation.
+2. Five of eleven theorems are `decide` on one closed-form word (`s105_wA`), and
+   `s105_m_dependence` is satisfied by the definition alone: `s102_decides m P w` is *defined*
+   as `s102_botPhaseCount P w = m`, so "depends on m" is true of any count. The docstring's
+   further sentence -- "hence `BotOccupied` ... is not a function of `w` alone at fixed `P`" --
+   does NOT follow, because `BotOccupied` takes `m` as an argument; this sentence is the one
+   overreach in the file and must not be quoted.
+3. What IS new and non-trivial: `s105_botLayerOf_perm` / `s105_botCount_perm` /
+   `s105_botPhaseCount_perm` -- `List.Perm` invariance of `foldl min` (with the min-commutativity
+   witness) and of the filtered length. Three real List proofs, `[propext, Quot.sound]`. The
+   honest content: the phase count is a MULTISET statistic of the arc record, not an order
+   statistic.
+
+THE LEAD'S OWN ERROR, RECORDED
+------------------------------
+The round-30 P3 brief asked for an `∃` pair with "same arcMult, same popcount, different
+`s102_botPhaseCount`". Given S102:145 that ask is UNSATISFIABLE BY CONSTRUCTION -- botPhaseCount
+is a function of arcMult, so no such pair can exist. The lane was right to refuse to fabricate
+one, and the correct reading of its result is "the Lead's Option A was ill-posed", not "a hope was
+retired by a discovery".
+
+WHAT REMAINS OPEN (the file says so itself)
+-------------------------------------------
+The informative question was never "is botPhaseCount a function of arcMult" (it is, definitionally)
+but "is there a CHEAPER summary than arcMult -- popcount, sign counts, the layer-set -- that
+decides it". Header l.70-73: "'BotOccupied is a function of the word' is true *via* the arc
+record, not via anything simpler like popcount alone." That is exactly the campaign's open degree
+of freedom and it is untouched.

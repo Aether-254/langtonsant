@@ -1,0 +1,11 @@
+FILE=CaseI95EighteenthFamilyPrefix.lean ROUND=31 LANE=P7
+GATE_TOOL=manual-by-lead
+EXIT=0 lines=891 targets=35 printed=35 zero_axiom=3 err=0 warn=0 memcap=0 sorryAx=0 ofReduceBool=0 defProp=3 private=0 custom_axiom=0
+MD5=9534d5dbcbf5d8a26d687ef4660c702b (before == after)
+AXIOM_SETS=[propext] / [propext, Quot.sound] / [propext, Classical.choice, Quot.sound] / none
+CHOICE_ROWS=18  -- 18 of 35 theorems inherit Classical.choice through omega over Int/Nat. Standard
+  core axiom, NOT a custom axiom, but recorded: the campaign prefers choice-free where reachable.
+DEF_PROP_ROWS=3 -- caseI95_step_open, caseI95_no_drift_open, caseI95_q8_full_linear_excess_open,
+  all bare Props (assembly obligations), correctly NOT counted as theorems.
+VERDICT=PASS (prefix layer only). Family 18 is NOT proved and must not enter the family ledger.
+pred95_clause_count counts clauses; the file itself says "count, not completeness".

@@ -1,0 +1,24 @@
+'LangtonsAnt.BP137.residueClass_cases' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP137.even_class_halves' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP137.odd_class_halves' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP137.baseBound_even' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP137.baseBound_odd' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP137.midpoints_coincide_even' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP137.upperMidpoint_odd' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP137.residueSharpBound_eq_base_of_attaining' depends on axioms: [propext]
+'LangtonsAnt.BP137.residueSharpBound_eq_base_add_one_of_off' depends on axioms: [propext]
+'LangtonsAnt.BP137.residueSharpBound_eq_base_iff' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP137.residueSharpBound_eq_base_add_one_iff' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP137.not_attaining_iff' does not depend on any axioms
+'LangtonsAnt.BP137.baseBound_le_tailVoltageMax' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BP137.residueSharpBound_le_tailVoltageMax' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BP137.residueSharpBound_base_iff_word' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP137.residueSharpBound_strict_iff_word' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP137.even_class_strict_iff' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP137.odd_class_strict_iff' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP137.bp137_master' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BP137.witness_even_attains' does not depend on any axioms
+'LangtonsAnt.BP137.witness_even_strict' does not depend on any axioms
+'LangtonsAnt.BP137.witness_odd_attains' does not depend on any axioms
+'LangtonsAnt.BP137.witness_odd_strict' does not depend on any axioms
+'LangtonsAnt.BP137.standard_highway_residue' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,16 @@
+'LangtonsAnt.BP143.bp143_mono_count_no_strict_descent' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP143.bp143_pvUpTo_mono' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP143.bp143_pvUpTo_no_strict_descent' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP143.bp143_Q_eq_totalRight_sub_totalLeft' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP143.bp143_witness_vals' does not depend on any axioms
+'LangtonsAnt.BP143.bp143_Q_not_monotone' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP143.bp143_Q_has_strict_descent' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP143.bp143_Q_le_N' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP143.bp143_Q_ge_negN' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP143.bp143_Q_upper_tight' does not depend on any axioms
+'LangtonsAnt.BP143.bp143_Q_lower_tight' does not depend on any axioms
+'LangtonsAnt.BP143.bp143_bounds_tight' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP143.bp143_everActive_false_of_pvUpTo_zero' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP143.bp143_Q_ne_zero_implies_pvUpTo_pos' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP143.bp143_separation' does not depend on any axioms
+'LangtonsAnt.BP143.bp143_master' depends on axioms: [propext, Quot.sound]

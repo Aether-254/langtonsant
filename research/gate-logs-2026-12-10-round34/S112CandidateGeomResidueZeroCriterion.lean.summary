@@ -1,0 +1,97 @@
+# S112 — Front B · P4 · residue-0 criterion for `candidateGeom` (exact; sufficiency FALSE)
+
+File: `scratch-codex/persist-b/S112CandidateGeomResidueZeroCriterion.lean`
+Owner lane: P4 · Front B.  Only this file, this `.summary`, and the sibling
+`.log` were created/modified.
+
+## 1. Independent enumeration (python3, out of kernel)
+
+Simulated `LangtonsAnt.turn`/`move`/`wordTrace` bit-by-bit (`false`=right,
+`true`=left), enumerating all `2^P` words of length `P` (the source reads `w`
+on `[0, P)`):
+
+| P | total | cg=true | even words | even & cg | even & NOT cg | zero-drift among even-not-cg |
+|---:|---:|---:|---:|---:|---:|---:|
+| 4  | 16     | 6       | 8          | 6         | 2             | 2 (all) |
+| 8  | 256    | 110     | 128        | 110       | 18            | 18 (all) |
+| 12 | 4096   | 1848    | 2048       | 1848      | 200           | 200 (all) |
+| 16 | 65536  | 30318   | 32768      | 30318     | 2450          | 2450 (all) |
+
+Structure: in the `P % 4 = 0` class, among even-popcount words the *only* ones
+failing `candidateGeom` are exactly the zero-drift words.  So the exact
+criterion is `popcount even ∧ wordDrift ≠ (0,0)`.
+
+## 2. What is proved (14 theorems, one `#print axioms` line each)
+
+**Main characterisation — PROVED (kernel), all `P` with `P % 4 = 0`.**
+
+1. `s112_heading_iff_even` — `(wordTrace w P).2 = .north ↔ countTrue % 2 = 0` under `P % 4 = 0` (`{propext, Quot.sound}`).
+2. `s112_heading_decide_eq` — `decide (heading north) = decide (count even)` (`{propext, Quot.sound}`).
+3. `s112_drift_nonzero_component` — `wordDrift P w ≠ (0,0) ↔ drift.1 ≠ 0 ∨ drift.2 ≠ 0` (0 axioms).
+4. `s112_candidateGeom_eq_criterion` — `candidateGeom P w = (decide even && decide drift≠0)` under `P % 4 = 0` (Bool level; `{propext, Quot.sound}`).
+5. `s112_candidateGeom_iff` — `candidateGeom P w = true ↔ count even ∧ drift ≠ (0,0)` (Prop level; `{propext, Quot.sound}`).
+6. `s112_criterion_iff` — criterion spelled with the coordinate form of the drift conjunct (`{propext}`).
+
+**Separation witnesses (both directions):**
+
+7. `s112_eval_24_mod4` — `24 % 4 = 0` (0 axioms).
+8. `s112_eval_2842_count_even` — `0x2842` at `P=24` has even popcount (`{propext}`).
+9. `s112_eval_2842_candidateGeom` — `0x2842` passes `candidateGeom` (`{propext}`).
+10. `s112_eval_zero_count_even` — all-false word has even popcount 0 (0 axioms).
+11. `s112_eval_zero_candidateGeom_false` — all-false word fails `candidateGeom` (0 axioms).
+12. `s112_even_candidateGeom_witness` — `∃ P w, P%4=0 ∧ count even ∧ candidateGeom = true` (`(24, 0x2842)`; `{propext}`).
+13. `s112_even_not_candidateGeom_witness` — `∃ P w, P%4=0 ∧ count even ∧ candidateGeom = false` (`(24, all-false)`; 0 axioms).
+14. `s112_even_not_sufficient` — `¬ (∀ P w, P%4=0 → count even → candidateGeom = true)` (0 axioms).
+
+Total: **14 theorems, 14 `#print axioms` lines** (printed == total).
+
+## 3. Sufficiency verdict for `P % 4 = 0`
+
+**假 (FALSE).**  Even popcount is *necessary* (`S103`) but **not sufficient**:
+`s112_even_not_sufficient` is a 0-axiom kernel theorem exhibiting
+`(24, fun _ => false)` — even popcount (0), north heading, zero drift.  The
+brief's "S106 的 s106_open 方向确实不成立" is corrected in the file header:
+`S106.s106_open` is the **residue-2** sufficiency, which is TRUE and closed by
+`S110.s110_candidateGeom_of_residue2_odd`.  What fails is the **residue-0**
+analogue, recorded here as the negative result above.
+
+## 4. What this does NOT license
+
+- `S87.survivorComplete 24 12 survivors24` (OPEN) and
+  `∀ w, ¬ ConsistentWord 24 w` / `s93_no_consistent_word_24` (OPEN) are not
+  mentioned or assumed.
+- `HighwayConjecture` / `Period104Conjecture` (OPEN) untouched.
+- Phase conjuncts `phaseOk`/`checkConsistentWord`/`prunePrefix` beyond
+  `candidateGeom` remain positional (`S100.s100_prunePrefix_congr_positional`,
+  `S96`).
+- The drift conjunct is exact but not further closed-form: *which* even words
+  have zero drift is not characterised (zero-drift-even census `2,18,200,2450`
+  reported only).  The `2^P` enumeration stays exponential; this lane removes
+  the heading-walk factor inside `candidateGeom`, not the drift enumeration.
+
+## 5. Gate result
+
+- EXIT = 0; 0 errors; 0 warnings (with `-DwarningAsError=true`); no memory-cap.
+- `sorryAx = 0`, `Lean.ofReduceBool = 0`, `trustCompiler = 0`.
+- 0 custom `axiom`, 0 `private theorem`, 0 `native_decide`, 0 `sorry`/`admit`,
+  0 `unsafe`, 0 `implemented_by`, 0 `opaque`.
+- `Classical.choice` in log: **0** (symbolic theorems are `{propext, Quot.sound}` only).
+- `def : Prop` = **0**.  The one `def` is `s112_criterion : ... → Bool`
+  (an explicit Bool-valued criterion, not a `Prop`, never asserted).
+- Explicit non-empty positive witness: `s112_even_candidateGeom_witness`
+  (`(24, maskWord 0x2842)`, `candidateGeom = true`, popcount even);
+  `{propext}` only (the accepted S103 profile).  Additional 0-axiom inhabiting
+  lemmas: `s112_even_not_candidateGeom_witness`, `s112_even_not_sufficient`,
+  `s112_eval_zero_candidateGeom_false`, `s112_eval_24_mod4`.
+- md5 of the `.lean`: `ba1bd81e9a99ddbebafae0c911888f00`.
+
+## 6. Answers to the commissioned questions
+
+1. **Proportion of even popcount among `candidateGeom = true`:** 1.000 for
+   `P ∈ {4,8,12,16}` (all cg-true words are even — necessity `S103`).
+2. **"Even but not candidateGeom" words:** counts `2, 18, 200, 2450`; every one
+   has drift `(0,0)`.  Structure: zero drift.
+3. **Explicit criterion:** `candidateGeom P w = true ↔ countTrue even ∧ drift ≠ (0,0)`,
+   proved for all `P` with `P % 4 = 0` (`s112_candidateGeom_iff`).
+4. **Bidirectional witnesses:** (a) `(24, 0x2842)` even & cg=true;
+   (b) `(24, all-false)` even & cg=false — so even popcount is NOT sufficient.

@@ -1,0 +1,29 @@
+=== A293WidthTenCutClassification (scratch-codex/persist-a-width) ===
+md5_before=ede5543da9e22899811157a23241bc5d md5_after=ede5543da9e22899811157a23241bc5d stable=yes
+EXIT=0 wall=0s lines=330
+errors=0 memcap=0
+forbidden_source=2
+--- #print axioms ---
+'LangtonsAnt.A293.all_true_of_list_all' depends on axioms: [propext]
+'LangtonsAnt.A293.allEightCutFree10_cut_verdict_certificate' does not depend on any axioms
+'LangtonsAnt.A293.allEightCutFree10_cut_verdict' depends on axioms: [propext]
+'LangtonsAnt.A293.n10_no_cut_one' depends on axioms: [propext]
+'LangtonsAnt.A293.n10_no_cut_two' depends on axioms: [propext]
+'LangtonsAnt.A293.n10_no_cut_three' depends on axioms: [propext]
+'LangtonsAnt.A293.n10_no_cut_four' depends on axioms: [propext]
+'LangtonsAnt.A293.n10_cut_one_witness_M' does not depend on any axioms
+'LangtonsAnt.A293.n10_cut_two_witness_M' does not depend on any axioms
+'LangtonsAnt.A293.n10_cut_three_witness_M' does not depend on any axioms
+'LangtonsAnt.A293.n10_cut_four_witness_M' does not depend on any axioms
+'LangtonsAnt.A293.exists_cut_one_witness' does not depend on any axioms
+'LangtonsAnt.A293.exists_cut_two_witness' does not depend on any axioms
+'LangtonsAnt.A293.exists_cut_three_witness' does not depend on any axioms
+'LangtonsAnt.A293.exists_cut_four_witness' does not depend on any axioms
+'LangtonsAnt.A293.allEightCutFree10_nonempty' depends on axioms: [propext]
+'LangtonsAnt.A293.n10_no_cut_one_nonvacuous' depends on axioms: [propext]
+'LangtonsAnt.A293.n10_no_cut_two_nonvacuous' depends on axioms: [propext]
+'LangtonsAnt.A293.n10_no_cut_three_nonvacuous' depends on axioms: [propext]
+'LangtonsAnt.A293.n10_no_cut_four_nonvacuous' depends on axioms: [propext]
+'LangtonsAnt.A293.cutAtM_false_of_cutFree' does not depend on any axioms
+'LangtonsAnt.A293.allEightCutFree10_cut_verdict_from_cutFree' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A293.a293_n10_cut_classification_master' depends on axioms: [propext]

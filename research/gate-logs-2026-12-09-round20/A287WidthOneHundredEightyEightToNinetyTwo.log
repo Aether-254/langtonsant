@@ -1,0 +1,26 @@
+'LangtonsAnt.A287.SC' does not depend on any axioms
+'LangtonsAnt.A287.no_spinCompatible_ninetyFive' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A287.ninetyFive_signCharge_nonzero' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A287.ninetyFive_parity_cut' depends on axioms: [propext]
+'LangtonsAnt.A287.ninetyFiveWitness' does not depend on any axioms
+'LangtonsAnt.A287.ninetyFiveWitness_matched' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A287.ninetyFiveWitness_obstruction' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A287.fortySevenFold4_cut_two' does not depend on any axioms
+'LangtonsAnt.A287.fortySevenFold4_cut_four' does not depend on any axioms
+'LangtonsAnt.A287.survivorPlusAtoms94_n8_1_cut_four_decide' does not depend on any axioms
+'LangtonsAnt.A287.survivorPlusAtoms94_n8_1_no_cut_two_decide' does not depend on any axioms
+'LangtonsAnt.A287.n188_families_distinct' does not depend on any axioms
+'LangtonsAnt.A287.fortyEightFold4_cut_two' does not depend on any axioms
+'LangtonsAnt.A287.fortyEightFold4_cut_four' does not depend on any axioms
+'LangtonsAnt.A287.survivorPlusAtoms96_n8_1_cut_four_decide' does not depend on any axioms
+'LangtonsAnt.A287.survivorPlusAtoms96_n8_1_no_cut_two_decide' does not depend on any axioms
+'LangtonsAnt.A287.n192_families_distinct' does not depend on any axioms
+'LangtonsAnt.A287.a287_n10_obstruction_shape' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A287.a287_n10_obstruction_instance' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A287.a287_n10_witness_matched_decide' does not depend on any axioms
+'LangtonsAnt.A287.a287_n10_witness_not_spinCompatible_decide' does not depend on any axioms
+'LangtonsAnt.A287.a287_n10_obstruction_instance_parity_decide' depends on axioms: [propext]
+'LangtonsAnt.A287.a287_width_ladder_extension' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A287.width188_status' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A287.width190_status' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A287.width192_status' depends on axioms: [propext, Quot.sound]

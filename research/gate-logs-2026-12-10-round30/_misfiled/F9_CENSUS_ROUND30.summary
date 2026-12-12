@@ -1,0 +1,56 @@
+fam17_witness_census_round30 -- Lead gate, round 30
+===================================================
+GATE_TOOL=manual-by-lead
+scripts/fam17_witness_census_round30.py  md5 b4496fa11790b186d52f000d952930f4  1836 lines
+research/F9_ROUND30.md                   md5 9e49cff1ff697e0922f23ab03c89174b   388 lines
+round-29 artifacts untouched (d4bdce93..., f954e906...).
+
+VERDICT: PASS
+--------------
+
+RUN BY ME, TWICE, FROM A CLEAN /tmp CWD
+---------------------------------------
+selftest : SELFTEST_PASS=789/789 (round-28 83 + round-29 116 + round-30 590 = 289 POS / 301 NEG),
+           CAUGHT=284/284 single-atom corruptions.
+full run : 609 lines; run1 md5 971492d0c7218f1ac5d06b7cd2d71d26, run2 IDENTICAL, `cmp` clean.
+           INHABITED=72/72  WEAK=0  DEAD=0  CLAUSE_MATCH=72/72  THIRD_PATH=72/72
+           SOURCE_REPLAY=72/72 (11 atoms each, from parsed definitions)
+           MECHANISM: window count = 0 and t >= 4  <=>  t = 4   (pointwise 4..200)
+           FOURTH_PATH: D=MATCH (CaseI94), B=NO-CENSUS-CLAIM (S103)
+
+Note on the digest: my stdout md5 (971492d0) differs from the lane's (2c5e658d) because the
+output PRINTS the cwd, and I ran from /tmp/f9run. Determinism therefore holds per-cwd by
+construction; a digest of this report is only comparable at the same cwd. Recorded so a future
+round does not treat the two digests as a contradiction.
+
+THE MECHANISM CERTIFICATE, AND WHERE IT STOPS
+----------------------------------------------
+`m86 t`, `(m86 t+1)//2`, `m86 t//2` and BOTH exact clause solution counts are computed at every
+integer t = 4..200 (197 points) -- "(count = 0 and t >= 4) <=> t = 4" holds 197/197 with zero set
+[4]. The all-`t >= 4` reading is the algebraic derivation, and the report labels t > 200
+UNVERIFIED at the pointwise level IN ITS OWN TEXT (measured: the phrase appears in the run output).
+"Exactly two classes need t = 5" is closed over all 72 classes x t = 4..200: the only empty cells
+at t = 4 are N/b3/B#18 and W/b2/A_m-1#16, both with counts m86 t / 2.
+
+THE CROSS-CHECK THAT MATTERS
+-----------------------------
+FOURTH_PATH binds `CaseI94ThirdFamilyWitness.lean` (md5-8 a8d864d9) to census row
+W/b2/A_m-1#16 = (5, 79, false) and independently re-derives all five atoms (o = 1, succ =
+(118, .north), advance (0,1), pred90 true, legality true) -- matching my own Lean probe of the
+same triple in this round. S103 declares no (t,L,c) and cites no case9X class, so it is reported
+NO-CENSUS-CLAIM and NEVER as a pass; its five modular identities are re-derived externally.
+
+READ-ONLY, CHECKED BY MY OWN AST PASS (not the lane's)
+------------------------------------------------------
+2 `open()` sites: (153, 'rb'), (709, 'r'). 0 subprocess/Popen/system calls. 0 imports of
+socket/urllib/requests/http.client. The cwd gate refuses to run (exit 2) when the cwd shadows
+stdlib modules -- a direct fix for round-29's /tmp/inspect.py trap, and the run output states
+which side of the trap this run is on.
+
+MUTATIONS: 9 single-site source mutations, all observable (m86 72/72, cap86 72/72, k86 4/72,
+o86 72/72, phi86 72/72, X86 12/72, c86 12/72, a86 72/72, turn 18/72; unmutated 0/72). A control
+set that can fail, as required.
+
+CEILING: census rows are TIER: EVIDENCE. An INHABITED row is never a kernel exists-statement;
+cap86 remains BFS-derived; pred90 completeness beyond t = 14 stays open; 3 of 72 classes have
+kernel inhabitants today (CaseI92, CaseI93, CaseI94).

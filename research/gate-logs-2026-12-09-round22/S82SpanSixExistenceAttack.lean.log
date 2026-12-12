@@ -1,0 +1,13 @@
+'LangtonsAnt.S82.spanSix' does not depend on any axioms
+'LangtonsAnt.S82.residualPeriodIdentity' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S82.s82_residual_iff_period_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S82.s82_residual_forces_span_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S82.s82_residual_iff_span_six_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S82.s82_span_six_gap_three_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S82.s82_span_six_growth_period_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S82.s82_span_six_layer_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S82.s82_span_six_trichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S82.s82_span_six_necessary_conditions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S82.s82_span_six_existence_decomposes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S82.s82_residual_existence_iff_period_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S82.s82_arithmetic_witnesses' does not depend on any axioms

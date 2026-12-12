@@ -1,0 +1,20 @@
+'LangtonsAnt.Round136.r136_rank_zero_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Round136.r136_rank_one_envelope_of_revisit_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Round136.r136_rank_one_envelope_of_small_horizon' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Round136.r136_rank_one_envelope_of_two_regimes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Round136.r136_rank_one_dichotomy_implies_regimes' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round136.r136_rank_one_envelope_dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Round136.r136_rank_one_counterexample_obstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Round136.r136_rank_one_envelope_of_global_revisit_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Round136.r136_rank_zero_witness' does not depend on any axioms
+'LangtonsAnt.Round136.r136_rank_one_witness' does not depend on any axioms
+'LangtonsAnt.Round136.r136_envelope_nonvacuous' does not depend on any axioms
+'LangtonsAnt.Round136.r136_rank_one_master' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,26 @@
+'LangtonsAnt.A314.a314_evOd_lengths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.A314.a314_evOd_append_one' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A314.a314_odd_prefixMatchedDec_false' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A314.a314_row_lengths_6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.A314.a314_prefRow_push6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.A314.a314_prefBlock_push6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.A314.a314_prefixMatchedDec_6_push' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.A314.a314_cutFreeBelowDec8_push' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.A314.a314_cutFreeList8_succ_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.A314.a314_cutFree8_L13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.A314.a314_deficit_L12' depends on axioms: [propext]
+'LangtonsAnt.A314.a314_deficit_L13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.A314.a314_deficit_doubling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.A314.a314_deficit_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.A314.a314_cutFree_word_L13_cutFree' does not depend on any axioms
+'LangtonsAnt.A314.a314_cut_word_L13_not_cutFree' does not depend on any axioms
+'LangtonsAnt.A314.a314_cutFree_word_L13_mem' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A314.a314_cut_word_L13_not_mem' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A314.a314_evTriples_total' does not depend on any axioms
+'LangtonsAnt.A314.a314_ev_match4_weight' does not depend on any axioms
+'LangtonsAnt.A314.a314_ev_match2_weight' does not depend on any axioms
+'LangtonsAnt.A314.a314_ev_match24_weight' does not depend on any axioms
+'LangtonsAnt.A314.a314_profile_cutBy6Only_176' does not depend on any axioms
+'LangtonsAnt.A314.a314_A312_176_recount' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A314.a314_recount_agrees' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A314.a314_honesty_boundary_holds' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,14 @@
+'LangtonsAnt.CaseI102.caseI102_a96_spec' does not depend on any axioms
+'LangtonsAnt.CaseI102.caseI102_b96_spec' does not depend on any axioms
+'LangtonsAnt.CaseI102.caseI102_class_lemmas_suffice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.CaseI102.caseI102_band1_drift_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.CaseI102.caseI102_drift_level_neutral' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.CaseI102.caseI102_witness_a96' does not depend on any axioms
+'LangtonsAnt.CaseI102.caseI102_witness_b96' does not depend on any axioms
+'LangtonsAnt.CaseI102.caseI102_witness_m96' does not depend on any axioms
+'LangtonsAnt.CaseI102.caseI102_witness_band1' does not depend on any axioms
+'LangtonsAnt.CaseI102.caseI102_witness_pred_east' does not depend on any axioms
+'LangtonsAnt.CaseI102.caseI102_witness_pred_north' does not depend on any axioms
+'LangtonsAnt.CaseI102.caseI102_witness_pred_west' does not depend on any axioms
+'LangtonsAnt.CaseI102.caseI102_witness_pred_south' does not depend on any axioms
+'LangtonsAnt.CaseI102.caseI102_band1_inhabited' does not depend on any axioms

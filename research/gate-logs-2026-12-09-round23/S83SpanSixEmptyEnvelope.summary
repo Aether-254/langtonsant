@@ -1,0 +1,21 @@
+=== LEAD GATE round23 S83SpanSixEmptyEnvelope.lean (scratch-codex/persist-b) ===
+EXIT=0 wall=2s mem_errors=0 errors=0 sorryAx=0
+axiom_lines=12 axiomfree=4
+-- axiom sets --
+      4 [propext, Quot.sound]
+      4 [propext]
+-- forbidden tokens in SOURCE (code lines only, crude) --
+16:  ## `native_decide`/`unsafe`/`implemented_by`/`Lean.ofReduceBool`)
+-- tail --
+'LangtonsAnt.S83.Candidate' does not depend on any axioms
+'LangtonsAnt.S83.Candidate_congr' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S83.checkCandidateEmpty_sound' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S83.s83_witness_length' does not depend on any axioms
+'LangtonsAnt.S83.s83_witness_masks_nodup' does not depend on any axioms
+'LangtonsAnt.S83.s83_witness_all_candidates' depends on axioms: [propext]
+'LangtonsAnt.S83.s83_witness_all_not_consistent' depends on axioms: [propext]
+'LangtonsAnt.S83.s83_candidate_witness_example_1' depends on axioms: [propext]
+'LangtonsAnt.S83.s83_candidate_witness_example_2' depends on axioms: [propext]
+'LangtonsAnt.S83.s83_not_consistent_witness_example_1' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S83.s83_not_consistent_witness_example_2' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S83.SpanSixEnvelopeEmpty' does not depend on any axioms

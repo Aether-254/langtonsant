@@ -1,0 +1,17 @@
+'LangtonsAnt.Structural99Remaining.lcap98_eq_of_ld98' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural99Remaining.lcap98_ne_of_ld98' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural99Remaining.b_emod_two_of_mod18' depends on axioms: [propext]
+'LangtonsAnt.Structural99Remaining.gcd_nine_b_eq_of_mod18' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural99Remaining.ld98_of_mod18_10' depends on axioms: [propext]
+'LangtonsAnt.Structural99Remaining.three_dvd_b_of_mod18_3' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural99Remaining.s99_band_one_cap_class' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural99Remaining.s99_band_ten_cap_class' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural99Remaining.s99_band_three_cap_class' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural99Remaining.s99_no_gcd_one' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural99Remaining.s99_no_consistent_word_even' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural99Remaining.s99_band_to_cap_class_map_complete' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural99Remaining.s99_upper_r9_master' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural99Remaining.s99_degenerate_caveat' does not depend on any axioms
+'LangtonsAnt.Structural99Remaining.witness_r9_29_10' does not depend on any axioms
+'LangtonsAnt.Structural99Remaining.witness_r9_31_11' does not depend on any axioms
+'LangtonsAnt.Structural99Remaining.witness_r9_43_17' does not depend on any axioms

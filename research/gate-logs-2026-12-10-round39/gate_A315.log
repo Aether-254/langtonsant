@@ -1,0 +1,42 @@
+'LangtonsAnt.A315.a315_prefixMatchedDec_eq_decide' does not depend on any axioms
+'LangtonsAnt.A315.a315_pm_odd_false' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A315.a315_evOd_push_take' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A315.a315_toList_push' depends on axioms: [propext]
+'LangtonsAnt.A315.a315_prefRow_push' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A315.a315_prefixMatchedDec_push_beyond' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A315.a315_prefixMatchedDec_push_of_ge12' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A315.a315_cutFreeBelowDec_push_ge12' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A315.a315_countP_double_ge12' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A315.a315_doubling_ge12' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A315.a315_census_0' depends on axioms: [propext]
+'LangtonsAnt.A315.a315_census_1' depends on axioms: [propext]
+'LangtonsAnt.A315.a315_census_2' depends on axioms: [propext]
+'LangtonsAnt.A315.a315_census_3' depends on axioms: [propext]
+'LangtonsAnt.A315.a315_census_4' depends on axioms: [propext]
+'LangtonsAnt.A315.a315_census_5' depends on axioms: [propext]
+'LangtonsAnt.A315.a315_census_6' depends on axioms: [propext]
+'LangtonsAnt.A315.a315_chunk7_false' depends on axioms: [propext]
+'LangtonsAnt.A315.a315_chunk7_true' depends on axioms: [propext]
+'LangtonsAnt.A315.a315_census_7' depends on axioms: [propext]
+'LangtonsAnt.A315.a315_census_8' depends on axioms: [propext]
+'LangtonsAnt.A315.a315_census_9' depends on axioms: [propext]
+'LangtonsAnt.A315.a315_census_10' depends on axioms: [propext]
+'LangtonsAnt.A315.a315_census_11' depends on axioms: [propext]
+'LangtonsAnt.A315.a315_census_12' depends on axioms: [propext]
+'LangtonsAnt.A315.a315_recurrence_law' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A315.a315_rec_eq_census' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A315.a315_correction_3' does not depend on any axioms
+'LangtonsAnt.A315.a315_correction_7' does not depend on any axioms
+'LangtonsAnt.A315.a315_correction_11' does not depend on any axioms
+'LangtonsAnt.A315.a315_rec_8' does not depend on any axioms
+'LangtonsAnt.A315.a315_rec_10' does not depend on any axioms
+'LangtonsAnt.A315.a315_rec_12' does not depend on any axioms
+'LangtonsAnt.A315.a315_two_paths_agree_8' depends on axioms: [propext]
+'LangtonsAnt.A315.a315_validation_three_points' depends on axioms: [propext]
+'LangtonsAnt.A315.a315_deficit_176' depends on axioms: [propext]
+'LangtonsAnt.A315.a315_rec_13' does not depend on any axioms
+'LangtonsAnt.A315.a315_rec_14' does not depend on any axioms
+'LangtonsAnt.A315.a315_census_13' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A315.a315_census_14' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A315.a315_witness_in_13' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A315.a315_witness_out_13' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,13 @@
+'LangtonsAnt.BP141.slack_eq_slackOfNorthVoltage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BP141.b141_attaining_set_mem_even' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP141.b141_attaining_set_mem_odd' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP141.b141_attaining_set_exact_even' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP141.b141_attaining_set_exact_odd' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP141.b141_attaining_set_exact' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP141.b141_slack_two_iff_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BP141.b141_slack_two_iff_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BP141.b141_slack_master_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BP141.b141_slack_master_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BP141.b141_slack_master' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BP141.b141_word_gap_unfold' does not depend on any axioms
+'LangtonsAnt.BP141.b141_abstracts_are_abstract' depends on axioms: [propext, Quot.sound]

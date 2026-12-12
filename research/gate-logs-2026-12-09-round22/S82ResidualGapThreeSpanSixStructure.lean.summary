@@ -1,0 +1,7 @@
+=== LEAD GATE round22 S82ResidualGapThreeSpanSixStructure.lean (scratch-codex/persist-b) ===
+EXIT=0 wall=9s mem_errors=0 errors=0 sorryAx=0
+print_targets=14 axiomfree=1
+     12 depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S82Struct.s82_wordB_span_ten' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S82Struct.s82_wordB_not_span_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S82Struct.s82_layer_window_numerals' does not depend on any axioms

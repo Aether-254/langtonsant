@@ -1,0 +1,20 @@
+=== LEAD GATE round23 CaseI87Fam16Q6SuccessorTable.lean (scratch-codex/persist-d) ===
+EXIT=1 wall=17s mem_errors=100 errors=101 sorryAx=0
+axiom_lines=0 axiomfree=0
+-- axiom sets --
+-- forbidden tokens in SOURCE (code lines only, crude) --
+41:Everything below is pure kernel: no `sorry`, no `axiom`, no `native_decide`, no
+42:`Lean.ofReduceBool`, no `opaque`, no `unsafe`, no `implemented_by`.  `decide` is
+-- tail --
+CaseI87Fam16Q6SuccessorTable.lean:636:8: error: (kernel) excessive memory consumption detected
+CaseI87Fam16Q6SuccessorTable.lean:708:93: error: (kernel) excessive memory consumption detected
+CaseI87Fam16Q6SuccessorTable.lean:708:104: error: (kernel) excessive memory consumption detected
+CaseI87Fam16Q6SuccessorTable.lean:708:115: error: (kernel) excessive memory consumption detected
+CaseI87Fam16Q6SuccessorTable.lean:709:62: error: (kernel) excessive memory consumption detected
+CaseI87Fam16Q6SuccessorTable.lean:710:70: error: (kernel) excessive memory consumption detected
+CaseI87Fam16Q6SuccessorTable.lean:711:68: error: (kernel) excessive memory consumption detected
+CaseI87Fam16Q6SuccessorTable.lean:726:27: error: (kernel) excessive memory consumption detected
+CaseI87Fam16Q6SuccessorTable.lean:726:27: error: (kernel) excessive memory consumption detected
+CaseI87Fam16Q6SuccessorTable.lean:732:102: error: (kernel) excessive memory consumption detected
+CaseI87Fam16Q6SuccessorTable.lean:733:61: error: (kernel) excessive memory consumption detected
+CaseI87Fam16Q6SuccessorTable.lean:734:69: error: maximum number of errors (100; from option `maxErrors`) reached, exiting

@@ -1,0 +1,7 @@
+MODULE S80LayerTableSpanSixSharpConstants DIR scratch-codex/persist-b EXIT=0 WALL=2s
+ERRORS=0
+PRINTS_FILE=10
+AXIOMFREE=3
+SORRYAX=0
+REDUCEBOOL=0
+MEMCAP=0

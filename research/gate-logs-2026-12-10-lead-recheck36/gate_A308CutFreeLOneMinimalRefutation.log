@@ -1,0 +1,6 @@
+'LangtonsAnt.A308.a308_cutFreeList_five_one' depends on axioms: [propext]
+'LangtonsAnt.A308.a308_general_L1_refutation' depends on axioms: [propext]
+'LangtonsAnt.A308.a308_cutFreeCountingObligation_false_minimal' depends on axioms: [propext]
+'LangtonsAnt.A308.a308_minimal_refutation_inhabited' depends on axioms: [propext]
+'LangtonsAnt.A308.a308_honesty_boundary' depends on axioms: [propext]
+'LangtonsAnt.A308.a308_honesty_boundary_holds' depends on axioms: [propext, Quot.sound]

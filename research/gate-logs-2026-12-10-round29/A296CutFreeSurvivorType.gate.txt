@@ -1,0 +1,13 @@
+AST_AUDIT: tokens=('subprocess', 'socket', 'urllib', 'requests', 'shutil') sanctioned=1 outside=0 detail={'subprocess': [(1118, 'subprocess.run', 'gate_one')]}
+AST_AUDIT_OK=yes
+SELFTEST_ENCODES_ARTIFACT=0
+SELFTEST_PASS=51/51  (positive=25 negative=26)
+LEAN_PATH=/root/langtonsant/.lake/build/lib/lean:/root/langtonsant/scratch-codex/audit-v21/build:/root/langtonsant/scratch-codex/persist-a-width:/root/langtonsant/scratch-codex/persist-b:/root/langtonsant/scratch-codex/persist-bprime:/root/langtonsant/scratch-codex/persist-c:/root/langtonsant/scratch-codex/persist-d
+ARCHIVE=/tmp/gate29-archive
+
+--- gate scratch-codex/persist-a-width/A296CutFreeSurvivorType.lean
+    EXIT=0 errors=0 warnings=0 memcap=0 SORRYAX_IN_LOG=0 printed=17/17 defs_prop=1/1 PRIVATE_DECLS=0 UNPRINTED=0 verdict=PASS
+
+#file	md5_before	md5_after	exit	errors	printed/total	defs_prop/sorryAx	private	verdict
+scratch-codex/persist-a-width/A296CutFreeSurvivorType.lean	356e00e71652c7ccdeda48055456dcdb	356e00e71652c7ccdeda48055456dcdb	0	0	17/17	1/1	0	GATE_VERDICT=PASS
+GATE_VERDICT=PASS  (modules=1, all_PASS=True, selftest_pass=True, ast_audit=True)

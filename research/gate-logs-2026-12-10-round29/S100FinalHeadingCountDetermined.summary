@@ -1,0 +1,44 @@
+FILE=scratch-codex/persist-b/S100FinalHeadingCountDetermined.lean
+ROUND=29 LANE=P1
+MD5_BEFORE=4cf0c1270fbe8dd0d05249976296bd69
+MD5_AFTER=4cf0c1270fbe8dd0d05249976296bd69
+MD5_STABLE=yes
+EXIT=0
+WALL_S=6.5
+PEAK_RSS_MB=1239
+ERROR_LINES=0
+WARNING_LINES=0
+CAP_HITS=0
+SORRYAX_IN_LOG=0
+LINES=288
+THEOREMS=19
+PRINT_ROWS=19
+PRIVATE=0
+DEF_PROP=0
+AXIOM_FREE_ROWS=8
+GATE_VERDICT=PASS
+GATE_TOOL=manual-by-lead
+NOTE=Lead re-run at 08:3x: EXIT=0, 6.5s, peak RSS 1239 MB of 1536. IMPORTS S96 + TwoCellDiagonalExtremal ONLY -- does NOT import S93/S101, so P1 and P2 are genuinely independent lanes; the popcount agreement between them is a cross-check, not a shared dependency.
+CORE=s100_turn_comm [] axiom-free by cases x3 + rfl. s100_wordTrace_snd_eq_dirOf: (wordTrace w P).2 = s100_dirOf (P + 2*countTrue w P), by induction on P, [propext, Quot.sound]. CONJUNCT SPLITS ARE rfl: s100_candidateGeom_eq_heading_and_rest and s100_prunePrefix_eq_heading_and_rest are `rfl`, so candidateGeom really is decide(heading=north) && decide(drift/=0) (and prunePrefix = that && phase prefix) -- the campaign belief about the pruner is now a kernel fact, not prose. No invented predicate: s100_headingConj is decide((wordTrace w P).2 = .north) and the split to S87.candidateGeom is definitional.
+CROSSCHECK=Derivation now AVAILABLE (not yet a theorem): north requires dirOf(P+2c)=north i.e. P+2c = 0 mod 4; with P=24 this forces c even. This EXACTLY explains P2/S101 measured law (all 1444 survivors even popcount, 0 odd). Round-30 target: state s100_survivor_popcount_even by composing this with the rfl split + S93.
+CEILING=removes a CONSTANT factor (odd-weight half pre-filtered when P even); drift/phase conjuncts stay positional so the 2^24 enumeration remains exponential. Stated by the lane, not extracted from it.
+--- axiom rows ---
+'LangtonsAnt.S100.s100_iter_succ' does not depend on any axioms
+'LangtonsAnt.S100.s100_iter_add' does not depend on any axioms
+'LangtonsAnt.S100.s100_right3_eq_left' does not depend on any axioms
+'LangtonsAnt.S100.s100_turn_comm' does not depend on any axioms
+'LangtonsAnt.S100.s100_dirOf_step_false' does not depend on any axioms
+'LangtonsAnt.S100.s100_dirOf_step_true' does not depend on any axioms
+'LangtonsAnt.S100.s100_wordTrace_snd_eq_dirOf' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S100.s100_wordTrace_snd_count' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S100.s100_candidateGeom_eq_heading_and_rest' does not depend on any axioms
+'LangtonsAnt.S100.s100_prunePrefix_eq_heading_and_rest' does not depend on any axioms
+'LangtonsAnt.S100.s100_headingConj_congr_count' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S100.s100_candidateGeom_congr_count_drift' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S100.s100_prunePrefix_congr_positional' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S100.s100_eval_std_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S100.s100_eval_std_heading' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S100.s100_eval_masked_count_2842' depends on axioms: [propext]
+'LangtonsAnt.S100.s100_eval_masked_heading_2842' depends on axioms: [propext]
+'LangtonsAnt.S100.s100_eval_same_count_same_heading' depends on axioms: [propext]
+'LangtonsAnt.S100.s100_eval_diff_count_diff_heading' depends on axioms: [propext]

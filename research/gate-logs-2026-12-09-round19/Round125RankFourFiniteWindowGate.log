@@ -1,0 +1,26 @@
+'LangtonsAnt.Round125.rank4_finite_window_directed_mult_le_five' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Round125.rank4_finite_window_directed_mult_le_five_rank_intrinsic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Round125.rank4_eq_four_directed_mult_le_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Round125.rank4_hypothesis_nonvacuous' does not depend on any axioms
+'LangtonsAnt.Round125.rank4_gate_nonvacuous_directed' does not depend on any axioms
+'LangtonsAnt.Round125.blank_rank4_window_bounds' does not depend on any axioms
+'LangtonsAnt.Round125.singleBlack_rank4_window_bounds' does not depend on any axioms
+'LangtonsAnt.Round125.twoBlack_rank4_window_bounds' does not depend on any axioms
+'LangtonsAnt.Round125.twoBlackDiag_rank4_window_bounds' does not depend on any axioms
+'LangtonsAnt.Round125.blank_rank4_window_peak_le_three' does not depend on any axioms
+'LangtonsAnt.Round125.singleBlack_rank4_window_peak_le_three' does not depend on any axioms
+'LangtonsAnt.Round125.twoBlack_rank4_window_peak_le_three' does not depend on any axioms
+'LangtonsAnt.Round125.twoBlackDiag_rank4_window_peak_le_three' does not depend on any axioms
+'LangtonsAnt.Round125.rank4_window_peak_le_three' does not depend on any axioms
+'LangtonsAnt.Round125.rank4_sharp_constant_three_attained' does not depend on any axioms
+'LangtonsAnt.Round125.rank4_sharp_constant_three_attained_directed' does not depend on any axioms
+'LangtonsAnt.Round125.rank4_sharp_constant_three_attained_twoBlack' does not depend on any axioms
+'LangtonsAnt.Round125.rank4_sharpness_summary' does not depend on any axioms
+'LangtonsAnt.Round125.rung4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Round125.rung4_witness' does not depend on any axioms
+'LangtonsAnt.Round125.rung4_hypothesis_inhabited_in_window' does not depend on any axioms
+'LangtonsAnt.Round125.frontC_rank4_directed_window_master' depends on axioms: [propext, Classical.choice, Quot.sound]

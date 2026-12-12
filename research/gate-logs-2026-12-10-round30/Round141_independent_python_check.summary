@@ -1,0 +1,10 @@
+FILE=Round141_independent_python_check.py  (written by the Lead, round 31)
+PURPOSE: third independent implementation of `rUsedUpTo` for the four reference words, to check P6's
+kernel `decide` thresholds and Round140's window without reusing any lane's code.
+METHOD: simulate the ant from LangtonsAnt.lean semantics (turn true = left, north = y+1),
+  E = number of distinct UNDIRECTED arcs among steps 0..N-1, V = number of distinct positions in 0..N,
+  rUsedUpTo = E + 1 - V (Nat-truncated), exactly as r69_rank_defs.lean:145-156.
+RESULT: blank T=15, sb T=16, tb T=23, tbd T=16 -- all four match P6's kernel claims exactly, with
+  rUsedUpTo(T-1) = 3 and rUsedUpTo(T) = 4 in every case.
+  blank N = 12..15 -> 2,3,3,4, so Round140's 3/3/4 at N = 13/14/15 is confirmed and N = 12 is not padded.
+TIER: EVIDENCE (external computation). The kernel side is P6's `decide` leaves (0 axioms).

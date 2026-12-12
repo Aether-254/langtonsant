@@ -1,0 +1,40 @@
+BP142EvenMidpointWordSearch.lean:281:61: error: Application type mismatch: The argument
+  hlt
+has type
+  c < 2 ^ P
+but is expected to have type
+  width * blocks < ?m.69
+in the application
+  Nat.lt_of_le_of_lt hsize hlt
+BP142EvenMidpointWordSearch.lean:296:8: error: (kernel) excessive memory consumption detected
+BP142EvenMidpointWordSearch.lean:310:8: error: (kernel) excessive memory consumption detected
+BP142EvenMidpointWordSearch.lean:314:8: error: (kernel) excessive memory consumption detected
+BP142EvenMidpointWordSearch.lean:317:8: error: (kernel) excessive memory consumption detected
+BP142EvenMidpointWordSearch.lean:321:8: error: (kernel) excessive memory consumption detected
+BP142EvenMidpointWordSearch.lean:328:8: error: (kernel) excessive memory consumption detected
+BP142EvenMidpointWordSearch.lean:334:8: error: (kernel) excessive memory consumption detected
+BP142EvenMidpointWordSearch.lean:344:8: error: (kernel) excessive memory consumption detected
+'LangtonsAnt.BP142.midpoint_north_voltage_iff_layer_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BP142.even_midpoint_word_iff_layer_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BP142.layer_balance_parity_necessary' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP142.wordDrift_congr' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP142.turnVoltage_congr' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP142.windingNumber_congr' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP142.midpointWord_true_iff' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP142.checkNoMidpoint_sound' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP142.checkNoMidpoint_of_blocks' depends on axioms: [propext, sorryAx, Quot.sound]
+'LangtonsAnt.BP142.no_midpoint_P8' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP142.no_midpoint_P12' depends on axioms: [LangtonsAnt.BP142.no_midpoint_P12]
+'LangtonsAnt.BP142.candidate_104_off_midpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ LangtonsAnt.BP142.candidate_104_off_midpoint]
+'LangtonsAnt.BP142.candidate_208_off_midpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ LangtonsAnt.BP142.candidate_208_off_midpoint]
+'LangtonsAnt.BP142.candidate_208_slack' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ LangtonsAnt.BP142.candidate_208_slack]
+'LangtonsAnt.BP142.b142_master' depends on axioms: [sorryAx, LangtonsAnt.BP142.b142_master]

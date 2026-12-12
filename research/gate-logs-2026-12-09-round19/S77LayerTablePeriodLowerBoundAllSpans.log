@@ -1,0 +1,10 @@
+'LangtonsAnt.S77.s77_period_lower_bound_dichotomy_conclusion' does not depend on any axioms
+'LangtonsAnt.S77.s77_period_lower_bound_span_ne_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S77.s77_span_ne_six_gap_four_package' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S77.s77_period_lower_bound_dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S77.s77_span_six_is_the_only_escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S77.s77_period_bound_fails_span_ne_six_contradiction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.S77.stdHighwaySE_witness_s77' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S77.s77_arithmetic_witnesses' does not depend on any axioms

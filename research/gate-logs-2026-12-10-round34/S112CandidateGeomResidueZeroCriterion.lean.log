@@ -1,0 +1,14 @@
+'LangtonsAnt.S112.s112_heading_iff_even' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S112.s112_heading_decide_eq' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S112.s112_drift_nonzero_component' does not depend on any axioms
+'LangtonsAnt.S112.s112_candidateGeom_eq_criterion' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S112.s112_candidateGeom_iff' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S112.s112_criterion_iff' depends on axioms: [propext]
+'LangtonsAnt.S112.s112_eval_24_mod4' does not depend on any axioms
+'LangtonsAnt.S112.s112_eval_2842_count_even' depends on axioms: [propext]
+'LangtonsAnt.S112.s112_eval_2842_candidateGeom' depends on axioms: [propext]
+'LangtonsAnt.S112.s112_eval_zero_count_even' does not depend on any axioms
+'LangtonsAnt.S112.s112_eval_zero_candidateGeom_false' does not depend on any axioms
+'LangtonsAnt.S112.s112_even_candidateGeom_witness' depends on axioms: [propext]
+'LangtonsAnt.S112.s112_even_not_candidateGeom_witness' does not depend on any axioms
+'LangtonsAnt.S112.s112_even_not_sufficient' does not depend on any axioms

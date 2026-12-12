@@ -1,0 +1,40 @@
+'LangtonsAnt.Structural86.d86' does not depend on any axioms
+'LangtonsAnt.Structural86.m86' does not depend on any axioms
+'LangtonsAnt.Structural86.cap86' does not depend on any axioms
+'LangtonsAnt.Structural86.boundary86' does not depend on any axioms
+'LangtonsAnt.Structural86.eonly86' does not depend on any axioms
+'LangtonsAnt.Structural86.m86_of_mod14_1' depends on axioms: [propext]
+'LangtonsAnt.Structural86.m86_of_mod14_3' depends on axioms: [propext]
+'LangtonsAnt.Structural86.m86_of_mod14_5' depends on axioms: [propext]
+'LangtonsAnt.Structural86.m86_of_mod14_9' depends on axioms: [propext]
+'LangtonsAnt.Structural86.m86_of_mod14_11' depends on axioms: [propext]
+'LangtonsAnt.Structural86.m86_of_mod14_13' depends on axioms: [propext]
+'LangtonsAnt.Structural86.a_odd_of_emod_seven' depends on axioms: [propext]
+'LangtonsAnt.Structural86.no_consistent_word_r7_even' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural86.lower_half_r7_even_full_linear_excess' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural86.S86_37_15' does not depend on any axioms
+'LangtonsAnt.Structural86.X86_37_15' does not depend on any axioms
+'LangtonsAnt.Structural86.closure86_37_15' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Structural86.recurrence86_37_15' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural86.X86_37_15_cap_zero' does not depend on any axioms
+'LangtonsAnt.Structural86.no_drift_of_depth86_37_15' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Structural86.depth_bound86_37_15' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Structural86.S86_41_17' does not depend on any axioms
+'LangtonsAnt.Structural86.X86_41_17' does not depend on any axioms
+'LangtonsAnt.Structural86.closure86_41_17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Structural86.recurrence86_41_17' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural86.X86_41_17_cap_zero' does not depend on any axioms
+'LangtonsAnt.Structural86.no_drift_of_depth86_41_17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Structural86.depth_bound86_41_17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Structural86.S86_53_23' does not depend on any axioms
+'LangtonsAnt.Structural86.X86_53_23' does not depend on any axioms
+'LangtonsAnt.Structural86.closure86_53_23' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Structural86.recurrence86_53_23' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural86.X86_53_23_cap_zero' does not depend on any axioms
+'LangtonsAnt.Structural86.no_drift_of_depth86_53_23' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Structural86.depth_bound86_53_23' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Structural86.witness_r7_three_caps_arithmetic' does not depend on any axioms
+'LangtonsAnt.Structural86.witness_roots_86' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Structural86.b_mod14_odd_nonvacuous_cases' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural86.d86_three_caps' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural86.three_caps_jointly_exhaustive' depends on axioms: [propext, Quot.sound]

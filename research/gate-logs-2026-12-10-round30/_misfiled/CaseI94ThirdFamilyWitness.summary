@@ -1,0 +1,70 @@
+CaseI94ThirdFamilyWitness -- Lead gate, round 30
+================================================
+GATE_TOOL=manual-by-lead
+module:      scratch-codex/persist-d/CaseI94ThirdFamilyWitness.lean
+lines:       170
+md5:         a8d864d9332d27d34acbaf7be469bb85
+lane:        round-30 P7 (pi / aeon/deepseek-v4-pro)
+gated:       2026-12-10 08:5x (+08:00), re-run by Lead, not quoted from the lane
+
+EXIT=0
+printed=9/total=9
+def:Prop=0           (pattern: ^\s*(noncomputable )?def +\w+.*: *Prop  -- parameterised form included)
+private=0
+sorryAx_in_log=0
+sorry=0 (2 hits in the header prose only, l.26-27: "No axiom, no sorry, no native_decide")
+native_decide=0
+Lean.ofReduceBool=0
+axiom_decl=0
+md5 stable: yes (re-read after compile)
+
+per-theorem #print axioms (Lead's own run, byte-identical to the lane's table)
+------------------------------------------------------------------------------
+case94_W_b2_A_ht             does not depend on any axioms        []
+case94_W_b2_A_hk             does not depend on any axioms        []
+case94_W_b2_A_h1             does not depend on any axioms        []
+case94_W_b2_A_h2             does not depend on any axioms        []
+case94_W_b2_A_h3             does not depend on any axioms        []
+case94_W_b2_A_hleg           does not depend on any axioms        []
+case94_W_b2_A_concl          [propext, Classical.choice, Quot.sound]  INHERITED from case91_W_b2_A, disclosed
+case94_W_b2_A_inhabited      does not depend on any axioms        []   <-- the non-vacuity term
+case94_W_b2_A_class_witness  [propext, Classical.choice, Quot.sound]  INHERITED, disclosed
+
+HYPOTHESIS-BUNDLE DIFF AGAINST THE SOURCE (the one way this lane class can be fake)
+----------------------------------------------------------------------------------
+Source: scratch-codex/persist-d/CaseI91SeventeenthFamilyClasses.lean:1994, theorem case91_W_b2_A
+  (ht : 4 <= t) (hk : k86 t L = 2) (h1 : 0 <= L - 2*(8*t-1)) (h2 : L - 2*(8*t-1) <= m86 t - 1)
+  (h3 : (L - 2*(8*t-1)) % 2 = 1) (hleg : 0 <= (succPQ (a86 t) (b86 t) (L,.west) c).1
+                                     /\ (succPQ (a86 t) (b86 t) (L,.west) c).1 <= cap86 t)
+Lane reproduces ALL SIX, identically, at (5, 79, false): nothing dropped, no hypothesis added,
+no constant folded in. Verified by reading the bytes, not the report.
+
+INDEPENDENT ARITHMETIC (Lead's own Lean probe in /tmp, not the lane's Python)
+-----------------------------------------------------------------------------
+a86 5 = 44, b86 5 = 39, m86 5 = 2, cap86 5 = 124, k86 5 79 = 2      CONFIRMED
+L - 2*(8t-1) at t=5  = 79 - 78 = 1 ;  1 % 2 = 1                      h1,h2,h3 CONFIRMED
+  h2: 1 <= m86 5 - 1 = 1                                             (holds, exactly tight)
+turn false .west = .north
+succPQ (a86 5) (b86 5) (79,.west) false = (118, .north)              CONFIRMED
+hleg: 0 <= 118 and 118 <= 124 = cap86 5                              (margin 6)
+phi86 5 79 = (-9, 9)
+
+WHY t = 4 CANNOT WORK (independent of F9's census)
+--------------------------------------------------
+m86 4 = 0, so h2 at t = 4 reads  17 <= m86 4 - 1 = -1, which is false; the offset at t=4 is
+79 - 2*31 = 17, not 1. So this class is arithmetically empty at t = 4 -- the triple is not an
+easy residue but the smallest genuine inhabitant. This reproduces F9's `empty-at-t=[4]` flag by
+a different route.
+
+VERDICT: PASS
+--------------
+What it buys: family 17 kernel inhabitants 2/72 -> 3/72. Both of the two classes that
+arithmetically require t = 5 now have a kernel `∃` (N/b3/B at (5,123,true) in round 29,
+W/b2/A_m-1 at (5,79,false) here).
+
+CEILING
+-------
+Closes NO class (case91_W_b2_A was already a theorem; what is new is that its hypotheses are
+inhabited). Proves NONE of the three assembly obligations (case91_step_open, the drift bound,
+the q = 7 full linear-excess bound). cap86 remains BFS-derived evidence, NOT a theorem.
+69 of 72 classes remain at the evidence layer only.

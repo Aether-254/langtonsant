@@ -1,0 +1,35 @@
+FILE=scratch-codex/persist-bprime/BP143NonMonotonePortQuantity.lean
+ROUND=29 LANE=P4
+MD5_BEFORE=8b0d5cd104f6a27571ca6ace470e06ff
+MD5_AFTER=8b0d5cd104f6a27571ca6ace470e06ff
+MD5_STABLE=yes
+EXIT=0
+WALL_S=23
+ERROR_LINES=0
+WARNING_LINES=0
+CAP_HITS=0
+SORRYAX_IN_LOG=0
+LINES=335
+THEOREMS=16
+PRINT_ROWS=16
+PRIVATE=0
+DEF_PROP=0
+GATE_VERDICT=PASS
+NOTE=independently re-run by Lead at 08:0x under the 2-slot flock; wall 23s (contended), axiom rows diff-identical to the lane log. FULL PASS: 16/16, no private, no def:Prop -> second full PASS in the campaign after S99. LEAD CORRECTIONS: (i) the characterisation `Q = N - 2*(#black)` appears in the lane report and header prose but has NO theorem in the file; the kernel-backed identity is `bp143_Q = totalRight - totalLeft` plus `totalRight <= N`. (ii) `bp143_Q` is the NET TURN ANGLE (totalRight-totalLeft)*90 deg, i.e. the same invariant as the count-determined final heading, so the retirement rule is shown inhabited but not by new information. No o(N) bound; Front Bprime stays retired.
+--- axiom rows (per declaration) ---
+'LangtonsAnt.BP143.bp143_mono_count_no_strict_descent' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP143.bp143_pvUpTo_mono' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP143.bp143_pvUpTo_no_strict_descent' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP143.bp143_Q_eq_totalRight_sub_totalLeft' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP143.bp143_witness_vals' does not depend on any axioms
+'LangtonsAnt.BP143.bp143_Q_not_monotone' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP143.bp143_Q_has_strict_descent' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP143.bp143_Q_le_N' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP143.bp143_Q_ge_negN' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP143.bp143_Q_upper_tight' does not depend on any axioms
+'LangtonsAnt.BP143.bp143_Q_lower_tight' does not depend on any axioms
+'LangtonsAnt.BP143.bp143_bounds_tight' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP143.bp143_everActive_false_of_pvUpTo_zero' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP143.bp143_Q_ne_zero_implies_pvUpTo_pos' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP143.bp143_separation' does not depend on any axioms
+'LangtonsAnt.BP143.bp143_master' depends on axioms: [propext, Quot.sound]

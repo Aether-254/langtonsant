@@ -1,0 +1,41 @@
+=== CaseI89Fam16RemainingClasses (scratch-codex/persist-d) ===
+md5_before=2c0340003b77ea962f3384860ddfe104 md5_after=2c0340003b77ea962f3384860ddfe104 stable=yes
+EXIT=0 wall=7s lines=634
+errors=0 memcap=0
+forbidden_source=2
+--- #print axioms ---
+'LangtonsAnt.CaseI89.case89_S_b1_r5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.CaseI89.case89_S_b1_r6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.CaseI89.case89_S_b2_A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.CaseI89.case89_S_b2_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.CaseI89.case89_S_b2_r1' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.CaseI89.witness_S_b1_r5_white_t4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.CaseI89.witness_S_b1_r6_white_t4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.CaseI89.witness_S_b1_r6_black_t4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.CaseI89.witness_S_b2_A_white_t4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.CaseI89.witness_S_b2_A_black_t4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.CaseI89.witness_S_b2_eq_white_t4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.CaseI89.witness_S_b2_r1_white_t4' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.CaseI89.black_branch_over_cap_S_b2_eq_t4' does not depend on any axioms
+'LangtonsAnt.CaseI89.black_branch_over_cap_S_b2_r1_t4' does not depend on any axioms
+'LangtonsAnt.CaseI89.caseI89_closed_total_ok' does not depend on any axioms
+'LangtonsAnt.CaseI89.caseI89_added_here_ok' does not depend on any axioms
+'LangtonsAnt.CaseI89.caseI89_open_classes_nil' does not depend on any axioms
+'LangtonsAnt.CaseI89.caseI89_coverage' does not depend on any axioms
+'LangtonsAnt.CaseI89.caseI89_closed_total' does not depend on any axioms
+'LangtonsAnt.CaseI89.caseI89_added_here' does not depend on any axioms
+'LangtonsAnt.CaseI89.a88_eq_a84' does not depend on any axioms
+'LangtonsAnt.CaseI89.b88_eq_b84' does not depend on any axioms
+'LangtonsAnt.CaseI89.m88_eq_m84' does not depend on any axioms
+'LangtonsAnt.CaseI89.k88_eq_k84' does not depend on any axioms
+'LangtonsAnt.CaseI89.o88_eq_o84' does not depend on any axioms
+'LangtonsAnt.CaseI89.X88_eq_X84' does not depend on any axioms
+'LangtonsAnt.CaseI89.c88_eq_c84' does not depend on any axioms
+'LangtonsAnt.CaseI89.phi88_eq_phi84' does not depend on any axioms
+'LangtonsAnt.CaseI89.cap88_eq_cap84' does not depend on any axioms
+'LangtonsAnt.CaseI89.succPQ_88_eq_84' does not depend on any axioms
+'LangtonsAnt.CaseI89.bridge_S_b1_r5_of_case85' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.CaseI89.bridge_S_b1_r6_of_case85' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.CaseI89.bridge_S_b2_A_of_case85' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.CaseI89.bridge_S_b2_eq_of_case85' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.CaseI89.bridge_S_b2_r1_of_case85' depends on axioms: [propext, Quot.sound]

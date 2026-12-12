@@ -1,0 +1,210 @@
+==============================================================================
+GATE_ROUND35 AUDIT -- round=33 (read-only, no Lean run)
+REPO=/root/langtonsant
+ARCHIVE=research/gate-logs-2026-12-10-round33 (exists=yes)
+DECL_DIRS=research/gate-logs-2026-12-10-round33, scratch-codex/persist-a-width, scratch-codex/persist-b, scratch-codex/persist-bprime, scratch-codex/persist-c, scratch-codex/persist-d (declarations only; EXIT is never observed)
+PRINTED_RULE: lines matching 'depends on axioms' OR 'does not depend on any axioms'
+TARGETS_RULE: lines matching '^#print axioms' in the comment-stripped source
+==============================================================================
+ARCHIVE_FILES=7
+ARCHIVE_BY_KIND {'LOG': 7}
+ARCHIVE_SUBJECTS=7 ['A302CutFreeDoublingBreak', 'A303CutFreeAsymptoticRatio', 'BP147PortVoltageNoSublinear', 'CaseI97BandOneNoSelfLoop', 'Round143RankUsedBlankUnbounded', 'S110CandidateGeomDriveConjunct', 'S111LayerTableShiftOrbit']
+ARCHIVE_LOG_SUBJECTS=7 ['A302CutFreeDoublingBreak', 'A303CutFreeAsymptoticRatio', 'BP147PortVoltageNoSublinear', 'CaseI97BandOneNoSelfLoop', 'Round143RankUsedBlankUnbounded', 'S110CandidateGeomDriveConjunct', 'S111LayerTableShiftOrbit']
+------------------------------------------------------------------------------
+MANIFEST (round 33, 7 modules)
+------------------------------------------------------------------------------
+MODULE A302CutFreeDoublingBreak
+  source      scratch-codex/persist-a-width/A302CutFreeDoublingBreak.lean  md5=3aaeeba697da365e5d3b49e5d700a9ff  [manifest(scratch-codex/persist-a-width/A302CutFreeDoublingBreak.lean)]
+  log         research/gate-logs-2026-12-10-round33/A302CutFreeDoublingBreak.lean.log  size=2814 md5=c614f9e9fca8eb8a8e3c906b9a169749
+  printed     36  = 30 `depends on axioms` + 6 `does not depend on any axioms`
+  zero_axiom  6 of 36 rows (rounded to `[]`)
+  naive_count 30  <-- the round-30 defect; it cannot see zero-axiom rows (under by 6)
+  sorryAx     0  (log bytes only)
+  targets     36  (`^#print axioms` in de-commented source; theorems=36)
+  declaration scratch-codex/persist-a-width/A302CutFreeDoublingBreak.summary  [decl-dir(scratch-codex/persist-a-width)] exit_spelling=EXIT=
+  def:Prop    a302_MatchAtUniform(parameterised), a302_C_lt_2_not_licensed(bare)
+  DEF_PROP all=2 bare=1 fake=0  <- recounted, never declared
+  DEF_PROP_DETAIL all=2 = param_real=1 + bare_real=1 + fake=0 (fake_param=0)
+  witnesses   a302_cutFree_witness_L6['propext', 'Quot.sound'], a302_cutFree_witness_L7['propext', 'Quot.sound'], a302_cutFree_witness_L8['propext', 'Quot.sound'], a302_k4_satisfied_L7_witness=[], a302_nonCutFree_witness_L6['propext', 'Quot.sound'], a302_nonCutFree_witness_L7['propext', 'Quot.sound'], a302_nonCutFree_witness_L8['propext', 'Quot.sound']
+  BASIS (EXIT=0(declared), printed=36/36, inhabited_witness=7(axiom_free=1))
+  VERDICT_INPUT fake_obligation=0 -> none
+  VERDICT_INPUT stated_obligation=2 -> FLAG only, verdict unchanged
+  * FLAG DEF_PROP_STATED n=2 parameterised=['a302_MatchAtUniform'] bare=['a302_C_lt_2_not_licensed'] (real `def ... : Prop` statements: a FLAG only, verdict UNCHANGED -- an unasserted obligation is the record being honest about what it did not prove, not a fitness defect; DEF_PROP all=2 bare=1 fake=0)
+  MODULE_VERDICT A302CutFreeDoublingBreak = PASS
+------------------------------------------------------------------------------
+MODULE A303CutFreeAsymptoticRatio
+  source      scratch-codex/persist-a-width/A303CutFreeAsymptoticRatio.lean  md5=98a6f6692ff38ec6b49b65de643357f2  [manifest(scratch-codex/persist-a-width/A303CutFreeAsymptoticRatio.lean)]
+  log         research/gate-logs-2026-12-10-round33/A303CutFreeAsymptoticRatio.lean.log  size=3279 md5=f709bc3fa2d77c59e92e69e3d046ce23
+  printed     41  = 38 `depends on axioms` + 3 `does not depend on any axioms`
+  zero_axiom  3 of 41 rows (rounded to `[]`)
+  naive_count 38  <-- the round-30 defect; it cannot see zero-axiom rows (under by 3)
+  sorryAx     0  (log bytes only)
+  targets     41  (`^#print axioms` in de-commented source; theorems=41)
+  declaration scratch-codex/persist-a-width/A303CutFreeAsymptoticRatio.summary  [decl-dir(scratch-codex/persist-a-width)] exit_spelling=EXIT=
+  def:Prop    none
+  DEF_PROP all=0 bare=0 fake=0  <- recounted, never declared
+  DEF_PROP_DETAIL all=0 = param_real=0 + bare_real=0 + fake=0 (fake_param=0)
+  witnesses   a303_cutFree_witness_L12['propext', 'Quot.sound'], a303_cutFree_witness_L8['propext', 'Quot.sound'], a303_nonCutFree_witness_L12['propext', 'Quot.sound'], a303_nonCutFree_witness_L8['propext', 'Quot.sound']
+  BASIS (EXIT=0(declared), printed=41/41, inhabited_witness=4(axiom_free=0))
+  VERDICT_INPUT fake_obligation=0 -> none
+  VERDICT_INPUT stated_obligation=0 -> none
+  MODULE_VERDICT A303CutFreeAsymptoticRatio = PASS
+------------------------------------------------------------------------------
+MODULE BP147PortVoltageNoSublinear
+  source      scratch-codex/persist-bprime/BP147PortVoltageNoSublinear.lean  md5=51809aed43058298d97cbef45c1c2c36  [manifest(scratch-codex/persist-bprime/BP147PortVoltageNoSublinear.lean)]
+  log         research/gate-logs-2026-12-10-round33/BP147PortVoltageNoSublinear.lean.log  size=1858 md5=59ce64162b3679c9e7ea5a688c9d3ffb
+  printed     23  = 20 `depends on axioms` + 3 `does not depend on any axioms`
+  zero_axiom  3 of 23 rows (rounded to `[]`)
+  naive_count 20  <-- the round-30 defect; it cannot see zero-axiom rows (under by 3)
+  sorryAx     0  (log bytes only)
+  targets     23  (`^#print axioms` in de-commented source; theorems=23)
+  declaration scratch-codex/persist-bprime/BP147PortVoltageNoSublinear.summary  [decl-dir(scratch-codex/persist-bprime)] exit_spelling=EXIT=
+  def:Prop    none
+  DEF_PROP all=0 bare=0 fake=0  <- recounted, never declared
+  DEF_PROP_DETAIL all=0 = param_real=0 + bare_real=0 + fake=0 (fake_param=0)
+  witnesses   bp147_witness_Q_N=[], bp147_witness_Q_negN=[], bp147_witness_zero=[]
+  BASIS (EXIT=0(declared), printed=23/23, inhabited_witness=3(axiom_free=3))
+  VERDICT_INPUT fake_obligation=0 -> none
+  VERDICT_INPUT stated_obligation=0 -> none
+  MODULE_VERDICT BP147PortVoltageNoSublinear = PASS
+------------------------------------------------------------------------------
+MODULE CaseI97BandOneNoSelfLoop
+  source      scratch-codex/persist-d/CaseI97BandOneNoSelfLoop.lean  md5=fb24175f72a74becd2969de0eca61f06  [manifest(scratch-codex/persist-d/CaseI97BandOneNoSelfLoop.lean)]
+  log         research/gate-logs-2026-12-10-round33/CaseI97BandOneNoSelfLoop.lean.log  size=970 md5=5e4bc05f38c25808017476b2689f84c5
+  printed     13  = 10 `depends on axioms` + 3 `does not depend on any axioms`
+  zero_axiom  3 of 13 rows (rounded to `[]`)
+  naive_count 10  <-- the round-30 defect; it cannot see zero-axiom rows (under by 3)
+  sorryAx     0  (log bytes only)
+  targets     13  (`^#print axioms` in de-commented source; theorems=13)
+  declaration scratch-codex/persist-d/CaseI97BandOneNoSelfLoop.summary  [decl-dir(scratch-codex/persist-d)] exit_spelling=EXIT=
+  def:Prop    caseI97_family18_unproved(fake), caseI97_pred95_band1_defect_unfixed(fake)
+  DEF_PROP all=2 bare=0 fake=2  <- recounted, never declared
+  DEF_PROP_DETAIL all=2 = param_real=0 + bare_real=0 + fake=2 (fake_param=0)
+  witnesses   ci97_band1_inhabited=[]
+  BASIS (EXIT=0(declared), printed=13/13, inhabited_witness=1(axiom_free=1))
+  ! FAKE_OBLIGATION n=2 names=['caseI97_family18_unproved', 'caseI97_pred95_band1_defect_unfixed'] (body is literally `True`: a placeholder, NOT an open question; this IS a verdict input; DEF_PROP all=2 bare=0 fake=2)
+  VERDICT_INPUT fake_obligation=2 -> PASS_PARTIAL (verdict-affecting)
+  VERDICT_INPUT stated_obligation=0 -> none
+  MODULE_VERDICT CaseI97BandOneNoSelfLoop = PASS_PARTIAL
+------------------------------------------------------------------------------
+MODULE Round143RankUsedBlankUnbounded
+  source      scratch-codex/persist-c/Round143RankUsedBlankUnbounded.lean  md5=4b552b20d2f1a347b009ac637ce3b77e  [manifest(scratch-codex/persist-c/Round143RankUsedBlankUnbounded.lean)]
+  log         research/gate-logs-2026-12-10-round33/Round143RankUsedBlankUnbounded.lean.log  size=1189 md5=bcf9bc4120b8885a3bef409d0405332e
+  printed     15  = 5 `depends on axioms` + 10 `does not depend on any axioms`
+  zero_axiom  10 of 15 rows (rounded to `[]`)
+  naive_count 5  <-- the round-30 defect; it cannot see zero-axiom rows (under by 10)
+  sorryAx     0  (log bytes only)
+  targets     15  (`^#print axioms` in de-commented source; theorems=15)
+  declaration scratch-codex/persist-c/Round143RankUsedBlankUnbounded.summary  [decl-dir(scratch-codex/persist-c)] exit_spelling=EXIT=
+  def:Prop    r143_blank_linear_lower_open(bare), r143_asymptotic_open(bare)
+  DEF_PROP all=2 bare=2 fake=0  <- recounted, never declared
+  DEF_PROP_DETAIL all=2 = param_real=0 + bare_real=2 + fake=0 (fake_param=0)
+  witnesses   r143_blank_witness_eight=[], r143_blank_witness_five=[], r143_blank_witness_four=[], r143_blank_witness_seven=[], r143_blank_witness_six=[], r143_step_by_one_witness=[], r143_step_zero_witness=[]
+  BASIS (EXIT=0(declared), printed=15/15, inhabited_witness=7(axiom_free=7))
+  VERDICT_INPUT fake_obligation=0 -> none
+  VERDICT_INPUT stated_obligation=2 -> FLAG only, verdict unchanged
+  * FLAG DEF_PROP_STATED n=2 parameterised=[] bare=['r143_blank_linear_lower_open', 'r143_asymptotic_open'] (real `def ... : Prop` statements: a FLAG only, verdict UNCHANGED -- an unasserted obligation is the record being honest about what it did not prove, not a fitness defect; DEF_PROP all=2 bare=2 fake=0)
+  MODULE_VERDICT Round143RankUsedBlankUnbounded = PASS
+------------------------------------------------------------------------------
+MODULE S110CandidateGeomDriveConjunct
+  source      scratch-codex/persist-b/S110CandidateGeomDriveConjunct.lean  md5=b1d76523172a8d58c12157266a2d7b85  [manifest(scratch-codex/persist-b/S110CandidateGeomDriveConjunct.lean)]
+  log         research/gate-logs-2026-12-10-round33/S110CandidateGeomDriveConjunct.lean.log  size=3356 md5=e77dec56c0676f072d9906147459862d
+  printed     43  = 34 `depends on axioms` + 9 `does not depend on any axioms`
+  zero_axiom  9 of 43 rows (rounded to `[]`)
+  naive_count 34  <-- the round-30 defect; it cannot see zero-axiom rows (under by 9)
+  sorryAx     0  (log bytes only)
+  targets     43  (`^#print axioms` in de-commented source; theorems=43)
+  declaration scratch-codex/persist-b/S110CandidateGeomDriveConjunct.summary  [decl-dir(scratch-codex/persist-b)] exit_spelling=EXIT=
+  def:Prop    s110_driftPhase(parameterised)
+  DEF_PROP all=1 bare=0 fake=0  <- recounted, never declared
+  DEF_PROP_DETAIL all=1 = param_real=1 + bare_real=0 + fake=0 (fake_param=0)
+  witnesses   s110_witness_residue0['propext'], s110_witness_residue2['propext']
+  BASIS (EXIT=0(declared), printed=43/43, inhabited_witness=2(axiom_free=0))
+  VERDICT_INPUT fake_obligation=0 -> none
+  VERDICT_INPUT stated_obligation=1 -> FLAG only, verdict unchanged
+  * FLAG DEF_PROP_STATED n=1 parameterised=['s110_driftPhase'] bare=[] (real `def ... : Prop` statements: a FLAG only, verdict UNCHANGED -- an unasserted obligation is the record being honest about what it did not prove, not a fitness defect; DEF_PROP all=1 bare=0 fake=0)
+  * FLAG DEF_PROP_CONVENTION declared=1 matched=ALL all=1 bare=0 fake=0 (the lane counted parameterised predicate defs too; FLAG only, verdict unchanged; not a drift)
+  MODULE_VERDICT S110CandidateGeomDriveConjunct = PASS
+------------------------------------------------------------------------------
+MODULE S111LayerTableShiftOrbit
+  source      scratch-codex/persist-b/S111LayerTableShiftOrbit.lean  md5=acc15488685dd352a31f00e389453c60  [manifest(scratch-codex/persist-b/S111LayerTableShiftOrbit.lean)]
+  log         research/gate-logs-2026-12-10-round33/S111LayerTableShiftOrbit.lean.log  size=1078 md5=e98142fc7c3bf7b69c19b7d22d9a5a1b
+  printed     14  = 7 `depends on axioms` + 7 `does not depend on any axioms`
+  zero_axiom  7 of 14 rows (rounded to `[]`)
+  naive_count 7  <-- the round-30 defect; it cannot see zero-axiom rows (under by 7)
+  sorryAx     0  (log bytes only)
+  targets     14  (`^#print axioms` in de-commented source; theorems=14)
+  declaration scratch-codex/persist-b/S111LayerTableShiftOrbit.summary  [decl-dir(scratch-codex/persist-b)] exit_spelling=EXIT=
+  def:Prop    none
+  DEF_PROP all=0 bare=0 fake=0  <- recounted, never declared
+  DEF_PROP_DETAIL all=0 = param_real=0 + bare_real=0 + fake=0 (fake_param=0)
+  witnesses   s111_diagonal_witness=[]
+  BASIS (EXIT=0(declared), printed=14/14, inhabited_witness=1(axiom_free=1))
+  VERDICT_INPUT fake_obligation=0 -> none
+  VERDICT_INPUT stated_obligation=0 -> none
+  MODULE_VERDICT S111LayerTableShiftOrbit = PASS
+------------------------------------------------------------------------------
+TABLE (round 33)
+  A302CutFreeDoublingBreak               PASS          exit=0        printed=36        targets=36    zero_ax=6   naive=30  defProp=2(param=1 bare=1 fake=0) witness=7(afree=1) md5ok=yes
+  A303CutFreeAsymptoticRatio             PASS          exit=0        printed=41        targets=41    zero_ax=3   naive=38  defProp=0(param=0 bare=0 fake=0) witness=4(afree=0) md5ok=yes
+  BP147PortVoltageNoSublinear            PASS          exit=0        printed=23        targets=23    zero_ax=3   naive=20  defProp=0(param=0 bare=0 fake=0) witness=3(afree=3) md5ok=n/a
+  CaseI97BandOneNoSelfLoop               PASS_PARTIAL  exit=0        printed=13        targets=13    zero_ax=3   naive=10  defProp=2(param=0 bare=0 fake=2) witness=1(afree=1) md5ok=n/a
+  Round143RankUsedBlankUnbounded         PASS          exit=0        printed=15        targets=15    zero_ax=10  naive=5   defProp=2(param=0 bare=2 fake=0) witness=7(afree=7) md5ok=n/a
+  S110CandidateGeomDriveConjunct         PASS          exit=0        printed=43        targets=43    zero_ax=9   naive=34  defProp=1(param=1 bare=0 fake=0) witness=2(afree=0) md5ok=yes
+  S111LayerTableShiftOrbit               PASS          exit=0        printed=14        targets=14    zero_ax=7   naive=7   defProp=0(param=0 bare=0 fake=0) witness=1(afree=1) md5ok=yes
+------------------------------------------------------------------------------
+DEF_PROP (round-35 axis: fake is a VERDICT INPUT, stated is a FLAG)
+DEF_PROP_ITEM module=A302CutFreeDoublingBreak               DEF_PROP all=2 bare=1 fake=0
+DEF_PROP_ITEM module=A303CutFreeAsymptoticRatio             DEF_PROP all=0 bare=0 fake=0
+DEF_PROP_ITEM module=BP147PortVoltageNoSublinear            DEF_PROP all=0 bare=0 fake=0
+DEF_PROP_ITEM module=CaseI97BandOneNoSelfLoop               DEF_PROP all=2 bare=0 fake=2
+DEF_PROP_ITEM module=Round143RankUsedBlankUnbounded         DEF_PROP all=2 bare=2 fake=0
+DEF_PROP_ITEM module=S110CandidateGeomDriveConjunct         DEF_PROP all=1 bare=0 fake=0
+DEF_PROP_ITEM module=S111LayerTableShiftOrbit               DEF_PROP all=0 bare=0 fake=0
+DEF_PROP all=7 bare=3 fake=2
+DEF_PROP_MANIFEST_DETAIL all=7 = param_real=2 + bare_real=3 + fake=2 (fake_param=0); fake is a `:= True` placeholder, never an open question
+DEF_PROP_VERDICT_SPLIT fake_verdict_input=2 stated_flag_input=5 (fake -> PASS_PARTIAL; stated -> FLAG, verdict unchanged)
+FLAG_ITEM module=A302CutFreeDoublingBreak DEF_PROP_STATED n=2 parameterised=['a302_MatchAtUniform'] bare=['a302_C_lt_2_not_licensed'] (real `def ... : Prop` statements: a FLAG only, verdict UNCHANGED -- an unasserted obligation is the record being honest about what it did not prove, not a fitness defect; DEF_PROP all=2 bare=1 fake=0)
+FLAG_ITEM module=Round143RankUsedBlankUnbounded DEF_PROP_STATED n=2 parameterised=[] bare=['r143_blank_linear_lower_open', 'r143_asymptotic_open'] (real `def ... : Prop` statements: a FLAG only, verdict UNCHANGED -- an unasserted obligation is the record being honest about what it did not prove, not a fitness defect; DEF_PROP all=2 bare=2 fake=0)
+FLAG_ITEM module=S110CandidateGeomDriveConjunct DEF_PROP_STATED n=1 parameterised=['s110_driftPhase'] bare=[] (real `def ... : Prop` statements: a FLAG only, verdict UNCHANGED -- an unasserted obligation is the record being honest about what it did not prove, not a fitness defect; DEF_PROP all=1 bare=0 fake=0)
+FLAG_ITEM module=S110CandidateGeomDriveConjunct DEF_PROP_CONVENTION declared=1 matched=ALL all=1 bare=0 fake=0 (the lane counted parameterised predicate defs too; FLAG only, verdict unchanged; not a drift)
+------------------------------------------------------------------------------
+ARCHIVE_COMPLETENESS
+MISSING_LOG=0
+MISSING_LOG_MODULES=[]
+RECORD_COMPLETE=yes
+AGGREGATE_7: all_pass=6 partial=1 rejected=0 failed=0
+GATE_VERDICT=PARTIAL_PRESENT
+------------------------------------------------------------------------------
+INPUT_SNAPSHOT (21 files consulted; re-verify with md5sum):
+  c614f9e9fca8eb8a8e3c906b9a169749  research/gate-logs-2026-12-10-round33/A302CutFreeDoublingBreak.lean.log
+  f709bc3fa2d77c59e92e69e3d046ce23  research/gate-logs-2026-12-10-round33/A303CutFreeAsymptoticRatio.lean.log
+  59ce64162b3679c9e7ea5a688c9d3ffb  research/gate-logs-2026-12-10-round33/BP147PortVoltageNoSublinear.lean.log
+  5e4bc05f38c25808017476b2689f84c5  research/gate-logs-2026-12-10-round33/CaseI97BandOneNoSelfLoop.lean.log
+  bcf9bc4120b8885a3bef409d0405332e  research/gate-logs-2026-12-10-round33/Round143RankUsedBlankUnbounded.lean.log
+  e77dec56c0676f072d9906147459862d  research/gate-logs-2026-12-10-round33/S110CandidateGeomDriveConjunct.lean.log
+  e98142fc7c3bf7b69c19b7d22d9a5a1b  research/gate-logs-2026-12-10-round33/S111LayerTableShiftOrbit.lean.log
+  3aaeeba697da365e5d3b49e5d700a9ff  scratch-codex/persist-a-width/A302CutFreeDoublingBreak.lean
+  3bd8efea6d0c44833ddf2e98a716d010  scratch-codex/persist-a-width/A302CutFreeDoublingBreak.summary
+  98a6f6692ff38ec6b49b65de643357f2  scratch-codex/persist-a-width/A303CutFreeAsymptoticRatio.lean
+  3b60635a90c8dd83abedfaf9b5c2e216  scratch-codex/persist-a-width/A303CutFreeAsymptoticRatio.summary
+  b1d76523172a8d58c12157266a2d7b85  scratch-codex/persist-b/S110CandidateGeomDriveConjunct.lean
+  f279320ebcd553584f80e19817183f41  scratch-codex/persist-b/S110CandidateGeomDriveConjunct.summary
+  acc15488685dd352a31f00e389453c60  scratch-codex/persist-b/S111LayerTableShiftOrbit.lean
+  a49c775b97db0807f011729ad51aeb26  scratch-codex/persist-b/S111LayerTableShiftOrbit.summary
+  51809aed43058298d97cbef45c1c2c36  scratch-codex/persist-bprime/BP147PortVoltageNoSublinear.lean
+  bc7d26c6c10936009487138d4e104183  scratch-codex/persist-bprime/BP147PortVoltageNoSublinear.summary
+  4b552b20d2f1a347b009ac637ce3b77e  scratch-codex/persist-c/Round143RankUsedBlankUnbounded.lean
+  b813bb11e90bd3a43f082bab669b2b0d  scratch-codex/persist-c/Round143RankUsedBlankUnbounded.summary
+  fb24175f72a74becd2969de0eca61f06  scratch-codex/persist-d/CaseI97BandOneNoSelfLoop.lean
+  ca9ad2f15ea2a6ad0130268d7c9d78d2  scratch-codex/persist-d/CaseI97BandOneNoSelfLoop.summary
+INPUT_SNAPSHOT_MD5=5c9ffdc0e6260643a4f7e6ece4be1eaa
+------------------------------------------------------------------------------
+AST_AUDIT tool=scripts/gate_round35.py md5=4a5348a662455fe9972ee3b43baa1a8d lines=3261 bytes=150987
+AST_AUDIT_LINES_RULE: lines = count of `\n` BYTES = `wc -l` (round 34 printed 3262 here, from `len(src.split(chr(10)))`)
+AST_AUDIT_PARSED=True SUBPROCESS_IMPORTED=False NETWORK_IMPORTS=none
+AST_AUDIT_SUBPROCESS_CALLS=0 AST_AUDIT_OUTSIDE_COMPILE_HELPER=0 (0/0 is the only acceptable answer)
+AST_AUDIT_CONTROLLED_EXCEPTION=none (there is no exception: this tool never imports `subprocess` at all, so it cannot start a compiler even by accident)
+AST_AUDIT_NETWORK=none (no socket/urllib/http/requests/ssl import; every input is a local file)
+SCOPE: byte-level audit of a gate RECORD. Nothing was compiled; no theorem is claimed true; no `.olean` was consulted; the Lead's transcribed numbers are never reused -- every count on this page was re-derived from bytes by this run.
+LEDGER_NOTE: line counts a human copied are checkable only by `--ledger-remeasure`; this audit does not re-measure the source line counts of modules, it audits records.

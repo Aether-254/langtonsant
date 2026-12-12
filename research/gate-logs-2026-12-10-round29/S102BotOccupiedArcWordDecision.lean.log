@@ -1,0 +1,12 @@
+'LangtonsAnt.S102.s102_dir_eq_inDir' does not depend on any axioms
+'LangtonsAnt.S102.s102_outDir_eq_outDir' does not depend on any axioms
+'LangtonsAnt.S102.s102_layerAt_eq_layer_wordPos' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S102.s102_arcMult_eq_map' does not depend on any axioms
+'LangtonsAnt.S102.s102_botPhaseCount_eq_filter_length' does not depend on any axioms
+'LangtonsAnt.S102.filter_map_length' depends on axioms: [propext]
+'LangtonsAnt.S102.s102_botLayer_eq_botLayer' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S102.s102_botPhaseCount_eq_layerPhases_length' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S102.s102_decides_iff_botOccupied' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S102.s102_stdHighway_botOccupied' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S102.s102_stdHighway_decides' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S102.s102_stdHighway_upDepartures' depends on axioms: [propext, Classical.choice, Quot.sound]

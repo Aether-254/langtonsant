@@ -1,0 +1,17 @@
+'LangtonsAnt.Structural99.ld98' does not depend on any axioms
+'LangtonsAnt.Structural99.lm98' does not depend on any axioms
+'LangtonsAnt.Structural99.lcap98' does not depend on any axioms
+'LangtonsAnt.Structural99.lb_odd_of_mod18_5' depends on axioms: [propext]
+'LangtonsAnt.Structural99.la_odd_of_emod_nine' depends on axioms: [propext]
+'LangtonsAnt.Structural99.lgcd_nine_b_of_mod18_5' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural99.lthree_dvd_b_of_mod18_6' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural99.s99_no_gcd_one' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural99.s99_band_five_cap_class' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural99.s99_band_to_cap_class_map_complete' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural99.s99_lower_r9_band_master' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural99.s99_lower_upper_band_map_disjoint' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural99.s99_degenerate_caveat' does not depend on any axioms
+'LangtonsAnt.Structural99.s99_lower_tight_caveat' does not depend on any axioms
+'LangtonsAnt.Structural99.witness_lower_r9_55_23' does not depend on any axioms
+'LangtonsAnt.Structural99.witness_lower_r9_59_25' does not depend on any axioms
+'LangtonsAnt.Structural99.witness_lower_r9_61_26' does not depend on any axioms

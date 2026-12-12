@@ -1,0 +1,7 @@
+MODULE Round131RankWindowIntervalStructure DIR scratch-codex/persist-c EXIT=0 WALL=20s
+ERRORS=0
+PRINTS_FILE=21
+AXIOMFREE=9
+SORRYAX=0
+REDUCEBOOL=0
+MEMCAP=0

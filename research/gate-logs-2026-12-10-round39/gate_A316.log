@@ -1,0 +1,21 @@
+'LangtonsAnt.A316.a316_evOd_length' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A316.a316_toList_length' does not depend on any axioms
+'LangtonsAnt.A316.a316_row_lengths' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A316.a316_row_lengths_10' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A316.a316_toBlock_uniform' does not depend on any axioms
+'LangtonsAnt.A316.a316_prefBlock_uniform' does not depend on any axioms
+'LangtonsAnt.A316.a316_pref_ev_len_eq' depends on axioms: [propext]
+'LangtonsAnt.A316.a316_pref_od_len_eq' depends on axioms: [propext]
+'LangtonsAnt.A316.a316_matchAt_uniform_odd_impossible' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A316.a316_matchAt_uniform_od_short' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A316.a316_prefixMatchedDec_odd_false' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A316.a316_prefixMatchedDec_width8_false' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A316.a316_prefixMatchedDec_width_k_false' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A316.a316_only_2_and_4_live' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A316.a316_cutFreeBelowDec_10_eq_5' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A316.a316_cutFree10_L10_count' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A316.a316_cutFree10_L10_density_eq' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A316.a316_cutFree10_L10_density_bound' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A316.a316_cutFree_witness_L10' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A316.a316_nonCutFree_witness_L10' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A316.a316_width8_live_at_16' does not depend on any axioms

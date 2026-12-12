@@ -1,0 +1,42 @@
+=== S99StaircaseNetXWitness (scratch-codex/persist-b) ===
+GATE_TOOL=gate_round28.py
+file=scratch-codex/persist-b/S99StaircaseNetXWitness.lean
+md5_before=c34a273668d79d121ce4b1265c1095ca md5_after=c34a273668d79d121ce4b1265c1095ca
+stable=yes
+MD5_STABLE=yes
+EXIT=0
+wall_monotonic=8.54s
+log_bytes=1423 log_lines=16
+lines=232 bytes=11055 crlf=0 bom=no
+errors=0 warnings=0 memcap=0 maxerrors=0
+forbidden_source=3
+SORRYAX_IN_LOG=0 sorryax_declarations=0
+sorries_in_source=0 custom_axioms_in_source=0
+--- #print axioms ---
+'LangtonsAnt.S99.s99_x_step_ge' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S99.s99_x_step_le' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S99.s99_x_step_bounded' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S99.s99_netX_step' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S99.s99_netX_additive' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S99.s99_netX_over_prefix' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S99.s99_netX_range_formula' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S99.s99_netX_bounded_aux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S99.s99_netX_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S99.s99_netX_stdHighway_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S99.s99_netX_stdHighway_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S99.s99_layer_u2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S99.s99_layer_e1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S99.s99_layer_e87' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S99.s99_bottomSheet_zero_inhabited' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S99.s99_bottomSheet_nonzero_negated' depends on axioms: [propext, Classical.choice, Quot.sound]
+--- static (source, comments/strings blanked) ---
+theorems_declared=16 defs_prop=0 prints=16
+theorems_printed=16 defs_prop_printed=0 UNPRINTED=0
+abbrev_prop_declared=0 abbrev_data_declared=0 defs_data_declared=2 other_decls=0
+print_directives_parsed=16 print_targets_distinct=16 print_rows=16
+rows_unbacked=0 axiom_free_rows=0
+unprinted_theorems=-
+unprinted_defs_prop=-
+private_theorems=0 private_theorems_printed=0 forbidden_code_hits=0
+--- verdict ---
+GATE_VERDICT=PASS

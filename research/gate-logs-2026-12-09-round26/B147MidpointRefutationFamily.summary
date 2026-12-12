@@ -1,0 +1,37 @@
+=== B147MidpointRefutationFamily (scratch-codex/persist-bprime) ===
+md5_before=97d1641f446d508546214f6e4c7f7ffb md5_after=97d1641f446d508546214f6e4c7f7ffb stable=yes
+EXIT=0 wall=81s lines=448
+errors=0 memcap=0
+forbidden_source=2
+--- #print axioms ---
+'LangtonsAnt.B147.refutedCore_iff' depends on axioms: [propext]
+'LangtonsAnt.B147.refutedCore_sound' depends on axioms: [propext]
+'LangtonsAnt.B147.stdHighwaySE_pow_consistent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.B147.stdHighwaySE_pow_drift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.B147.b147_inDir_add_period' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.B147.b147_outDir_add_period' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.B147.b147_transCount_add_period' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.B147.b147_transCount_mul_period' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.B147.b147_leftCount_mul_period' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.B147.stdHighwaySE_phase9_consistent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.B147.stdHighwaySE_phase9_drift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.B147.b147_leftCounts_m2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.B147.b147_leftCounts_m4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.B147.b147_leftCounts_m6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.B147.b147_leftCounts_m8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.B147.b147_leftCounts_phase9' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.B147.b147_point_m2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.B147.b147_point_m4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.B147.b147_point_m6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.B147.b147_point_m8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.B147.b147_point_phase9' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.B147.refutedCore_m2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.B147.refutedCore_m4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.B147.refutedCore_m6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.B147.refutedCore_m8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.B147.refutedCore_phase9' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.B147.all_refuted_cores' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.B147.certifiedWord_consistent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.B147.b147_refuted_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.B147.b147_highway_pow_refuted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.B147.b147_layer_balanced_at_zero' depends on axioms: [propext, Classical.choice, Quot.sound]

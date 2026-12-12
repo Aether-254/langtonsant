@@ -1,0 +1,8 @@
+'LangtonsAnt.S107.s107_dirOf_period_four' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S107.s107_period_four_minimal' does not depend on any axioms
+'LangtonsAnt.S107.s107_layerTable_period_P' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S107.s107_layerTable_period_c' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S107.s107_layerTable_minimal_P' does not depend on any axioms
+'LangtonsAnt.S107.s107_layerTable_minimal_c' does not depend on any axioms
+'LangtonsAnt.S107.s107_layerTable_residue' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S107.s107_layerTable_matrix' does not depend on any axioms

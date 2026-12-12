@@ -1,0 +1,17 @@
+'LangtonsAnt.A292.all_true_of_list_all' depends on axioms: [propext]
+'LangtonsAnt.A292.allEightN8_cut_verdict_certificate' does not depend on any axioms
+'LangtonsAnt.A292.allEightN8_cut_verdict' depends on axioms: [propext]
+'LangtonsAnt.A292.n8_cut_one_classification' depends on axioms: [propext]
+'LangtonsAnt.A292.n8_cut_three_classification' depends on axioms: [propext]
+'LangtonsAnt.A292.n8_no_cut_two' depends on axioms: [propext]
+'LangtonsAnt.A292.n8_5_cut_one_M' does not depend on any axioms
+'LangtonsAnt.A292.n8_1_cut_three_M' does not depend on any axioms
+'LangtonsAnt.A292.n8_5_matched' depends on axioms: [propext]
+'LangtonsAnt.A292.n8_1_matched' depends on axioms: [propext]
+'LangtonsAnt.A292.allEightN8_nonempty' depends on axioms: [propext]
+'LangtonsAnt.A292.n8_realized_cut_one' depends on axioms: [propext]
+'LangtonsAnt.A292.n8_realized_cut_three' depends on axioms: [propext]
+'LangtonsAnt.A292.n8_realized' depends on axioms: [propext]
+'LangtonsAnt.A292.n8_no_cut_two_nonvacuous' depends on axioms: [propext]
+'LangtonsAnt.A292.a292_n8_cut_classification_master' depends on axioms: [propext]
+'LangtonsAnt.A292.a292_n10_cut_at_three_matched_not_spinCompatible_family' depends on axioms: [propext, Quot.sound]

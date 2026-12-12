@@ -1,0 +1,10 @@
+'famLadder' does not depend on any axioms
+'famLadder_thirteen' depends on axioms: [propext, Quot.sound]
+'famLadder_fourteen' depends on axioms: [propext, Quot.sound]
+'famLadder_fifteen' depends on axioms: [propext, Quot.sound]
+'fam14_fam15_not_both' depends on axioms: [propext, Quot.sound]
+'famLadder_index_unique' depends on axioms: [propext, Quot.sound]
+'caseI80_fam14_iff_ladder14' depends on axioms: [propext, Quot.sound]
+'caseI81_fam14_iff_ladder15' depends on axioms: [propext, Quot.sound]
+'registry' does not depend on any axioms
+EXIT=0 wall=3s

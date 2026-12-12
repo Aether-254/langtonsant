@@ -1,0 +1,85 @@
+# Gate summary — CaseI101Family19Band23KernelSweep.lean (round 36, lane P5, Front D)
+
+File    : scratch-codex/persist-d/CaseI101Family19Band23KernelSweep.lean
+wc -l   : 439
+md5     : 85e7a0fa7c53ce0dec85878f319c2d51
+Command : export LEAN_PATH="/root/langtonsant/.lake/build/lib/lean:/root/langtonsant/scratch-codex/persist-a-width:/root/langtonsant/scratch-codex/persist-b:/root/langtonsant/scratch-codex/persist-bprime:/root/langtonsant/scratch-codex/persist-c:/root/langtonsant/scratch-codex/persist-d:/root/langtonsant/scratch-codex" && timeout 1800 /usr/local/bin/lean -M1536 -DwarningAsError=true scratch-codex/persist-d/CaseI101Family19Band23KernelSweep.lean
+EXIT    : 0
+errors / warnings / memcap : 0 / 0 / 0
+
+## RESULT (one sentence)
+
+Built a self-contained KERNEL sweep of the family-19 (q = 9, (11t-1, 10t-1))
+band-2/3 slice of the round-35 mechanically-extrapolated 88-clause candidate
+table: all 28 band-2/3 clauses carry an explicit closed-numeral t = 5 witness
+(so `ci101_band2_hold_5` and `ci101_band3_hold_5`), the two t = 4-empty forcing
+clauses `W_b2` (band 2) and `N_b3_B` (band 3) are proved empty at t = 4 by
+`omega`, and the other 26 band-2/3 clauses are proved non-empty at t = 4 by
+`decide` — so `min_t = 5` for the band-2/3 slice is now a kernel fact
+conditional on the candidate table ITSELF, not on any unverified extrapolation
+beyond the table.
+
+## Band-2/3 clause counts (COUNTING, NOT COMPLETENESS)
+
+  ci101_band23_clause_count = 28  (kernel `decide` on (band2Clauses 0 0).length
+                                   + (band3Clauses 0 0).length, NOT a bare numeral)
+  band 2 = 24 clauses (E: 10, N: 10, W: 1, S: 3)
+  band 3 =  4 clauses (E: 2, N: 2, W: 0, S: 0)
+
+## t = 4 exact truth (26 non-empty + 2 empty, all kernel)
+
+  EMPTY at t = 4 (exactly 2):
+    W_b2   (band 2): k = 2 ∧ 0 ≤ o ∧ o ≤ m-1 ∧ o % 2 = 1 ;  m101 4 = 0 forces
+              0 ≤ o ≤ -1  ->  ci101_W_b2_empty_at_4  (omega)
+    N_b3_B (band 3): k = 3 ∧ t ≤ o ∧ o ≤ t+m ∧ (o+t) % 2 = 1 ;  forces o = 4
+              but (4+4) % 2 = 0 ≠ 1  ->  ci101_N_b3_B_empty_at_4  (omega)
+  NON-EMPTY at t = 4 (exactly 26): the other 23 band-2 and 3 band-3 clauses,
+    each with an explicit `by decide` witness (sections 8 of the file).
+
+## t = 5 exact truth (all 28 non-empty, 0 empty)
+
+  ci101_band2_hold_5 : all 24 band-2 clauses inhabited at t = 5
+  ci101_band3_hold_5 : all  4 band-3 clauses inhabited at t = 5
+  t = 5 empty clauses: 0.  (No band-2/3 clause is still empty at t = 5, so the
+  round-35 min_t = 5 extrapolation is NOT overturned for this slice.)
+
+## Summary theorem
+
+  ci101_min_t_five_bands_all :
+    (¬ ∃ L, clauseW_b2 4 L = true) ∧ (¬ ∃ L, clauseN_b3_B 4 L = true) ∧
+    ci101Band2Holds 5 ∧ ci101Band3Holds 5
+
+## Axiom audit — printed/total = 68/68
+
+  axiom-free (60): a101_spec, b101_spec, cap101_spec, m101_4, m101_5,
+    ci101_band23_clause_count_eq, all 28 t = 5 witnesses, all 26 t = 4
+    non-empty witnesses.
+  [propext] only (2): ci101_band2_hold_5, ci101_band3_hold_5.
+  [propext, Quot.sound] (6): ci101_W_b2_empty_at_4, ci101_N_b3_B_empty_at_4,
+    ci101_t4_band2_empty, ci101_t4_band3_empty, ci101_min_t_five_bands_all,
+    caseI101_table_extrapolation_open_true.
+
+Zero-axiom theorem count : 60 of 68.
+Classical.choice : 0.  sorryAx : 0.  ofReduceBool : 0.  trustCompiler : 0.
+native_decide : 0.  custom axiom : 0.  private theorem : 0.  def…:Prop := True : 0.
+
+## Forbidden-substance audit
+
+  sorryAx / ofReduceBool / trustCompiler / native_decide / custom axiom /
+  private theorem / Classical.choice / opaque / unsafe / implemented_by : all 0.
+  `decide` used only on closed clause-count / witness numerals and the closed
+  `m101 4 = 0` / `m101 5 = 2`; the two t = 4 emptiness proofs use `omega` only.
+  `caseI101_table_extrapolation_open` is a genuine conjunction of proved
+  statements (never `:= True`), proved by `caseI101_table_extrapolation_open_true`.
+
+## NOT licensed (verbatim scope marker)
+
+- Family 19 (q = 9, (11t-1, 10t-1)) is NOT proved.  族 19 未证明，禁止计入族账。
+- `ci101_band23_clause_count = 28` and the per-clause witnesses are COUNTING
+  and KERNEL WITNESS FACTS about the round-35 mechanically-extrapolated CANDIDATE
+  table, NOT BFS-cross-checked completeness.
+- `cap101 = 31t - 3 + m` is BFS-derived evidence, not a theorem.
+- `min_t = 5` is licensed here ONLY as a kernel fact about the candidate
+  table's band-2/3 slice (two t = 4-empty clauses W_b2, N_b3_B; all 28
+  non-empty at t = 5); it does NOT prove family-level completeness or that the
+  extrapolated table is the true reachable-state table.

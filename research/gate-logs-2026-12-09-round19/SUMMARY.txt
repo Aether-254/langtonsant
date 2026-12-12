@@ -1,0 +1,73 @@
+EXIT=0 wall=3s errs=0
+0 prints=10 axiomfree=3 forbidden=0
+0 persist-b/S75GapThreeSpanSixKill.lean
+EXIT=0 wall=3s errs=0
+0 prints=10 axiomfree=4 forbidden=0
+0 persist-b/S76GapThreeSpanSixOddCensus.lean
+EXIT=0 wall=1s errs=0
+0 prints=8 axiomfree=2 forbidden=0
+0 persist-b/S77LayerTablePeriodLowerBoundAllSpans.lean
+EXIT=0 wall=4s errs=0
+0 prints=7 axiomfree=2 forbidden=0
+0 persist-bprime/BP133BottomSheetDescent.lean
+EXIT=0 wall=5s errs=0
+0 prints=6 axiomfree=2 forbidden=0
+0 persist-bprime/BP132GapFourUnconditionalMaster.lean
+EXIT=0 wall=3s errs=0
+0 prints=11 axiomfree=2 forbidden=0
+0 persist-bprime/BP134DisplacementFromCensus.lean
+EXIT=0 wall=3s errs=0
+0 prints=8 axiomfree=2 forbidden=0
+0 persist-bprime/BP134SeventhSuccRankParityBridge.lean
+EXIT=0 wall=9s errs=0
+0 prints=7 axiomfree=2 forbidden=0
+0 persist-bprime/BP134BottomSheetDisplacementDirect.lean
+EXIT=0 wall=2s errs=0
+0 prints=8 axiomfree=2 forbidden=0
+0 persist-bprime/BP136StaircaseLengthArcCount.lean
+EXIT=0 wall=5s errs=0
+0 prints=81 axiomfree=23 forbidden=0
+0 persist-a-width/A284WidthOneHundredSeventyAndOneHundredSeventyTwo.lean
+EXIT=0 wall=23s errs=0
+0 prints=15 axiomfree=1 forbidden=0
+0 persist-bprime/BP135PortVoltageSharpness.lean
+EXIT=0 wall=12s errs=0
+0 prints=139 axiomfree=43 forbidden=0
+0 persist-a-width/A285WidthOneHundredSeventyFourToEighty.lean
+EXIT=0 wall=6s errs=0
+0 prints=28 axiomfree=14 forbidden=0
+0 persist-c/Round126RankIndependentMultCapThree.lean
+EXIT=0 wall=42s errs=0
+0 prints=23 axiomfree=17 forbidden=0
+0 persist-c/Round125RankFourFiniteWindowGate.lean
+EXIT=0 wall=2s errs=0
+0 prints=8 axiomfree=4 forbidden=0
+0 persist-c/Round127RankCapFourRefuted.lean
+EXIT=0 wall=7s errs=0
+0 prints=13 axiomfree=4 forbidden=0
+0 persist-c/Round128RankWindowIntervalStructure.lean
+EXIT=0 wall=52s errs=0
+0 prints=12 axiomfree=11 forbidden=0
+0 persist-c/Round126MultCapThreeRefutation.lean
+EXIT=0 wall=5s errs=0
+0 prints=12 axiomfree=0
+0 forbidden=0
+0 persist-d/Structural87LowerHalfR7OddFullParametric.lean
+EXIT=0 wall=59s errs=0
+0 prints=40 axiomfree=15 forbidden=0
+0 persist-d/Structural86LowerHalfR7OddThreeCap.lean
+EXIT=0 wall=6s errs=0
+0 prints=22 axiomfree=13 forbidden=0
+0 persist-d/Structural89LowerHalfR7BandThree.lean
+EXIT=0 wall=64s errs=0
+0 prints=35 axiomfree=8 forbidden=0
+0 persist-d/Structural88LowerHalfR7BandOne.lean
+EXIT=0 wall=44s errs=0
+0 prints=33 axiomfree=8 forbidden=0
+0 persist-d/Structural90LowerHalfR7BandFive.lean
+EXIT=0 wall=98s errs=0
+0 prints=29 axiomfree=6 forbidden=0
+0 persist-d/Structural91LowerHalfR7BandNine.lean
+EXIT=0 wall=110s errs=0
+0 prints=34 axiomfree=8 forbidden=0
+0 persist-d/Structural93LowerHalfR7BandEleven.lean

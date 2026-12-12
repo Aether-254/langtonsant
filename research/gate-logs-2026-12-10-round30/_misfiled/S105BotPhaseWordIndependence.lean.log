@@ -1,0 +1,17 @@
+def LangtonsAnt.S102.s102_arcMult : Nat → (Nat → Bool) → List (Int × Int) :=
+fun P w => List.map (fun i => LangtonsAnt.S102.s102_layerArc w i) (List.range P)
+def LangtonsAnt.S102.s102_botPhaseCount : Nat → (Nat → Bool) → Nat :=
+fun P w =>
+  (List.filter (fun e => decide (e.fst = LangtonsAnt.S102.s102_botLayer P w))
+      (LangtonsAnt.S102.s102_arcMult P w)).length
+'LangtonsAnt.S105.s105_botLayer_eq_botLayerOf' does not depend on any axioms
+'LangtonsAnt.S105.s105_botPhaseCount_eq_botCount' does not depend on any axioms
+'LangtonsAnt.S105.s105_botPhaseCount_congr_arcMult' does not depend on any axioms
+'LangtonsAnt.S105.s105_botLayerOf_perm' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S105.s105_botCount_perm' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S105.s105_botPhaseCount_perm' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S105.s105_wA_botPhase' does not depend on any axioms
+'LangtonsAnt.S105.s105_wA_decides_one' does not depend on any axioms
+'LangtonsAnt.S105.s105_wA_not_decides_two' does not depend on any axioms
+'LangtonsAnt.S105.s105_m_dependence' does not depend on any axioms
+'LangtonsAnt.S105.s105_exists_word_decides' does not depend on any axioms

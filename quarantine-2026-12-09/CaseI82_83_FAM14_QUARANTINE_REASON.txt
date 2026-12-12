@@ -1,0 +1,40 @@
+QUARANTINE 2026-12-09 21:0x  (Lead, round 21 heartbeat)
+Moved out of scratch-codex/persist-d/ (the frontier) by the Lead, filesystem action
+verified with `ls`, not asserted in prose.
+
+CaseI82Fam14ClosureCaseSplit.lean  (272,106 B, 20:43, 1,4xx lines)
+CaseI83Fam14StepClosures.lean      (266,755 B, 20:44, 4,7xx lines)
+
+LEAD GATE (this round, /usr/local/bin/lean -M1536 -DwarningAsError=true, 2-slot flock gate):
+  CaseI82: EXIT=1, wall 39 s, **81 x `(kernel) excessive memory consumption detected`**,
+           first at l.246:8, then 100-error cap at l.653:196. No .olean produced.
+  CaseI83: EXIT=1, wall 40 s, **100 x `(kernel) excessive memory consumption detected`**,
+           first at l.625:74. No .olean produced.
+
+CLASS-B PROBE (CaseI83 only, -M2600, wall 70 s):
+  **0 memory errors, but 12 GENUINE proof errors** — 6 x `omega could not prove the goal`
+  (l.918, l.943, l.956, l.1472, l.4618 ...) and 6 x `Application type mismatch`
+  (l.934, l.1307, l.1923, l.2424, l.4634 ...). EXIT=1.
+  So CaseI83 is doubly failed: it needs >1536 MB AND it does not prove its goals.
+  It is NOT a Class-B (resource-classed verified) module — do not cite it as one.
+
+CaseI82 at -M2600 was not attempted (CaseI83's result made the question moot:
+the same 56-class design, same nested-`if` staircase, same 100-error signature).
+
+WHY THIS IS A HAZARD AND NOT JUST A FAILURE:
+  Both files carried **0 `#print axioms` targets**, so even a compiling version would have
+  been un-auditable: the axiom set could not be machine-verified. Together with the
+  rule that `lakefile.toml` has NO `lean_lib` glob over `scratch-codex` (established in
+  audit v24), an unbuildable 270 KB source sitting in the frontier is indistinguishable
+  to a downstream glob-based audit from a proved module.
+
+ROOT CAUSE (unchanged from CaseI80, measured there):
+  the kernel interpreter reducing the nested-`if` staircase definitions `X80`/`c80`/`k80`
+  (here `X81`/`c81`/`phi81`/`X82`/`c82`). Per-clause decomposition was already measured
+  INSUFFICIENT for the q=4 family (92 standalone lemmas, still ~2 GB). The memory-safe
+  shape that DID work is the one P5 is now building: a *bounded* per-band batch
+  (13 east classes only) with its own `#print axioms` targets.
+
+FAMILY COUNT IS UNCHANGED BY THIS QUARANTINE: 14 proved = 13 standard + 1 resource-classed
+(`CaseI80Fam14Cases`, verified at -M1875). `caseI81_fam14_step` remains OPEN.
+No Lean claim was retracted; nothing was deleted.

@@ -1,0 +1,44 @@
+'LangtonsAnt.Round133.r133_rank_step_exact' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round133.r133_rank_step_mono' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round133.r133_rank_step_le' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round133.r133_increment_zero_of_qUsedAt_false' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round133.r133_increment_zero_of_freshLand' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round133.r133_increment_zero_of_not_firstEdgeAt' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round133.r133_rank_boundary_leaf' does not depend on any axioms
+'LangtonsAnt.Round133.r133_step56_retraversal' does not depend on any axioms
+'LangtonsAnt.Round133.r133_rank6_interval' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round133.r133_rank7_interval' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round133.r133_rank8_interval' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round133.r133_rank9_interval' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round133.r133_rank10_interval' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round133.r133_rank11_interval' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round133.r133_rank12_at_56' does not depend on any axioms
+'LangtonsAnt.Round133.r133_rank12_at_57' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round133.r133_rank_boundary_jumps' does not depend on any axioms
+'LangtonsAnt.Round133.r133_interval_adjacency' does not depend on any axioms
+'LangtonsAnt.Round133.r133_extended_interval_table' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round133.r133_cex3_witness' does not depend on any axioms
+'LangtonsAnt.Round133.r133_rank_cap_ledger' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Round133.r133_master' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Round133.r133_rank_step_exact' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round133.r133_rank_step_mono' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round133.r133_rank_step_le' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round133.r133_increment_zero_of_qUsedAt_false' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round133.r133_increment_zero_of_freshLand' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round133.r133_increment_zero_of_not_firstEdgeAt' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round133.r133_rank_boundary_leaf' does not depend on any axioms
+'LangtonsAnt.Round133.r133_step56_retraversal' does not depend on any axioms
+'LangtonsAnt.Round133.r133_rank6_interval' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round133.r133_rank7_interval' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round133.r133_rank8_interval' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round133.r133_rank9_interval' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round133.r133_rank10_interval' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round133.r133_rank11_interval' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round133.r133_rank12_at_56' does not depend on any axioms
+'LangtonsAnt.Round133.r133_rank12_at_57' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round133.r133_rank_boundary_jumps' does not depend on any axioms
+'LangtonsAnt.Round133.r133_interval_adjacency' does not depend on any axioms
+'LangtonsAnt.Round133.r133_extended_interval_table' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round133.r133_cex3_witness' does not depend on any axioms
+'LangtonsAnt.Round133.r133_rank_cap_ledger' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Round133.r133_master' depends on axioms: [propext, Classical.choice, Quot.sound]

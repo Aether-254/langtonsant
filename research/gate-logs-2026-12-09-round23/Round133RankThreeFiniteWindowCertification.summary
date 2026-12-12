@@ -1,0 +1,22 @@
+=== LEAD GATE round23 Round133RankThreeFiniteWindowCertification.lean (scratch-codex/persist-c) ===
+EXIT=0 wall=6s mem_errors=0 errors=0 sorryAx=0
+axiom_lines=44 axiomfree=12
+-- axiom sets --
+     28 [propext, Quot.sound]
+      4 [propext, Classical.choice, Quot.sound]
+-- forbidden tokens in SOURCE (code lines only, crude) --
+81:  `sorry`, no `axiom`, no `opaque`, no `native_decide`, no `Lean.ofReduceBool`, no
+82:  `implemented_by`, no `unsafe`, no `Classical` is opened here.  The structural
+-- tail --
+'LangtonsAnt.Round133.r133_rank8_interval' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round133.r133_rank9_interval' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round133.r133_rank10_interval' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round133.r133_rank11_interval' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round133.r133_rank12_at_56' does not depend on any axioms
+'LangtonsAnt.Round133.r133_rank12_at_57' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round133.r133_rank_boundary_jumps' does not depend on any axioms
+'LangtonsAnt.Round133.r133_interval_adjacency' does not depend on any axioms
+'LangtonsAnt.Round133.r133_extended_interval_table' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round133.r133_cex3_witness' does not depend on any axioms
+'LangtonsAnt.Round133.r133_rank_cap_ledger' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Round133.r133_master' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,55 @@
+# Gate summary — S113LayerTableMinimalPeriodSelfContained.lean (round 35, lane P3)
+
+File    : scratch-codex/persist-b/S113LayerTableMinimalPeriodSelfContained.lean
+wc -l   : 195
+md5     : 25adef0a1839b1ddda944f88861c56f9
+Command : /usr/local/bin/lean -M1536 -DwarningAsError=true scratch-codex/persist-b/S113LayerTableMinimalPeriodSelfContained.lean
+EXIT    : 0
+errors / warnings / memcap : 0 / 0 / 0
+
+## Axiom audit — printed/total = 7/7
+
+  s113_dirOf_evals                : (no axioms)
+  s113_period_one_impossible      : (no axioms)
+  s113_minimal_period_four        : [propext, Quot.sound]
+  s113_minimal_c_two              : [propext, Quot.sound]
+  s113_layerTable_residue         : [propext, Quot.sound]
+  s113_layerTable_residue_function : [propext, Quot.sound]
+  s113_layerTable_matrix          : (no axioms)
+
+Zero-axiom theorem count : 3 of 7 (the four closed-numeral `decide +kernel`
+witnesses carry no axioms at all).
+
+## Forbidden-substance audit
+
+  sorryAx            : 0
+  ofReduceBool       : 0
+  trustCompiler      : 0
+  native_decide      : 0
+  custom axiom       : 0
+  private theorem    : 0
+  def ... : Prop     : 0
+  Classical.choice   : 0
+  opaque / unsafe / implemented_by : 0
+
+Axioms actually used are exactly the Lean stdlib pair {propext, Quot.sound},
+inherited transitively from `S107.s107_dirOf_period_four` / `s107_layerTable_residue`
+(via `S103.s103_dirOf_mod4`), NOT introduced by any proof step of this file.
+The three `decide +kernel` theorems are axiom-free. No `Classical.choice`.
+
+## Witnesses (explicit, non-vacuous, closed numerals)
+
+  s113_period_one_impossible : N = 0  (s100_dirOf 1 = .east ≠ .north = s100_dirOf 0)
+  s113_minimal_period_four   : N = 0  (period 2) and N = 0 (period 1)
+  s113_minimal_c_two         : (N, c) = (0, 0)  (s100_dirOf 2 = .south ≠ .north = s100_dirOf 0)
+  s113_layerTable_matrix     : 8 explicit residue representatives, one decide +kernel
+
+## NOT licensed (verbatim scope marker)
+
+This lane concerns layer-table arithmetic only — the heading normal form
+`s100_dirOf (P + 2 * c)` and the minimality of its P- and c-periods. It does NOT
+license, mention, or assume: the trajectory/drift/phase conjuncts of
+`candidateGeom`/`prunePrefix` (still positional per S100/S96);
+`S87.survivorComplete 24 12 survivors24` (OPEN); `s93_no_consistent_word_24`
+(OPEN); `HighwayConjecture`/`Period104Conjecture` (OPEN); or any claim that an
+ant *trajectory* has period 4/2 or enters a highway.

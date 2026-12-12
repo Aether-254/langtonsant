@@ -1,0 +1,18 @@
+# COMPILE LOG — A306RefuteCutFreeCountingObligation.lean
+# command:
+#   export LEAN_PATH="/root/langtonsant/.lake/build/lib/lean:/root/langtonsant/scratch-codex/audit-v21/build:/root/langtonsant/scratch-codex/persist-a-width:/root/langtonsant/scratch-codex/persist-b:/root/langtonsant/scratch-codex/persist-bprime:/root/langtonsant/scratch-codex/persist-c:/root/langtonsant/scratch-codex/persist-d"
+#   /usr/local/bin/lean -M1536 -DwarningAsError=true scratch-codex/persist-a-width/A306RefuteCutFreeCountingObligation.lean
+# exit code: 0
+# NOTE: dependency A304CutFreeClosedFormEight.olean was rebuilt first (was missing),
+#       via: /usr/local/bin/lean -M1536 -DwarningAsError=true -o .../A304CutFreeClosedFormEight.olean .../A304CutFreeClosedFormEight.lean  (EXIT=0)
+
+'LangtonsAnt.A306.a306_pow_succ_mul' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A306.a306_binom' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A306.a306_add_one_pow_ge' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A306.a306_exists_L_gt' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A306.a306_cutFreeCountingObligation_false' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A306.a306_sharp_threshold' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A306.a306_refutation_instance_L8' does not depend on any axioms
+'LangtonsAnt.A306.a306_refutation_inhabited' depends on axioms: [propext]
+
+# 0 error, 0 warning, 0 memory-cap.

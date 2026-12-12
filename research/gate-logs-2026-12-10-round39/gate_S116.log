@@ -1,0 +1,8 @@
+'LangtonsAnt.S116.s116_necessity_bundle' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S116.s116_residue1_no_candidateGeom' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S116.s116_residue3_no_candidateGeom' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S116.s116_no_residue1_word' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S116.s116_no_residue3_word' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S116.s116_not_a_criterion' depends on axioms: [propext]
+'LangtonsAnt.S116.s116_residue0_inhabited' depends on axioms: [propext]
+'LangtonsAnt.S116.s116_residue2_inhabited' depends on axioms: [propext]

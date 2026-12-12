@@ -1,0 +1,31 @@
+'LangtonsAnt.Round126.undMult_le_three_of_rank_le_two_dominated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Round126.undMult_le_three_of_rank_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Round126.undMult_le_three_of_rank_le_two_theta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Round126.undMult_le_three_of_le_twelve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Round126.mult_le_three_of_le_twelve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Round126.RankCapThree' does not depend on any axioms
+'LangtonsAnt.Round126.rankFourUndirectedCapThreeConjecture' does not depend on any axioms
+'LangtonsAnt.Round126.rank_cap_three_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Round126.global_undirected_cap_three_refuted' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round126.mult_three_attained_rank3' does not depend on any axioms
+'LangtonsAnt.Round126.mult_three_attained_rank4' does not depend on any axioms
+'LangtonsAnt.Round126.mult_three_attained_rank5' does not depend on any axioms
+'LangtonsAnt.Round126.mult_two_attained_rank2' does not depend on any axioms
+'LangtonsAnt.Round126.mult_two_attained_rank4' does not depend on any axioms
+'LangtonsAnt.Round126.dominated_hypothesis_nonvacuous' does not depend on any axioms
+'LangtonsAnt.Round126.frontC_rank_independent_cap_master' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Round126.undMult_le_three_of_rank_le_two_dominated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Round126.undMult_le_three_of_rank_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Round126.undMult_le_three_of_rank_le_two_theta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Round126.mult_three_attained_rank3' does not depend on any axioms
+'LangtonsAnt.Round126.mult_three_attained_rank4' does not depend on any axioms
+'LangtonsAnt.Round126.mult_three_attained_rank5' does not depend on any axioms
+'LangtonsAnt.Round126.mult_two_attained_rank2' does not depend on any axioms
+'LangtonsAnt.Round126.mult_two_attained_rank4' does not depend on any axioms
+'LangtonsAnt.Round126.dominated_hypothesis_nonvacuous' does not depend on any axioms
+'LangtonsAnt.Round126.global_undirected_cap_three_refuted' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round126.frontC_rank_independent_cap_master' depends on axioms: [propext, Classical.choice, Quot.sound]

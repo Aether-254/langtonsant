@@ -1,0 +1,11 @@
+'LangtonsAnt.S98.botOccupied_iff_botFluxOccupied' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S98.botOccupied_iff_upDepartures_eq_m' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S98.botOccupied_iff_downDepartures_eq_m' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S98.botOccupied_iff_visitCountOnLayer_eq_m' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S98.botOccupied_imp_upDepartures_eq_m' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S98.botOccupied_imp_downDepartures_eq_m' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S98.botOccupied_whiteS_add_blackN_eq_m' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S98.botOccupied_whiteS_eq_m_of_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S98.s98_stdHighway_botOccupied' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S98.s98_stdHighway_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S98.s98_arithmetic_witnesses' does not depend on any axioms

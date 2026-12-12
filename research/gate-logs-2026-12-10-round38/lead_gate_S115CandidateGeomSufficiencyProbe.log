@@ -1,0 +1,23 @@
+'LangtonsAnt.S115.s115_eval_24_mod4' does not depend on any axioms
+'LangtonsAnt.S115.s115_eval_zero_count_even' depends on axioms: [propext]
+'LangtonsAnt.S115.s115_eval_zero_parity_match' depends on axioms: [propext]
+'LangtonsAnt.S115.s115_eval_zero_not_candidateGeom' depends on axioms: [propext]
+'LangtonsAnt.S115.s115_sufficiency_false' depends on axioms: [propext]
+'LangtonsAnt.S115.s115_residue0_even_not_sufficient' depends on axioms: [propext]
+'LangtonsAnt.S115.s115_eval_2842_count_even' depends on axioms: [propext]
+'LangtonsAnt.S115.s115_eval_2842_candidateGeom' depends on axioms: [propext]
+'LangtonsAnt.S115.s115_eval_4_mod4' does not depend on any axioms
+'LangtonsAnt.S115.s115_eval_mask3_count_even' depends on axioms: [propext]
+'LangtonsAnt.S115.s115_eval_mask3_candidateGeom' depends on axioms: [propext]
+'LangtonsAnt.S115.s115_residue0_witness' depends on axioms: [propext]
+'LangtonsAnt.S115.s115_eval_26_mod4' does not depend on any axioms
+'LangtonsAnt.S115.s115_eval_mask1_count_odd' depends on axioms: [propext]
+'LangtonsAnt.S115.s115_eval_mask1_candidateGeom' depends on axioms: [propext]
+'LangtonsAnt.S115.s115_eval_2_mod4' does not depend on any axioms
+'LangtonsAnt.S115.s115_eval_mask1_count_odd_2' depends on axioms: [propext]
+'LangtonsAnt.S115.s115_eval_mask1_candidateGeom_2' depends on axioms: [propext]
+'LangtonsAnt.S115.s115_eval_6_mod4' does not depend on any axioms
+'LangtonsAnt.S115.s115_eval_mask1_count_odd_6' depends on axioms: [propext]
+'LangtonsAnt.S115.s115_eval_mask1_candidateGeom_6' depends on axioms: [propext]
+'LangtonsAnt.S115.s115_residue2_witness' depends on axioms: [propext]
+'LangtonsAnt.S115.s115_positive_witnesses' depends on axioms: [propext]

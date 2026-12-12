@@ -1,0 +1,10 @@
+FILE=Round141RankUsedPerWordThreshold.lean ROUND=31 LANE=P6 GATE_TOOL=manual-by-lead
+EXIT=0 lines=296 targets=10 printed=10 zero_axiom=5 err=0 warn=0 memcap=0 sorryAx=0 ofReduceBool=0 choice=0 private=0
+MD5=81d05e32c43b13de78a2e53eb518757b (before == after)
+VERDICT=PASS. Per-word thresholds over the 4-word dictionary: T(blank)=15, T(sb)=16, T(tb)=23, T(tbd)=16, each
+proved as the two-point pair (T-1 -> 3, T -> 4) by decide, 0 axioms; two-path agreement via
+r141_threshold_table_dec_true and r141_threshold_table_members + r141_threshold_table_cross.
+MAIN NEW RESULT: r141_monotone_step is SYMBOLIC and holds for EVERY state -- rUsedUpTo is 1-Lipschitz in N
+(step is +0 or +1), hence r141_nondecreasing. That is a genuine structural fact, not an enumeration.
+NOT LICENSED: any threshold for words outside the listed four; `r141_all_states_open` is a bare Prop and is
+known FALSE (blank hits 4 at N = 15).

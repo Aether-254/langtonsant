@@ -1,0 +1,41 @@
+=== attempt 2026-12-10T09:53:41+0800 md5_before=2831c47e8aefbb990028f88e9f826a7c EXIT=0 errors=0 memcap=0 sorryAx=0 private=0 verdict=PASS ===
+'LangtonsAnt.s104_iter_succ' does not depend on any axioms
+'LangtonsAnt.s104_iter_add' does not depend on any axioms
+'LangtonsAnt.s104_iter_comm' does not depend on any axioms
+'LangtonsAnt.s104_rotPoint_1' does not depend on any axioms
+'LangtonsAnt.s104_rotPoint_2' does not depend on any axioms
+'LangtonsAnt.s104_rotPoint_3' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.s104_dirRot90_eq_rot1' does not depend on any axioms
+'LangtonsAnt.s104_dirRot180_eq_rot2' does not depend on any axioms
+'LangtonsAnt.s104_dirRot270_eq_rot3' does not depend on any axioms
+'LangtonsAnt.s104_right3_eq_left' does not depend on any axioms
+'LangtonsAnt.s104_rotPoint_zero' does not depend on any axioms
+'LangtonsAnt.s104_addPoint_zero' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.s104_rotDir_turn1' does not depend on any axioms
+'LangtonsAnt.s104_rotDir_turn' does not depend on any axioms
+'LangtonsAnt.s104_move_rotate1' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.s104_move_rotate' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.s104_move_add' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.s104_rot90_add' depends on axioms: [propext]
+'LangtonsAnt.s104_rot_add' depends on axioms: [propext]
+'LangtonsAnt.s104_rot_comp' does not depend on any axioms
+'LangtonsAnt.s104_rotDir_comp' does not depend on any axioms
+'LangtonsAnt.s104_rotDir_dirOf' does not depend on any axioms
+'LangtonsAnt.s104_dirOf_step_false' does not depend on any axioms
+'LangtonsAnt.s104_dirOf_step_true' does not depend on any axioms
+'LangtonsAnt.s104_wordTrace_snd_eq_dirOf' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.s104_countTrue_shift_add' depends on axioms: [propext]
+'LangtonsAnt.s104_wordTrace_eq_from' does not depend on any axioms
+'LangtonsAnt.s104_wordTraceFrom_split' does not depend on any axioms
+'LangtonsAnt.s104_wordTraceFrom_rotate' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.s104_heading_step' does not depend on any axioms
+'LangtonsAnt.s104_trace_split' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.s104_heading_split' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.s104_heading_split_dirOf' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.s104_drift_split' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.s104_witness_mn_22' depends on axioms: [propext]
+'LangtonsAnt.s104_witness_mn_13' depends on axioms: [propext]
+'LangtonsAnt.s104_witness_nonempty' depends on axioms: [propext]
+'LangtonsAnt.s104_eval_w22_trace' depends on axioms: [propext]
+'LangtonsAnt.s104_eval_w22_rhs' depends on axioms: [propext]
+

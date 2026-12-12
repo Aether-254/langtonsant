@@ -1,0 +1,27 @@
+=== S86SpanSixEnvelopeBlockCertificate (scratch-codex/persist-b) ===
+md5_before=2dd10b3dfaded225bebdc9f6486cd0bc md5_after=2dd10b3dfaded225bebdc9f6486cd0bc stable=yes
+EXIT=0 wall=60s lines=271
+errors=0 memcap=0
+forbidden_source=1
+--- #print axioms ---
+'LangtonsAnt.S86.checkBlock' depends on axioms: [propext]
+'LangtonsAnt.S86.s86_block_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S86.s86_block_first' depends on axioms: [propext]
+'LangtonsAnt.S86.s86_block_last' depends on axioms: [propext]
+'LangtonsAnt.S86.s86_block_k40' depends on axioms: [propext]
+'LangtonsAnt.S86.s86_block_k45' depends on axioms: [propext]
+'LangtonsAnt.S86.s86_block_k150' depends on axioms: [propext]
+'LangtonsAnt.S86.s86_block_k176' depends on axioms: [propext]
+'LangtonsAnt.S86.s86_block_k417' depends on axioms: [propext]
+'LangtonsAnt.S86.s86_block_k436' depends on axioms: [propext]
+'LangtonsAnt.S86.s86_block_k537' depends on axioms: [propext]
+'LangtonsAnt.S86.s86_block_k539' depends on axioms: [propext]
+'LangtonsAnt.S86.s86_block_k609' depends on axioms: [propext]
+'LangtonsAnt.S86.s86_block_k645' depends on axioms: [propext]
+'LangtonsAnt.S86.s86_block_k720' depends on axioms: [propext]
+'LangtonsAnt.S86.s86_block_k777' depends on axioms: [propext]
+'LangtonsAnt.S86.s86_block_k779' depends on axioms: [propext]
+'LangtonsAnt.S86.s86_block_k816' depends on axioms: [propext]
+'LangtonsAnt.S86.s86_witness_block_populated' depends on axioms: [propext]
+'LangtonsAnt.S86.s86_p18_full_block_certificate' depends on axioms: [propext]
+'LangtonsAnt.S86.s86_envelope_open' does not depend on any axioms

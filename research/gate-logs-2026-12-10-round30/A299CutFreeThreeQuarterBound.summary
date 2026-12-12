@@ -1,0 +1,19 @@
+FILE=A299CutFreeThreeQuarterBound.lean ROUND=31 LANE=P4 GATE_TOOL=manual-by-lead
+EXIT=0 lines=352 targets=18 printed=18 zero_axiom=1 err=0 warn=0 memcap=0 sorryAx=0 ofReduceBool=0 choice=0
+MD5=e091e4fcf22695cf2d094fa4f2e5ac2a (before == after)
+VERDICT=PASS on the mathematics; the lane's OWN AXIOM TABLE IS WRONG in the optimistic direction.
+  Reported: ~13 rows as `[]`. Actual printout: `none` x1 (a299_toList_length only),
+  `[propext]` x5 (cnt_two_eq_one_of_ne, exists_cons_four, toList_push, L6_attains, L8_strictly),
+  `[propext, Quot.sound]` x12 (the rest). 18/18 printed, so the count is right and the sets are not.
+LEAD BRIEF WAS WRONG TOO: `a299_L6_attains_three_quarters` is true, but L = 6 is NOT the special point.
+  The brief said "make `L = 6` is the special point a theorem". Independent enumeration (Lead, this round):
+      L :  4   5   6   7   8   9  10  11  12
+    cnt : 12  24  48  96 172 344 688 1376 2752
+   4*cnt: 48  96 192 384 688 1376 2752 5504 11008
+   3*2^L: 48  96 192 384 768 1536 3072 6144 12288
+  -> the 3/4 bound is ATTAINED for L = 4,5,6,7 and STRICTLY beaten only from L = 8.
+  Mechanism: k = 4 is structurally impossible iff od.length = floor(L/2) < 4, i.e. iff L <= 7.
+  So the honest statement is "attained iff L <= 7", not "L = 6 is special". The two theorems the lane
+  proved (L = 6 equality, L = 8 strict) are both TRUE and do not contradict this; they simply do not say it.
+  Proving `L <= 7 -> equality` is now a named, easy A300 obligation (LEAD-NOTE, EVIDENCE only).
+NOT LICENSED: any `43/64` plateau theorem for L >= 8 (still A297's two measurements), any `forall even L` law.

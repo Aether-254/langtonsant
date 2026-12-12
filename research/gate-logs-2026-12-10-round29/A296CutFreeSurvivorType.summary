@@ -1,0 +1,33 @@
+FILE=scratch-codex/persist-a-width/A296CutFreeSurvivorType.lean
+ROUND=29 LANE=P5
+MD5_BEFORE=356e00e71652c7ccdeda48055456dcdb
+MD5_AFTER=356e00e71652c7ccdeda48055456dcdb
+MD5_STABLE=yes
+EXIT=0
+WALL_S=19
+ERROR_LINES=0
+WARNING_LINES=0
+CAP_HITS=0
+SORRYAX_IN_LOG=0
+LINES=271
+THEOREMS=17
+PRINT_ROWS=17
+PRIVATE=0
+DEF_PROP=1
+defs_prop_printed=1/1
+GATE_VERDICT=PASS
+GATE_TOOL=gate_round29.py (Lead run, tool output in A296CutFreeSurvivorType.gate.txt)
+BRIDGE=a296_cutFreeBelowDec_iff is a REAL derivation (List.all_eq_true, decide_eq_false_iff_not, of_decide_eq_false) against A295.CutFreeBelow and A243.prefBlock/MatchAt -- not a rename of the predicate. This is the one place a fake could have hidden and it is clean.
+MEASURED=(n,L) = (5,10): 688 cut-free of 1024. Assembled 4 x 172 over four 256-word chunks of a296_allWords 8, each chunk its own `decide` theorem, summed by rw. So 688 is kernel-backed end to end.
+CHUNK_RULE_REFINEMENT=lane used 256-word decide chunks, not the <=24 in the brief, and measured why: a single 512-word decide OOMs at -M1536 while 256 is safe. The <=24 rule is sized for S93s heavy predicate. Correct refinement: MEASURE per predicate; 256 is safe for this cheap one.
+LEAD_CORRECTION=Header line 21-22 says density 43/64 at EVERY EVEN L >= 6 with counts 43, 172, 688. Only L=10 (688) is a theorem; there is NO theorem for L=6 = 43 or L=8 = 172 (the 172s in the file are per-CHUNK counts at L=10, not the L=8 total). So the persisting density is a 1-point measurement plus a pattern guess. Proved content: at L=10 any bound C^L needs C >= 688^(1/10) = 1.9221, so every C < 1.9221 fails THERE. The file header itself hedges correctly ("almost certainly false", "UNPROVED OBLIGATION"); the lane REPORTs "in fact false" is the one word too strong.
+CEILING=Front A counting corridor RELOCATED, not closed: the C<2 law fails for the naive 4-identical-rows transport at L=10, but a richer word->block map is untouched and unrefuted.
+--- tool run ---
+ARCHIVE=/tmp/gate29-archive
+
+--- gate scratch-codex/persist-a-width/A296CutFreeSurvivorType.lean
+    EXIT=0 errors=0 warnings=0 memcap=0 SORRYAX_IN_LOG=0 printed=17/17 defs_prop=1/1 PRIVATE_DECLS=0 UNPRINTED=0 verdict=PASS
+
+#file	md5_before	md5_after	exit	errors	printed/total	defs_prop/sorryAx	private	verdict
+scratch-codex/persist-a-width/A296CutFreeSurvivorType.lean	356e00e71652c7ccdeda48055456dcdb	356e00e71652c7ccdeda48055456dcdb	0	0	17/17	1/1	0	GATE_VERDICT=PASS
+GATE_VERDICT=PASS  (modules=1, all_PASS=True, selftest_pass=True, ast_audit=True)

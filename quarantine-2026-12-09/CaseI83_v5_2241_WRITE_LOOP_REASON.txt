@@ -1,0 +1,24 @@
+CaseI83Fam14StepClosures.lean — version 5, mtime 2026-12-09 22:41:15 — QUARANTINED
+==================================================================================
+sha256 prefix f2b5aa681bf35978, 238,505 B, 4,502 lines.
+SAME TWO DEFECTS AS v4, byte-for-byte in structure:
+  - truncated mid-proof: 2 `namespace`, 0 `end`, last line dangling `· omega`
+  - 0 `#print axioms` in real code
+  - no `.olean` ever produced (`ls`-verified)
+
+This is the SIXTH artefact under this one name and the SECOND that landed AFTER
+the Lead quarantined the previous one (v4 at 22:39, this at 22:41:15, i.e. 2 min
+later, with the reason file already on disk naming both defects and saying "the
+lane should stop writing this name").  Independent audit F15 caught the return.
+
+THE LANE IS IN A WRITE LOOP.  Until it is cancelled, the correct Lead action is
+quarantine-per-round plus this record -- NOT a silent re-clean, because a clean
+frontier at snapshot time is not evidence that the loop stopped (audit v26's
+R-2 "0 un-auditable modules" was a function of where the file happened to be at
+22:40, not of any process change).
+
+WHY THIS CANNOT BECOME A THEOREM EVEN IF IT PARSED: the family it targets (the
+15th, `(7t-1,6t-1)`, q = 5) is proved in full at -M1536 by
+CaseI82Fam14ClosureCaseSplit.lean, 22:15 version (Lead gate round 22: EXIT=0,
+115 s, 0 memory errors, 12 prints / 4 axiom-free, fresh 8.2 MB `.olean`).
+Nothing was deleted; v1-v4 remain under their own names.

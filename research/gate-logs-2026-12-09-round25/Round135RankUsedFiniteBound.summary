@@ -1,0 +1,26 @@
+=== Round135RankUsedFiniteBound (scratch-codex/persist-c) ===
+md5_before=50b0525af27031c021ed93962e63e553 md5_after=50b0525af27031c021ed93962e63e553 stable=yes
+EXIT=0 wall=1s lines=440
+errors=0 memcap=0
+forbidden_source=1
+--- #print axioms ---
+'LangtonsAnt.Round135.r135_rank_undirected_envelope_dominated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Round135.r135_rank_undirected_envelope_arithmetic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Round135.r135_rank_undirected_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Round135.r135_rank_zero_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Round135.r135_rank_one_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Round135.r135_rank_two_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Round135.r135_rank_zero_or_horizon' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Round135.r135_envelope_strictly_stronger_small_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Round135.r135_cap_three_value_rank_redundant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Round135.r135_rank_envelope_master' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Round135.r135_rank_undirected_envelope_dominated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Round135.r135_rank_undirected_envelope_arithmetic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Round135.r135_rank_undirected_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Round135.r135_rank_zero_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Round135.r135_rank_one_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Round135.r135_rank_two_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Round135.r135_rank_zero_or_horizon' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Round135.r135_envelope_strictly_stronger_small_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Round135.r135_cap_three_value_rank_redundant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Round135.r135_rank_envelope_master' depends on axioms: [propext, Classical.choice, Quot.sound]

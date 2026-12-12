@@ -1,0 +1,19 @@
+------------------------------------------------------------------------------
+MODULE S113LayerTableMinimalPeriodSelfContained
+  source      scratch-codex/persist-b/S113LayerTableMinimalPeriodSelfContained.lean  md5=25adef0a1839b1ddda944f88861c56f9  [search(scratch-codex)]
+  log         research/gate-logs-2026-12-10-round35/S113LayerTableMinimalPeriodSelfContained.lean.log  size=1036 md5=228423dac51cb5b24c947feebdb99268
+  printed     7  = 4 `depends on axioms` + 3 `does not depend on any axioms`
+  zero_axiom  3 of 7 rows (rounded to `[]`)
+  naive_count 4  <-- the round-30 defect; it cannot see zero-axiom rows (under by 3)
+  sorryAx     0  (log bytes only)
+  targets     7  (`^#print axioms` in de-commented source; theorems=7)
+  declaration research/gate-logs-2026-12-10-round35/S113LayerTableMinimalPeriodSelfContained.summary  [decl-dir(research/gate-logs-2026-12-10-round35)] exit_spelling=EXIT:
+  def:Prop    none
+  DEF_PROP all=0 bare=0 fake=0  <- recounted, never declared
+  DEF_PROP_DETAIL all=0 = param_real=0 + bare_real=0 + fake=0 (fake_param=0)
+  witnesses   none
+  BASIS (EXIT=0(declared), printed=7/7, inhabited_witness=0(axiom_free=0))
+  ! WITNESS_ABSENT no inhabited-witness row in the log (non-vacuity not shown by this record)
+  VERDICT_INPUT fake_obligation=0 -> none
+  VERDICT_INPUT stated_obligation=0 -> none
+  MODULE_VERDICT S113LayerTableMinimalPeriodSelfContained = PASS_PARTIAL

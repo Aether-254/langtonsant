@@ -1,0 +1,12 @@
+'LangtonsAnt.S85.s85_bound_ge_four_m_twelve' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S85.s85_period_ne_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S85.s85_range_certificate' does not depend on any axioms
+'LangtonsAnt.S85.s85_range_cert_sound' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S85.s85_period_ne_four_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S85.s85_range_arithmetic' does not depend on any axioms
+'LangtonsAnt.S85.s85_period_six_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S85.s85_period_six_no_words' depends on axioms: [propext]
+'LangtonsAnt.S85.s85_period_six_no_word' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S85.s85_period_ge_six_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S85.s85_witness_arithmetic' does not depend on any axioms
+'LangtonsAnt.S85.s85_period_law_open' does not depend on any axioms

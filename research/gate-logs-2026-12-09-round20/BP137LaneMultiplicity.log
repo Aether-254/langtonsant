@@ -1,0 +1,7 @@
+'LangtonsAnt.BP137.lane_s0_s6_distinct_of_m_ge_two' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP137.lane_s2_s6_distinct_of_m_ge_three' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP137.lane_s0_s2_distinct_of_m_ge_two' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP137.LaneFreshWhite' does not depend on any axioms
+'LangtonsAnt.BP137.laneFreshWhite_iff_s6_rank_even' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP137.s0_white_excursion_s5white_contra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BP137.bp137_arithmetic_witnesses' does not depend on any axioms

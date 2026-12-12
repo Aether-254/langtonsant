@@ -1,0 +1,40 @@
+BP142OddMidpointWordProbe.lean:165:19: error: don't know how to synthesize implicit argument `w`
+  @upperMidpoint_eq_lower_add_one m ?m.26 ?m.27 hmodd
+context:
+m P : Nat
+w : Nat → Bool
+h : ConsistentWord P w
+hd : wordDrift P w = diagDrift m
+hmodd : m % 2 = 1
+hside : turnVoltage P w Direction.north < lowerMidpoint m P w ∨ upperMidpoint m P w < turnVoltage P w Direction.north
+⊢ Nat → Bool
+BP142OddMidpointWordProbe.lean:165:19: error: don't know how to synthesize implicit argument `P`
+  @upperMidpoint_eq_lower_add_one m ?m.26 ?m.27 hmodd
+context:
+m P : Nat
+w : Nat → Bool
+h : ConsistentWord P w
+hd : wordDrift P w = diagDrift m
+hmodd : m % 2 = 1
+hside : turnVoltage P w Direction.north < lowerMidpoint m P w ∨ upperMidpoint m P w < turnVoltage P w Direction.north
+⊢ Nat
+BP142OddMidpointWordProbe.lean:165:9: error: failed to infer `have` declaration type
+'LangtonsAnt.BP142.odd_slack_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BP142.odd_slack_ne_zero_off_midpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BP142.odd_slack_ne_zero_of_below_or_above' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.BP142.w104_s0_census' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BP142.w104_s1_census' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BP142.w208_s0_census' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BP142.w208_s1_census' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BP142.w312_s0_census' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BP142.w312_s1_census' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BP142.w104_s0_census_arithmetic' does not depend on any axioms
+'LangtonsAnt.BP142.w208_s0_census_arithmetic' does not depend on any axioms
+'LangtonsAnt.BP142.w312_s0_census_arithmetic' does not depend on any axioms
+'LangtonsAnt.BP142.odd_m_arithmetic' does not depend on any axioms
+'LangtonsAnt.BP142.w104_s0_not_midpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BP142.std_family_no_even_midpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BP142.midpoint_word_open_or_refuted' depends on axioms: [propext, Classical.choice, Quot.sound]

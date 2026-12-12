@@ -1,0 +1,47 @@
+BP149VoltageBinomialTotal.lean — summary (round-35, P6 lane)
+
+Path: scratch-codex/persist-bprime/BP149VoltageBinomialTotal.lean
+Lines (wc -l): 351
+md5: c6609c167af7202cfc9ace3fb702dee2
+Command: /usr/local/bin/lean -M1536 -DwarningAsError=true scratch-codex/persist-bprime/BP149VoltageBinomialTotal.lean
+EXIT: 0   (0 error / 0 warning / 0 memcap)
+
+#print axioms: printed/total = 19/19
+
+Zero-axiom theorems (do not depend on any axioms): 5
+  1. bp149_sum_map_cons
+  2. bp149_sum_map_congr
+  3. bp149_witness_fiber_table
+  4. bp149_witness_fiber_total_4
+  5. bp149_witness_Q_zero
+
+Remaining 14 theorems depend only on standard Lean kernel axioms:
+  - [propext]: bp149_binRow_cons, bp149_witness_voltage_total_4
+  - [propext, Quot.sound]: bp149_sum_map_add, bp149_binomial_one,
+      bp149_binomial_absorption, bp149_binRow_tail, bp149_binRow_head,
+      bp149_binRow_succ, bp149_binRow_eq_pow, bp149_fiber_total,
+      bp149_voltageFiber_eq_fiberCount_of_le, bp149_voltageFiber_total,
+      bp149_fiber_mono, bp149_Q_zero_iff
+
+Forbidden tokens (in code): sorryAx 0, ofReduceBool 0, trustCompiler 0,
+custom axiom 0, private theorem 0, native_decide 0, `def … : Prop := True` 0.
+
+Theorems delivered:
+  1. bp149_fiber_total          : Σ_{p=0..N} fiberCount N p = 2^N
+  2. bp149_voltageFiber_total   : Σ_{p=0..N} voltageFiber N (N−2p) = 2^N
+  3. bp149_binomial_absorption  : (p+1)·C(N,p+1) = (N−p)·C(N,p)
+     bp149_fiber_mono           : 2p < N → fiberCount N p ≤ fiberCount N (p+1)
+  4. bp149_Q_zero_iff           : bp143_Q w N = 0 ↔ 2·bp144_popcount w N = N
+  5. bp149_witness_fiber_table (N≤4), bp149_witness_fiber_total_4 (=2^4),
+     bp149_witness_voltage_total_4 (=2^4), bp149_witness_Q_zero.
+
+Front B' remains retired.
+
+What this does NOT license:
+  - No o(N) bound, no sublinear claim, no highway / midpoint-word statement,
+    no asymptotic claim of any kind.
+  - bp149_fiber_mono is the binomial monotonicity C(N,p) ≤ C(N,p+1) inside
+    2p < N; it is NOT a claim that any port voltage is monotone in N, and it
+    does not license any midpoint-word or central-fiber asymptotic conclusion.
+  - These are finite-N bookkeeping statements for the already-retired linear
+    re-encoding Q = N − 2p; nothing revives Front B′.

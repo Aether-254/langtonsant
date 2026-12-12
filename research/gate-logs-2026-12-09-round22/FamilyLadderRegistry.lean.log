@@ -1,0 +1,10 @@
+'LangtonsAnt.FamilyLadderRegistry.famLadder' does not depend on any axioms
+'LangtonsAnt.FamilyLadderRegistry.famLadder_thirteen' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FamilyLadderRegistry.famLadder_fourteen' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FamilyLadderRegistry.famLadder_fifteen' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FamilyLadderRegistry.famLadder_fourteen_ne_fifteen' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FamilyLadderRegistry.famLadder_injective_on_index' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FamilyLadderRegistry.famLadder_index_unique' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FamilyLadderRegistry.caseI80_Fam14_eq_ladder' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FamilyLadderRegistry.caseI81_Fam14_eq_ladder15' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FamilyLadderRegistry.registryNote' depends on axioms: [propext]

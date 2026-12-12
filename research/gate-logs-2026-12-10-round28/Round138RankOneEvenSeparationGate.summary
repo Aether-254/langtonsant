@@ -1,0 +1,42 @@
+=== Round138RankOneEvenSeparationGate (scratch-codex/persist-c) ===
+GATE_TOOL=gate_round28.py
+file=scratch-codex/persist-c/Round138RankOneEvenSeparationGate.lean
+md5_before=c2230479200d46c5c97b1ed9d08189fc md5_after=c2230479200d46c5c97b1ed9d08189fc
+stable=yes
+MD5_STABLE=yes
+EXIT=0
+wall_monotonic=1.17s
+log_bytes=1564 log_lines=21
+lines=451 bytes=21951 crlf=0 bom=no
+errors=0 warnings=0 memcap=0 maxerrors=0
+forbidden_source=3
+SORRYAX_IN_LOG=0 sorryax_declarations=0
+sorries_in_source=0 custom_axioms_in_source=0
+--- #print axioms ---
+'LangtonsAnt.Round138.two_le_mult_iff_exists_two_occ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Round138.evenSep_iff_two_le_undMult' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Round138.revisit_ge_one_iff_exists_repeat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Round138.revisit_ge_one_iff_exists_evenSep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Round138.evenSep_productive_direction_iff_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Round138.not_gate_iff_evenSep_and_third' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Round138.gate_iff_not_evenSep_or_not_third' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Round138.r138_rank_one_counterexample_obstruction_N_ge_nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Round138.r138_counterexample_N_ge_nine_via_even_sep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Round138.blank_rank_zero_witness' does not depend on any axioms
+'LangtonsAnt.Round138.tb_rank_one_witness' does not depend on any axioms
+'LangtonsAnt.Round138.blank_evenSep_witness' does not depend on any axioms
+'LangtonsAnt.Round138.tb_evenSep_witness_9' does not depend on any axioms
+'LangtonsAnt.Round138.evenSep_not_refutes_unicyclic' does not depend on any axioms
+'LangtonsAnt.Round138.r138_rank_one_even_sep_master' depends on axioms: [propext, Classical.choice, Quot.sound]
+--- static (source, comments/strings blanked) ---
+theorems_declared=15 defs_prop=2 prints=15
+theorems_printed=15 defs_prop_printed=0 UNPRINTED=2
+abbrev_prop_declared=0 abbrev_data_declared=0 defs_data_declared=0 other_decls=0
+print_directives_parsed=15 print_targets_distinct=15 print_rows=15
+rows_unbacked=0 axiom_free_rows=5
+unprinted_theorems=-
+unprinted_defs_prop=EvenSep,ThirdTraversal
+private_theorems=0 private_theorems_printed=0 forbidden_code_hits=0
+--- verdict ---
+GATE_VERDICT=PASS_PARTIAL
+reason=UNPRINTED def:Prop=2 (open obligation with no axiom row): EvenSep, ThirdTraversal

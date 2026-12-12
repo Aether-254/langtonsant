@@ -1,0 +1,68 @@
+# A307CutFreeWindowWidthSharp.lean — gate summary (round 35, lane P2)
+
+## Compile gate
+- Command: `LEAN_PATH="…/persist-a-width:…" /usr/local/bin/lean -M1536 -DwarningAsError=true scratch-codex/persist-a-width/A307CutFreeWindowWidthSharp.lean`
+- EXIT = 0
+- errors = 0, warnings = 0, memory-cap hit = 0
+- printed `#print axioms` lines = 43, total theorems = 43 (1:1, no extras)
+- sorryAx = 0, Lean.ofReduceBool = 0, Lean.trustCompiler = 0, Classical.choice = 0
+- no custom axiom, no private theorem, no `native_decide`, no `unsafe`/`implemented_by`
+- md5 (source file) = b6b06d29d5b1afdae6604de10e0eb4c3
+- wc -l (source file) = 753
+
+## Axiom census (per theorem)
+- zero-axiom theorems: 14
+- `[propext]` only: 10
+- `[propext, Quot.sound]`: 19
+- total = 43 (matches theorem count)
+
+## Zero-axiom theorems (14)
+- a307_toList_length
+- a307_cnt_pair_eq_one
+- a307_toBlock_eq
+- a307_w1_agree_seven
+- a307_w1_not_cutFree
+- a307_w2_cutFree
+- a307_w1_w2_diff
+- a307_width_seven_not_enough_L8
+- a307_w1_10_agree_seven
+- a307_w1_10_not_cutFree
+- a307_w2_10_cutFree
+- a307_w1_10_w2_10_diff
+- a307_width_seven_not_enough_L10
+- a307_cutFree_witness_positive
+
+(The explicit sharpness witnesses and the positive example are all ZERO-axiom:
+they are closed `decide` terms reduced by the kernel.)
+
+## What is proved
+1. **Window-8 upper bound (re-derived locally, A304b's olean is absent).**
+   `a307_cutFree_eq_prefix8`: for EVERY `L`, `a307_cutFree w = a307_acceptPrefix (w.toList.take 8)`
+   — the `n = 5` cut-free decision is a function of the first 8 bits only.
+   Corollary `a307_cutFree_eq_of_prefix8_eq`: two words (any lengths) whose first
+   8 bits agree have equal decisions.
+2. **Window-7 lower bound (the core of this round).**
+   `a307_width_seven_not_enough_L8`: `11110000` (bit 7 = 0) is NOT cut-free while
+   `11110001` (bit 7 = 1) IS cut-free; they agree on their first 7 bits.
+   `a307_width_seven_not_enough_L10`: the same witnesses lifted to length 10
+   (tail `00`).
+3. **Headline** `a307_window_eight_sharp`:
+   `(∃ w1 w2 : a296_Word 8, w1.toList.take 7 = w2.toList.take 7 ∧ a307_cutFree w1 ≠ a307_cutFree w2)
+    ∧ (∀ {L1 L2} w1 w2, w1.toList.take 8 = w2.toList.take 8 → a307_cutFree w1 = a307_cutFree w2)`.
+   I.e. width 7 is INSUFFICIENT and width 8 is SUFFICIENT — the minimal window
+   length for `n = 5` is exactly 8.
+4. Explicit nonempty witnesses: `a307_w1`, `a307_w2` (negative/positive at L = 8),
+   `a307_w1_10`, `a307_w2_10` (at L = 10), plus `a307_cutFree_witness_positive`.
+
+## What this does NOT license
+- NO claim for `n ≠ 5`: window-8 sharpness is proved ONLY for `a296_cutFreeBelowDec 5`.
+- NO two-sided subshift / SFT statement: the forbidden patterns are anchored at
+  the START of the word; `take 8` is a PREFIX window of a finite word.
+- NO ant-trajectory or density-of-states conclusion: everything is closed-block
+  combinatorics over the uniform transport `a296_toBlock`.
+- NOT included (optional brief item 5): the "first obstruction L" for `n = 8` or
+  `n = 10` census counts is out of scope here — it is a counting question, not a
+  window-locality question, and would require enumerating larger word sets.
+
+## NOT licensed (recorded as bare `def : Prop`, never asserted)
+- `a307_window_eight_sharp_all_n_not_licensed : Prop := ∀ n, …` (general-n sharpness).

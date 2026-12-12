@@ -1,0 +1,9 @@
+'LangtonsAnt.Structural96.r7_lower_half_band_classification_master' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Structural96.cap_shape_trichotomy' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural96.band_to_cap_class_map' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural96.witness_cap2_37_15' does not depend on any axioms
+'LangtonsAnt.Structural96.witness_cap2_73_33' does not depend on any axioms
+'LangtonsAnt.Structural96.witness_cap3_41_17' does not depend on any axioms
+'LangtonsAnt.Structural96.witness_cap9_53_23' does not depend on any axioms

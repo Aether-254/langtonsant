@@ -1,0 +1,34 @@
+=== B149PvUpToWordDescent (scratch-codex/persist-bprime) ===
+GATE_TOOL=gate_round28.py
+file=scratch-codex/persist-bprime/B149PvUpToWordDescent.lean
+md5_before=5a54e85c7395fa91d330aeaa227f3158 md5_after=5a54e85c7395fa91d330aeaa227f3158
+stable=yes
+MD5_STABLE=yes
+EXIT=0
+wall_monotonic=3.23s
+log_bytes=803 log_lines=8
+lines=178 bytes=8714 crlf=0 bom=no
+errors=0 warnings=0 memcap=0 maxerrors=0
+forbidden_source=3
+SORRYAX_IN_LOG=0 sorryax_declarations=0
+sorries_in_source=0 custom_axioms_in_source=0
+--- #print axioms ---
+'LangtonsAnt.B149.b149_pvUpTo_no_strict_descent' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.B149.b149_pvUpTo_ceiling_absorbing' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.B149.b149_pvUpTo_ceiling_absorbing_le' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.B149.b149_stdHighway_saturates_at_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.B149.b149_stdHighway_rises' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.B149.b149_saturation_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.B149.b149_long_saturation_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.B149.b149_word_descent_master' depends on axioms: [propext, Classical.choice, Quot.sound]
+--- static (source, comments/strings blanked) ---
+theorems_declared=8 defs_prop=0 prints=8
+theorems_printed=8 defs_prop_printed=0 UNPRINTED=0
+abbrev_prop_declared=0 abbrev_data_declared=0 defs_data_declared=0 other_decls=0
+print_directives_parsed=8 print_targets_distinct=8 print_rows=8
+rows_unbacked=0 axiom_free_rows=0
+unprinted_theorems=-
+unprinted_defs_prop=-
+private_theorems=0 private_theorems_printed=0 forbidden_code_hits=0
+--- verdict ---
+GATE_VERDICT=PASS

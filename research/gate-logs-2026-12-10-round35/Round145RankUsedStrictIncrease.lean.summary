@@ -1,0 +1,104 @@
+# Round 145 — Front C · P4 · Strict-increase density statement (what was missing)
+
+File: `scratch-codex/persist-c/Round145RankUsedStrictIncrease.lean`
+Owner lane: P4 · Front C.  Only this file and this `.summary`/`.log` were created.
+
+## 1. What the task asked vs what was proved
+
+Round 34's diagnosis: monotonicity (`r144_monotone`) is *not* the gap; a
+nondecreasing 0/1 sequence can plateau, so the gap is a **strict-growth /
+density** statement.  This file writes that statement down and proves exactly
+the provable part, no `sorry`, no `axiom`.
+
+1. **Strictness characterisation (equivalence, not a bare direction)** —
+   `r145_strict_iff : ∀ s N, rUsedUpTo s N < rUsedUpTo s (N+1) ↔ (firstEdgeAt s N && !freshLand s N) = true`.
+   Both directions, in terms of the actual `rUsedUpTo = qUsed` / `List.countP`
+   definition: the step `N→N+1` strictly increases the rank iff step `N` is a
+   non-tree step (first traversal of a new undirected edge onto an
+   already-visited cell — a "reachable revisit" first realised).
+2. **Explicit strict-growth points for `blank`** at the rank-6/7/8 first-hit
+   horizons 28/30/38 (two-point assessments + strict inequalities, 0 axioms
+   each), plus the **full** strict-index set over `N ≤ 40` via a `decide`
+   kernel theorem (no `native_decide`).
+3. **Best provable density form** — the finite prefix
+   `r145_blank_prefix_reaches : ∀ k ≤ 8, ∃ N, k ≤ rUsedUpTo blank N` (proved);
+   the general `∀ k, ∃ N, k ≤ rUsedUpTo blank N` is kept as the bare `Prop`
+   `r145_blank_unbounded_open`, **never asserted**.
+4. **Non-empty witnesses** — `r145_ladder_inhabited` (`∃ s N, rUsedUpTo s N = 9`,
+   blank at `N = 43`) and `r145_rank_ten_inhabited` (rank 10, blank at `N = 45`).
+
+## 2. Honest note on the brief's "N = 28, 30, 38"
+
+The brief's literal formula `rUsedUpTo blank N < rUsedUpTo blank (N+1)` at
+`N = 28, 30, 38` is **false** (values `6=6`, `7=7`, `8=8`).  The true statement
+matching "rank 6/7/8 first reached at 28/30/38" is the strict increase **into**
+those horizons: `27→28`, `29→30`, `37→38` (`r145_blank_strict_28/30/38`).
+The full strict-index set over `N ≤ 40` is `{3,7,12,14,22,27,29,37}`
+(`r145_blank_strictDec_iff`), which makes the off-by-one explicit (`N = 28` is
+not strict, `N = 27` is).
+
+## 3. Gate result
+
+- EXIT = 0; 0 errors; 0 warnings (`-DwarningAsError=true`); no memcap.
+- printed/total = **19/19** (`#print axioms` lines).
+- **12** theorems with 0 axioms (all `decide` leaves + the two inhabiting
+  witnesses); **7** symbolic theorems at the established baseline
+  `{propext, Quot.sound}`.
+- `sorryAx = 0`, `Lean.ofReduceBool = 0`, `trustCompiler = 0`,
+  `Classical.choice = 0`, 0 custom `axiom`, 0 `private theorem`,
+  0 `native_decide`, 0 `sorry`/`admit`, 0 `unsafe`, 0 `implemented_by`,
+  0 `opaque`.
+- `def : Prop` = 1 (`r145_blank_unbounded_open`), a genuine open statement,
+  **not** `True`.  `r145_blank_strictProp` is an `abbrev` (needed so the
+  `Decidable` instance for the `decide` block reduces without `Classical.choice`).
+- Explicit non-empty witness: `r145_ladder_inhabited` (`∃ s N, rUsedUpTo s N = 9`,
+  `blank` at `N = 43`), 0 axioms.
+
+## 4. Per-theorem axioms (逐条, one line each, in audit order)
+
+| # | theorem | axioms |
+|---:|---|---|
+| 1 | `r145_strict_iff` | `{propext, Quot.sound}` |
+| 2 | `r145_nondecreasing` | `{propext, Quot.sound}` |
+| 3 | `r145_blank_twopt_28` | none |
+| 4 | `r145_blank_twopt_30` | none |
+| 5 | `r145_blank_twopt_38` | none |
+| 6 | `r145_blank_strict_28` | none |
+| 7 | `r145_blank_strict_30` | none |
+| 8 | `r145_blank_strict_38` | none |
+| 9 | `r145_blank_strictDec_true` | none |
+| 10 | `r145_blank_strictDec_iff` | `{propext, Quot.sound}` |
+| 11 | `r145_blank_flat_at_others` | `{propext, Quot.sound}` |
+| 12 | `r145_blank_reachDec_true` | none |
+| 13 | `r145_blank_reachDec_iff` | `{propext, Quot.sound}` |
+| 14 | `r145_blank_prefix_reaches` | `{propext, Quot.sound}` |
+| 15 | `r145_blank_rank_nine` | none |
+| 16 | `r145_blank_rank_ten` | none |
+| 17 | `r145_ladder_inhabited` | none |
+| 18 | `r145_rank_ten_inhabited` | none |
+| 19 | `r145_master` | `{propext, Quot.sound}` |
+
+Zero-axiom count: **12** (`{propext, Quot.sound}` count: **7**).
+
+## 5. Command / md5 / wc
+
+Command:
+```
+export LEAN_PATH="/root/langtonsant/.lake/build/lib/lean:/root/langtonsant/scratch-codex/audit-v21/build:/root/langtonsant/scratch-codex/persist-a-width:/root/langtonsant/scratch-codex/persist-b:/root/langtonsant/scratch-codex/persist-bprime:/root/langtonsant/scratch-codex/persist-c:/root/langtonsant/scratch-codex/persist-d"
+/usr/local/bin/lean -M1536 -DwarningAsError=true scratch-codex/persist-c/Round145RankUsedStrictIncrease.lean
+```
+
+- md5 (`.lean`): `fb72ed8a0078e54988c24e446b4803ea`
+- `wc -l` (`.lean`): `395`
+
+## 6. What this does NOT license
+
+- `r145_blank_unbounded_open := ∀ k, ∃ N, k ≤ rUsedUpTo blank N` is **open** and
+  **never asserted**; monotonicity + any finite list of strict points proves only
+  finite prefixes, never unboundedness (needs the unformalised highway /
+  rank-divergence theorem).
+- The strict-index set `{3,7,12,14,22,27,29,37}` is for **`blank` over `N ≤ 40`
+  only** — not `∀ s`, not all `N`.
+- `r145_strict_iff` is universal (every state) but characterises only a single
+  step; it says nothing about the global rate or unboundedness of the sequence.
+- Nothing here involves `HighwayConjecture` / `StandardHighwayFrom`.

@@ -1,0 +1,5 @@
+'LangtonsAnt.S79.s79_layer_table_period_all_spans_master' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S79.s79_stdHighwaySE_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S79.s79_span_eight_gate_shape_witness' does not depend on any axioms
+'LangtonsAnt.S79.s79_span_six_gap_three_shape_witness' does not depend on any axioms
+'LangtonsAnt.S79.s79_parity_gap_five_shape_witness' does not depend on any axioms

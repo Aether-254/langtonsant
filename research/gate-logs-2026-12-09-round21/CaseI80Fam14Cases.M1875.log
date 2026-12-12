@@ -1,0 +1,45 @@
+'LangtonsAnt.CaseI80C.phi80_step_north_white' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.CaseI80C.phi80_step_north_black' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.CaseI80C.phi80_step_east_white' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.CaseI80C.phi80_step_east_black' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.CaseI80C.phi80_step_south_white' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.CaseI80C.phi80_step_south_black' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.CaseI80C.phi80_step_west_white' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.CaseI80C.phi80_step_west_black' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.CaseI80C.phi80_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.CaseI80C.no_drift_of_depth_cap80' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.CaseI80C.family14_full_linear_excess' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.CaseI80C.family_nonempty' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.CaseI80C.witness_root_4' does not depend on any axioms
+'LangtonsAnt.CaseI80C.instance_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.CaseI80C.witness_root_5' does not depend on any axioms
+'LangtonsAnt.CaseI80C.instance_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.CaseI80C.witness_root_6' does not depend on any axioms
+'LangtonsAnt.CaseI80C.instance_6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.CaseI80C.witness_root_7' does not depend on any axioms
+'LangtonsAnt.CaseI80C.instance_7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.CaseI80C.witness_root_8' does not depend on any axioms
+'LangtonsAnt.CaseI80C.instance_8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.CaseI80C.Fam14_disjoint_Fam1' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.CaseI80C.Fam14_disjoint_Fam2' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.CaseI80C.Fam14_disjoint_Fam3' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.CaseI80C.Fam14_disjoint_Fam4' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.CaseI80C.Fam14_disjoint_Fam5' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.CaseI80C.Fam14_disjoint_Fam6' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.CaseI80C.Fam14_disjoint_Fam7' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.CaseI80C.Fam14_disjoint_Fam8' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.CaseI80C.Fam14_disjoint_Fam9' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.CaseI80C.Fam14_disjoint_Fam10' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.CaseI80C.Fam14_disjoint_Fam11' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.CaseI80C.Fam14_disjoint_Fam12' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.CaseI80C.Fam14_disjoint_Fam13' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.CaseI80C.pairwise_disjoint_with_13' depends on axioms: [propext, Quot.sound]
+=== LEAD GATE (round-21, persisting the Class-B evidence) CaseI80Fam14Cases ===
+cmd: lean -M1875 -DwarningAsError=true (no -o: existing .olean left untouched)
+EXIT=0 wall=112s
+mem_errors=0  errors=0
+print_targets=36  sorryAx=0
+axiomfree=5
+--- axiom sets seen ---
+     16 [propext, Classical.choice, Quot.sound]
+     15 [propext, Quot.sound]

@@ -1,0 +1,609 @@
+====================================================================================================
+TIER: EVIDENCE  (external exact-arithmetic computation, NOT a kernel result)
+Round 30 / lane F9 -- family 17 (q = 7): a mechanism CERTIFICATE for the
+two `t = 5` classes, an all-72 exact census, and a fourth cross-check path
+====================================================================================================
+
+== self-tests (run before any table; a failure raises) ==
+   round-28 legacy suite re-run on today's bytes : 83 PASS
+   round-29 suite re-run on today's bytes        : 116 PASS
+   round-30 new assertions                       : 590 PASS (positive 289, negative/control 301)
+   SELFTEST_PASS=789/789
+   CAUGHT=284/284 single-atom clause corruptions
+
+== (0) determinism prerequisites: cwd hygiene and module provenance ==
+   cwd                                  : /tmp/f9run
+   .py files sitting in the cwd         : 0 []
+   .py files whose stem collides with a stdlib module or one this run imports: 0 []
+   modules loaded from the cwd          : 0 []
+   the /tmp/inspect.py trap exists here : True ; this run sits in /tmp: False
+   (round 29 measured that a stale /tmp/inspect.py shadows the stdlib
+    `inspect` module and prints an 18-line ant trace ON IMPORT, silently
+    polluting stdout -- so the determinism check below compares the FULL
+    stdout of two runs started from this cwd, never a filtered excerpt.)
+
+== (a) MECHANISM CERTIFICATE: m86 and the two offset-window counts, every integer t = 4..200 ==
+   m86 t      = 2 * ((t - 1) / 2) - 2          [parsed from the .lean text]
+   N/b3/B#18  count = #{o in [t, t+m86 t] : o = (t-1) mod 2} = (m86 t + 1)//2
+   W/b2/A_m-1 count = #{o in [0, m86 t - 1] : o odd}          = m86 t // 2
+   `exact N` / `exact W` are the O(1) clause solution counts from
+   `solve_L` (interval + parity), NOT a scan: they are the ground truth
+   the two formulas are checked against at every t.
+
+      t    m86   closed (m+1)//2     m//2  exact N  exact W  zero marker
+   ------------------------------------------------------------------------------------------------
+      4      0        0        0        0        0        0  YES  <== the UNIQUE zero
+      5      2        2        1        1        1        1  no   
+      6      2        2        1        1        1        1  no   
+      7      4        4        2        2        2        2  no   
+      8      4        4        2        2        2        2  no   
+      9      6        6        3        3        3        3  no   
+     10      6        6        3        3        3        3  no   
+     11      8        8        4        4        4        4  no   
+     12      8        8        4        4        4        4  no   
+     13     10       10        5        5        5        5  no   
+     14     10       10        5        5        5        5  no   
+     15     12       12        6        6        6        6  no   
+     16     12       12        6        6        6        6  no   
+     17     14       14        7        7        7        7  no   
+     18     14       14        7        7        7        7  no   
+     19     16       16        8        8        8        8  no   
+     20     16       16        8        8        8        8  no   
+     21     18       18        9        9        9        9  no   
+     22     18       18        9        9        9        9  no   
+     23     20       20       10       10       10       10  no   
+     24     20       20       10       10       10       10  no   
+     25     22       22       11       11       11       11  no   
+     26     22       22       11       11       11       11  no   
+     27     24       24       12       12       12       12  no   
+     28     24       24       12       12       12       12  no   
+     29     26       26       13       13       13       13  no   
+     30     26       26       13       13       13       13  no   
+     31     28       28       14       14       14       14  no   
+     32     28       28       14       14       14       14  no   
+     33     30       30       15       15       15       15  no   
+     34     30       30       15       15       15       15  no   
+     35     32       32       16       16       16       16  no   
+     36     32       32       16       16       16       16  no   
+     37     34       34       17       17       17       17  no   
+     38     34       34       17       17       17       17  no   
+     39     36       36       18       18       18       18  no   
+     40     36       36       18       18       18       18  no   
+     41     38       38       19       19       19       19  no   
+     42     38       38       19       19       19       19  no   
+     43     40       40       20       20       20       20  no   
+     44     40       40       20       20       20       20  no   
+     45     42       42       21       21       21       21  no   
+     46     42       42       21       21       21       21  no   
+     47     44       44       22       22       22       22  no   
+     48     44       44       22       22       22       22  no   
+     49     46       46       23       23       23       23  no   
+     50     46       46       23       23       23       23  no   
+     51     48       48       24       24       24       24  no   
+     52     48       48       24       24       24       24  no   
+     53     50       50       25       25       25       25  no   
+     54     50       50       25       25       25       25  no   
+     55     52       52       26       26       26       26  no   
+     56     52       52       26       26       26       26  no   
+     57     54       54       27       27       27       27  no   
+     58     54       54       27       27       27       27  no   
+     59     56       56       28       28       28       28  no   
+     60     56       56       28       28       28       28  no   
+     61     58       58       29       29       29       29  no   
+     62     58       58       29       29       29       29  no   
+     63     60       60       30       30       30       30  no   
+     64     60       60       30       30       30       30  no   
+     65     62       62       31       31       31       31  no   
+     66     62       62       31       31       31       31  no   
+     67     64       64       32       32       32       32  no   
+     68     64       64       32       32       32       32  no   
+     69     66       66       33       33       33       33  no   
+     70     66       66       33       33       33       33  no   
+     71     68       68       34       34       34       34  no   
+     72     68       68       34       34       34       34  no   
+     73     70       70       35       35       35       35  no   
+     74     70       70       35       35       35       35  no   
+     75     72       72       36       36       36       36  no   
+     76     72       72       36       36       36       36  no   
+     77     74       74       37       37       37       37  no   
+     78     74       74       37       37       37       37  no   
+     79     76       76       38       38       38       38  no   
+     80     76       76       38       38       38       38  no   
+     81     78       78       39       39       39       39  no   
+     82     78       78       39       39       39       39  no   
+     83     80       80       40       40       40       40  no   
+     84     80       80       40       40       40       40  no   
+     85     82       82       41       41       41       41  no   
+     86     82       82       41       41       41       41  no   
+     87     84       84       42       42       42       42  no   
+     88     84       84       42       42       42       42  no   
+     89     86       86       43       43       43       43  no   
+     90     86       86       43       43       43       43  no   
+     91     88       88       44       44       44       44  no   
+     92     88       88       44       44       44       44  no   
+     93     90       90       45       45       45       45  no   
+     94     90       90       45       45       45       45  no   
+     95     92       92       46       46       46       46  no   
+     96     92       92       46       46       46       46  no   
+     97     94       94       47       47       47       47  no   
+     98     94       94       47       47       47       47  no   
+     99     96       96       48       48       48       48  no   
+    100     96       96       48       48       48       48  no   
+    101     98       98       49       49       49       49  no   
+    102     98       98       49       49       49       49  no   
+    103    100      100       50       50       50       50  no   
+    104    100      100       50       50       50       50  no   
+    105    102      102       51       51       51       51  no   
+    106    102      102       51       51       51       51  no   
+    107    104      104       52       52       52       52  no   
+    108    104      104       52       52       52       52  no   
+    109    106      106       53       53       53       53  no   
+    110    106      106       53       53       53       53  no   
+    111    108      108       54       54       54       54  no   
+    112    108      108       54       54       54       54  no   
+    113    110      110       55       55       55       55  no   
+    114    110      110       55       55       55       55  no   
+    115    112      112       56       56       56       56  no   
+    116    112      112       56       56       56       56  no   
+    117    114      114       57       57       57       57  no   
+    118    114      114       57       57       57       57  no   
+    119    116      116       58       58       58       58  no   
+    120    116      116       58       58       58       58  no   
+    121    118      118       59       59       59       59  no   
+    122    118      118       59       59       59       59  no   
+    123    120      120       60       60       60       60  no   
+    124    120      120       60       60       60       60  no   
+    125    122      122       61       61       61       61  no   
+    126    122      122       61       61       61       61  no   
+    127    124      124       62       62       62       62  no   
+    128    124      124       62       62       62       62  no   
+    129    126      126       63       63       63       63  no   
+    130    126      126       63       63       63       63  no   
+    131    128      128       64       64       64       64  no   
+    132    128      128       64       64       64       64  no   
+    133    130      130       65       65       65       65  no   
+    134    130      130       65       65       65       65  no   
+    135    132      132       66       66       66       66  no   
+    136    132      132       66       66       66       66  no   
+    137    134      134       67       67       67       67  no   
+    138    134      134       67       67       67       67  no   
+    139    136      136       68       68       68       68  no   
+    140    136      136       68       68       68       68  no   
+    141    138      138       69       69       69       69  no   
+    142    138      138       69       69       69       69  no   
+    143    140      140       70       70       70       70  no   
+    144    140      140       70       70       70       70  no   
+    145    142      142       71       71       71       71  no   
+    146    142      142       71       71       71       71  no   
+    147    144      144       72       72       72       72  no   
+    148    144      144       72       72       72       72  no   
+    149    146      146       73       73       73       73  no   
+    150    146      146       73       73       73       73  no   
+    151    148      148       74       74       74       74  no   
+    152    148      148       74       74       74       74  no   
+    153    150      150       75       75       75       75  no   
+    154    150      150       75       75       75       75  no   
+    155    152      152       76       76       76       76  no   
+    156    152      152       76       76       76       76  no   
+    157    154      154       77       77       77       77  no   
+    158    154      154       77       77       77       77  no   
+    159    156      156       78       78       78       78  no   
+    160    156      156       78       78       78       78  no   
+    161    158      158       79       79       79       79  no   
+    162    158      158       79       79       79       79  no   
+    163    160      160       80       80       80       80  no   
+    164    160      160       80       80       80       80  no   
+    165    162      162       81       81       81       81  no   
+    166    162      162       81       81       81       81  no   
+    167    164      164       82       82       82       82  no   
+    168    164      164       82       82       82       82  no   
+    169    166      166       83       83       83       83  no   
+    170    166      166       83       83       83       83  no   
+    171    168      168       84       84       84       84  no   
+    172    168      168       84       84       84       84  no   
+    173    170      170       85       85       85       85  no   
+    174    170      170       85       85       85       85  no   
+    175    172      172       86       86       86       86  no   
+    176    172      172       86       86       86       86  no   
+    177    174      174       87       87       87       87  no   
+    178    174      174       87       87       87       87  no   
+    179    176      176       88       88       88       88  no   
+    180    176      176       88       88       88       88  no   
+    181    178      178       89       89       89       89  no   
+    182    178      178       89       89       89       89  no   
+    183    180      180       90       90       90       90  no   
+    184    180      180       90       90       90       90  no   
+    185    182      182       91       91       91       91  no   
+    186    182      182       91       91       91       91  no   
+    187    184      184       92       92       92       92  no   
+    188    184      184       92       92       92       92  no   
+    189    186      186       93       93       93       93  no   
+    190    186      186       93       93       93       93  no   
+    191    188      188       94       94       94       94  no   
+    192    188      188       94       94       94       94  no   
+    193    190      190       95       95       95       95  no   
+    194    190      190       95       95       95       95  no   
+    195    192      192       96       96       96       96  no   
+    196    192      192       96       96       96       96  no   
+    197    194      194       97       97       97       97  no   
+    198    194      194       97       97       97       97  no   
+    199    196      196       98       98       98       98  no   
+    200    196      196       98       98       98       98  no   
+
+   EXHAUSTIVE POINTWISE CHECKS (every integer in the window, no sampling):
+     t range enumerated                     : 4 .. 200 (197 points)
+     m86 t == closed form (t-4 even, t-3 odd): 197/197
+     m86 t >= 0                             : 197/197
+     m86 t == parsed-from-source `m86 t`    : 197/197
+     (m86 t + 1)//2 == |N solution set|     : 197/197
+     m86 t // 2     == |W solution set|     : 197/197
+     (count = 0 and t >= 4) <=> (t = 4)     : 197/197
+     zero set of any of the four counts     : [4]
+
+   COUNTEREXAMPLE SEARCH -- how 'no other t' was established:
+     1. FORWARD (exhaustive): every integer t in 4..200 was evaluated;
+        the predicate is a total function of t, so the enumeration has no
+        gaps.  This is a finite VERIFICATION over the stated window, not
+        a sample: 197 of 197 points.
+     2. BACKWARD (exhaustive): the set {t in 4..200 : count(t) = 0} was
+        collected, not searched for a single member -> [4].
+     3. BEYOND THE WINDOW (corroboration, NOT the claim): the closed form
+        m86 t = t-4 / t-3 was evaluated at every t in 4..2000 and its zero
+        set is still [4].  t > 200 is NOT pointwise verified: at the
+        pointwise level this statement is UNVERIFIED for t > 200.
+     What IS claimed for all t >= 4 is the algebraic reading: with
+     t = 2q or 2q+1, Lean's Euclidean `/` gives (t-1)/2 = q-1 resp. q,
+     hence m86 t = t-4 resp. t-3, hence m86 t = 0 iff t = 4 and m86 t >= 2
+     for t >= 5.  That is a derivation, machine-checked on 4..2000 -- TIER:
+     EVIDENCE, not a kernel proof.
+
+   DERIVATION -- why this forces t = 5 for exactly those two classes.
+   (every line below is machine-checked by the 121154 rewrite points of
+    the next block; `b` = b86 t = 8t-1 and `o` = L - k*b.)
+   STEP 1  m86 t = 2*((t-1)/2) - 2, so m86 is always EVEN and
+           m86 t = 0 <=> t = 4, and m86 t >= 2 for every t >= 5.
+   STEP 2  N/b3/B#18 clause, verbatim from the .lean text:
+           k = 3  AND  -3 - L + 25t <= 0  AND  3 - m + L - 25t <= 0
+           AND  (1 + L + t) % 2 = 1
+           band k = 3  <=>  L >= 3b      (o := L - 3b >= 0)
+           sub-clause 2  -3 - L + 25t <= 0  <=>  L >= 25t-3
+                          and 25t-3-3b = 25t-3-3(8t-1) = t, so o >= t
+           sub-clause 3  3 - m + L - 25t <= 0  <=>  L <= 25t-3+m
+                          and 25t-3+m-3b = t+m, so o <= t+m
+                          (equivalently L <= cap86 t exactly)
+           sub-clause 4  (1+L+t) % 2 = 1  <=>  L = t (mod 2);
+                          3b = 24t-3 is odd, so L = 1+o (mod 2),
+                          hence  o = t-1 (mod 2)
+           count   #{o in [t, t+m] : o = t-1 mod 2}; m is EVEN, so the
+                   interval has m+1 alternating offsets and the count is
+                   (m+1)//2 = m//2 = m86 t / 2        <-- zero iff m86 t = 0
+           at t = 4: m = 0, o = 4, L = 97 = cap86 4, and (1+97+4) is even
+                   against an odd demand -> EMPTY.  at t = 5: m = 2,
+                   o in [5, 7] even -> o = 6, so L = 3b+6 = 123, inside
+                   lo = 3b+t = 122 and hi = 3b+t+m = cap86 5 = 124.
+   STEP 3  W/b2/A_m-1#16 clause, verbatim:
+           k = 2  AND  -2 - L + 16t <= 0  AND  3 - m + L - 16t <= 0
+           AND  L % 2 = 1
+           band k = 2  <=>  L >= 2b      (o := L - 2b >= 0)
+           sub-clause 2  -2 - L + 16t <= 0  <=>  L >= 16t-2
+                          and 16t-2-2b = 0, so o >= 0
+           sub-clause 3  3 - m + L - 16t <= 0  <=>  L <= 16t-3+m
+                          and 16t-3+m-2b = m-1, so o <= m-1
+           sub-clause 4  L % 2 = 1  and 2b is even, so  o is ODD
+           count   #{o in [0, m-1] : o odd} = m//2 = m86 t / 2
+                   <-- zero iff m86 t = 0
+           at t = 4: m-1 = -1, the interval [0, -1] is EMPTY.
+                   at t = 5: o odd in [0, 1] -> o = 1, L = 2b+1 = 79.
+   STEP 4  both counts are m86 t / 2, hence BOTH vanish at t = 4 and
+           at no other t >= 4 (STEP 1).  Emptiness at t = 4 forces the
+           inventory's t-ascending scan to t = 5 -- and only for these two.
+   STEP 5  the converse, over ALL 72 classes (not just these two): the
+           exact solution set of every clause was computed for every t in
+           4..200; the classes with an empty set at t = 4 are exactly the
+           classes with t = 5 in the inventory.  See (b).
+
+   REWRITE CHECKS (each STEP 2/3 sub-clause, as an equivalence over the
+   whole window t = 4..200 and every offset in the class's own band):
+     points checked: 121154 (north 60577, west 60577)   disagreements: 0
+   TEETH: shifting the `o <= t+m` boundary by one produces 394 disagreements,
+   so the rewrite check can fail.  TIER: EVIDENCE (exact integer
+   arithmetic outside the kernel).
+
+   cross-check of the reading above against the source definitions:
+     m86 4 = 0, m86 5 = 2, cap86 4 = 97, cap86 5 = 124
+     N: o = 6 at (t=5, L=123); W: o = 1 at (t=5, L=79)
+     TEETH: shifting m86 by one moves the certificate's zero set from
+     [4] to [4, 5, 6] -- the certificate is not decoration.
+
+== (b) ALL 72 classes: exact solution counts for every t = 4..200 ==
+   Each cell is the O(1) exact count of the clause's solution set inside
+   0 <= L <= cap86 t.  `first` is the smallest t with a solution; the
+   inventory's own choice is `t_row`.  A MISMATCH would mean the
+   inventory found a legal colour at a t whose solution set is empty.
+
+   class              owning theorem         t_row  n@4  n@5    n@6    first  empty t in 4..200
+   ----------------------------------------------------------------------------------------------------------------------
+   E/b1/r1#0          case91_E_b1_r1            4     1     2     2      4  -
+   E/b1/r2#1          case91_E_b1_r2            4     1     2     2      4  -
+   E/b1/r3#2          case91_E_b1_r3            4     1     2     2      4  -
+   E/b1/r4#3          case90_E_b1_r4            4     1     2     2      4  -
+   E/b1/r5#4          case90_E_b1_r5            4     1     2     2      4  -
+   E/b1/r6#5          case90_E_b1_r6            4     1     2     2      4  -
+   E/b1/r7#6          case90_E_b1_r7            4     1     2     2      4  -
+   E/b2/A#7           case91_E_b2_A             4     1     2     2      4  -
+   E/b2/r1#8          case91_E_b2_r1            4     1     2     2      4  -
+   E/b2/r2#9          case91_E_b2_r2            4     2     3     3      4  -
+   E/b2/r3#10         case91_E_b2_r3            4     2     3     3      4  -
+   E/b2/r4#11         case91_E_b2_r4            4     2     3     3      4  -
+   E/b2/r5#12         case91_E_b2_r5            4     2     3     3      4  -
+   E/b2/r6#13         case91_E_b2_r6            4     2     3     3      4  -
+   E/b2/r7#14         case91_E_b2_r7            4     2     3     3      4  -
+   E/b3/A_m2#15       case91_E_b3_A_m2          4     2     3     3      4  -
+   E/b3/B#16          case91_E_b3_B             4     1     2     2      4  -
+   N/b1/A#0           case91_N_b1_A             4     1     2     2      4  -
+   N/b1/eq#1          case91_N_b1_eq            4     1     1     1      4  -
+   N/b1/r1#2          case91_N_b1_r1            4     1     2     2      4  -
+   N/b1/r2#3          case91_N_b1_r2            4     2     3     3      4  -
+   N/b1/r3#4          case91_N_b1_r3            4     2     3     3      4  -
+   N/b1/r4#5          case91_N_b1_r4            4     2     3     3      4  -
+   N/b1/r5#6          case90_N_b1_r5            4     2     3     3      4  -
+   N/b1/r6#7          case90_N_b1_r6            4     2     3     3      4  -
+   N/b1/r7#8          case91_N_b1_r7            4     2     3     3      4  -
+   N/b2/A#9           case91_N_b2_A             4     1     2     2      4  -
+   N/b2/r1#10         case91_N_b2_r1            4     1     2     2      4  -
+   N/b2/r2#11         case91_N_b2_r2            4     1     2     2      4  -
+   N/b2/r3#12         case91_N_b2_r3            4     1     2     2      4  -
+   N/b2/r4#13         case91_N_b2_r4            4     1     2     2      4  -
+   N/b2/r5#14         case91_N_b2_r5            4     1     2     2      4  -
+   N/b2/r6#15         case91_N_b2_r6            4     1     2     2      4  -
+   N/b2/r7#16         case91_N_b2_r7            4     1     2     2      4  -
+   N/b3/A#17          case91_N_b3_A             4     1     2     2      4  -
+   N/b3/B#18          case91_N_b3_B             5     0     1     1      5  [4]
+   W/b0/A#0           case91_W_b0_A             4     1     2     2      4  -
+   W/b0/r1#1          case91_W_b0_r1            4     2     3     3      4  -
+   W/b0/r2#2          case91_W_b0_r2            4     2     3     3      4  -
+   W/b0/r3#3          case91_W_b0_r3            4     2     3     3      4  -
+   W/b0/r4#4          case91_W_b0_r4            4     2     3     3      4  -
+   W/b0/r5#5          case91_W_b0_r5            4     2     3     3      4  -
+   W/b0/r6#6          case91_W_b0_r6            4     2     3     3      4  -
+   W/b0/r7#7          case91_W_b0_r7            4     2     3     3      4  -
+   W/b1/A#8           case91_W_b1_A             4     1     2     2      4  -
+   W/b1/r1#9          case91_W_b1_r1            4     1     2     2      4  -
+   W/b1/r2#10         case91_W_b1_r2            4     1     2     2      4  -
+   W/b1/r3#11         case91_W_b1_r3            4     1     2     2      4  -
+   W/b1/r4#12         case90_W_b1_r4            4     1     2     2      4  -
+   W/b1/r5#13         case90_W_b1_r5            4     1     2     2      4  -
+   W/b1/r6#14         case90_W_b1_r6            4     1     2     2      4  -
+   W/b1/r7#15         case90_W_b1_r7            4     1     2     2      4  -
+   W/b2/A_m-1#16      case91_W_b2_A             5     0     1     1      5  [4]
+   S/b0/A#0           case91_S_b0_A             4     1     2     2      4  -
+   S/b0/r1#1          case91_S_b0_r1            4     1     2     2      4  -
+   S/b0/r2#2          case91_S_b0_r2            4     1     2     2      4  -
+   S/b0/r3#3          case91_S_b0_r3            4     1     2     2      4  -
+   S/b0/r4#4          case91_S_b0_r4            4     1     2     2      4  -
+   S/b0/r5#5          case91_S_b0_r5            4     1     2     2      4  -
+   S/b0/r6#6          case91_S_b0_r6            4     1     2     2      4  -
+   S/b0/r7#7          case91_S_b0_r7            4     1     2     2      4  -
+   S/b1/A#8           case91_S_b1_A             4     1     2     2      4  -
+   S/b1/r1#9          case91_S_b1_r1            4     1     2     2      4  -
+   S/b1/r2#10         case91_S_b1_r2            4     2     3     3      4  -
+   S/b1/r3#11         case91_S_b1_r3            4     2     3     3      4  -
+   S/b1/r4#12         case91_S_b1_r4            4     2     3     3      4  -
+   S/b1/r5#13         case90_S_b1_r5            4     2     3     3      4  -
+   S/b1/r6#14         case90_S_b1_r6            4     2     3     3      4  -
+   S/b1/r7#15         case91_S_b1_r7            4     2     3     3      4  -
+   S/b2/A#16          case91_S_b2_A             4     1     2     2      4  -
+   S/b2/eq#17         case91_S_b2_eq            4     1     1     1      4  -
+   S/b2/r1#18         case91_S_b2_r1            4     1     2     2      4  -
+
+   EMPTY AT t = 4  (exact arithmetic, inside the cap window): 2 ['N/b3/B#18', 'W/b2/A_m-1#16']
+   EMPTY AT t = 5                                          : 0
+   ALL (class, t) with zero solutions on t = 4..200        : [('N/b3/B#18', 4), ('W/b2/A_m-1#16', 4)]
+   first-non-empty-t distribution over 4..200              : {4: 70, 5: 2}
+   inventory t distribution                                : {4: 70, 5: 2}
+   {classes with t = 5} == {classes empty at t = 4}        : True
+   brute-force L-scan vs closed-form set, t = 4..40         : 2664 pairs, 0 disagreements
+   TIER: EVIDENCE -- exact integer arithmetic, outside the Lean kernel;
+   the cap window is cap86-derived evidence.
+
+== (c) the 72-row inventory, re-run from scratch (not incremented) ==
+   C = clause fires, H = theorem's own hypothesis atoms, B = BFS-reachable,
+   S = successor in pred90 and phi86 advances (round 28's four confirmations)
+   class              owning theorem          t    L  c o    tier       chks
+   ----------------------------------------------------------------------------------------------------------------------
+   E/b1/r1#0          case91_E_b1_r1          4   35  F 4    EVIDENCE   CHBS
+   E/b1/r2#1          case91_E_b1_r2          4   39  F 8    EVIDENCE   CHBS
+   E/b1/r3#2          case91_E_b1_r3          4   43  F 12   EVIDENCE   CHBS
+   E/b1/r4#3          case90_E_b1_r4          4   47  F 16   EVIDENCE   CHBS
+   E/b1/r5#4          case90_E_b1_r5          4   51  F 20   EVIDENCE   CHBS
+   E/b1/r6#5          case90_E_b1_r6          4   55  F 24   EVIDENCE   CHBS
+   E/b1/r7#6          case90_E_b1_r7          4   59  F 28   EVIDENCE   CHBS
+   E/b2/A#7           case91_E_b2_A           4   63  F 1    EVIDENCE   CHBS
+   E/b2/r1#8          case91_E_b2_r1          4   67  F 5    EVIDENCE   CHBS
+   E/b2/r2#9          case91_E_b2_r2          4   69  F 7    EVIDENCE   CHBS
+   E/b2/r3#10         case91_E_b2_r3          4   73  F 11   EVIDENCE   CHBS
+   E/b2/r4#11         case91_E_b2_r4          4   77  F 15   EVIDENCE   CHBS
+   E/b2/r5#12         case91_E_b2_r5          4   81  F 19   EVIDENCE   CHBS
+   E/b2/r6#13         case91_E_b2_r6          4   85  F 23   EVIDENCE   CHBS
+   E/b2/r7#14         case91_E_b2_r7          4   89  F 27   EVIDENCE   CHBS
+   E/b3/A_m2#15       case91_E_b3_A_m2        4   93  F 0    EVIDENCE   CHBS
+   E/b3/B#16          case91_E_b3_B           4   97  F 4    EVIDENCE   CHBS
+   N/b1/A#0           case91_N_b1_A           4   32  F 1    EVIDENCE   CHBS
+   N/b1/eq#1          case91_N_b1_eq          4   34  F 3    EVIDENCE   CHBS
+   N/b1/r1#2          case91_N_b1_r1          4   36  F 5    EVIDENCE   CHBS
+   N/b1/r2#3          case91_N_b1_r2          4   38  F 7    EVIDENCE   CHBS
+   N/b1/r3#4          case91_N_b1_r3          4   42  F 11   EVIDENCE   CHBS
+   N/b1/r4#5          case91_N_b1_r4          4   46  F 15   EVIDENCE   CHBS
+   N/b1/r5#6          case90_N_b1_r5          4   50  F 19   EVIDENCE   CHBS
+   N/b1/r6#7          case90_N_b1_r6          4   54  F 23   EVIDENCE   CHBS
+   N/b1/r7#8          case91_N_b1_r7          4   58  F 27   EVIDENCE   CHBS
+   N/b2/A#9           case91_N_b2_A           4   62  F 0    EVIDENCE   CHBS
+   N/b2/r1#10         case91_N_b2_r1          4   66  T 4    EVIDENCE   CHBS
+   N/b2/r2#11         case91_N_b2_r2          4   70  T 8    EVIDENCE   CHBS
+   N/b2/r3#12         case91_N_b2_r3          4   74  T 12   EVIDENCE   CHBS
+   N/b2/r4#13         case91_N_b2_r4          4   78  T 16   EVIDENCE   CHBS
+   N/b2/r5#14         case91_N_b2_r5          4   82  T 20   EVIDENCE   CHBS
+   N/b2/r6#15         case91_N_b2_r6          4   86  T 24   EVIDENCE   CHBS
+   N/b2/r7#16         case91_N_b2_r7          4   90  T 28   EVIDENCE   CHBS
+   N/b3/A#17          case91_N_b3_A           4   94  T 1    EVIDENCE   CHBS
+   N/b3/B#18          case91_N_b3_B           5  123  T 6    EVIDENCE   CHBS
+   W/b0/A#0           case91_W_b0_A           4    1  F 1    EVIDENCE   CHBS
+   W/b0/r1#1          case91_W_b0_r1          4    3  F 3    EVIDENCE   CHBS
+   W/b0/r2#2          case91_W_b0_r2          4    7  F 7    EVIDENCE   CHBS
+   W/b0/r3#3          case91_W_b0_r3          4   11  F 11   EVIDENCE   CHBS
+   W/b0/r4#4          case91_W_b0_r4          4   15  F 15   EVIDENCE   CHBS
+   W/b0/r5#5          case91_W_b0_r5          4   19  F 19   EVIDENCE   CHBS
+   W/b0/r6#6          case91_W_b0_r6          4   23  F 23   EVIDENCE   CHBS
+   W/b0/r7#7          case91_W_b0_r7          4   27  F 27   EVIDENCE   CHBS
+   W/b1/A#8           case91_W_b1_A           4   31  F 0    EVIDENCE   CHBS
+   W/b1/r1#9          case91_W_b1_r1          4   35  F 4    EVIDENCE   CHBS
+   W/b1/r2#10         case91_W_b1_r2          4   39  F 8    EVIDENCE   CHBS
+   W/b1/r3#11         case91_W_b1_r3          4   43  F 12   EVIDENCE   CHBS
+   W/b1/r4#12         case90_W_b1_r4          4   47  F 16   EVIDENCE   CHBS
+   W/b1/r5#13         case90_W_b1_r5          4   51  F 20   EVIDENCE   CHBS
+   W/b1/r6#14         case90_W_b1_r6          4   55  F 24   EVIDENCE   CHBS
+   W/b1/r7#15         case90_W_b1_r7          4   59  F 28   EVIDENCE   CHBS
+   W/b2/A_m-1#16      case91_W_b2_A           5   79  F 1    EVIDENCE   CHBS
+   S/b0/A#0           case91_S_b0_A           4    0  T 0    EVIDENCE   CHBS
+   S/b0/r1#1          case91_S_b0_r1          4    4  T 4    EVIDENCE   CHBS
+   S/b0/r2#2          case91_S_b0_r2          4    8  T 8    EVIDENCE   CHBS
+   S/b0/r3#3          case91_S_b0_r3          4   12  T 12   EVIDENCE   CHBS
+   S/b0/r4#4          case91_S_b0_r4          4   16  T 16   EVIDENCE   CHBS
+   S/b0/r5#5          case91_S_b0_r5          4   20  T 20   EVIDENCE   CHBS
+   S/b0/r6#6          case91_S_b0_r6          4   24  T 24   EVIDENCE   CHBS
+   S/b0/r7#7          case91_S_b0_r7          4   28  T 28   EVIDENCE   CHBS
+   S/b1/A#8           case91_S_b1_A           4   32  T 1    EVIDENCE   CHBS
+   S/b1/r1#9          case91_S_b1_r1          4   36  F 5    EVIDENCE   CHBS
+   S/b1/r2#10         case91_S_b1_r2          4   38  F 7    EVIDENCE   CHBS
+   S/b1/r3#11         case91_S_b1_r3          4   42  F 11   EVIDENCE   CHBS
+   S/b1/r4#12         case91_S_b1_r4          4   46  F 15   EVIDENCE   CHBS
+   S/b1/r5#13         case90_S_b1_r5          4   50  F 19   EVIDENCE   CHBS
+   S/b1/r6#14         case90_S_b1_r6          4   54  F 23   EVIDENCE   CHBS
+   S/b1/r7#15         case91_S_b1_r7          4   58  F 27   EVIDENCE   CHBS
+   S/b2/A#16          case91_S_b2_A           4   62  F 0    EVIDENCE   CHBS
+   S/b2/eq#17         case91_S_b2_eq          4   64  F 2    EVIDENCE   CHBS
+   S/b2/r1#18         case91_S_b2_r1          4   66  F 4    EVIDENCE   CHBS
+
+   INHABITED=72/72   WEAK=0 []   DEAD=0
+   CLAUSE_MATCH=72/72   THIRD_PATH=72/72   CAUGHT=284/284 atoms
+   SOURCE_REPLAY=72/72 rows pass all 11 atoms of the parsed-definition replay
+   t distribution: t=4 -> 70 classes, t=5 -> [('N/b3/B#18', 123, True), ('W/b2/A_m-1#16', 79, False)]
+
+== (d) FOURTH PATH: round-30's new .lean files, parsed and bound ==
+   Round 28 confirmed each triple 4 ways; round 29 added a 5th path from
+   the parsed definition bodies.  This lane adds a 6th surface that starts
+   from the OTHER direction: it reads the new kernel-witness modules, pulls
+   out every declared (t, L, c) and every `case9X_<group>` reference, binds
+   each claim to a census row by OWNING THEOREM NAME (falling back to exact
+   triple equality), and re-derives the claim's five atoms from the parsed
+   source.  A missing file is PENDING -- never a pass.
+
+   OK  FRONT D  scratch-codex/persist-d/CaseI94ThirdFamilyWitness.lean
+        md5-8 a8d864d9  lines 170  theorems 9  case-ish 9
+        `case9X_*` references: 13 (3 bind to a census row, 10 do not)
+          class owners  : ['case91_E_b1_r1', 'case91_N_b3_B', 'case91_W_b2_A']
+          other names   : ['case91_step_open', 'case94_W_b2_A_class_witness', 'case94_W_b2_A_concl', 'case94_W_b2_A_h1', 'case94_W_b2_A_h2', 'case94_W_b2_A_h3', 'case94_W_b2_A_hk', 'case94_W_b2_A_hleg', 'case94_W_b2_A_ht', 'case94_W_b2_A_inhabited']
+                          (assembly obligations such as `case91_step_open`, or the file's own
+                          `case9X_*` lemmas -- not census rows)
+        declared (t, L, c) claims: 2
+          case94_W_b2_A_inhabited                  triple=(5, 79, False)  bind=OWNER  row=W/b2/A_m-1#16 ((5, 79, False))  -> MATCH
+            replay atoms: advance=T fires=T succ_in_pred90=T succ_legal=T window=T    detail: {'a': 44, 'b': 39, 'cap': 124, 'k': 2, 'o': 1, 'phi': '(-9, 9)', 'fired': [('east', 7), ('west', 16)], 'succ': '(118, north)', 'u34': '(0, 1)', 'advance': '(0, 1)'}
+          case94_W_b2_A_class_witness              triple=(5, 79, False)  bind=OWNER  row=W/b2/A_m-1#16 ((5, 79, False))  -> MATCH
+            replay atoms: advance=T fires=T succ_in_pred90=T succ_legal=T window=T    detail: {'a': 44, 'b': 39, 'cap': 124, 'k': 2, 'o': 1, 'phi': '(-9, 9)', 'fired': [('east', 7), ('west', 16)], 'succ': '(118, north)', 'u34': '(0, 1)', 'advance': '(0, 1)'}
+        `case9X_*` split: owners 3 ['case91_E_b1_r1', 'case91_N_b3_B', 'case91_W_b2_A'] | self 9 | obligations 1 ['case91_step_open'] | suspicious 0 []
+        LITERAL modular identities re-derived here: 1 confirmed, 0 contradicted  ['1 % 2 = 1']
+        STATUS=MATCH
+
+   OK  FRONT B  scratch-codex/persist-b/S103SurvivorPopcountParity.lean
+        md5-8 a066a87d  lines 236  theorems 14  case-ish 14
+        `case9X_*` references: 0 (0 bind to a census row, 0 do not)
+          class owners  : -
+          other names   : -
+                          (assembly obligations such as `case91_step_open`, or the file's own
+                          `case9X_*` lemmas -- not census rows)
+        declared (t, L, c) claims: 0
+        `case9X_*` split: owners 0 [] | self 0 | obligations 0 [] | suspicious 0 []
+        LITERAL modular identities re-derived here: 5 confirmed, 0 contradicted  ['24 % 4 = 0', '24 % 4 = 0', '24 % 4 = 0', '24 % 2 = 0', '24 % 2 = 0']
+        STATUS=NO-CENSUS-CLAIM
+
+   FOURTH_PATH: D=MATCH, B=NO-CENSUS-CLAIM
+     FRONT D: every declared triple equals the census row for the class its theorem names, and the
+       five independent replay atoms hold on the claim.
+     FRONT B declares no (t, L, c) triple and references no `case9X_*` theorem.
+       It is NOT a family-17 census witness module, so there is
+       nothing to bind -- reported as NO-CENSUS-CLAIM, and NOT
+       counted as a pass.
+   The two round-29 modules remain bound and unchanged:
+     case92_E_b1_r1_inhabited           triple=(4, 35, False)  row E/b1/r1#0 = (4, 35, False)  -> MATCH
+     case92_E_b1_r1_class_witness       triple=(4, 35, False)  row E/b1/r1#0 = (4, 35, False)  -> MATCH
+     case93_N_b3_B_inhabited            triple=(5, 123, True)  row N/b3/B#18 = (5, 123, True)  -> MATCH
+     case93_N_b3_B_class_witness        triple=(5, 123, True)  row N/b3/B#18 = (5, 123, True)  -> MATCH
+     kernel-inhabited classes on today's bytes (round-29 modules): 2/72 ['E/b1/r1#0', 'N/b3/B#18']
+     with the round-30 fourth-path MATCHes folded in: 3/72 ['E/b1/r1#0', 'N/b3/B#18', 'W/b2/A_m-1#16']
+
+== (e) MUTATION CONTROLS: a control that cannot fail is decoration ==
+   Each mutation is a single textual edit to ONE definition body, reparsed
+   at the claim's own class direction, then pushed through the 11-atom row replay
+   (P=params, k=band, o=offset, W=in-window, V=cap86 agrees with the
+   round-28 if-chain, C=clause, F=phi vs if-chain, S=successor,
+   L=legality, D=pred90 membership, A=potential advance).
+
+   def      mutation                            rows fail   atoms hit
+   ------------------------------------------------------------------------------------------------
+   m86      trailing `- 2` -> `- 3`                72/72    A:1, C:11, D:11, F:72, L:1, V:72, W:1
+   cap86    `25*t-3` -> `25*t-4`                   72/72    L:1, V:72, W:1
+   k86      band cut `16t-3` -> `16t-2`             4/72    A:4, C:2, D:2, k:2
+   o86      offset `+ 1`                           72/72    A:1, o:72
+   phi86    X-component `+ 1`                      72/72    F:72
+   X86      run-3 boundary `3t` -> `4t`            12/72    A:8, F:8
+   c86      run-5 offset `5a` -> `6a`              12/72    A:8, F:8
+   a86      `9t-1` -> `9t-2`                       72/72    A:38, D:38, F:60, P:72, S:38
+   turn     `d.left` -> `d.right`                  18/72    A:12, D:18, L:18, S:18
+
+   unmutated source: 0/72 rows fail (must be 0)
+   mechanism-level teeth: m86 shifted by one moves the certificate's zero
+   set from [4] to [4, 5, 6], i.e. the certificate would have reported a different
+   answer.  A mutation target absent from the body raises instead of
+   silently doing nothing: True.
+
+== (f) TIER: EVIDENCE -- what a PASS here does NOT mean ==
+   cap86 is STILL BFS-derived evidence, NOT proved.  Evidence, by table:
+     mechanism rows (t = 4..200)          =  197   (m86 + the two counts)
+     all-72 exact census cells (4..200)   = 14184   (one per class per t)
+     inventory rows                       =   72   (window + hleg are cap86-derived)
+     fourth-path file rows                =    2
+     mutation control rows                =    9
+     TIER: EVIDENCE TOTAL                 = 14464 reported rows, 100% marked
+   An inhabitant found this way is NOT a kernel `∃` and must never be
+   cited as one.  Of the 72 classes, 3 have a kernel inhabitant on
+   today's bytes ['E/b1/r1#0', 'N/b3/B#18', 'W/b2/A_m-1#16']; the other 69 have EXTERNAL EVIDENCE ONLY.
+   Nothing here enters the Lean trust base.
+
+== (g) read-only proof, from this file's own AST ==
+   open() sites: 2 -> [(153, 'rb'), (709, 'r')]
+   non-read modes: 0 ; subprocess/socket/urllib/requests calls: 0 ; write/net modules: 0
+   round-29 auditor on this file: 0 violations ; round-28 auditor: 0 violations
+
+== VERDICT ==
+   mechanism certificate: count = 0 and t >= 4 <=> t = 4 on 4..200    PASS
+   mechanism rewrites machine-checked (121154 points, 0 disagreements) PASS
+   exactly two classes are empty at t = 4, and they are the t = 5 rows PASS
+   INHABITED = 72/72 with zero WEAK/DEAD                              PASS
+   CLAUSE_MATCH = 72/72                                               PASS
+   THIRD_PATH = 72/72                                                 PASS
+   SOURCE_REPLAY = 72/72 rows on 11 parsed-definition atoms           PASS
+   brute-force scan agrees with the exact solution sets (t = 4..40)   PASS
+   all 9 source mutations produce observable census failures          PASS
+   no .lean input changed vs the round-28 record                      PASS
+   fourth path: no PENDING/NO-CLAIM file counted as a pass            PASS
+   fourth path: no literal arithmetic contradiction and no class-name typo in the round-30 files PASS
+   read-only: 0 non-read opens, 0 spawn/net calls                     PASS
+   SELFTEST_PASS >= 199 and positive >= 150 and negative >= 40        PASS
+
+   F9-30: SELFTEST_PASS=789/789 (round-28 83 + round-29 116 + round-30 590: 289 POS / 301 NEG)
+   INHABITED=72/72  CLAUSE_MATCH=72/72  THIRD_PATH=72/72  CAUGHT=284/284
+   MECHANISM: window count = 0 and t >= 4  <=>  t = 4  (pointwise 4..200; t > 200 UNVERIFIED)
+   FOURTH_PATH: D=MATCH, B=NO-CENSUS-CLAIM
+   TIER: EVIDENCE -- external exact computation, not a theorem; cap86 is
+   BFS-derived evidence and remains UNPROVED.
+   VERDICT=pass

@@ -1,0 +1,16 @@
+'LangtonsAnt.BP150.bp150_succ_map_rev' depends on axioms: [propext]
+'LangtonsAnt.BP150.bp150_range_rev' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP150.bp150_sum_range_sym' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP150.bp150_binomial_sym' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP150.bp150_halfSum_succ' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP150.bp150_even_upper_eq_lower' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP150.bp150_odd_upper_eq_lower' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP150.bp150_even_binrow_split' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP150.bp150_odd_binrow_split' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP150.bp150_half_mass_even' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP150.bp150_half_mass_odd' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP150.bp150_voltage_nonneg_half_even' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP150.bp150_voltage_nonneg_half_odd' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP150.bp150_witness_even_4' does not depend on any axioms
+'LangtonsAnt.BP150.bp150_witness_odd_3' does not depend on any axioms
+'LangtonsAnt.BP150.bp150_front_bprime_still_retired' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,19 @@
+=== LEAD GATE round22 CaseI82Fam14ClosureCaseSplit.lean (scratch-codex/persist-d) ===
+EXIT=0 wall=115s
+mem_errors=0
+errors=0
+sorryAx=0
+print_targets=12
+print_emitted=
+axiomfree=4
+-- axiom sets --
+      1 
+      6 depends on axioms: [propext, Classical.choice, Quot.sound]
+      2 depends on axioms: [propext, Quot.sound]
+-- tail --
+'LangtonsAnt.CaseI82.witness_root_5' does not depend on any axioms
+'LangtonsAnt.CaseI82.m82' does not depend on any axioms
+'LangtonsAnt.CaseI82.cap82' does not depend on any axioms
+'LangtonsAnt.CaseI82.fam14_case_E_b1_r1' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.CaseI82.fam14_case_N_b1_r5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.CaseI82.fam14_case_S_b1_r5' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+'LangtonsAnt.BP132.north_on_B3_white_132' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BP132.branch3B_span6_white_C0_v_black_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BP132.gap_four_unconditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BP132.stdHighwaySE_gap_four_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BP132.w104_gap_four_axiom_free' does not depend on any axioms
+'LangtonsAnt.BP132.bp132_arithmetic_witnesses' does not depend on any axioms

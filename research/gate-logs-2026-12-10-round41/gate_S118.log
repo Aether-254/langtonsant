@@ -1,0 +1,15 @@
+'LangtonsAnt.S118.s118_dirOf_evals' does not depend on any axioms
+'LangtonsAnt.S118.s118_layerTable_action' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S118.s118_layerTable_action_layer' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S118.s118_table_matrix' does not depend on any axioms
+'LangtonsAnt.S118.s118_table_length' does not depend on any axioms
+'LangtonsAnt.S118.s118_layerTable_inj_on_eight' depends on axioms: [propext]
+'LangtonsAnt.S118.s118_orbit_size_eight' depends on axioms: [propext]
+'LangtonsAnt.S118.s118_dirOf_1_ne_0' does not depend on any axioms
+'LangtonsAnt.S118.s118_dirOf_2_ne_0' does not depend on any axioms
+'LangtonsAnt.S118.s118_dirOf_3_ne_0' does not depend on any axioms
+'LangtonsAnt.S118.s118_period_one_impossible' does not depend on any axioms
+'LangtonsAnt.S118.s118_period_two_impossible' does not depend on any axioms
+'LangtonsAnt.S118.s118_period_three_impossible' does not depend on any axioms
+'LangtonsAnt.S118.s118_layerTable_period_three_impossible_P' does not depend on any axioms
+'LangtonsAnt.S118.s118_minimal_period_four' depends on axioms: [propext, Quot.sound]

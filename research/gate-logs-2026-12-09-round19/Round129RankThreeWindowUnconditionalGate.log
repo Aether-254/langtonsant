@@ -1,0 +1,36 @@
+'LangtonsAnt.Round129.undMult_le_maxUndMult' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Round129.rank3_window_undirected_cap_three' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round129.rank3_window_undirected_cap_three_pointwise' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Round129.rank3_exact_window_undirected_cap_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Round129.rank3_window_closes_at_23' does not depend on any axioms
+'LangtonsAnt.Round129.rank3_bound_does_not_fail_at_closing_step' does not depend on any axioms
+'LangtonsAnt.Round129.rank3_window_top_and_boundary' does not depend on any axioms
+'LangtonsAnt.Round129.rank3_window_nonvacuous_top' does not depend on any axioms
+'LangtonsAnt.Round129.rank3_window_nonvacuous_pointwise' does not depend on any axioms
+'LangtonsAnt.Round129.rank3_exact_window_hypothesis_nonvacuous' does not depend on any axioms
+'LangtonsAnt.Round129.rank3_window_nonvacuous_directed_split' does not depend on any axioms
+'LangtonsAnt.Round129.round129_rank3_window_unconditional_gate_master' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Round129.undMult_le_maxUndMult' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Round129.rank3_window_undirected_cap_three' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round129.rank3_window_undirected_cap_three_pointwise' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Round129.rank3_exact_window_undirected_cap_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Round129.rank3_window_closes_at_23' does not depend on any axioms
+'LangtonsAnt.Round129.rank3_bound_does_not_fail_at_closing_step' does not depend on any axioms
+'LangtonsAnt.Round129.rank3_window_top_and_boundary' does not depend on any axioms
+'LangtonsAnt.Round129.rank3_window_nonvacuous_top' does not depend on any axioms
+'LangtonsAnt.Round129.rank3_window_nonvacuous_pointwise' does not depend on any axioms
+'LangtonsAnt.Round129.rank3_exact_window_hypothesis_nonvacuous' does not depend on any axioms
+'LangtonsAnt.Round129.rank3_window_nonvacuous_directed_split' does not depend on any axioms
+'LangtonsAnt.Round129.round129_rank3_window_unconditional_gate_master' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

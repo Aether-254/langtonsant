@@ -1,0 +1,49 @@
+=== A294BlockAppendCertificate (scratch-codex/persist-a-width) ===
+GATE_TOOL=gate_round28.py
+file=scratch-codex/persist-a-width/A294BlockAppendCertificate.lean
+md5_before=1b69dcd94cd3bf7b6be63d125cdf59db md5_after=1b69dcd94cd3bf7b6be63d125cdf59db
+stable=yes
+MD5_STABLE=yes
+EXIT=0
+wall_monotonic=0.97s
+log_bytes=1694 log_lines=22
+lines=344 bytes=16551 crlf=0 bom=no
+errors=0 warnings=0 memcap=0 maxerrors=0
+forbidden_source=4
+SORRYAX_IN_LOG=0 sorryax_declarations=0
+sorries_in_source=0 custom_axioms_in_source=0
+--- #print axioms ---
+'LangtonsAnt.A294.concatAll_nil' does not depend on any axioms
+'LangtonsAnt.A294.concatAll_singleton' depends on axioms: [propext]
+'LangtonsAnt.A294.appBlock_assoc' depends on axioms: [propext]
+'LangtonsAnt.A294.concatAll_append' depends on axioms: [propext]
+'LangtonsAnt.A294.halfWidth_of_matchAt' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A294.matchAt_appBlock' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A294.spinCompatible_appBlock' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A294.cutAtM_seam' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A294.noCutBelow_five_iff_n10CutVerdict' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A294.cutFree_implies_noCutBelow_five' does not depend on any axioms
+'LangtonsAnt.A294.cf10_1_matched' depends on axioms: [propext]
+'LangtonsAnt.A294.cf10_2_matched' depends on axioms: [propext]
+'LangtonsAnt.A294.cf10_1_cut_free' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A294.cf10_2_cut_free' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A294.cut_free_append_cut' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A294.cut_free_append_not_uncuttable' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A294.cut_free_not_preserved_by_appBlock' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A294.matched_append_not_uncuttable' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A294.not_width_universal_uncuttable' does not depend on any axioms
+'LangtonsAnt.A294.a294_allEightCutFree10_inhabited' depends on axioms: [propext]
+'LangtonsAnt.A294.a294_allEightN8_inhabited' depends on axioms: [propext]
+'LangtonsAnt.A294.checkBlock_union' depends on axioms: [propext, Quot.sound]
+--- static (source, comments/strings blanked) ---
+theorems_declared=22 defs_prop=1 prints=22
+theorems_printed=22 defs_prop_printed=0 UNPRINTED=1
+abbrev_prop_declared=0 abbrev_data_declared=0 defs_data_declared=1 other_decls=0
+print_directives_parsed=22 print_targets_distinct=22 print_rows=22
+rows_unbacked=0 axiom_free_rows=3
+unprinted_theorems=-
+unprinted_defs_prop=NoCutBelow
+private_theorems=0 private_theorems_printed=0 forbidden_code_hits=0
+--- verdict ---
+GATE_VERDICT=PASS_PARTIAL
+reason=UNPRINTED def:Prop=1 (open obligation with no axiom row): NoCutBelow

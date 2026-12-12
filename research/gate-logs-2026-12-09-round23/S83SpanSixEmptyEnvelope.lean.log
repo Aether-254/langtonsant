@@ -1,0 +1,12 @@
+'LangtonsAnt.S83.Candidate' does not depend on any axioms
+'LangtonsAnt.S83.Candidate_congr' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S83.checkCandidateEmpty_sound' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S83.s83_witness_length' does not depend on any axioms
+'LangtonsAnt.S83.s83_witness_masks_nodup' does not depend on any axioms
+'LangtonsAnt.S83.s83_witness_all_candidates' depends on axioms: [propext]
+'LangtonsAnt.S83.s83_witness_all_not_consistent' depends on axioms: [propext]
+'LangtonsAnt.S83.s83_candidate_witness_example_1' depends on axioms: [propext]
+'LangtonsAnt.S83.s83_candidate_witness_example_2' depends on axioms: [propext]
+'LangtonsAnt.S83.s83_not_consistent_witness_example_1' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S83.s83_not_consistent_witness_example_2' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S83.SpanSixEnvelopeEmpty' does not depend on any axioms

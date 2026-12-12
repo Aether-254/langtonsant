@@ -1,0 +1,11 @@
+'LangtonsAnt.BP134C.bottomSheetScalar' does not depend on any axioms
+'LangtonsAnt.BP134C.gate_confinement_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BP134C.off_layer_gates_vanish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BP134C.displacement_layer_drop' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP134C.displacement_y_from_x' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP134C.displacement_decomp' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP134C.bottomSheetDisplacement_iff_x_eq' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP134C.bottomSheetDisplacement_iff_scalar_zero' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP134C.gap_three_gate_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BP134C.upper_ws_gate_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BP134C.bp134_arithmetic_witnesses' does not depend on any axioms

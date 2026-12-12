@@ -1,0 +1,78 @@
+BP144TurnAnglePopcountIdentity -- Lead gate, round 30
+====================================================
+GATE_TOOL=manual-by-lead
+module:  scratch-codex/persist-bprime/BP144TurnAnglePopcountIdentity.lean
+lines:   296
+md5:     8869aef73303c306bbcbf9022b6649ec
+lane:    round-30 P4 (pi / aeon/deepseek-v4-pro)
+gated:   2026-12-10 09:4x (+08:00), recompiled by Lead
+
+EXIT=0
+printed=15/total=15
+def:Prop=0
+private=0
+sorryAx_in_log=0
+axiom_decl=0
+md5 stable: yes
+
+per-theorem #print axioms
+--------------------------
+bp144_popcount_succ                  [propext]
+bp144_leftCount_inc_sum              [propext]
+bp144_totalLeft_succ                 [propext, Quot.sound]
+bp144_popcount_eq_totalLeft          [propext, Quot.sound]
+bp144_Q_eq_popcount                  [propext, Quot.sound]
+bp144_Q_parity                       [propext, Quot.sound]
+bp144_Q_eq_N_iff_popcount_zero       [propext, Quot.sound]
+bp144_Q_eq_negN_iff_popcount_eq_N    [propext, Quot.sound]
+bp144_Q_extremes_iff                 [propext, Quot.sound]
+bp144_Q_iff_popcount                 [propext, Quot.sound]
+bp144_Q_not_count_free               [propext, Quot.sound]
+bp144_Q_determined_by_popcount       [propext, Quot.sound]
+bp144_witness_mixed                  []
+bp144_witness_white                  []
+bp144_witness_black                  []
+No Classical.choice on any row.
+
+VERDICT: PASS
+--------------
+
+THE THEOREM THAT CLOSES F10's U8
+--------------------------------
+    bp144_Q_eq_popcount : bp143_Q w N = (N : Int) - 2 * (bp144_popcount w N : Int)
+
+Proved by rewriting `bp143_Q_eq_totalRight_sub_totalLeft`, then `bp144_popcount_eq_totalLeft`
+(with an `exact_mod_cast`), then `totalRight + totalLeft = N`. That chain is real: the popcount
+form BP143 carried in a docstring is now a theorem, and F10's U8 ("the popcount form is a
+docstring, no theorem states either direction of the mutual determination") is CLOSED.
+
+    bp144_Q_iff_popcount : bp143_Q w N = bp143_Q w' N  <->  popcount w N = popcount w' N
+
+This is the negative structural result that matters: `Q` and the popcount are LINEARLY
+interchangeable (`p |-> N - 2p`), so BP143's admissible non-monotone class carries EXACTLY the
+information popcount carries and not one bit more. B' is retired harder by this, not rescued.
+
+WHERE THE FILE IS WEAKER THAN ITS COVERAGE NUMBER SUGGESTS (two nits, neither a falsehood)
+------------------------------------------------------------------------------------------
+1. `bp144_Q_not_count_free` is a RENAMED RESTATEMENT of `bp144_Q_iff_popcount`:
+   it is the same proposition closed under `forall w w'` and proved by `intro; exact ...`.
+   Two of the 15 print rows therefore carry one mathematical statement. Coverage 15/15 is true
+   but two rows are one theorem.
+2. The NAME `bp144_Q_not_count_free` reads like a negative structural claim ("Q is not
+   count-free"); its CONTENT is the affirmative `forall`-closure of the iff. A later reader will
+   misquote it from the name alone. This is the S103 `s103_eval_*`-vs-`s103_*` naming risk in
+   reverse: a name that promises a negative and delivers a restatement.
+
+WHAT IT DOES NOT BUY
+--------------------
+No `o(N)` bound, no `tailVoltageSlack` / midpoint / highway claim, no converse to the `pvUpTo`
+connection. Front B' stays RETIRED: the `+-N` bound remains the trivial `+-1` random-walk bound,
+and Q being mutually determined with popcount means it cannot be a sharper port quantity.
+The file's own header says all of this; I checked that it does rather than taking the report's word.
+
+NON-VACUITY: bp144_witness_mixed ([]), bp144_witness_white (Q = 5, popcount 0), bp144_witness_black
+(Q = -5, popcount 5) -- both extremes inhabited with `[]`-axiom `decide`, so the iff is not vacuous
+at either end.
+
+Dependency: BP143's `.olean` was generated (`-o`) so the import resolves; BP143's source md5 is
+unchanged at `8b0d5cd104f6a27571ca6ace470e06ff`.

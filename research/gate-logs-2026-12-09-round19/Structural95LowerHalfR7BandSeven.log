@@ -1,0 +1,40 @@
+'LangtonsAnt.Structural95.d95' does not depend on any axioms
+'LangtonsAnt.Structural95.m95' does not depend on any axioms
+'LangtonsAnt.Structural95.cap95' does not depend on any axioms
+'LangtonsAnt.Structural95.boundary95' does not depend on any axioms
+'LangtonsAnt.Structural95.eonly95' does not depend on any axioms
+'LangtonsAnt.Structural95.Eres95' does not depend on any axioms
+'LangtonsAnt.Structural95.Wres95' does not depend on any axioms
+'LangtonsAnt.Structural95.F95' does not depend on any axioms
+'LangtonsAnt.Structural95.E95' does not depend on any axioms
+'LangtonsAnt.Structural95.W95' does not depend on any axioms
+'LangtonsAnt.Structural95.S95' does not depend on any axioms
+'LangtonsAnt.Structural95.X95' does not depend on any axioms
+'LangtonsAnt.Structural95.m95_le' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural95.m95_nonneg' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural95.cap95_lower_bound' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural95.two_a_emod_eq_fourteen' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural95.cap95_emod_eq_b_sub_eight' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural95.b_sub_eight_mod14_eq_13' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural95.F95_low' does not depend on any axioms
+'LangtonsAnt.Structural95.F95_boundary' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural95.F95_high' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural95.eres95_to_wres95_of_ne_eonly' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural95.eres95_not_boundary' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural95.shift_add_7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Structural95.shift_sub_7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Structural95.shift_add_7_v' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Structural95.shift_sub_7_v' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Structural95.X95_cap_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Structural95.root_mem95' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural95.north_black_not_residue_boundary_95' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural95.south_white_not_residue_boundary_95' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural95.south_black_east_not_wrap_95' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural95.closure95' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Structural95.recurrence95' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Structural95.no_drift_of_depth95' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Structural95.lower_half_r7_odd_band_seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Structural95.seventyseven_thirtyfive_depth_168' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Structural95.onehundredfive_fortynine_depth_238' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Structural95.band_seven_arithmetic_witnesses' does not depend on any axioms
+'LangtonsAnt.Structural95.witness_roots_95' depends on axioms: [propext, Classical.choice, Quot.sound]

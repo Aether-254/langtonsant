@@ -1,0 +1,10 @@
+'LangtonsAnt.BP136.enGateCountOnLayer_B2_eq_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BP136.wsGateCountOnLayer_B2_eq_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BP136.span_six_lower_gate_census' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BP136.s5_is_lower_EN_gate_iff_s5_eq_e' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BP136.s5_black_iff_s5_eq_e' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BP136.StaircaseSingleRiser' does not depend on any axioms
+'LangtonsAnt.BP136.staircaseSingleRiser_iff_seventhSuccRankOdd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.BP136.bp136_arithmetic_witnesses' does not depend on any axioms

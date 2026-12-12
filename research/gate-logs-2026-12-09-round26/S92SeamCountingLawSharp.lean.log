@@ -1,0 +1,12 @@
+'LangtonsAnt.S92.s92_seam_crossing_balance' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S92.s92_down_B1_eq_whiteS' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S92.s92_whiteS_B1_eq_bot_up' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S92.s92_bot_up_eq_visit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S92.s92_visit_B1_exact' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S92.s92_visit_B1_eq_whiteS_add_upB1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S92.s92_bot_phases_le_m' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S92.s92_whiteS_B1_le_m' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S92.s92_whiteS_B1_eq_m_of_botOccupied' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S92.s92_std_highway_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S92.s92_arithmetic_witnesses' does not depend on any axioms
+'LangtonsAnt.S92.s92_seam_unconditional_open' depends on axioms: [propext, Quot.sound]

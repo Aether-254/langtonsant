@@ -1,0 +1,13 @@
+'LangtonsAnt.A288.n8_axis_realised' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A288.n8_1_realising_pair' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A288.n8_axis_realised_full' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A288.C6_signCharge' does not depend on any axioms
+'LangtonsAnt.A288.n10ShapeWitness_signCharge_eq' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A288.n10ShapeWitness_sign_sum_eq_two' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A288.n10ShapeWitness_ones' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A288.n10ShapeWitness_totalWidth' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A288.n10ShapeWitness_injective' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A288.n10ShapeWitness_not_mem_cf10' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A288.a288_n10_obstruction_shape_strengthened' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A288.a288_width_ten_axis_master' depends on axioms: [propext, Quot.sound]
+EXIT=0 wall=1s

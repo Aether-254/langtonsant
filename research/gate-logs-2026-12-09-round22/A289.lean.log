@@ -1,0 +1,16 @@
+'LangtonsAnt.A289.SC' does not depend on any axioms
+'LangtonsAnt.A289.no_spinCompatible_ninetySeven' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A289.ninetySeven_parity_cut' depends on axioms: [propext]
+'LangtonsAnt.A289.ninetySevenWitness' does not depend on any axioms
+'LangtonsAnt.A289.ninetySevenWitness_totalWidth' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A289.fortyNineFold4_cut_two' does not depend on any axioms
+'LangtonsAnt.A289.fortyNineFold4_cut_four' does not depend on any axioms
+'LangtonsAnt.A289.survivorPlusAtoms98_n8_1_cut_four_decide' does not depend on any axioms
+'LangtonsAnt.A289.survivorPlusAtoms98_n8_1_no_cut_two_decide' does not depend on any axioms
+'LangtonsAnt.A289.n196_families_distinct' does not depend on any axioms
+'LangtonsAnt.A289.no_spinCompatible_ninetyNine' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A289.ninetyNine_parity_cut' depends on axioms: [propext]
+'LangtonsAnt.A289.a289_194_master' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A289.a289_196_master' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A289.a289_198_master' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A289.widthOneHundredNinetyFourToNinetyEight_master' depends on axioms: [propext, Quot.sound]

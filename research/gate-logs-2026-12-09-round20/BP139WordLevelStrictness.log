@@ -1,0 +1,11 @@
+'LangtonsAnt.BP139.north_turnVoltage_parity' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP139.even_slack_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BP139.even_slack_ge_one_of_odd_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BP139.even_slack_ne_one_of_even_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BP139.even_slack_ge_two_off_midpoint_of_even_residue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.BP139.even_off_midpoint_ge_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BP139.even_master' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BP139.standard_residue_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BP139.standard_even_slack_ge_one' depends on axioms: [propext, Classical.choice, Quot.sound]

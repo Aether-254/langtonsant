@@ -1,0 +1,19 @@
+=== GATE AUDIT: BP158SpanFourKernelCert ===
+DATE: 2026-12-11T22:40:46+08:00
+SRC: /root/langtonsant/scratch-codex/persist-bprime/BP158SpanFourKernelCert.lean
+LINES: 143
+SRC_MD5_BEFORE: 1271a73679ceda4976770af988e8f116
+FORBIDDEN_SCAN:
+5:  runs rapidly under `-M1536 -DwarningAsError=true`, with ZERO `native_decide`, ZERO
+6:  `Lean.ofReduceBool`, ZERO `sorry`, ZERO custom `axiom`, and ZERO `private theorem`.
+120:/-- Pure Lean 4 kernel certificate (`decide +kernel`, ZERO `native_decide` / `ofReduceBool`):
+RECOMPILE:
+'LangtonsAnt.BP158Cert.dfsSpan4_m2_p28_branch_00' depends on axioms: [propext]
+'LangtonsAnt.BP158Cert.dfsSpan4_m2_p28_branch_01' depends on axioms: [propext]
+'LangtonsAnt.BP158Cert.dfsSpan4_m2_p28_branch_10' depends on axioms: [propext]
+'LangtonsAnt.BP158Cert.dfsSpan4_m2_p28_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+COMPILE_RC=0
+SRC_MD5_AFTER: 1271a73679ceda4976770af988e8f116
+OLEAN_MD5: 490c42921aebba82b8f53ef7c5fbb14f
+THEOREM_COUNT: 4
+PRINT_AXIOMS_COUNT: 4

@@ -1,0 +1,10 @@
+'LangtonsAnt.CaseI84.phi84_reduce' depends on axioms: [propext]
+'LangtonsAnt.CaseI84.k84_r0' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.CaseI84.X84_r1' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.CaseI84.c84_r2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.CaseI84.case84_E_b1_r1' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.CaseI84.case84_N_b1_r2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.CaseI84.case84_S_b1_r4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.CaseI84.pred84_clause_count' does not depend on any axioms
+'LangtonsAnt.CaseI84.a84_spec' does not depend on any axioms
+'LangtonsAnt.CaseI84.b84_spec' does not depend on any axioms

@@ -1,0 +1,23 @@
+=== LEAD GATE round23 A290WidthTwoHundredAndTwoHundredTwo.lean (scratch-codex/persist-a-width) ===
+EXIT=0 wall=2s mem_errors=0 errors=0 sorryAx=0
+axiom_lines=16 axiomfree=7
+-- axiom sets --
+      8 [propext, Quot.sound]
+      1 [propext]
+-- forbidden tokens in SOURCE (code lines only, crude) --
+36:  0 `native_decide`, 0 `implemented_by`, 0 `unsafe`, 0 `Classical.choice`,
+37:  0 `Lean.ofReduceBool`, no custom axiom.  The `decide` leaves are kernel
+38:  reductions (`Decidable` evaluation), not `native_decide`; `#print axioms`
+-- tail --
+'LangtonsAnt.A290.oneHundredOneWitness_totalWidth' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A290.fiftyFold4_cut_two' does not depend on any axioms
+'LangtonsAnt.A290.fiftyFold4_cut_four' does not depend on any axioms
+'LangtonsAnt.A290.survivorPlusAtoms100_n8_1_cut_four_decide' does not depend on any axioms
+'LangtonsAnt.A290.survivorPlusAtoms100_n8_1_no_cut_two_decide' does not depend on any axioms
+'LangtonsAnt.A290.n200_families_distinct' does not depend on any axioms
+'LangtonsAnt.A290.n10ShapeWitness_cut_at_three' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A290.a290_n10_obstruction_shape_extended' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A290.a290_width_ladder_extension' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A290.a290_200_master' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A290.a290_202_master' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A290.widthTwoHundredAndTwoHundredTwo_master' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,37 @@
+'LangtonsAnt.Structural90.Eres90_5' does not depend on any axioms
+'LangtonsAnt.Structural90.Wres90_5' does not depend on any axioms
+'LangtonsAnt.Structural90.F90_5' does not depend on any axioms
+'LangtonsAnt.Structural90.S90_5' does not depend on any axioms
+'LangtonsAnt.Structural90.X90_5' does not depend on any axioms
+'LangtonsAnt.Structural90.b_odd_of_mod14_5' depends on axioms: [propext]
+'LangtonsAnt.Structural90.b_not_seven_of_mod14_5' depends on axioms: [propext]
+'LangtonsAnt.Structural90.F90_5_E' does not depend on any axioms
+'LangtonsAnt.Structural90.F90_5_W' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural90.F90_5_0' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural90.F90_5_2' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural90.F90_5_4' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural90.F90_5_10' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural90.F90_5_12' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural90.eres90_5_to_wres90_5_of_ne_eonly' does not depend on any axioms
+'LangtonsAnt.Structural90.eres90_5_not_boundary' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural90.shift_add_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Structural90.shift_sub_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Structural90.shift_add_5_v' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Structural90.shift_sub_5_v' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Structural90.X90_5_cap_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Structural90.root_mem90_5' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural90.north_black_not_residue_boundary_90' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural90.south_white_not_residue_boundary_90' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural90.south_black_east_not_wrap_90' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural90.closure90_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Structural90.recurrence90_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Structural90.no_drift_of_depth90_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Structural90.lower_half_r7_odd_band_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Structural90.seventythree_thirtythree_depth_onehundredseventyseven' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Structural90.fortyfive_nineteen_depth_onehundredseven' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Structural90.band_five_arithmetic_witnesses' does not depend on any axioms
+'LangtonsAnt.Structural90.witness_root_73_33' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,42 @@
+FILES=scripts/fam17_witness_census_round29.py md5 d4bdce934790e36f11bf8f4d4fd779b0 (1470 lines)
+REPORT=research/F9_ROUND29.md md5 f954e906b49137225b9dbbd745f3835f (250 lines)
+ROUND=29 LANE=F9
+GATE_TOOL=manual-by-lead
+LEAD_RUN=two consecutive runs byte-identical (312 lines, cmp clean), runtime ~2-4s
+SELFTEST_PASS=199/199 (round-28 83 re-run verbatim + 116 new)
+INHABITED=72/72 WEAK=0 DEAD=0
+CLAUSE_MATCH=72/72
+THIRD_PATH=72/72
+CAUGHT=284/284 atoms
+READONLY=open() sites 2 [(151,rb),(663,r)] non-read modes 0 spawn/net calls 0
+ROUND28_ARTIFACTS_UNCHANGED=census 4f86e20f, F8_ROUND28.md cec0e0d5, CaseI91b 2ed100ba, CaseI92 d292fdd7
+T5_ROWS= N/b3/B#18 (t=5 L=123 c=true) closed-form 30 == brute-force 30 AGREE; W/b2/A_m-1#16 (t=5 L=79 c=false) 30==30 AGREE; both empty-at-t=[4]
+MECHANISM=both classes are arithmetically empty at t=4 because m86 4 = 0 makes the window counts (m86 t+1)//2 and m86 t//2 vanish; checked to t=200, one mechanism for both.
+CROSS_LANE=P7 CaseI93 (5,123,true) mechanically MATCHED to census row N/b3/B#18, and CaseI92 (4,35,false) to E/b1/r1#0 -> MATCH. Third independent confirmation of the P7 witness (after Lead kernel gate and round-28 census row 133).
+CEILING=cap86 is BFS-derived EVIDENCE, not a theorem. An INHABITED row here is never a kernel exists; 70/72 classes remain populated on evidence only; pred90 completeness beyond t=14 and the drift/step obligations stay open.
+--- lead run (tail) ---
+     `EVIDENCE` markers in research/F9_ROUND29.md = 14
+     kernel `∃` on disk for 2/72 classes: ['E/b1/r1#0', 'N/b3/B#18']
+     for the other 70 classes there is NO kernel witness at all -- this census
+     is the only evidence they are populated.
+   An inhabitant found this way is NOT a kernel `∃` and must never be cited
+   as one.  Nothing here enters the Lean trust base; t > 40 stays untouched.
+
+== read-only proof, from this file's own AST ==
+   open() sites: 2 -> [(151, 'rb'), (663, 'r')]
+   non-read modes: 0 ; subprocess/socket/urllib/requests calls: 0 ; write/net modules: 0
+
+== VERDICT ==
+   round-28 legacy suite still passes on today's bytes            PASS
+   INHABITED = 72/72 with zero WEAK/DEAD                          PASS
+   CLAUSE_MATCH = 72/72                                           PASS
+   THIRD_PATH = 72/72                                             PASS
+   both t = 5 rows: closed form == brute-force scan, every t      PASS
+   no .lean input changed vs the round-28 record                  PASS
+   SELFTEST_PASS >= 60 and no regression                          PASS
+   read-only: 0 non-read opens, 0 spawn/net calls                 PASS
+
+   F9-29: SELFTEST_PASS=199/199 (round-28 83 re-run + 116 new)  INHABITED=72/72  CLAUSE_MATCH=72/72  THIRD_PATH=72/72
+   TIER: EVIDENCE -- external exact computation, not a theorem; cap86 is
+   BFS-derived evidence and remains UNPROVED.
+   VERDICT=pass

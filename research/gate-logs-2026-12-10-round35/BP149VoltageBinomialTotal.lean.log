@@ -1,0 +1,47 @@
+BP149VoltageBinomialTotal.lean — gate log (round-35)
+
+COMMAND:
+  export LEAN_PATH="/root/langtonsant/.lake/build/lib/lean:/root/langtonsant/scratch-codex/audit-v21/build:/root/langtonsant/scratch-codex/persist-a-width:/root/langtonsant/scratch-codex/persist-b:/root/langtonsant/scratch-codex/persist-bprime:/root/langtonsant/scratch-codex/persist-c:/root/langtonsant/scratch-codex/persist-d"
+  /usr/local/bin/lean -M1536 -DwarningAsError=true scratch-codex/persist-bprime/BP149VoltageBinomialTotal.lean
+
+EXIT CODE: 0
+stderr: (empty)
+warnings: 0
+errors: 0
+memcap: 0
+
+Dependency note: BP148PortVoltageFiberCardinality.olean was produced (no .lean modified)
+via: /usr/local/bin/lean -M1536 -DwarningAsError=true -o BP148PortVoltageFiberCardinality.olean BP148PortVoltageFiberCardinality.lean
+
+# print axioms output (19 public theorems, printed/total = 19/19):
+
+'LangtonsAnt.BP149.bp149_sum_map_cons' does not depend on any axioms
+'LangtonsAnt.BP149.bp149_sum_map_congr' does not depend on any axioms
+'LangtonsAnt.BP149.bp149_sum_map_add' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP149.bp149_binomial_one' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP149.bp149_binomial_absorption' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP149.bp149_binRow_cons' depends on axioms: [propext]
+'LangtonsAnt.BP149.bp149_binRow_tail' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP149.bp149_binRow_head' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP149.bp149_binRow_succ' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP149.bp149_binRow_eq_pow' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP149.bp149_fiber_total' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP149.bp149_voltageFiber_eq_fiberCount_of_le' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP149.bp149_voltageFiber_total' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP149.bp149_fiber_mono' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP149.bp149_Q_zero_iff' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP149.bp149_witness_fiber_table' does not depend on any axioms
+'LangtonsAnt.BP149.bp149_witness_fiber_total_4' does not depend on any axioms
+'LangtonsAnt.BP149.bp149_witness_voltage_total_4' depends on axioms: [propext]
+'LangtonsAnt.BP149.bp149_witness_Q_zero' does not depend on any axioms
+
+Gate checks:
+  sorryAx: 0
+  Lean.ofReduceBool: 0
+  trustCompiler: 0
+  custom axiom: 0
+  private theorem: 0
+  native_decide: 0
+  def … : Prop := True: 0
+  (only standard Lean kernel axioms propext / Quot.sound appear, matching the
+   accepted BP148/BP145 files; none of the forbidden tokens appear in code.)

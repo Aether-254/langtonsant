@@ -1,0 +1,6 @@
+FILE=S107LayerTablePeriodMinimal.lean ROUND=31 LANE=P2
+GATE_TOOL=manual-by-lead
+EXIT=0 targets=8 printed=8 zero_axiom=4 err=0 warn=0 memcap=0 sorryAx=0 ofReduceBool=0 defProp=0 private=0
+MD5=75d2afc34b548d3e71e954bf481fe9eb (before == after)
+INDEPENDENT_CHECK=8/8 matrix entries reproduced by hand (dirOf n = n right turns from north); minimal_P witness east!=north, minimal_c witness south!=north
+GAP=period-1 exclusion for s107_period_four_minimal is docstring prose; kernel-implicit via s107_layerTable_minimal_P

@@ -1,0 +1,12 @@
+'LangtonsAnt.Round140.wordGateDec_iff' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round140.r140_wordGate_blank' does not depend on any axioms
+'LangtonsAnt.Round140.r140_wordGate_sb' does not depend on any axioms
+'LangtonsAnt.Round140.r140_wordGate_tb' does not depend on any axioms
+'LangtonsAnt.Round140.r140_wordGate_tbd' does not depend on any axioms
+'LangtonsAnt.Round140.r140_window_gate' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round140.r140_window_gate_dec' does not depend on any axioms
+'LangtonsAnt.Round140.r140_window_sharp' does not depend on any axioms
+'LangtonsAnt.Round140.r140_window_not_extend' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round140.r140_window_nonvacuous' does not depend on any axioms
+'LangtonsAnt.Round140.r140_window_nonvacuous_exists' depends on axioms: [propext]
+'LangtonsAnt.Round140.r140_window_master' depends on axioms: [propext, Quot.sound]

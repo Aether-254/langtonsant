@@ -1,0 +1,96 @@
+# Gate summary — CaseI99Family19Q9ClauseTable.lean (round 35, lane P5, Front D)
+
+File    : scratch-codex/persist-d/CaseI99Family19Q9ClauseTable.lean
+wc -l   : 911
+md5     : 6781571f0ba747fb137b81aaac4d7916
+Command : /usr/local/bin/lean -M1536 -DwarningAsError=true scratch-codex/persist-d/CaseI99Family19Q9ClauseTable.lean
+EXIT    : 0
+errors / warnings / memcap : 0 / 0 / 0
+
+## RESULT (one sentence)
+
+Built the family-19 (q = 9, (11t-1, 10t-1)) FULL 88-clause table by MECHANICAL
+extrapolation of the family-17 (q = 7) full table `pred90` (bands 0..3, runs
+extended 7 -> 9, every parity / lower-bound / boundary convention carried over
+verbatim); every one of the 88 clauses has a KERNEL `decide` inhabitant witness
+at t ∈ {4,5}, and the kernel proves the decidable predicate `ci99AllClausesHold`
+is TRUE at t = 5 and FALSE at t = 4 — the minimal t over the family domain
+{t ≥ 4} is exactly 5, because TWO mechanically-extrapolated clauses (N_b3_B and
+W_b2) are EMPTY at t = 4 and first inhabited at t = 5.
+
+## The two t = 4-empty clauses (this is the genuine, kernel-verified t = 5)
+
+  N_b3_B : k = 3 ∧ t ≤ o ∧ o ≤ t + m ∧ (o + t) % 2 = 1
+           at t = 4 (m = 0): forces o = 4, (4 + 4) % 2 = 0 ≠ 1  -> EMPTY at t = 4;
+           at t = 5 (m = 2): inhabited at o = 6, witness (t, L) = (5, 153).
+  W_b2   : k = 2 ∧ 0 ≤ o ∧ o ≤ m - 1 ∧ o % 2 = 1
+           at t = 4 (m = 0): forces 0 ≤ o ≤ -1 -> EMPTY at t = 4;
+           at t = 5 (m = 2): inhabited at o = 1, witness (t, L) = (5, 99).
+
+Both emptiness facts are proved as KERNEL theorems (`ci99_N_b3_B_empty_at_4`,
+`ci99_W_b2_empty_at_4`) by `omega` (no `decide`, no `native_decide`).
+
+## Counts (COUNTING, NOT COMPLETENESS)
+
+  ci99_clause_count        = 88   (kernel `decide` on the flat clause list length)
+  ci99_t4_inhabited_count  = 86   (kernel `decide` sum of 88 t = 4 flags)
+  ci99_empty_clauses       = 0    (every clause has a t = 5 witness; 88 - 88 = 0)
+  ci99_t4_empty_count      = 2    (N_b3_B, W_b2 — the t = 5 forcing pair)
+
+Band 1 of this fine table (40 clauses: E/N/W/S, parity-resolved) is the
+parity-refinement of CaseI98's 12 coarse band-1 prefix clauses; ALL 40 hold at
+t = 4, consistent with CaseI98's `pred98_clause_count = 12` all-t=4 finding.
+The t = 5 need comes from bands 2 and 3, NOT band 1.
+
+## Min-t assessment (decidable predicate, kernel two-point)
+
+  ci99AllClausesHold t : Prop :=
+    ∀ c, c ∈ allClauseFuns99 t → ∃ L : Int, c L = true
+
+  ci99_all_hold_5      : ci99AllClausesHold 5    (all 88 hold at t = 5)
+  ci99_not_all_hold_4  : ¬ ci99AllClausesHold 4   (N_b3_B has no witness at t = 4)
+
+Hence min_t = 5 over the family domain {t ≥ 4}.
+
+## Axiom audit — printed/total = 99/99
+
+  axiom-free (95): the 88 `ci99_<tag>_inhabited` witnesses, the 3 count theorems
+    (clause_count_eq, t4_inhabited_count_eq, empty_clauses_eq), a99_spec,
+    b99_spec, cap99_spec, m99_4.
+  [propext] only (1): ci99_all_hold_5 (pure propositional structure + decide).
+  [propext, Quot.sound] (3): ci99_N_b3_B_empty_at_4, ci99_W_b2_empty_at_4,
+    ci99_not_all_hold_4 (via `omega` over Int, repository-wide allowed set).
+
+Zero-axiom theorem count : 95 of 99.
+Classical.choice : 0.  sorryAx : 0.  ofReduceBool : 0.  trustCompiler : 0.
+native_decide : 0.  custom axiom : 0.  private theorem : 0.  def…:Prop := True : 0.
+
+## Forbidden-substance audit
+
+  sorryAx            : 0
+  ofReduceBool       : 0
+  trustCompiler      : 0
+  native_decide      : 0
+  custom axiom       : 0
+  private theorem    : 0
+  Classical.choice   : 0
+  opaque / unsafe / implemented_by : 0
+  `decide` used only on closed clause-count / witness numerals and the closed
+  `m99 4 = 0`; the two emptiness proofs use `omega` only.
+
+`def ci99AllClausesHold (t : Int) : Prop` is a REAL predicate (∀-membership
+→ existence), never `:= True`, and is only used inside the two proven theorems.
+
+## NOT licensed (verbatim scope marker)
+
+- Family 19 (q = 9, (11t-1, 10t-1)) is NOT proved.  族 19 未证明，禁止计入族账。
+- `ci99_clause_count = 88` and `ci99_t4_inhabited_count = 86` are COUNTING, NOT
+  COMPLETENESS.  The 88-clause table is a MECHANICAL extrapolation of the q = 7
+  full table `pred90`; it is NOT BFS-cross-checked (BFS is a separate evidence
+  layer, out of scope for this one-file lane), so it is a CANDIDATE table.
+- `cap99 = 31t - 3 + m` is BFS-derived evidence, not a theorem; nothing here
+  asserts it is the true cap.
+- The claim "family 19 needs t = 5" is licensed here ONLY as a kernel fact about
+  the mechanically-extrapolated candidate table (two clauses N_b3_B, W_b2 are
+  empty at t = 4); it does NOT prove any family-level completeness or that the
+  extrapolated table is the true reachable-state table.

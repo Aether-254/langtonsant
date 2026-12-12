@@ -1,0 +1,18 @@
+FILE=A298CutFreeMatchCriterion.lean ROUND=31 LANE=P3 GATE_TOOL=manual-by-lead
+EXIT=0 lines=330 targets=15 printed=15 zero_axiom=3 err=0 warn=0 memcap=0 sorryAx=0 ofReduceBool=0 choice=3
+MD5=eb7b078561080372fae8ae7b02aa8613 (before == after)
+VERDICT=PASS, and the lane's axiom table matches the printout ROW FOR ROW (contrast A299, whose table did not).
+  none x3 (toBlock_uniform, cnt_pair_eq_one, bool_ne_iff_not_iff_true);
+  [propext] x3; [propext, Quot.sound] x9; [propext, Classical.choice, Quot.sound] x3.
+  The 3 choice rows come from Lean core's Vector.ofFn lemmas, disclosed by the lane.
+CONTENT: a298_matchAt_uniform_iff : MatchAt k (p,p,p,p) <-> ev.length = k & od.length = k & cnt ev = cnt od
+  & cnt ev + cnt od = k. That is the exact criterion (division-free form of "each half has k/2 black").
+  a298_matchAt_uniform_odd_impossible: odd k never matches.
+  a298_cutFreeBelow_five_iff: CutFreeBelow 5 reduces to checking k = 2 and k = 4 only (k = 1,3 die by oddness).
+  a298_k2_necessary: cut-free & L >= 4 -> (w0 <-> w2) OR (w1 <-> w3) -- the structural source of 48/172/688.
+  a298_L6_all_constraints: 48 again, reached through a298's OWN decision predicate (proved equivalent to
+  a296_cutFreeBelowDec), not by importing A297. Two paths, but both are a decide over 2^6 = 64 words with
+  different predicates; the genuinely independent third path is the Lead's Python enumeration
+  (A297_independent_python_check.py), which agrees at 48.
+NOT LICENSED: any "forall even L" density law; any C < 2 conclusion. Density is still three points, and the
+  rate-2 counting obligation for the richer word->block transport is untouched (neither used nor refuted).

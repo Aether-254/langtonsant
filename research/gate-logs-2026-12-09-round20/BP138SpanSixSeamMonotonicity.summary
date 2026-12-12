@@ -1,0 +1,7 @@
+MODULE BP138SpanSixSeamMonotonicity DIR scratch-codex/persist-bprime EXIT=0 WALL=3s
+ERRORS=0
+PRINTS_FILE=10
+AXIOMFREE=2
+SORRYAX=0
+REDUCEBOOL=0
+MEMCAP=0

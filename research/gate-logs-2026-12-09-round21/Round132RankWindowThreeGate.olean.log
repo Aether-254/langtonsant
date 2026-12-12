@@ -1,0 +1,29 @@
+'LangtonsAnt.Round132.undMult_round126_eq' does not depend on any axioms
+'LangtonsAnt.Round132.round132_three_window' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round132.round132_three_window_upper_boundary' does not depend on any axioms
+'LangtonsAnt.Round132.round132_three_window_upper_boundary_fails' does not depend on any axioms
+'LangtonsAnt.Round132.round132_three_window_lower_boundary' does not depend on any axioms
+'LangtonsAnt.Round132.round132_rank_le_three_undMult_four' does not depend on any axioms
+'LangtonsAnt.Round132.round132_rank_le_three_not_impl_mult_le_three' does not depend on any axioms
+'LangtonsAnt.Round132.round132_undMult_le_three_rank_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Round132.round132_undMult_le_three_not_impl_rank_le_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Round132.round132_rank_three_vs_mult' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Round132.round132_window_finite' does not depend on any axioms
+'LangtonsAnt.Round132.round132_master' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Round132.undMult_round126_eq' does not depend on any axioms
+'LangtonsAnt.Round132.round132_three_window' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round132.round132_three_window_upper_boundary' does not depend on any axioms
+'LangtonsAnt.Round132.round132_three_window_upper_boundary_fails' does not depend on any axioms
+'LangtonsAnt.Round132.round132_three_window_lower_boundary' does not depend on any axioms
+'LangtonsAnt.Round132.round132_rank_le_three_undMult_four' does not depend on any axioms
+'LangtonsAnt.Round132.round132_rank_le_three_not_impl_mult_le_three' does not depend on any axioms
+'LangtonsAnt.Round132.round132_undMult_le_three_rank_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Round132.round132_undMult_le_three_not_impl_rank_le_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Round132.round132_rank_three_vs_mult' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Round132.round132_window_finite' does not depend on any axioms
+'LangtonsAnt.Round132.round132_master' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0 wall=2s

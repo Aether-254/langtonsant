@@ -1,0 +1,46 @@
+FILE=scratch-codex/persist-a-width/A295CutFreenessWidthStructure.lean
+ROUND=28 LANE=P5
+MD5_BEFORE=021b511a6a990051ff0bd933812ce92f
+MD5_AFTER=021b511a6a990051ff0bd933812ce92f
+MD5_STABLE=yes
+EXIT=0
+WALL_S=6
+ERROR_LINES=0
+WARNING_LINES=0
+CAP_HITS=0
+SORRYAX_IN_LOG=0
+LINES=339
+THEOREMS=27
+PRINT_ROWS=27
+AXIOM_FREE=10
+CLASSICAL_CHOICE=0
+DEF_PROP_OBLIGATIONS=0 (CutFreeBelow is a predicate definition, not an obligation)
+GATE_VERDICT=PASS
+--- axiom rows (per declaration) ---
+'LangtonsAnt.A295.cutFreeBelow_five_iff_cutFree' does not depend on any axioms
+'LangtonsAnt.A295.cutFreeBelow_mono' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A295.cf10_1_cutFreeBelow_five' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A295.not_cutFreeBelow_six_cf10_1' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A295.cutFreeBelow_reverse_mono_fails' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A295.halfWidth_suffBlock' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A295.noCutBelow_of_ne_halfWidth' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A295.n10CutOneWitness_halfWidth' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A295.noCutBelow_six_n10CutOneWitness' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A295.not_noCutBelow_five_n10CutOneWitness' does not depend on any axioms
+'LangtonsAnt.A295.noCutBelow_not_monotone_witness' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A295.noCutBelow_mono_fails' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A295.cutFreeBelow_implies_noCutBelow' does not depend on any axioms
+'LangtonsAnt.A295.cutFree_implies_noCutBelow_five_agree' does not depend on any axioms
+'LangtonsAnt.A295.prefix_one_matched_n10CutOneWitness' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A295.not_cutFreeBelow_five_n10CutOneWitness' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A295.not_cutFreeBelow_six_n10CutOneWitness' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A295.cutFreeBelow_iff_noCutBelow_succ_fails' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A295.noCutBelow_not_implies_cutFreeBelow' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A295.allEightCutFree10_length_census' does not depend on any axioms
+'LangtonsAnt.A295.allEightCutFree10_nodup_census' does not depend on any axioms
+'LangtonsAnt.A295.allEightCutFree10_cutfree_count' does not depend on any axioms
+'LangtonsAnt.A295.allEightCutFree10_cutfree_count_eq_length' does not depend on any axioms
+'LangtonsAnt.A295.allEightCutFree10_census_master' does not depend on any axioms
+'LangtonsAnt.A295.exists_cutFreeBelow_five' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A295.exists_noCutBelow_six' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A295.exists_cutAtM_five_one' does not depend on any axioms

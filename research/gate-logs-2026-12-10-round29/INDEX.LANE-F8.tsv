@@ -1,0 +1,8 @@
+#file	md5_before	md5_after	exit	errors	printed/total	defs_prop/sorryAx	private	verdict
+scratch-codex/persist-b/S96PrunerSurvivorCompleteness.lean	8314909dab0b83283cfeca76a019c0a1	8314909dab0b83283cfeca76a019c0a1	0	0	7/7	0/2	0	GATE_VERDICT=PASS_PARTIAL
+scratch-codex/persist-b/S97RankParityBPlusTwoFour.lean	8c376cb80b16b3b68c4ec1919ff483e4	8c376cb80b16b3b68c4ec1919ff483e4	0	0	11/12	1/1	1	GATE_VERDICT=REJECTED_PRIVATE_DECL
+scratch-codex/persist-b/S98BotOccupiedWordCharacterization.lean	7e96c129945de0cc59ece830eaa2ed62	7e96c129945de0cc59ece830eaa2ed62	0	0	11/15	0/1	4	GATE_VERDICT=REJECTED_PRIVATE_DECL
+scratch-codex/persist-b/S99StaircaseNetXWitness.lean	c34a273668d79d121ce4b1265c1095ca	c34a273668d79d121ce4b1265c1095ca	0	0	16/16	0/0	0	GATE_VERDICT=PASS
+scratch-codex/persist-a-width/A295CutFreenessWidthStructure.lean	021b511a6a990051ff0bd933812ce92f	021b511a6a990051ff0bd933812ce92f	0	0	27/27	0/1	0	GATE_VERDICT=PASS_PARTIAL
+scratch-codex/persist-c/Round138RankOneEvenSeparationGate.lean	c2230479200d46c5c97b1ed9d08189fc	c2230479200d46c5c97b1ed9d08189fc	0	0	15/15	0/2	0	GATE_VERDICT=PASS_PARTIAL
+scratch-codex/persist-d/CaseI92SeventeenthFamilyWitness.lean	d292fdd7c1393b3c1b6b7ef5522e2f7e	d292fdd7c1393b3c1b6b7ef5522e2f7e	0	0	9/9	0/0	0	GATE_VERDICT=PASS

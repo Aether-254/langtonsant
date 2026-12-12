@@ -1,0 +1,39 @@
+=== GATE AUDIT: BP158SpanFourM2Elimination ===
+DATE: 2026-12-11T22:40:53+08:00
+SRC: /root/langtonsant/scratch-codex/persist-bprime/BP158SpanFourM2Elimination.lean
+LINES: 1066
+SRC_MD5_BEFORE: 7749cf4783e9644c8c8cab14c6701dd1
+FORBIDDEN_SCAN:
+8:  verified by `decide +kernel` in `BP158SpanFourKernelCert` (ZERO `native_decide`,
+9:  ZERO `Lean.ofReduceBool`, ZERO `sorry`, ZERO custom `axiom`, ZERO `private theorem`).
+RECOMPILE:
+'LangtonsAnt.BP158.filter_length_succ_of_pointwise' depends on axioms: [propext]
+'LangtonsAnt.BP158.memNat_eq_true_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BP158.memNat_eq_false_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BP158.two_mul_totalLeft_eq' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP158.wordTrace_shift_north' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP158.exists_canonical_span_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BP158.same_cell_last_visit_flips' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BP158.botLayer_x_mod_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BP158.topLayer_x_mod_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BP158.prefixBlack_eq_totalLeft' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP158.prefixBlack_le_add_rem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BP158.prefixNorth_eq_northCount' depends on axioms: [propext]
+'LangtonsAnt.BP158.outDir_north_no_consecutive' does not depend on any axioms
+'LangtonsAnt.BP158.prefixNorth_le_add_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BP158.coord_toNat_eq_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BP158.coord_toNat_mod_eq' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP158.lookupVis_prefixVis_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BP158.mem_prefixLayerLanes_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BP158.distNat_step_le' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP158.manhattan_le_steps' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP158.dfsSpan4_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BP158.no_consistentWord_of_dfsSpan4_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BP158.no_span_four_m2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BP158.six_le_span_m2_unconditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BP158.stdHighwaySE_m2_span_ge_six_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+COMPILE_RC=0
+SRC_MD5_AFTER: 7749cf4783e9644c8c8cab14c6701dd1
+OLEAN_MD5: 0f1b09934ae0e27bc28ee31b7029a747
+THEOREM_COUNT: 25
+PRINT_AXIOMS_COUNT: 25

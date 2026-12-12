@@ -1,0 +1,197 @@
+BP137LaneMultiplicity.lean:138:9: error: unsolved goals
+case zero
+P : Nat
+hP : 0 < P
+i : Nat
+hlt : i + 0 < P
+⊢ Nat.repeat (nextPhase P) 0 i = i
+BP137LaneMultiplicity.lean:140:10: error(lean.unknownIdentifier): Unknown constant `Nat.repeat_succ`
+BP137LaneMultiplicity.lean:159:96: error: unsolved goals
+P : Nat
+w : Nat → Bool
+h : ConsistentWord P w
+i j : Nat
+hi : i < P
+hj : j < P
+hp : wordPos w i = wordPos w j
+⊢ ↑i - ↑P * Drift.lift (wordDrift P w) (wordPos w j) = ↑j - ↑P * Drift.lift (wordDrift P w) (wordPos w j)
+BP137LaneMultiplicity.lean:171:32: error: unknown tactic
+BP137LaneMultiplicity.lean:171:28: error: unsolved goals
+m : Int
+hm : 2 ≤ m
+z : Int
+hz : z * m = 1
+hpos : 0 < m
+hzle : z ≤ 0
+⊢ z * m ≤ 0
+BP137LaneMultiplicity.lean:171:2: error: unsolved goals
+case pos
+m : Int
+hm : 2 ≤ m
+z : Int
+hz : z * m = 1
+hpos : 0 < m
+hzle : z ≤ 0
+hle : z * m ≤ 0
+⊢ False
+BP137LaneMultiplicity.lean:167:85: error: unsolved goals
+case neg
+m : Int
+hm : 2 ≤ m
+z : Int
+hz : z * m = 1
+hpos : 0 < m
+hzle : ¬z ≤ 0
+⊢ False
+BP137LaneMultiplicity.lean:182:32: error: unknown tactic
+BP137LaneMultiplicity.lean:182:28: error: unsolved goals
+m : Int
+hm : 3 ≤ m
+z : Int
+hz : z * m = 2
+hpos : 0 < m
+hzle : z ≤ 0
+⊢ z * m ≤ 0
+BP137LaneMultiplicity.lean:182:2: error: unsolved goals
+case pos
+m : Int
+hm : 3 ≤ m
+z : Int
+hz : z * m = 2
+hpos : 0 < m
+hzle : z ≤ 0
+hle : z * m ≤ 0
+⊢ False
+BP137LaneMultiplicity.lean:178:85: error: unsolved goals
+case neg
+m : Int
+hm : 3 ≤ m
+z : Int
+hz : z * m = 2
+hpos : 0 < m
+hzle : ¬z ≤ 0
+⊢ False
+BP137LaneMultiplicity.lean:202:18: error: Application type mismatch: The argument
+  hy
+has type
+  q.snd = p.snd + z * -↑m
+but is expected to have type
+  q.snd = p.snd - z * ↑m
+in the application
+  ⟨hx, hy⟩
+BP137LaneMultiplicity.lean:209:6: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  a - b - c ≤ -1
+where
+ a := q.snd
+ b := p.snd
+ c := z * -↑m
+BP137LaneMultiplicity.lean:242:60: error: unknown tactic
+BP137LaneMultiplicity.lean:242:31: error: mod_cast has type
+  (2 : Nat) ≤ m
+but is expected to have type
+  (2 : Int) ≤ ?m.63
+BP137LaneMultiplicity.lean:242:56: error: unsolved goals
+m : Nat
+u : Point
+hm : 2 ≤ m
+h : SameClass (diagDrift m) (addPoint u (vec (-1) (-1))) (addPoint u (vec (-2) 0))
+z : Int
+hx : (addPoint u (vec (-2) 0)).fst = (addPoint u (vec (-1) (-1))).fst + z * ↑m
+right✝ : (addPoint u (vec (-2) 0)).snd = (addPoint u (vec (-1) (-1))).snd - z * ↑m
+hz : z * ↑m = -1
+⊢ -z * ?m.63 = 1
+BP137LaneMultiplicity.lean:236:94: error: unsolved goals
+m : Nat
+u : Point
+hm : 2 ≤ m
+h : SameClass (diagDrift m) (addPoint u (vec (-1) (-1))) (addPoint u (vec (-2) 0))
+z : Int
+hx : (addPoint u (vec (-2) 0)).fst = (addPoint u (vec (-1) (-1))).fst + z * ↑m
+right✝ : (addPoint u (vec (-2) 0)).snd = (addPoint u (vec (-1) (-1))).snd - z * ↑m
+hz : z * ↑m = -1
+⊢ False
+BP137LaneMultiplicity.lean:299:3: error: unknown tactic
+BP137LaneMultiplicity.lean:294:28: error: Type mismatch: After simplification, term
+  hg5.left
+ has type
+  @LT.lt Nat instLTNat
+    (nextPhase P (nextPhase P (nextPhase P (nextPhase P (nextPhase P (nextPhase P (nextPhase P u))))))) P
+but is expected to have type
+  @LT.lt Nat instLTNat (s5 P u) P
+BP137LaneMultiplicity.lean:295:39: error: Type mismatch: After simplification, term
+  hg5.right.left
+ has type
+  @Eq Direction
+    (inDir w (nextPhase P (nextPhase P (nextPhase P (nextPhase P (nextPhase P (nextPhase P (nextPhase P u))))))))
+    Direction.east
+but is expected to have type
+  @Eq Direction (inDir w (s5 P u)) Direction.east
+BP137LaneMultiplicity.lean:296:59: error: Type mismatch: After simplification, term
+  hg5.right.right
+ has type
+  @Eq Int
+    (layer
+      (wordPos w (nextPhase P (nextPhase P (nextPhase P (nextPhase P (nextPhase P (nextPhase P (nextPhase P u)))))))))
+    (botLayer P w + 2)
+but is expected to have type
+  @Eq Int (layer (wordPos w (s5 P u))) (botLayer P w + 2)
+BP137LaneMultiplicity.lean:280:18: error: unsolved goals
+m P : Nat
+w : Nat → Bool
+h : ConsistentWord P w
+hm : 0 < m
+hd : wordDrift P w = diagDrift m
+hspan : topLayer P w - botLayer P w = 6
+hlE : BP70.leftCount P w Direction.east = 2
+hlN : BP70.leftCount P w Direction.north = 1
+i0 : Nat
+hi0 : i0 < P
+hin0 : inDir w i0 = Direction.east
+hout0 : outDir w i0 = Direction.north
+hL0 : layer (wordPos w i0) = botLayer P w + 4
+e : Nat
+he : e < P
+hein : inDir w e = Direction.east
+heout : outDir w e = Direction.north
+heL : layer (wordPos w e) = botLayer P w + 2
+u : Nat
+hu : u < P
+hin_u : inDir w u = Direction.south
+hw_u : w u = false
+hL_u : layer (wordPos w u) = botLayer P w + 3
+hv_black : w (nextPhase P u) = true
+hs0_white : w (nextPhase P (nextPhase P u)) = false
+hnowrap : u + 12 < P
+hs6_white : LaneFreshWhite P w u
+s₅ : Nat := s5 P u
+s₆ : Nat := nextPhase P s₅
+s₇ : Nat := nextPhase P s₆
+s₈ : Nat := nextPhase P s₇
+s₉ : Nat := nextPhase P s₈
+hP : 0 < P
+hdir : (wordTrace w P).snd = Direction.north
+hP0 : layer (wordPos w P) = layer (wordPos w 0)
+hg5 :
+  nextPhase P (nextPhase P (nextPhase P (nextPhase P (nextPhase P (nextPhase P (nextPhase P u)))))) < P ∧
+    inDir w (nextPhase P (nextPhase P (nextPhase P (nextPhase P (nextPhase P (nextPhase P (nextPhase P u))))))) =
+        Direction.east ∧
+      layer
+          (wordPos w
+            (nextPhase P (nextPhase P (nextPhase P (nextPhase P (nextPhase P (nextPhase P (nextPhase P u)))))))) =
+        botLayer P w + 2
+hs5lt : s₅ < P
+hin5 : inDir w s₅ = Direction.east
+hL5 : layer (wordPos w s₅) = botLayer P w + 2
+hiff :
+  w (nextPhase P (nextPhase P (nextPhase P (nextPhase P (nextPhase P (nextPhase P (nextPhase P u))))))) = true ↔
+    nextPhase P (nextPhase P (nextPhase P (nextPhase P (nextPhase P (nextPhase P (nextPhase P u)))))) = e
+⊢ s5 P u = e
+'LangtonsAnt.BP137.wordPos_injective_of_consistent' depends on axioms: [propext, sorryAx, Quot.sound]
+'LangtonsAnt.BP137.lane_s0_s6_distinct_of_m_ge_two' depends on axioms: [propext, sorryAx, Quot.sound]
+'LangtonsAnt.BP137.lane_s2_s6_distinct_of_m_ge_three' depends on axioms: [propext, sorryAx, Quot.sound]
+'LangtonsAnt.BP137.lane_s0_s2_distinct_of_m_ge_two' depends on axioms: [propext, sorryAx, Quot.sound]
+'LangtonsAnt.BP137.LaneFreshWhite' does not depend on any axioms
+'LangtonsAnt.BP137.laneFreshWhite_iff_s6_rank_even' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP137.s5_eq_e_of_s6_white' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'LangtonsAnt.BP137.bp137_arithmetic_witnesses' does not depend on any axioms

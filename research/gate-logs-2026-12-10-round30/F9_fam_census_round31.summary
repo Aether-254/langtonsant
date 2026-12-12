@@ -1,0 +1,18 @@
+FILE=scripts/fam_census_round31.py ROUND=31 LANE=F9 GATE_TOOL=manual-by-lead (verified by running)
+RUN: python3 scripts/fam_census_round31.py --all -> assertions 57/57 PASS (47 positive, 10 negative/control), RC=0
+MD5=1b604fd5a3bb0a6571506c25dcf6f576 lines=1692
+EMPTY_T={4} on the family domain t >= 4;   over ALL integers the m86 zero set is {3,4}
+FAM18_TMIN=5 (m95 zeros = {4})
+VERDICT=PASS as EVIDENCE. Self-declared: "Nothing here enters the Lean trust base."
+Findings worth keeping:
+ - m86 t = 0 iff t = 4 is FALSE over Z (m86 3 = 0 too), so the `4 <= t` hypothesis in every family-17
+   lemma is LOAD-BEARING. That is a sharper statement than "the mechanism is m86 4 = 0".
+ - 71/72 clauses MENTION the m86 window; exactly 2 become unsatisfiable at t = 4 (N/b3/#18, W/b2/#16).
+ - Family 18: the 12 landed prefix clauses are band-1 only and NEVER empty (measured), so
+   "a family-18 class needs t = 5" remains an EXTRAPOLATION, not a census result.
+ - Fourth path reproduces (5,123,true)->(79,.west) and (5,79,false)->(118,.north), cap86 5 = 124.
+ - Mutants have teeth: m86 -2 -> -3 kills the zero set; cap86 +1 breaks the derived identity at 197/197.
+LANE ERROR (recorded, obligation met only one third): the brief asked to cross-check Round140 AND Round141;
+  the lane searched names `B141`/`BP141` and reported "no rUsedUpTo token", skipping the file that actually
+  carries it, `Round141RankUsedPerWordThreshold.lean`. The round-31 Lead made that check instead (below).
+  Its reported line count for CaseI95 (892) is one more than `wc -l` (891).

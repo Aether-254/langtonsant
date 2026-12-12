@@ -1,0 +1,137 @@
+'LangtonsAnt.A285.SC' does not depend on any axioms
+'LangtonsAnt.A285.no_spinCompatible_eightySeven' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A285.eightySeven_signCharge_nonzero' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A285.eightySeven_two_odd_sign_rows' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A285.eightySeven_sign_sum_two_le' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A285.eightySeven_matched_obstruction' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A285.eightySeven_parity_cut' depends on axioms: [propext]
+'LangtonsAnt.A285.spinRow_exact_order_174' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A285.spinBlock_exact_order_174' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A285.halfWidth_of_matchAt' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A285.eightySevenWitness' does not depend on any axioms
+'LangtonsAnt.A285.eightySevenWitness_halfWidth' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A285.eightySevenWitness_matched' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A285.eightySevenWitness_obstruction' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A285.eightySevenWitness_not_spinCompatible' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A285.eightySevenWitness_bundle' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A285.eightySevenWitness_totalWidth' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A285.no_spinCompatible_eightyNine' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A285.eightyNine_signCharge_nonzero' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A285.eightyNine_two_odd_sign_rows' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A285.eightyNine_sign_sum_two_le' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A285.eightyNine_matched_obstruction' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A285.eightyNine_parity_cut' depends on axioms: [propext]
+'LangtonsAnt.A285.spinRow_exact_order_178' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A285.spinBlock_exact_order_178' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A285.eightyNineWitness' does not depend on any axioms
+'LangtonsAnt.A285.eightyNineWitness_halfWidth' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A285.eightyNineWitness_matched' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A285.eightyNineWitness_obstruction' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A285.eightyNineWitness_not_spinCompatible' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A285.eightyNineWitness_bundle' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A285.eightyNineWitness_totalWidth' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A285.prefBlock88' does not depend on any axioms
+'LangtonsAnt.A285.suffBlock88' does not depend on any axioms
+'LangtonsAnt.A285.CutAt88' does not depend on any axioms
+'LangtonsAnt.A285.prefBlock88_eq' does not depend on any axioms
+'LangtonsAnt.A285.suffBlock88_eq' does not depend on any axioms
+'LangtonsAnt.A285.cutAt88_iff_cutAtM' does not depend on any axioms
+'LangtonsAnt.A285.fortyFourFold4' does not depend on any axioms
+'LangtonsAnt.A285.fortyFourFold4_eq_kFoldWidth4' does not depend on any axioms
+'LangtonsAnt.A285.fortyFourFold4_spinCompatible' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A285.fortyFourFold4_signCharge' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A285.fortyFourFold4_halfWidth' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A285.fortyFourFold4_totalWidth' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A285.fortyFourFold4_spinRowIter_176' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A285.fortyFourFold4_spinBlockIter_176' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A285.fortyFourFold4_cut_two' does not depend on any axioms
+'LangtonsAnt.A285.fortyFourFold4_cut_four' does not depend on any axioms
+'LangtonsAnt.A285.survivorPlusAtoms88' does not depend on any axioms
+'LangtonsAnt.A285.survivorPlusAtoms88_eq_survivorPlusAtoms' does not depend on any axioms
+'LangtonsAnt.A285.survivorPlusAtoms88_eq' does not depend on any axioms
+'LangtonsAnt.A285.survivorPlusAtoms88_spinCompatible' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A285.survivorPlusAtoms88_signCharge' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A285.survivorPlusAtoms88_halfWidth' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A285.survivorPlusAtoms88_totalWidth' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A285.survivorPlusAtoms88_spinRowIter_176' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A285.survivorPlusAtoms88_spinBlockIter_176' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A285.survivorPlusAtoms88_cut_four' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A285.survivorPlusAtoms88_no_cut_two' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A285.survivorPlusAtoms88_n8_1_cut_four_decide' does not depend on any axioms
+'LangtonsAnt.A285.survivorPlusAtoms88_n8_1_no_cut_two_decide' does not depend on any axioms
+'LangtonsAnt.A285.n176_families_distinct' does not depend on any axioms
+'LangtonsAnt.A285.n8_1_mem' depends on axioms: [propext]
+'LangtonsAnt.A285.allEightN8_survivorPlusAtoms88_spinCompatible' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A285.allEightN8_survivorPlusAtoms88_signCharge' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A285.allEightN8_survivorPlusAtoms88_halfWidth' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A285.allEightN8_survivorPlusAtoms88_spinBlockIter_176' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A285.allEightN8_survivorPlusAtoms88_cut_four' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A285.allEightN8_survivorPlusAtoms88_no_cut_two' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A285.spinRow_exact_order_176' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A285.spinBlock_exact_order_176' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A285.n176_cut_location_separation' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A285.n176_cut_location_separation_decide' does not depend on any axioms
+'LangtonsAnt.A285.witnessFortyFourFold4' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A285.witnessSurvivorPlusAtoms88' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A285.prefBlock90' does not depend on any axioms
+'LangtonsAnt.A285.suffBlock90' does not depend on any axioms
+'LangtonsAnt.A285.CutAt90' does not depend on any axioms
+'LangtonsAnt.A285.prefBlock90_eq' does not depend on any axioms
+'LangtonsAnt.A285.suffBlock90_eq' does not depend on any axioms
+'LangtonsAnt.A285.cutAt90_iff_cutAtM' does not depend on any axioms
+'LangtonsAnt.A285.fortyFiveFold4' does not depend on any axioms
+'LangtonsAnt.A285.fortyFiveFold4_eq_kFoldWidth4' does not depend on any axioms
+'LangtonsAnt.A285.fortyFiveFold4_spinCompatible' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A285.fortyFiveFold4_signCharge' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A285.fortyFiveFold4_halfWidth' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A285.fortyFiveFold4_totalWidth' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A285.fortyFiveFold4_spinRowIter_180' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A285.fortyFiveFold4_spinBlockIter_180' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A285.fortyFiveFold4_cut_two' does not depend on any axioms
+'LangtonsAnt.A285.fortyFiveFold4_cut_four' does not depend on any axioms
+'LangtonsAnt.A285.survivorPlusAtoms90' does not depend on any axioms
+'LangtonsAnt.A285.survivorPlusAtoms90_eq_survivorPlusAtoms' does not depend on any axioms
+'LangtonsAnt.A285.survivorPlusAtoms90_eq' does not depend on any axioms
+'LangtonsAnt.A285.survivorPlusAtoms90_spinCompatible' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A285.survivorPlusAtoms90_signCharge' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A285.survivorPlusAtoms90_halfWidth' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A285.survivorPlusAtoms90_totalWidth' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A285.survivorPlusAtoms90_spinRowIter_180' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A285.survivorPlusAtoms90_spinBlockIter_180' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A285.survivorPlusAtoms90_cut_four' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A285.survivorPlusAtoms90_no_cut_two' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A285.survivorPlusAtoms90_n8_1_cut_four_decide' does not depend on any axioms
+'LangtonsAnt.A285.survivorPlusAtoms90_n8_1_no_cut_two_decide' does not depend on any axioms
+'LangtonsAnt.A285.n180_families_distinct' does not depend on any axioms
+'LangtonsAnt.A285.allEightN8_survivorPlusAtoms90_spinCompatible' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A285.allEightN8_survivorPlusAtoms90_signCharge' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A285.allEightN8_survivorPlusAtoms90_halfWidth' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A285.allEightN8_survivorPlusAtoms90_spinBlockIter_180' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A285.allEightN8_survivorPlusAtoms90_cut_four' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A285.allEightN8_survivorPlusAtoms90_no_cut_two' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A285.spinRow_exact_order_180' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A285.spinBlock_exact_order_180' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A285.n180_cut_location_separation' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A285.n180_cut_location_separation_decide' does not depend on any axioms
+'LangtonsAnt.A285.witnessFortyFiveFold4' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A285.witnessSurvivorPlusAtoms90' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A285.tier174_176_178_180_ladder' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A285.width174_176_178_180_certificate' does not depend on any axioms
+'LangtonsAnt.A285.width174_176_178_180_strata_certificate' does not depend on any axioms
+'LangtonsAnt.A285.depth_bound_174' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A285.depth_bound_176' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A285.depth_bound_178' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A285.depth_bound_180' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A285.signCharge_classification_174_176_178_180' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A285.scheme_classification_four_rungs' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A285.WidthOneHundredSeventyFourTower' does not depend on any axioms
+'LangtonsAnt.A285.widthOneHundredSeventyFourTower' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A285.WidthOneHundredSeventySixTower' does not depend on any axioms
+'LangtonsAnt.A285.widthOneHundredSeventySixTower' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A285.WidthOneHundredSeventyEightTower' does not depend on any axioms
+'LangtonsAnt.A285.widthOneHundredSeventyEightTower' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A285.WidthOneHundredEightyTower' does not depend on any axioms
+'LangtonsAnt.A285.widthOneHundredEightyTower' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A285.widthOneHundredSeventyFourToEighty_master' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A285.widthOneHundredSeventyFourToEighty_headline' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A285.strict_separation_174_176_178_180' depends on axioms: [propext, Quot.sound]

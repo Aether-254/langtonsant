@@ -1,0 +1,13 @@
+# LEAD-GATE S117TraceConcatDecomposition 2026-12-10T21:15:03+08:00 lean -M1536 -DwarningAsError=true
+EXIT=0 wall=1s
+'LangtonsAnt.S117.s117_trace_split' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S117.s117_drift_split' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S117.s117_heading_split_dirOf' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S117.s117_trace_is_join' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S117.s117_reach_iff_join' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S117.s117_reach_iff_fibre' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S117.s117_witness_mn_22' depends on axioms: [propext]
+'LangtonsAnt.S117.s117_fibre_witness' depends on axioms: [propext]
+'LangtonsAnt.S117.s117_eval_w_trace' depends on axioms: [propext]
+'LangtonsAnt.S117.s117_eval_w_rhs' depends on axioms: [propext]
+'LangtonsAnt.S117.s117_reach_witness' depends on axioms: [propext]

@@ -1,0 +1,39 @@
+=== S97RankParityBPlusTwoFour (scratch-codex/persist-b) ===
+GATE_TOOL=gate_round28.py
+file=scratch-codex/persist-b/S97RankParityBPlusTwoFour.lean
+md5_before=8c376cb80b16b3b68c4ec1919ff483e4 md5_after=8c376cb80b16b3b68c4ec1919ff483e4
+stable=yes
+MD5_STABLE=yes
+EXIT=0
+wall_monotonic=0.72s
+log_bytes=1145 log_lines=12
+lines=402 bytes=21310 crlf=0 bom=no
+errors=0 warnings=0 memcap=0 maxerrors=0
+forbidden_source=3
+SORRYAX_IN_LOG=0 sorryax_declarations=0
+sorries_in_source=0 custom_axioms_in_source=0
+--- #print axioms ---
+'LangtonsAnt.S97.s97_s5_rank_even_of_white_s0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S97.s97_white_s0_rankParity_kill' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S97.s97_residual_s5_rank_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S97.s97_s1_white_of_black_s0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S97.s97_s1_rank_even_of_black_s0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S97.s97_upper_gate_rank_odd' depends on axioms: [propext]
+'LangtonsAnt.S97.s97_upper_C0_rank_even' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S97.s97_rankParity_iff_lower_gate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S97.s97_blackV_obligation_iff_not_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S97.s97_rankParity_kill_open' does not depend on any axioms
+'LangtonsAnt.S97.s97_stdHighway_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S97.s97_arithmetic_witnesses' does not depend on any axioms
+--- static (source, comments/strings blanked) ---
+theorems_declared=12 defs_prop=1 prints=12
+theorems_printed=11 defs_prop_printed=1 UNPRINTED=1
+abbrev_prop_declared=0 abbrev_data_declared=0 defs_data_declared=2 other_decls=0
+print_directives_parsed=12 print_targets_distinct=12 print_rows=12
+rows_unbacked=0 axiom_free_rows=2
+unprinted_theorems=en_gate_black
+unprinted_defs_prop=-
+private_theorems=1 private_theorems_printed=0 forbidden_code_hits=0
+--- verdict ---
+GATE_VERDICT=PASS_PARTIAL
+reason=UNPRINTED theorems=1: en_gate_black

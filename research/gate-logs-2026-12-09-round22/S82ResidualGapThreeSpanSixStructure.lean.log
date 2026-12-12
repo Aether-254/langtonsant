@@ -1,0 +1,16 @@
+'LangtonsAnt.S82Struct.s82_layer_count_ge_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S82Struct.s82_layer_count_period_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S82Struct.s82_numLayers_eq_seven_iff_span_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S82Struct.s82_span_six_implies_seven_layers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S82Struct.s82_period_offset_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S82Struct.s82_gap_four_offset_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S82Struct.s82_gap_four_span_six_arithmetic_characterization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.S82Struct.s82_wordA_consistent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S82Struct.s82_wordB_consistent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S82Struct.s82_wordA_span_ten' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S82Struct.s82_wordA_not_span_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S82Struct.s82_wordB_span_ten' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S82Struct.s82_wordB_not_span_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S82Struct.s82_layer_window_numerals' does not depend on any axioms

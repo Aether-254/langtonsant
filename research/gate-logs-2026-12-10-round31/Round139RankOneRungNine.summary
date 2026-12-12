@@ -1,0 +1,14 @@
+FILE=Round139RankOneRungNine.lean ROUND=29 LANE=P6 (installed 2026-12-10 09:53, after >1h of compile)
+GATE_TOOL=manual-by-lead
+EXIT=0 lines=856 targets=63 printed=63 zero_axiom=1 err=0 warn=0 memcap=0 sorryAx=0 ofReduceBool=0 private=0
+WALL=84s MD5=dee5191586e754c99291ec61ca2ba5de (before == after)
+AXIOM_SETS=[propext] (32 chunk decide leaves) / [propext, Classical.choice, Quot.sound] (symbolic) / none (witness)
+CHOICE_ROWS=15
+DEF_PROP_ROWS=1 -- r139_unicyclic_revisit_le_one_open (never asserted)
+INDEPENDENT_PYTHON_CHECK=Round139_independent_python_check.py reimplements turn/move from LangtonsAnt.lean
+  (turn true = left), posListOf / realizableL / VofL / EofL verbatim, and enumerates all 4 x 512 pairs:
+  realizable=1048/2048, BAD cells (rof<=1 & rev>=2) = 0, realizable pairs with rofL<=1 = 936.
+  So the empty-cell claim holds and its hypothesis is heavily inhabited -- not vacuous.
+VERDICT=PASS. Scope: rUsedUpTo <= 1 is a finite-horizon (N = 9) statement; the global
+  unicyclic-revisit statement stays a bare Prop. Corridor is now rUsedUpTo = 1 & 2 <= revisitCount & 10 <= N,
+  NOT inhabited by this lane.

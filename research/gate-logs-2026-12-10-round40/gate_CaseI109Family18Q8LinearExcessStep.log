@@ -1,0 +1,10 @@
+# LEAD-GATE CaseI109Family18Q8LinearExcessStep 2026-12-10T21:15:02+08:00 lean -M1536 -DwarningAsError=true
+EXIT=0 wall=71s
+'LangtonsAnt.CaseI109.ci109_excess_constant_spec' does not depend on any axioms
+'LangtonsAnt.CaseI109.ci109_excess_succ' does not depend on any axioms
+'LangtonsAnt.CaseI109.ci109_lam_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.CaseI109.ci109_excess_increment_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.CaseI109.ci109_cap105_t4' does not depend on any axioms
+'LangtonsAnt.CaseI109.ci109_base_excess_t4' does not depend on any axioms
+'LangtonsAnt.CaseI109.ci109_witness_t4_L1' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.CaseI109.ci109_witness_inhabitation' depends on axioms: [propext, Quot.sound]

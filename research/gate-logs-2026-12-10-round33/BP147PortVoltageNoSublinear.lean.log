@@ -1,0 +1,23 @@
+'LangtonsAnt.BP147.bp147_Q_step' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP147.bp147_Q_sum_succ' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP147.bp147_Q_telescope' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP147.bp147_popcount_all_black' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP147.bp147_popcount_all_white' depends on axioms: [propext]
+'LangtonsAnt.BP147.bp147_Q_all_black' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP147.bp147_Q_all_white' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP147.bp147_mod_add_one_ne' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP147.bp147_mod_sub_one_ne' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP147.bp147_Q_step_odd' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP147.bp147_Q_parity_alternates' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP147.bp147_popcount_le_N' depends on axioms: [propext]
+'LangtonsAnt.BP147.bp147_natAbs_le_of_bounds' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP147.bp147_Q_abs_le' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP147.bp147_Q_slack' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP147.bp147_no_half_bound' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP147.bp147_no_constant_sublinear' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP147.bp147_no_constant_sublinear_coeff' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP147.bp147_no_constant_sublinear_requested_form_false' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP147.bp147_retirement_certificate' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP147.bp147_witness_zero' does not depend on any axioms
+'LangtonsAnt.BP147.bp147_witness_Q_N' does not depend on any axioms
+'LangtonsAnt.BP147.bp147_witness_Q_negN' does not depend on any axioms

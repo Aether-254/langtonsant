@@ -1,0 +1,20 @@
+'LangtonsAnt.CaseI79Probe.Fam14_ordering' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.CaseI79Probe.Fam14_infinite' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.CaseI79Probe.Fam14_base_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.CaseI79Probe.Fam14_disjoint_Fam1' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.CaseI79Probe.Fam14_disjoint_Fam2' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.CaseI79Probe.Fam14_disjoint_Fam3' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.CaseI79Probe.Fam14_disjoint_Fam4' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.CaseI79Probe.Fam14_disjoint_Fam5' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.CaseI79Probe.Fam14_disjoint_Fam6' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.CaseI79Probe.Fam14_disjoint_Fam7' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.CaseI79Probe.Fam14_disjoint_Fam8' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.CaseI79Probe.Fam14_disjoint_Fam9' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.CaseI79Probe.Fam14_disjoint_Fam10' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.CaseI79Probe.Fam14_disjoint_Fam11' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.CaseI79Probe.Fam14_disjoint_Fam12' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.CaseI79Probe.Fam14_disjoint_Fam13' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.CaseI79Probe.Fam14_disjoint_all_13' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.CaseI79Probe.witness_t3' does not depend on any axioms
+'LangtonsAnt.CaseI79Probe.witness_t4' does not depend on any axioms
+'LangtonsAnt.CaseI79Probe.witness_excess_law_t345' does not depend on any axioms

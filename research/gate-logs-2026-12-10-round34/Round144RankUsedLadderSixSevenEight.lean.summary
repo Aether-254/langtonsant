@@ -1,0 +1,94 @@
+# Round 144 — Front C · P6 · Rank-used ladder to 6/7/8 + monotonicity (proved)
+
+File: `scratch-codex/persist-c/Round144RankUsedLadderSixSevenEight.lean`
+Owner lane: P6 · Front C.  Only this file and this `.summary` were created/modified.
+
+## 1. Measured first-hit horizons (probe `/tmp/r144_probe.py`, N = 0..60)
+
+`rUsedUpTo w N` (cycle rank `EupTo + 1 - VupTo` of the finite-window used
+graph), for the four Round-140 reference words.  First `N` with `rUsedUpTo = k`:
+
+| word | rank 6 | rank 7 | rank 8 |
+|---:|---:|---:|---:|
+| blank            | 28 | 30 | 38 |
+| singleBlack(0,0) | 29 | 31 | 39 |
+| twoBlack         | 30 | 38 | 43 |
+| twoBlackDiag     | 29 | 31 | 39 |
+
+- blank first-6/7/8 = 28/30/38 **agrees with the brief** (and with Round 143).
+- twoBlack's first rank-8 hit is `N = 43`, **outside** `[0,40]`; over `N ≤ 40`
+  the consistency check certifies `∀ N ≤ 40, rUsedUpTo tb N < 8` (true).
+- No conflict with the brief's blank numbers; the per-word 6/7/8 table is new.
+
+`rUsedUpTo w N` for N = 0..40 (from the probe):
+
+| word | values (N = 0 .. 40) |
+|---|---|
+| blank | `0 0 0 0 1 1 1 1 2 2 2 2 2 3 3 4 4 4 4 4 4 4 4 5 5 5 5 5 6 6 7 7 7 7 7 7 7 7 8 8 8` |
+| singleBlack(0,0) | `0 0 0 0 1 1 1 1 1 2 2 2 2 2 3 3 4 4 4 4 4 4 4 4 5 5 5 5 5 6 6 7 7 7 7 7 7 7 7 8 8` |
+| twoBlack | `0 0 0 0 0 0 0 0 1 1 1 1 1 2 2 3 3 3 3 3 3 3 3 4 4 4 4 4 5 5 6 6 6 6 6 6 6 6 7 7 7` |
+| twoBlackDiag | `0 0 0 0 1 1 1 1 1 2 2 2 2 2 3 3 4 4 4 4 4 4 4 4 5 5 5 5 5 6 6 7 7 7 7 7 7 7 7 8 8` |
+
+## 2. What is proved (31 theorems, one `#print axioms` line each)
+
+**Monotonicity — PROVED (真证).**  The commissioned statement
+`N ≤ M → rUsedUpTo s N ≤ rUsedUpTo s M` is a universal kernel theorem
+(`r144_monotone`), proved for *every* state `s` and every pair of horizons by
+re-deriving the `0`-or-`+1` single-step law from `rUsedUpTo = qUsed`
+(`r69_rank_defs.lean` l.250) and iterating it.  A python search over the four
+reference words for `N ≤ 40` found **no counterexample**, consistent with the
+universal proof.  There is no undecided branch: the statement is *proved*.
+
+1. `r144_monotone_step` — `rUsedUpTo s (N+1) = rUsedUpTo s N ∨ = rUsedUpTo s N + 1` (all states; `{propext, Quot.sound}`).
+2. `r144_nondecreasing` — single-step nondecreasing (all states).
+3. `r144_monotone` — `N ≤ M → rUsedUpTo s N ≤ rUsedUpTo s M` (all states; **proved**).
+4–15. Twelve per-word two-point thresholds `rUsedUpTo w (T-1) = k-1 ∧ rUsedUpTo w T = k`, k = 6,7,8 (0 axioms each):
+   - blank: 27/28, 29/30, 37/38
+   - singleBlack(0,0): 28/29, 30/31, 38/39
+   - twoBlack: 29/30, 37/38, 42/43
+   - twoBlackDiag: 28/29, 30/31, 38/39
+16. `r144_firstReachDec_iff` — the `∀ N ≤ 40` symbolic form of the first-hit `Bool` block.
+17–28. Twelve `firstReachDec w k T = true` `decide` leaves (0 axioms each), the `N = 0..40` consistency check.
+29. `r144_step_by_one_witness` — blank's step 27→28 is exactly `+1` (0 axioms).
+30. `r144_ladder_inhabited` — `∃ s N, rUsedUpTo s N = 8` (0-axiom inhabiting witness).
+31. `r144_master` — the bundled synthesis.
+
+Total: **31 theorems, 31 `#print axioms` lines** (printed == total).
+
+## 3. `decide` vs symbolic consistency over N = 0..40
+
+`firstReachDec w k T := (List.range (40+1)).all (fun N => decide (N < T ↔ rUsedUpTo w N < k))`.
+`r144_firstReachDec_iff` proves this `Bool` block is equivalent to the symbolic
+`∀ N, N ≤ 40 → (N < T ↔ rUsedUpTo w N < k)`, and each of the twelve
+`r144_firstReach_*` theorems discharges the block by pure kernel `decide`.  The
+two routes agree for every (word, rank) pair.
+
+## 4. What this does NOT license
+
+- The first-hit horizons are for the **four reference words**, not `∀ s : State`.
+- Monotonicity is proved for every state but says nothing about the *rate* of
+  growth: a `0/1` step sequence can plateau forever, so **no** linear lower
+  bound and **no** unboundedness follow from it.
+- `r144_blank_asymptotic_open` and `r144_blank_linear_lower_open` are bare
+  `Prop`s, never asserted; they require the unformalised highway / rank-
+  divergence theorem.
+- Nothing involves `HighwayConjecture` / `StandardHighwayFrom`.
+
+## 5. Gate result
+
+- EXIT = 0; 0 errors; 0 warnings (with `-DwarningAsError=true`); no memcap.
+- `sorryAx = 0`, `Lean.ofReduceBool = 0`, `trustCompiler = 0`.
+- 0 custom `axiom`, 0 `private theorem`, 0 `native_decide`, 0 `sorry`/`admit`,
+  0 `unsafe`, 0 `implemented_by`, 0 `opaque`.
+- `Classical.choice` in log: **0** (symbolic theorems are `{propext, Quot.sound}` only).
+- `def : Prop` = 2 (`r144_blank_asymptotic_open`, `r144_blank_linear_lower_open`),
+  both bare `Prop`s, never asserted, neither is `True`.
+- Explicit non-empty witness: `r144_ladder_inhabited` (`∃ s N, rUsedUpTo s N = 8`,
+  `blank` at `N = 38`), 0 axioms.
+- md5 of the `.lean`: `48f32e6019fcdfa0baae9f73dcebfc66`.
+
+## 6. Monotonicity verdict
+
+**真证 (proved).**  `r144_monotone : ∀ s N M, N ≤ M → rUsedUpTo s N ≤ rUsedUpTo s M`
+is a kernel theorem; no counterexample exists (the universal proof rules one
+out), and the python search over the four words for `N ≤ 40` found none.

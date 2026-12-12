@@ -1,0 +1,6 @@
+=== LEAD GATE round22 A289WidthOneHundredNinetyFourToNinetyEight.lean ===
+EXIT=0 wall=3s mem_errors=0 errors=0 sorryAx=0
+print_targets=16 axiomfree=7
+      2 depends on axioms: [propext]
+      7 depends on axioms: [propext, Quot.sound]
+862 A289WidthOneHundredNinetyFourToNinetyEight.lean

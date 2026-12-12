@@ -1,0 +1,52 @@
+# BP148PortVoltageFiberCardinality.lean — round 34 P5 lane gate summary
+
+## Command & verdict
+- command: `LEAN_PATH=... /usr/local/bin/lean -M1536 -DwarningAsError=true scratch-codex/persist-bprime/BP148PortVoltageFiberCardinality.lean`
+- EXIT = 0
+- errors = 0, warnings = 0, no memory cap (compiled under -M1536)
+- md5 = 0d23e8967383cfc90903120af54f4f17
+- file: scratch-codex/persist-bprime/BP148PortVoltageFiberCardinality.lean (488 lines)
+
+## Axiom audit (printed/total = 27/27)
+Every public theorem has one `#print axioms` line; total theorems = 27, `#print axioms` = 27.
+- sorryAx = 0
+- Lean.ofReduceBool = 0
+- trustCompiler = 0
+- Classical.choice = 0
+- native_decide = 0
+- custom axiom = 0, no `opaque`, no `unsafe`, no `implemented_by`
+- Only built-in baseline axioms appear: `propext`, `Quot.sound` (same baseline as accepted BP143/BP144 modules).
+
+Zero-axiom theorems (6, "does not depend on any axioms"):
+1. bp148_binomial_zero_right
+2. bp148_binomial_zero_succ
+3. bp148_witness_fiber_2_1      (explicit non-empty witness)
+4. bp148_witness_binomial_4_2
+5. bp148_witness_fiber_4_2
+6. bp148_witness_Q_extremes     (explicit non-empty witness)
+
+## Main theorem
+`bp148_fiberCount_eq_binomial (N p : Nat) : bp148_fiberCount N p = bp148_binomial N p`
+is proved for **all** N p (no `p ≤ N` hypothesis; binomial = 0 off-range). General induction
+on N via the first-bit Pascal recurrence `bp148_fiberCount_succ`, not `decide` of small N.
+
+## Derived results (all kernel-checked)
+- bp148_voltageFiber_eq_binomial : bp148_voltageFiber N (N − 2p) = bp148_binomial N p  (p ≤ N)
+- bp148_voltageFiber_parity_zero : q ≢ N (mod 2) ⇒ bp148_voltageFiber N q = 0
+- bp148_voltageFiber_N          : voltageFiber N N = 1
+- bp148_voltageFiber_negN       : voltageFiber N (−N) = 1
+- bp148_voltageFiber_zero_even  : voltageFiber N 0 = bp148_binomial N (N/2)  (N even)
+- bp148_Q_extremal_iff          : BP146 extremal iff re-derived (one corollary)
+
+## Honest boundary
+File contains the "## What this does NOT license" section: exact finite-N counting only;
+no o(N), no sublinear, no highway / midpoint claim; Front B′ remains retired.
+
+## Python3 recomputation (/tmp)
+Brute force for N ≤ 8 confirms:
+- fiberCount N p == binomial N p for all p (True)
+- voltageFiber N (N−2p) == binomial N p (True)
+- wrong-parity voltage fibers are 0 (True)
+- extremes N, −N are singletons (True)
+- even N zero fiber == C(N, N/2) (True)
+- witnesses: fiberCount(2,1)=2, voltageFiber(2,0)=2, binom(4,2)=6, fiberCount(4,2)=6

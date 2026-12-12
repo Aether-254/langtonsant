@@ -1,0 +1,27 @@
+=== A291WidthEightTenUniversal (scratch-codex/persist-a-width) ===
+md5_before=8ff55936823b1cc5e2c6c6807a1b9af9 md5_after=8ff55936823b1cc5e2c6c6807a1b9af9 stable=yes
+EXIT=0 wall=2s lines=273
+errors=0 memcap=0
+forbidden_source=2
+--- #print axioms ---
+'LangtonsAnt.A291.n10_cut_at_three_not_spinCompatible_family' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A291.n10_cut_at_three_one_decide' does not depend on any axioms
+'LangtonsAnt.A291.n10_cut_at_three_two_decide' does not depend on any axioms
+'LangtonsAnt.A291.n10_cut_at_three_three_decide' does not depend on any axioms
+'LangtonsAnt.A291.n10_not_spinCompatible_one_decide' does not depend on any axioms
+'LangtonsAnt.A291.n10_not_spinCompatible_two_decide' does not depend on any axioms
+'LangtonsAnt.A291.n10_not_spinCompatible_three_decide' does not depend on any axioms
+'LangtonsAnt.A291.a291_n10_obstruction_master' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A291.n8ObstructionWitness_matched' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A291.n8ObstructionWitness_not_spinCompatible' does not depend on any axioms
+'LangtonsAnt.A291.n8ObstructionWitness_halfWidth' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A291.a291_n8_no_survivor_family' depends on axioms: [propext]
+'LangtonsAnt.A291.n8_1_no_cut_two_decide' does not depend on any axioms
+'LangtonsAnt.A291.n8_1_cut_three_decide' does not depend on any axioms
+'LangtonsAnt.A291.a291_n8_obstruction_master' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A291.n8_1_spinCompatible' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A291.atom_spinCompatible' does not depend on any axioms
+'LangtonsAnt.A291.fiftyFold4_spinCompatible' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A291.a291_spinCompatible_positive_control' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A291.a291_general_width_open' does not depend on any axioms
+'LangtonsAnt.A291.a291_cut_location_classification_open' does not depend on any axioms

@@ -1,0 +1,15 @@
+'LangtonsAnt.A298.a298_toBlock_uniform' does not depend on any axioms
+'LangtonsAnt.A298.a298_prefBlock_uniform' depends on axioms: [propext]
+'LangtonsAnt.A298.a298_prefBlock_matchAt_iff' depends on axioms: [propext]
+'LangtonsAnt.A298.a298_matchAt_uniform_iff' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A298.a298_cutFree_iff_no_uniform_match' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A298.a298_get_eq_getElem' depends on axioms: [propext]
+'LangtonsAnt.A298.a298_toList_ofFn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.A298.a298_evOd_ofFn_two' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A298.a298_evOd_take2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.A298.a298_cnt_pair_eq_one' does not depend on any axioms
+'LangtonsAnt.A298.a298_bool_ne_iff_not_iff_true' does not depend on any axioms
+'LangtonsAnt.A298.a298_k2_necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.A298.a298_matchAt_uniform_odd_impossible' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A298.a298_cutFreeBelow_five_iff' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A298.a298_L6_all_constraints' depends on axioms: [propext, Quot.sound]

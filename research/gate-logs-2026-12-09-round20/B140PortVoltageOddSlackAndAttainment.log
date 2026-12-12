@@ -1,0 +1,44 @@
+'LangtonsAnt.BP140.slack_even_of_below_lower_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BP140.slack_even_of_above_upper_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BP140.slack_odd_of_below_upper_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BP140.slack_odd_of_above_lower_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BP140.odd_slack_ge_two_of_below_lower_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BP140.odd_slack_ge_two_of_above_upper_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BP140.odd_slack_ge_two_of_off_midpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BP140.odd_off_midpoint_below_or_above' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP140.odd_residue_dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BP140.odd_slack_two_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BP140.even_slack_two_iff_distance_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BP140.even_off_midpoint_slack_min_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BP140.psSlack_eq_two_iff_of_even' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP140.slackTwoSystem_valid' does not depend on any axioms
+'LangtonsAnt.BP140.slackTwoSystem_evenM' does not depend on any axioms
+'LangtonsAnt.BP140.slackTwoSystem_bPlusNEven' does not depend on any axioms
+'LangtonsAnt.BP140.slackTwoSystem_offMidpoint' does not depend on any axioms
+'LangtonsAnt.BP140.slackTwoSystem_slack_two' does not depend on any axioms
+'LangtonsAnt.BP140.slackFourSystem_valid' does not depend on any axioms
+'LangtonsAnt.BP140.slackFourSystem_evenM' does not depend on any axioms
+'LangtonsAnt.BP140.slackFourSystem_bPlusNEven' does not depend on any axioms
+'LangtonsAnt.BP140.slackFourSystem_offMidpoint' does not depend on any axioms
+'LangtonsAnt.BP140.slackFourSystem_slack_four' does not depend on any axioms
+'LangtonsAnt.BP140.slackFourSystem_slack_ge_three' does not depend on any axioms
+'LangtonsAnt.BP140.midpointSystem_valid' does not depend on any axioms
+'LangtonsAnt.BP140.midpointSystem_evenM' does not depend on any axioms
+'LangtonsAnt.BP140.midpointSystem_bPlusNEven' does not depend on any axioms
+'LangtonsAnt.BP140.midpointSystem_onMidpoint' does not depend on any axioms
+'LangtonsAnt.BP140.midpointSystem_slack_zero' does not depend on any axioms
+'LangtonsAnt.BP140.slackFamily_valid' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP140.slackFamily_evenM' depends on axioms: [propext]
+'LangtonsAnt.BP140.slackFamily_bPlusNEven' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP140.slackFamily_offMidpoint' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP140.slackFamily_slack' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP140.slackFamily_slack_ge' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP140.b140_even_offmid_unbounded' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP140.b140_even_offmid_slack_two_attained' does not depend on any axioms
+'LangtonsAnt.BP140.b140_even_offmid_sharp' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP140.b140_even_offmid_slack_ge_three_attained' does not depend on any axioms
+'LangtonsAnt.BP140.b140_even_on_midpoint_slack_zero_attained' does not depend on any axioms
+'LangtonsAnt.BP140.b140_witness_slack_two' does not depend on any axioms
+'LangtonsAnt.BP140.b140_witness_slack_four' does not depend on any axioms
+'LangtonsAnt.BP140.b140_witness_midpoint_slack_zero' does not depend on any axioms
+'LangtonsAnt.BP140.b140_master' depends on axioms: [propext, Quot.sound]

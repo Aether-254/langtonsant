@@ -1,0 +1,45 @@
+AST_AUDIT: tokens=('subprocess', 'socket', 'urllib', 'requests', 'shutil') sanctioned=1 outside=0 detail={'subprocess': [(1118, 'subprocess.run', 'gate_one')]}
+AST_AUDIT_OK=yes
+SELFTEST_ENCODES_ARTIFACT=0
+SELFTEST_PASS=51/51  (positive=25 negative=26)
+LEAN_PATH=/root/langtonsant/.lake/build/lib/lean:/root/langtonsant/scratch-codex/audit-v21/build:/root/langtonsant/scratch-codex/persist-a-width:/root/langtonsant/scratch-codex/persist-b:/root/langtonsant/scratch-codex/persist-bprime:/root/langtonsant/scratch-codex/persist-c:/root/langtonsant/scratch-codex/persist-d
+ARCHIVE=/tmp/gate29-archive
+
+--- gate scratch-codex/persist-b/S96PrunerSurvivorCompleteness.lean
+    EXIT=0 errors=0 warnings=0 memcap=0 SORRYAX_IN_LOG=0 printed=7/7 defs_prop=0/2 PRIVATE_DECLS=0 UNPRINTED=2 verdict=PASS_PARTIAL
+    reason: UNPRINTED def:Prop=2 (open obligation with no axiom row): s96_no_consistent_word_24, s96_survivorComplete_24
+
+--- gate scratch-codex/persist-b/S97RankParityBPlusTwoFour.lean
+    EXIT=0 errors=0 warnings=0 memcap=0 SORRYAX_IN_LOG=0 printed=11/12 defs_prop=1/1 PRIVATE_DECLS=1 UNPRINTED=1 verdict=REJECTED_PRIVATE_DECL
+    reason: PRIVATE_DECLS=1: private theorem/lemma cannot be addressed by #print axioms: en_gate_black
+    reason: UNPRINTED theorems=1: en_gate_black
+
+--- gate scratch-codex/persist-b/S98BotOccupiedWordCharacterization.lean
+    EXIT=0 errors=0 warnings=0 memcap=0 SORRYAX_IN_LOG=0 printed=11/15 defs_prop=0/1 PRIVATE_DECLS=4 UNPRINTED=5 verdict=REJECTED_PRIVATE_DECL
+    reason: PRIVATE_DECLS=4: private theorem/lemma cannot be addressed by #print axioms: downDepartures_even_layer_split, filter_or_length_of_disjoint, inDir_vertical_of_even_layer, outDir_down_iff_on_even
+    reason: UNPRINTED theorems=4: downDepartures_even_layer_split, filter_or_length_of_disjoint, inDir_vertical_of_even_layer, outDir_down_iff_on_even
+    reason: UNPRINTED def:Prop=1 (open obligation with no axiom row): BotFluxOccupied
+
+--- gate scratch-codex/persist-b/S99StaircaseNetXWitness.lean
+    EXIT=0 errors=0 warnings=0 memcap=0 SORRYAX_IN_LOG=0 printed=16/16 defs_prop=0/0 PRIVATE_DECLS=0 UNPRINTED=0 verdict=PASS
+
+--- gate scratch-codex/persist-a-width/A295CutFreenessWidthStructure.lean
+    EXIT=0 errors=0 warnings=0 memcap=0 SORRYAX_IN_LOG=0 printed=27/27 defs_prop=0/1 PRIVATE_DECLS=0 UNPRINTED=1 verdict=PASS_PARTIAL
+    reason: UNPRINTED def:Prop=1 (open obligation with no axiom row): CutFreeBelow
+
+--- gate scratch-codex/persist-c/Round138RankOneEvenSeparationGate.lean
+    EXIT=0 errors=0 warnings=0 memcap=0 SORRYAX_IN_LOG=0 printed=15/15 defs_prop=0/2 PRIVATE_DECLS=0 UNPRINTED=2 verdict=PASS_PARTIAL
+    reason: UNPRINTED def:Prop=2 (open obligation with no axiom row): EvenSep, ThirdTraversal
+
+--- gate scratch-codex/persist-d/CaseI92SeventeenthFamilyWitness.lean
+    EXIT=0 errors=0 warnings=0 memcap=0 SORRYAX_IN_LOG=0 printed=9/9 defs_prop=0/0 PRIVATE_DECLS=0 UNPRINTED=0 verdict=PASS
+
+#file	md5_before	md5_after	exit	errors	printed/total	defs_prop/sorryAx	private	verdict
+scratch-codex/persist-b/S96PrunerSurvivorCompleteness.lean	8314909dab0b83283cfeca76a019c0a1	8314909dab0b83283cfeca76a019c0a1	0	0	7/7	0/2	0	GATE_VERDICT=PASS_PARTIAL
+scratch-codex/persist-b/S97RankParityBPlusTwoFour.lean	8c376cb80b16b3b68c4ec1919ff483e4	8c376cb80b16b3b68c4ec1919ff483e4	0	0	11/12	1/1	1	GATE_VERDICT=REJECTED_PRIVATE_DECL
+scratch-codex/persist-b/S98BotOccupiedWordCharacterization.lean	7e96c129945de0cc59ece830eaa2ed62	7e96c129945de0cc59ece830eaa2ed62	0	0	11/15	0/1	4	GATE_VERDICT=REJECTED_PRIVATE_DECL
+scratch-codex/persist-b/S99StaircaseNetXWitness.lean	c34a273668d79d121ce4b1265c1095ca	c34a273668d79d121ce4b1265c1095ca	0	0	16/16	0/0	0	GATE_VERDICT=PASS
+scratch-codex/persist-a-width/A295CutFreenessWidthStructure.lean	021b511a6a990051ff0bd933812ce92f	021b511a6a990051ff0bd933812ce92f	0	0	27/27	0/1	0	GATE_VERDICT=PASS_PARTIAL
+scratch-codex/persist-c/Round138RankOneEvenSeparationGate.lean	c2230479200d46c5c97b1ed9d08189fc	c2230479200d46c5c97b1ed9d08189fc	0	0	15/15	0/2	0	GATE_VERDICT=PASS_PARTIAL
+scratch-codex/persist-d/CaseI92SeventeenthFamilyWitness.lean	d292fdd7c1393b3c1b6b7ef5522e2f7e	d292fdd7c1393b3c1b6b7ef5522e2f7e	0	0	9/9	0/0	0	GATE_VERDICT=PASS
+GATE_VERDICT=FAIL  (modules=7, all_PASS=False, selftest_pass=True, ast_audit=True)

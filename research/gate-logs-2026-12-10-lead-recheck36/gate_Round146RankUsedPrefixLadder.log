@@ -1,0 +1,13 @@
+'LangtonsAnt.Round146.r146_step_by_one' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round146.r146_nondecreasing' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round146.r146_monotone' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round146.r146_blank_value_at_0' does not depend on any axioms
+'LangtonsAnt.Round146.r146_blank_value_at_113' does not depend on any axioms
+'LangtonsAnt.Round146.r146_blank_value_at_120' does not depend on any axioms
+'LangtonsAnt.Round146.r146_strict_count_eq_diff' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round146.r146_strict_count_le_120' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round146.r146_reaches_all' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round146.r146_blank_prefix_ladder' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round146.r146_blank_plateau_top' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round146.r146_ladder_inhabited' does not depend on any axioms
+'LangtonsAnt.Round146.r146_master' depends on axioms: [propext, Quot.sound]

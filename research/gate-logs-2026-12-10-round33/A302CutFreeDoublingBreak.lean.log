@@ -1,0 +1,36 @@
+'LangtonsAnt.A302.a302_L7_count' depends on axioms: [propext]
+'LangtonsAnt.A302.a302_doubling_breaks_at_seven' depends on axioms: [propext]
+'LangtonsAnt.A302.a302_doubling_holds_six_to_seven' depends on axioms: [propext]
+'LangtonsAnt.A302.a302_exists_cons_eight' depends on axioms: [propext]
+'LangtonsAnt.A302.a302_toList_length' does not depend on any axioms
+'LangtonsAnt.A302.a302_toList_push' depends on axioms: [propext]
+'LangtonsAnt.A302.a302_toBlock_eq' does not depend on any axioms
+'LangtonsAnt.A302.a302_evOd_cons_eight' depends on axioms: [propext]
+'LangtonsAnt.A302.a302_evOd_push_take4' depends on axioms: [propext]
+'LangtonsAnt.A302.a302_take_eq_of_take4' depends on axioms: [propext]
+'LangtonsAnt.A302.a302_prefBlock_push' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A302.a302_prefixMatchedDec_push' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A302.a302_cutFreeBelowDec_push' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A302.a302_countP_double_cutFree' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A302.a302_cutFreeList_length_double' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A302.a302_doubling_holds_from_eight' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A302.a302_cutFree_count_from_eight' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A302.a302_evOd_even_len' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A302.a302_evOd_odd_len' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A302.a302_half_width_L6' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A302.a302_half_width_L7' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A302.a302_prefBlock_uniform' depends on axioms: [propext]
+'LangtonsAnt.A302.a302_prefixMatchedDec_iff_uniform' depends on axioms: [propext]
+'LangtonsAnt.A302.a302_matchAt_uniform_iff' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A302.a302_k4_inactive_L7' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A302.a302_k4_satisfied_L7_witness' does not depend on any axioms
+'LangtonsAnt.A302.a302_k4_matched_L8' does not depend on any axioms
+'LangtonsAnt.A302.a302_k4_omitted_L8' does not depend on any axioms
+'LangtonsAnt.A302.a302_ratio_at_break' does not depend on any axioms
+'LangtonsAnt.A302.a302_ratio_at_break_census' depends on axioms: [propext]
+'LangtonsAnt.A302.a302_cutFree_witness_L6' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A302.a302_nonCutFree_witness_L6' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A302.a302_cutFree_witness_L7' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A302.a302_nonCutFree_witness_L7' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A302.a302_cutFree_witness_L8' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A302.a302_nonCutFree_witness_L8' depends on axioms: [propext, Quot.sound]

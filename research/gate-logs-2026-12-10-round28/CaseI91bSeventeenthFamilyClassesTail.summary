@@ -1,0 +1,23 @@
+FILE=scratch-codex/persist-d/CaseI91bSeventeenthFamilyClassesTail.lean
+ROUND=27 GATE (re-archived in round 28 by the Lead; authoritative record for the post-split bytes)
+MD5_BEFORE=2ed100ba
+MD5_AFTER=2ed100ba
+MD5_STABLE=yes
+EXIT=0
+ERROR_LINES=0
+SORRYAX_IN_LOG=0
+THEOREMS=11
+PRINT_ROWS=11
+GATE_VERDICT=PASS
+--- axiom rows (per declaration) ---
+'LangtonsAnt.CaseI91.case91_S_b0_r6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.CaseI91.case91_S_b0_r7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.CaseI91.case91_S_b1_A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.CaseI91.case91_S_b1_r1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.CaseI91.case91_S_b1_r2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.CaseI91.case91_S_b1_r3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.CaseI91.case91_S_b1_r4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.CaseI91.case91_S_b1_r7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.CaseI91.case91_S_b2_A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.CaseI91.case91_S_b2_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.CaseI91.case91_S_b2_r1' depends on axioms: [propext, Classical.choice, Quot.sound]

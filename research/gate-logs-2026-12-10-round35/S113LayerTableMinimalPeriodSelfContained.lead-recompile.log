@@ -1,0 +1,7 @@
+'LangtonsAnt.S113.s113_dirOf_evals' does not depend on any axioms
+'LangtonsAnt.S113.s113_period_one_impossible' does not depend on any axioms
+'LangtonsAnt.S113.s113_minimal_period_four' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S113.s113_minimal_c_two' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S113.s113_layerTable_residue' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S113.s113_layerTable_residue_function' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S113.s113_layerTable_matrix' does not depend on any axioms

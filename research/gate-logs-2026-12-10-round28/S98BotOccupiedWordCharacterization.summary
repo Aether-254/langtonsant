@@ -1,0 +1,39 @@
+=== S98BotOccupiedWordCharacterization (scratch-codex/persist-b) ===
+GATE_TOOL=gate_round28.py
+file=scratch-codex/persist-b/S98BotOccupiedWordCharacterization.lean
+md5_before=7e96c129945de0cc59ece830eaa2ed62 md5_after=7e96c129945de0cc59ece830eaa2ed62
+stable=yes
+MD5_STABLE=yes
+EXIT=0
+wall_monotonic=0.77s
+log_bytes=1175 log_lines=11
+lines=353 bytes=17414 crlf=0 bom=no
+errors=0 warnings=0 memcap=0 maxerrors=0
+forbidden_source=3
+SORRYAX_IN_LOG=0 sorryax_declarations=0
+sorries_in_source=0 custom_axioms_in_source=0
+--- #print axioms ---
+'LangtonsAnt.S98.botOccupied_iff_botFluxOccupied' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S98.botOccupied_iff_upDepartures_eq_m' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S98.botOccupied_iff_downDepartures_eq_m' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S98.botOccupied_iff_visitCountOnLayer_eq_m' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S98.botOccupied_imp_upDepartures_eq_m' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S98.botOccupied_imp_downDepartures_eq_m' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S98.botOccupied_whiteS_add_blackN_eq_m' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S98.botOccupied_whiteS_eq_m_of_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S98.s98_stdHighway_botOccupied' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S98.s98_stdHighway_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S98.s98_arithmetic_witnesses' does not depend on any axioms
+--- static (source, comments/strings blanked) ---
+theorems_declared=15 defs_prop=1 prints=11
+theorems_printed=11 defs_prop_printed=0 UNPRINTED=5
+abbrev_prop_declared=0 abbrev_data_declared=0 defs_data_declared=0 other_decls=0
+print_directives_parsed=11 print_targets_distinct=11 print_rows=11
+rows_unbacked=0 axiom_free_rows=1
+unprinted_theorems=downDepartures_even_layer_split,filter_or_length_of_disjoint,inDir_vertical_of_even_layer,outDir_down_iff_on_even
+unprinted_defs_prop=BotFluxOccupied
+private_theorems=4 private_theorems_printed=0 forbidden_code_hits=0
+--- verdict ---
+GATE_VERDICT=PASS_PARTIAL
+reason=UNPRINTED theorems=4: downDepartures_even_layer_split, filter_or_length_of_disjoint, inDir_vertical_of_even_layer, outDir_down_iff_on_even
+reason=UNPRINTED def:Prop=1 (open obligation with no axiom row): BotFluxOccupied

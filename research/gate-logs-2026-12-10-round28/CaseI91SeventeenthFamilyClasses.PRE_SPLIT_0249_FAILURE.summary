@@ -1,0 +1,9 @@
+file=CaseI91SeventeenthFamilyClasses.lean
+md5_before=0b34fae7 md5_after=0b34fae7 lines=2883 wall=13s EXIT=1
+peak_rss_kb=101
+sorryAx=0 reduceBool=0 native_decide=CaseI91SeventeenthFamilyClasses.lean:0 CaseI91SeventeenthFamilyClasses.lean.log:0 
+forbidden_source=0
+theorems_declared=71
+defs_prop=0
+prints=0
+sorry_prints_ok=0

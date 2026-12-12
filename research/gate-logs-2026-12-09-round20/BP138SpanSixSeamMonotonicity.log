@@ -1,0 +1,10 @@
+'LangtonsAnt.BP138.succ_class_diag' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP138.white_s0_class_bundle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BP138.s6_lane_distinct_of_m_ge_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BP138.white_of_no_prior_phases' depends on axioms: [propext]
+'LangtonsAnt.BP138.seam_single_nonwrapping_run' does not depend on any axioms
+'LangtonsAnt.BP138.s6_white_of_seam_arc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BP138.seventhSuccRankOdd_of_seam_arc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BP138.lane_collapse_m_eq_one' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP138.lane_collapse_m_eq_two' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP138.bp138_arithmetic_witnesses' does not depend on any axioms

@@ -1,0 +1,45 @@
+Round140RankUsedFiniteWindowGate -- Lead gate, round 30
+======================================================
+GATE_TOOL=manual-by-lead
+module:  scratch-codex/persist-c/Round140RankUsedFiniteWindowGate.lean
+lines:   309
+md5:     746740c5a4a2e546ad26976b15916b83
+lane:    round-30 P6 (pi / aeon/deepseek-v4-pro)
+EXIT=0   printed=12/12   def:Prop=0   private=0   sorryAx_in_log=0
+axioms: 7 x []  ·  1 x [propext]  ·  4 x [propext, Quot.sound]   (no Classical.choice)
+
+W = 14   B = 3   (abbrev at :104 and :107)
+rUsedUpTo is Round69's own definition (`r69_rank_defs.lean:154`), not a renamed copy.
+
+VERDICT: PASS -- with the dictionary size stated first, because it is the whole story
+---------------------------------------------------------------------------------------
+
+THE GATE, EXACTLY AS STATED
+---------------------------
+theorem r140_window_gate : forall (w : State), w in words -> forall N, N <= W -> rUsedUpTo w N <= B
+where `def words : List State := [blank, sb, tb, tbd]` (:122) -- FOUR reference words.
+
+So the true sentence is: "over the four-board Front-C reference dictionary, rUsedUpTo <= 3 for
+every horizon up to 14". The file says this itself at :120-121 ("This is *not* `forall s : State`"),
+and `r140_window_not_extend` is an explicit locality statement rather than a silent restriction.
+
+SHARPNESS AND NON-VACUITY, BOTH KERNEL
+--------------------------------------
+`r140_window_sharp` : rUsedUpTo blank (W+1) = 4  /\  3 < rUsedUpTo blank (W+1)   [decide, []]
+    -> W cannot be raised to 15 for this dictionary; the window is TIGHT, not padded.
+`r140_window_nonvacuous` : rUsedUpTo sb 14 = 3  /\  14 <= W                  [decide, []]
+    -> the bound 3 is ATTAINED by a non-blank word, so the gate is not vacuous.
+`r140_window_nonvacuous_exists` : exists w in words, N <= W, rUsedUpTo w N = B  [propext]
+
+THE MECHANICAL PATH
+-------------------
+`windowGateDec = words.all wordGateDec` with `wordGateDec w = (List.range (W+1)).all (fun N =>
+decide (rUsedUpTo w N <= B))` -- 4 x 15 = 60 kernel decisions, bridged to the Prop statement by
+`wordGateDec_iff` [propext, Quot.sound]. The `decide` granularity is measured, not assumed: the
+lane reports ~1.05 GB peak and 3.1 s warm, within the -M1536 cap.
+
+WHAT THIS IS NOT
+----------------
+Not a `forall s : State` bound, not a closure of Front C, and not a statement about word classes
+beyond the four reference boards. The campaign's `rUsedUpTo <= 3` obligation is now inhabited at
+one tight finite window over one dictionary; the general form is untouched.

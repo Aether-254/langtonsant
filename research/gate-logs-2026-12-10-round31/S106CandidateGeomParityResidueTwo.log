@@ -1,0 +1,12 @@
+'LangtonsAnt.S106.s106_right4_eq_id' does not depend on any axioms
+'LangtonsAnt.S106.s106_iter_mul4' does not depend on any axioms
+'LangtonsAnt.S106.s106_dirOf_mod4' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S106.s106_dirOf_north_iff' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S106.s106_heading_north_iff' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S106.s106_residue_two_forces_odd' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S106.s106_candidateGeom_popcount_odd' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S106.s106_even_weight_not_candidateGeom' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S106.s106_eval_26_mod4' does not depend on any axioms
+'LangtonsAnt.S106.s106_eval_mask1_count_odd' depends on axioms: [propext]
+'LangtonsAnt.S106.s106_eval_mask1_candidateGeom' depends on axioms: [propext]
+'LangtonsAnt.S106.s106_residue_two_witness' depends on axioms: [propext]

@@ -1,0 +1,48 @@
+S104TraceDriftConcatSplit -- Lead gate, round 30
+===============================================
+GATE_TOOL=manual-by-lead
+module:  scratch-codex/persist-b/S104TraceDriftConcatSplit.lean
+lines:   508
+md5:     2831c47e8aefbb990028f88e9f826a7c
+lane:    round-30 P2 (pi / aeon/deepseek-v4-pro)
+EXIT=0   printed=39/39   def:Prop=0   private=0   sorryAx_in_log=0   axiom_decl=0
+axioms: 20 x []  ·  8 x [propext]  ·  11 x [propext, Quot.sound]   (no Classical.choice on any row)
+
+VERDICT: PASS
+--------------
+
+THE LAW
+-------
+theorem s104_trace_split (w) (m n) :
+  wordTrace w (m + n)
+  = (addPoint (wordTrace w m).1 (s104_rotPoint (m + 2*countTrue w m) (wordTrace (s104_shift w m) n).1),
+     s104_rotDir  (m + 2*countTrue w m) (wordTrace (s104_shift w m) n).2)
+
+i.e. position = p1 + R(theta1)*p2, heading = R(theta1)*d2, theta1 = 90deg*(m + 2c1).
+That is the meet-in-the-middle algebra this campaign has never had.
+
+WHY IT IS NOT A RESTATEMENT (traced in the proof, not taken from the report)
+---------------------------------------------------------------------------
+The calc chain runs through four independent lemmas: `s104_wordTrace_eq_from`,
+`s104_wordTraceFrom_split` (the split at m+n), `s104_wordTraceFrom_rotate` (the rotation of
+the suffix trace by the prefix net angle), and `s104_rotDir_dirOf` + `Nat.add_comm` for the
+heading commutation. `s104_rot_comp` closes with `s104_iter_add` then `s104_iter_comm`, i.e.
+two real iteration lemmas, at `[]`.
+
+THE ONE HONEST DOWNGRADE, DISCLOSED AT THE THEOREM
+--------------------------------------------------
+`s104_rot_add` is `[propext]`, not `[]`, and the header says why at the point of use (l.195-198):
+the `theta >= 1` step needs `s104_rot90_add`, which needs `Int.neg_add`, and Int's additive facts
+come from the stdlib via `omega`, hence `propext`. This is a correct and checkable disclosure --
+the alternative (silently claiming `[]`) is the class of error the campaign keeps catching.
+
+NON-VACUITY: `s104_shift w m` is the suffix word `i |-> w (m+i)`; the split is exercised at
+concrete `(m,n)` in the witness theorems, and `s104_heading_split` derives the heading form as a
+corollary rather than restating it.
+
+CEILING (the lane's, and mine)
+------------------------------
+The split law is the ALGEBRAIC PRECONDITION of meet-in-the-middle. It does NOT shrink the 2^24
+enumeration by itself: a compact representation of the half-word feasible set is still missing,
+and until someone proves one, nothing about `survivorComplete 24 12`, `no_consistent_word_24` or
+`ConsistentWord 24 w` follows. No Front B closure is claimed anywhere in the file.

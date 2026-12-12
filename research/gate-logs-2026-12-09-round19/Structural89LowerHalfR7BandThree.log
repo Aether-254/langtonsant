@@ -1,0 +1,24 @@
+'LangtonsAnt.Structural89.d89_3' does not depend on any axioms
+'LangtonsAnt.Structural89.m89_3' does not depend on any axioms
+'LangtonsAnt.Structural89.cap89_3' does not depend on any axioms
+'LangtonsAnt.Structural89.boundary89_3' does not depend on any axioms
+'LangtonsAnt.Structural89.eonly89_3' does not depend on any axioms
+'LangtonsAnt.Structural89.Eres89_3' does not depend on any axioms
+'LangtonsAnt.Structural89.Wres89_3' does not depend on any axioms
+'LangtonsAnt.Structural89.E89_3' does not depend on any axioms
+'LangtonsAnt.Structural89.W89_3' does not depend on any axioms
+'LangtonsAnt.Structural89.S89_3' does not depend on any axioms
+'LangtonsAnt.Structural89.odd_of_mod14_3' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural89.not_dvd7_of_mod14_3' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural89.m89_3_eq_m86' depends on axioms: [propext]
+'LangtonsAnt.Structural89.cap89_3_eq_cap86' depends on axioms: [propext]
+'LangtonsAnt.Structural89.cap89_3_emod_eq_b_add_ten' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural89.b_add_ten_mod14_eq_13' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural89.eres89_3_to_wres89_3_of_ne_eonly' does not depend on any axioms
+'LangtonsAnt.Structural89.eres89_3_not_boundary' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural89.root_mem89_3' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural89.witness_band3_residues' does not depend on any axioms
+'LangtonsAnt.Structural89.witness_band3_arithmetic' does not depend on any axioms
+'LangtonsAnt.Structural89.lower_half_r7_band_three_instance_41_17' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,67 @@
+# Gate summary — CaseI100Family20Prefix.lean (round 35, lane P7)
+
+File: scratch-codex/persist-d/CaseI100Family20Prefix.lean
+Status: PREFIX ONLY (NOT closure)
+
+## Family identification
+- Family 20, q = 10 : (a, b) = (12t - 1, 11t - 1), c = 12, r = b - q*t = t - 1.
+- a100 = 12t - 1, b100 = 11t - 1, m100 = 2*((t-1)/2) - 2, cap100 = 34t - 3 + m.
+- k100 cuts: <=11t-2 -> 0, <=22t-3 -> 1, <=33t-4 -> 2, else 3.
+- X100 coefficient 11 (= c-1), c100 coefficient 12 (= c); 11 offset runs j = 0..10.
+
+## DISCREPANCY RESOLVED (documented in file header)
+The brief wrote "family 20 : c = 11, (11t-1, 10t-1), coefficient ratio 10/11".
+Those are the FAMILY 19 values (c = 11 -> q = c - 2 = 9), already delivered by
+CaseI96Family18Assembly.lean.  Per the canonical FamilyLadderRegistry (c = n - 8),
+family 20 is c = 12, q = 10.  This file therefore uses c = 12 / (12t-1, 11t-1) /
+coefficient ratio 11/12, the only choice consistent with BOTH "family 20" and
+"q = 10".  (If the coordinator actually wanted family 19 again, this is a trivial
+constant swap; see the header note.)
+
+## Command (gate)
+  cd /root/langtonsant/scratch-codex/persist-d
+  export LEAN_PATH="/root/langtonsant/.lake/build/lib/lean:/root/langtonsant/scratch-codex/audit-v21/build:/root/langtonsant/scratch-codex/persist-a-width:/root/langtonsant/scratch-codex/persist-b:/root/langtonsant/scratch-codex/persist-bprime:/root/langtonsant/scratch-codex/persist-c:/root/langtonsant/scratch-codex/persist-d"
+  /usr/local/bin/lean -M1536 -DwarningAsError=true CaseI100Family20Prefix.lean
+
+## Gate result
+- EXIT = 0   (0 errors, 0 warnings, 0 memcap)
+- md5 = ceb8a046ec5d65636d511496dbb34cf4
+- wc -l = 976
+
+## Axiom audit: printed/total = 42/42
+Zero-axiom theorems (10):
+  pred100_clause_count, caseI100_clause_count,
+  caseI100_E_b1_r1_witness_ht, _hk, _h1, _h2, _inhabited,
+  a100_spec, b100_spec, c100_params_spec
+
+propext only (3): phi100_reduce, X100_low, c100_low
+propext + Quot.sound (7): k100_r0..r3, m100_nonneg, m100_le, m100_even
+propext + Classical.choice + Quot.sound (22):
+  X100_r1..r5, c100_r1..r5 (10), and the 12 class lemmas
+  case100_E_b1_r1..r3, case100_W_b1_r1..r3, case100_N_b1_r2..r4, case100_S_b1_r2..r4
+
+Classical.choice appears in exactly the 22 theorems listed above (omega over Int;
+standard core axiom, allowed and recorded).  No other axioms appear.
+
+## Forbidden-token scan (all clear)
+0 sorryAx, 0 ofReduceBool, 0 trustCompiler, 0 custom axiom, 0 private theorem,
+0 native_decide.  `decide` is used only on closed clause-count and witness numerals.
+
+## Deliverables present
+- parameter block a100 / b100 / c100_params (=12) / m100 / cap100 / k100 / o100
+- potential X100 / c100 / phi100, plus phi100_reduce (proved theorem)
+- 12 single-step run-reduction lemmas (E/W r1-r3, N/S r2-r4), each keeps
+  `obtain ⟨ze, hme⟩ := m100_even (t := t)` in context, all kernel-closed by omega
+- pred100 prefix clause table + pred100_clause_count = 12 (COUNTING ONLY)
+- explicit non-empty witness: case100_E_b1_r1 at (t, L, c) = (4, 47, false)
+- three OPEN assembly obligations as bare `def : Prop` (NOT := True, NOT asserted):
+    caseI100_step_open
+    caseI100_no_drift_open
+    caseI100_q10_full_linear_excess_open
+
+## NOT licensed
+- Family 20 (q = 10, (12t - 1, 11t - 1)) is NOT proved.  族 20 未证明，禁止计入族账。
+- pred100_clause_count is COUNTING, NOT COMPLETENESS; the full multi-band q = 10
+  successor table remains OPEN.
+- This is a PREFIX delivery, not a family closure; it does NOT license the family
+  ledger, the exhaustive cover, no-drift, or the sharp linear-excess bound.

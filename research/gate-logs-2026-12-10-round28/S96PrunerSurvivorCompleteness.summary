@@ -1,0 +1,25 @@
+FILE=scratch-codex/persist-b/S96PrunerSurvivorCompleteness.lean
+ROUND=28 LANE=P1
+MD5_BEFORE=8314909dab0b83283cfeca76a019c0a1
+MD5_AFTER=8314909dab0b83283cfeca76a019c0a1
+MD5_STABLE=yes
+EXIT=0
+WALL_S=1
+ERROR_LINES=0
+WARNING_LINES=0
+CAP_HITS=0
+SORRYAX_IN_LOG=0
+LINES=198
+THEOREMS=7
+PRINT_ROWS=7
+DEF_PROP_OBLIGATIONS=2 (s96_survivorComplete_24, s96_no_consistent_word_24 - honestly OPEN)
+GATE_VERDICT=PASS
+RESULT=negative, first-class: window-locality at W<P refuted with an explicit witness pair
+--- axiom rows (per declaration) ---
+'LangtonsAnt.S96.s96_dir_right_ne_left' depends on axioms: [propext]
+'LangtonsAnt.S96.s96_prunePrefix_locality' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S96.s96_finalHeading_sensitive_last_bit' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S96.s96_witness_prunePrefix' depends on axioms: [propext]
+'LangtonsAnt.S96.s96_pruner_not_window_local' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S96.s96_window_is_exactly_P' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S96.s96_no_consistent_word_24_of_complete' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,14 @@
+'LangtonsAnt.S75.s75_gap_three_span_six_conclusion' does not depend on any axioms
+'LangtonsAnt.S75.s75_span_six_off_layers_vanish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S75.s75_gap_three_span_six_layer_census' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S75.s75_span_six_census_consistent_with_universal_laws' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.S75.s75_residual_gap_three_iff_v_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S75.s75_residual_gap_three_forces_blackV' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S75.s75_residual_gap_three_blackV_layer_assignment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.S75.s75_gap_five_of_not_gap_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S75.s75_arithmetic_witnesses' does not depend on any axioms
+'LangtonsAnt.S75.s75_arithmetic_witnesses_v_cases' does not depend on any axioms

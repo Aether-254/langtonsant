@@ -1,0 +1,54 @@
+# GATE SUMMARY — A306RefuteCutFreeCountingObligation.lean
+Round: 2026-12-10 round 35 (Front A, lane P1)
+File: scratch-codex/persist-a-width/A306RefuteCutFreeCountingObligation.lean
+md5:    2b3bc637d6809fc159602b6d1a347072
+wc -l:  269
+EXIT:   0   (0 error, 0 warning, 0 memory-cap; -M1536 -DwarningAsError=true)
+
+## printed/total
+8 printed / 8 total theorems (every theorem has an inline `#print axioms`).
+
+## per-theorem axioms
+  a306_pow_succ_mul               : [propext, Quot.sound]
+  a306_binom                      : [propext, Quot.sound]
+  a306_add_one_pow_ge             : [propext, Quot.sound]
+  a306_exists_L_gt                : [propext, Quot.sound]
+  a306_cutFreeCountingObligation_false : [propext, Quot.sound]
+  a306_sharp_threshold            : [propext, Quot.sound]
+  a306_refutation_instance_L8     : (NO axioms — zero-axiom witness)
+  a306_refutation_inhabited       : [propext]
+
+## zero-axiom count
+1 (a306_refutation_instance_L8).
+
+## forbidden-symbol audit (all clean)
+  0 sorryAx, 0 Lean.ofReduceBool, 0 Lean.trustCompiler, 0 custom axiom,
+  0 native_decide, 0 Classical.choice, 0 private theorem/def.
+  (the strings "sorry/axiom/native_decide/ofReduceBool/trustCompiler/Classical.choice"
+   appear ONLY in the header docstring describing what is NOT used.)
+
+## command run
+  export LEAN_PATH="/root/langtonsant/.lake/build/lib/lean:/root/langtonsant/scratch-codex/audit-v21/build:/root/langtonsant/scratch-codex/persist-a-width:/root/langtonsant/scratch-codex/persist-b:/root/langtonsant/scratch-codex/persist-bprime:/root/langtonsant/scratch-codex/persist-c:/root/langtonsant/scratch-codex/persist-d"
+  /usr/local/bin/lean -M1536 -DwarningAsError=true scratch-codex/persist-a-width/A306RefuteCutFreeCountingObligation.lean
+
+## dependency note
+  A304CutFreeClosedFormEight.olean was absent and was rebuilt first
+  (same lean, -o flag), EXIT=0.  It is a build artifact, not a deliverable edit.
+
+## main results
+  a306_cutFreeCountingObligation_false : ¬ a296_cutFreeCountingObligation
+      (n = 5 closed form 172·2^(L-8) from A304, explicit L = max 8 (2*b)).
+  a306_exists_L_gt : b > 0 → a < 2*b → ∃ L, 8 ≤ L ∧ 172·2^(L-8)·b^L > a^L
+  a306_sharp_threshold : ∀ b L, 8 ≤ L → 172·2^(L-8)·b^L ≤ (2·b)^L   (rate 2 never breaks)
+  a306_refutation_instance_L8 : explicit decidable witness (a,b)=(1,1), L=8, zero-axiom
+  a306_refutation_inhabited : explicit ∃ a b nonempty witness (a,b)=(1,1)
+
+## NOT licensed
+  - No trajectory / highway / density-of-states conclusion about the ant.
+  - The refutation is about the UNIFORM transport a296_toBlock ONLY; it does NOT
+    claim a C<2 counting law is false for any richer word→block map.
+  - The closed form 172·2^(L-8) is licensed ONLY for n=5 and L≥8 (A304); no
+    closed form for n≠5 or L<8 is claimed.
+  - a306_sharp_threshold shows rate 2 is not violated; it is not itself a
+    density claim on any richer transport.
+  - L = max 8 (2*b) is a sufficient, not minimal, violating length.

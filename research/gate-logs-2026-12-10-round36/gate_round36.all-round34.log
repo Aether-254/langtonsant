@@ -1,0 +1,508 @@
+==============================================================================
+GATE_ROUND36 AUDIT -- round=34 (read-only, no Lean run)
+REPO=/root/langtonsant
+ARCHIVE=research/gate-logs-2026-12-10-round34 (exists=yes)
+DECL_DIRS=research/gate-logs-2026-12-10-round34, scratch-codex/persist-a-width, scratch-codex/persist-b, scratch-codex/persist-bprime, scratch-codex/persist-c, scratch-codex/persist-d (declarations only; EXIT is never observed)
+PRINTED_RULE: lines matching 'depends on axioms' OR 'does not depend on any axioms'
+TARGETS_RULE: lines matching '^#print axioms' in the comment-stripped source
+==============================================================================
+ARCHIVE_FILES=15
+ARCHIVE_BY_KIND {'DOC': 1, 'LOG': 7, 'SUMMARY': 7}
+ARCHIVE_SUBJECTS=7 ['A304CutFreeClosedFormEight', 'A304bCutFreeTransferMatrix', 'A305CutFreeEqualityRegion', 'BP148PortVoltageFiberCardinality', 'CaseI98Family19ClauseTable', 'Round144RankUsedLadderSixSevenEight', 'S112CandidateGeomResidueZeroCriterion']
+ARCHIVE_LOG_SUBJECTS=7 ['A304CutFreeClosedFormEight', 'A304bCutFreeTransferMatrix', 'A305CutFreeEqualityRegion', 'BP148PortVoltageFiberCardinality', 'CaseI98Family19ClauseTable', 'Round144RankUsedLadderSixSevenEight', 'S112CandidateGeomResidueZeroCriterion']
+------------------------------------------------------------------------------
+MANIFEST (round 34, 7 modules)
+------------------------------------------------------------------------------
+MODULE A304CutFreeClosedFormEight
+  source      scratch-codex/persist-a-width/A304CutFreeClosedFormEight.lean  md5=a3c91201954d524d31eb50b8bbd9eb1b  [manifest(scratch-codex/persist-a-width/A304CutFreeClosedFormEight.lean)]
+  log         research/gate-logs-2026-12-10-round34/A304CutFreeClosedFormEight.lean.log  size=1944 md5=4bb241ef33ec4db92faa31ba76ca70e6
+  printed     25  = 23 `depends on axioms` + 2 `does not depend on any axioms`
+  zero_axiom  2 of 25 rows (rounded to `[]`)
+  naive_count 23  <-- the round-30 defect; it cannot see zero-axiom rows (under by 2)
+  sorryAx     0  (log bytes only)
+  targets     25  (`^#print axioms` in de-commented source; theorems=25)
+  declaration research/gate-logs-2026-12-10-round34/A304CutFreeClosedFormEight.lean.summary  [decl-dir(research/gate-logs-2026-12-10-round34)] exit_spelling=EXIT=
+  def:Prop    none
+  DEF_PROP all=0 bare=0 fake=0  <- recounted, never declared
+  DEF_PROP_DETAIL all=0 = param_real=0 + bare_real=0 + fake=0 (fake_param=0)
+  witnesses   none  [0-axiom AND structurally inhabited]
+  WITNESS_STRUCT candidates=8 zero_axiom=0 (TYPE-read, not name-read)
+  WITNESS_CAND line=76    axiom_free=False kinds=exists_head                  name=a304_exists_cons_eight
+    type=∃ a b c d e f g k rest, l = a :: b :: c :: d :: e :: f :: g :: k :: rest
+  WITNESS_CAND line=139   axiom_free=False kinds=closed_eval                  name=a304_extend_pop
+    type=a304_extend (a304_pop w).1 (a304_pop w).2 = w
+  WITNESS_CAND line=156   axiom_free=False kinds=exists_head                  name=a304_extend_surjective
+    type=∃ (t : a296_Word L) (b : Bool), w = a304_extend t b
+  WITNESS_CAND line=367   axiom_free=False kinds=closed_numeric               name=a304_sanity_L8_decide
+    type=(a296_cutFreeList 5 8).length = 172
+  WITNESS_CAND line=374   axiom_free=False kinds=closed_eval                  name=a304_consistency_table
+    type=[8, 9, 10, 11, 12].map (fun L => (a296_cutFreeList 5 L).length) = [172, 344, 688, 1376, 2752]
+  WITNESS_CAND line=389   axiom_free=False kinds=exists_head                  name=a304_cutFree_witness_L8
+    type=∃ w : a296_Word 8, w ∈ a296_cutFreeList 5 8
+  WITNESS_CAND line=398   axiom_free=False kinds=exists_head                  name=a304_nonCutFree_witness_L8
+    type=∃ w : a296_Word 8, w ∉ a296_cutFreeList 5 8
+  WITNESS_CAND line=412   axiom_free=False kinds=exists_head                  name=a304_cutFree_witness_L12
+    type=∃ w : a296_Word 12, w ∈ a296_cutFreeList 5 12
+  WITNESS_NAME_ONLY_RECLASSIFIED n=3 names=['a304_cutFree_witness_L12', 'a304_cutFree_witness_L8', 'a304_nonCutFree_witness_L8'] (the legacy name regex matched, but the TYPE states no inhabitant or the row is not 0-axiom: NOT counted)
+  WITNESS_STRUCT_ONLY_RECLASSIFIED n=0 names=[] (structurally inhabited at 0 axioms, no witness word in the name: NOW counted)
+  BASIS (EXIT=0(declared), printed=25/25, inhabited_witness=0(axiom_free=0))
+  ! WITNESS_ABSENT no 0-axiom structurally-inhabited theorem in this record (candidates=8, 0-axiom=0; the round-35 name regex would have credited 3 row(s) -- identifiers are not statements)
+  VERDICT_INPUT fake_obligation=0 -> none
+  VERDICT_INPUT stated_obligation=0 -> none
+  MODULE_VERDICT A304CutFreeClosedFormEight = PASS_PARTIAL
+------------------------------------------------------------------------------
+MODULE A304bCutFreeTransferMatrix
+  source      scratch-codex/persist-a-width/A304bCutFreeTransferMatrix.lean  md5=a76ac017ae8d960e39bada7e095768aa  [manifest(scratch-codex/persist-a-width/A304bCutFreeTransferMatrix.lean)]
+  log         research/gate-logs-2026-12-10-round34/A304bCutFreeTransferMatrix.lean.log  size=5027 md5=2e2e7ab29995474614ffb0b909f87589
+  printed     63  = 58 `depends on axioms` + 5 `does not depend on any axioms`
+  zero_axiom  5 of 63 rows (rounded to `[]`)
+  naive_count 58  <-- the round-30 defect; it cannot see zero-axiom rows (under by 5)
+  sorryAx     0  (log bytes only)
+  targets     63  (`^#print axioms` in de-commented source; theorems=63)
+  declaration research/gate-logs-2026-12-10-round34/A304bCutFreeTransferMatrix.lean.summary  [decl-dir(research/gate-logs-2026-12-10-round34)] exit_spelling=EXIT=
+  def:Prop    a304b_MatchAtUniform(parameterised), a304b_C_lt_2_not_licensed(bare)
+  DEF_PROP all=2 bare=1 fake=0  <- recounted, never declared
+  DEF_PROP_DETAIL all=2 = param_real=1 + bare_real=1 + fake=0 (fake_param=0)
+  witnesses   a304b_run_inhabited=[]  [0-axiom AND structurally inhabited]
+  WITNESS_STRUCT candidates=19 zero_axiom=1 (TYPE-read, not name-read)
+  WITNESS_CAND line=119   axiom_free=False kinds=exists_head                  name=a304b_exists_cons_four
+    type=∃ a b c d rest, l = a :: b :: c :: d :: rest
+  WITNESS_CAND line=135   axiom_free=False kinds=exists_head                  name=a304b_exists_cons_eight
+    type=∃ a b c d e f g k rest, l = a :: b :: c :: d :: e :: f :: g :: k :: rest
+  WITNESS_CAND line=768   axiom_free=False kinds=closed_numeric               name=a304b_count_L0
+    type=(a296_cutFreeList 5 0).length = 1
+  WITNESS_CAND line=773   axiom_free=False kinds=closed_numeric               name=a304b_count_L1
+    type=(a296_cutFreeList 5 1).length = 2
+  WITNESS_CAND line=778   axiom_free=False kinds=closed_numeric               name=a304b_count_L2
+    type=(a296_cutFreeList 5 2).length = 4
+  WITNESS_CAND line=783   axiom_free=False kinds=closed_numeric               name=a304b_count_L3
+    type=(a296_cutFreeList 5 3).length = 8
+  WITNESS_CAND line=788   axiom_free=False kinds=closed_numeric               name=a304b_count_L4
+    type=(a296_cutFreeList 5 4).length = 12
+  WITNESS_CAND line=793   axiom_free=False kinds=closed_numeric               name=a304b_count_L5
+    type=(a296_cutFreeList 5 5).length = 24
+  WITNESS_CAND line=798   axiom_free=False kinds=closed_numeric               name=a304b_count_L6
+    type=(a296_cutFreeList 5 6).length = 48
+  WITNESS_CAND line=803   axiom_free=False kinds=closed_numeric               name=a304b_count_L7
+    type=(a296_cutFreeList 5 7).length = 96
+  WITNESS_CAND line=808   axiom_free=False kinds=closed_numeric               name=a304b_count_L8
+    type=(a296_cutFreeList 5 8).length = 172
+  WITNESS_CAND line=830   axiom_free=False kinds=closed_numeric               name=a304b_doubling_holds_six_to_seven
+    type=(a296_cutFreeList 5 7).length = 2 * (a296_cutFreeList 5 6).length
+  WITNESS_CAND line=836   axiom_free=False kinds=closed_numeric               name=a304b_break_at_three
+    type=(a296_cutFreeList 5 4).length < 2 * (a296_cutFreeList 5 3).length
+  WITNESS_CAND line=843   axiom_free=False kinds=closed_numeric               name=a304b_break_at_seven
+    type=(a296_cutFreeList 5 8).length < 2 * (a296_cutFreeList 5 7).length
+  WITNESS_CAND line=850   axiom_free=False kinds=closed_eval                  name=a304b_live_state_counts
+    type=(List.range 9).map (fun n => (a296_cutFreeList 5 n).length) = [1, 2, 4, 8, 12, 24, 48, 96, 172]
+  WITNESS_CAND line=862   axiom_free=False kinds=closed_eval                  name=a304b_total_live_states
+    type=((List.range 9).map (fun n => (a296_cutFreeList 5 n).length)).sum = 367
+  WITNESS_CAND line=871   axiom_free=True  kinds=exists_head                  name=a304b_run_inhabited
+    type=∃ w : a296_Word 8, a304b_run w = [false, false, false, false, false, false, false, false]
+  WITNESS_CAND line=877   axiom_free=False kinds=closed_eval                  name=a304b_acceptPrefix_allFalse
+    type=a304b_acceptPrefix [false, false, false, false, false, false, false, false] = true
+  WITNESS_CAND line=882   axiom_free=False kinds=exists_head                  name=a304b_cutFree_witness_L8
+    type=∃ w : a296_Word 8, w ∈ a296_cutFreeList 5 8
+  WITNESS_NAME_ONLY_RECLASSIFIED n=1 names=['a304b_cutFree_witness_L8'] (the legacy name regex matched, but the TYPE states no inhabitant or the row is not 0-axiom: NOT counted)
+  WITNESS_STRUCT_ONLY_RECLASSIFIED n=0 names=[] (structurally inhabited at 0 axioms, no witness word in the name: NOW counted)
+  BASIS (EXIT=0(declared), printed=63/63, inhabited_witness=1(axiom_free=1))
+  VERDICT_INPUT fake_obligation=0 -> none
+  VERDICT_INPUT stated_obligation=2 -> FLAG only, verdict unchanged
+  * FLAG DEF_PROP_STATED n=2 parameterised=['a304b_MatchAtUniform'] bare=['a304b_C_lt_2_not_licensed'] (real `def ... : Prop` statements: a FLAG only, verdict UNCHANGED -- an unasserted obligation is the record being honest about what it did not prove, not a fitness defect; DEF_PROP all=2 bare=1 fake=0)
+  MODULE_VERDICT A304bCutFreeTransferMatrix = PASS
+------------------------------------------------------------------------------
+MODULE A305CutFreeEqualityRegion
+  source      scratch-codex/persist-a-width/A305CutFreeEqualityRegion.lean  md5=f95bfbb4179971fd35f984aaded41b60  [manifest(scratch-codex/persist-a-width/A305CutFreeEqualityRegion.lean)]
+  log         research/gate-logs-2026-12-10-round34/A305CutFreeEqualityRegion.lean.log  size=3902 md5=965049a1544e603165d86271888d3b1e
+  printed     47  = 44 `depends on axioms` + 3 `does not depend on any axioms`
+  zero_axiom  3 of 47 rows (rounded to `[]`)
+  naive_count 44  <-- the round-30 defect; it cannot see zero-axiom rows (under by 3)
+  sorryAx     0  (log bytes only)
+  targets     47  (`^#print axioms` in de-commented source; theorems=47)
+  declaration research/gate-logs-2026-12-10-round34/A305CutFreeEqualityRegion.lean.summary  [decl-dir(research/gate-logs-2026-12-10-round34)] exit_spelling=EXIT:
+  def:Prop    a305_MatchAtUniform(parameterised), a305_C_lt_2_not_licensed(bare), a305_all_L_equality_not_licensed(bare)
+  DEF_PROP all=3 bare=2 fake=0  <- recounted, never declared
+  DEF_PROP_DETAIL all=3 = param_real=1 + bare_real=2 + fake=0 (fake_param=0)
+  witnesses   none  [0-axiom AND structurally inhabited]
+  WITNESS_STRUCT candidates=4 zero_axiom=0 (TYPE-read, not name-read)
+  WITNESS_CAND line=189   axiom_free=False kinds=exists_head                  name=a305_exists_cons_four
+    type=∃ a b c d rest, l = a :: b :: c :: d :: rest
+  WITNESS_CAND line=580   axiom_free=False kinds=exists_head                  name=a305_exists_cons_eight
+    type=∃ a b c d e f g k rest, l = a :: b :: c :: d :: e :: f :: g :: k :: rest
+  WITNESS_CAND line=746   axiom_free=False kinds=exists_head                  name=a305_cutFree_witness_L7
+    type=∃ w : a296_Word 7, w ∈ a296_cutFreeList 5 7
+  WITNESS_CAND line=753   axiom_free=False kinds=exists_head                  name=a305_nonCutFree_witness_L7
+    type=∃ w : a296_Word 7, w ∉ a296_cutFreeList 5 7
+  WITNESS_NAME_ONLY_RECLASSIFIED n=2 names=['a305_cutFree_witness_L7', 'a305_nonCutFree_witness_L7'] (the legacy name regex matched, but the TYPE states no inhabitant or the row is not 0-axiom: NOT counted)
+  WITNESS_STRUCT_ONLY_RECLASSIFIED n=0 names=[] (structurally inhabited at 0 axioms, no witness word in the name: NOW counted)
+  BASIS (EXIT=0(declared), printed=47/47, inhabited_witness=0(axiom_free=0))
+  ! WITNESS_ABSENT no 0-axiom structurally-inhabited theorem in this record (candidates=4, 0-axiom=0; the round-35 name regex would have credited 2 row(s) -- identifiers are not statements)
+  VERDICT_INPUT fake_obligation=0 -> none
+  VERDICT_INPUT stated_obligation=3 -> FLAG only, verdict unchanged
+  * FLAG DEF_PROP_STATED n=3 parameterised=['a305_MatchAtUniform'] bare=['a305_C_lt_2_not_licensed', 'a305_all_L_equality_not_licensed'] (real `def ... : Prop` statements: a FLAG only, verdict UNCHANGED -- an unasserted obligation is the record being honest about what it did not prove, not a fitness defect; DEF_PROP all=3 bare=2 fake=0)
+  MODULE_VERDICT A305CutFreeEqualityRegion = PASS_PARTIAL
+------------------------------------------------------------------------------
+MODULE S112CandidateGeomResidueZeroCriterion
+  source      scratch-codex/persist-b/S112CandidateGeomResidueZeroCriterion.lean  md5=ba1bd81e9a99ddbebafae0c911888f00  [manifest(scratch-codex/persist-b/S112CandidateGeomResidueZeroCriterion.lean)]
+  log         research/gate-logs-2026-12-10-round34/S112CandidateGeomResidueZeroCriterion.lean.log  size=1101 md5=edc37eed5d87f5eb84b69402ab4181a1
+  printed     14  = 8 `depends on axioms` + 6 `does not depend on any axioms`
+  zero_axiom  6 of 14 rows (rounded to `[]`)
+  naive_count 8  <-- the round-30 defect; it cannot see zero-axiom rows (under by 6)
+  sorryAx     0  (log bytes only)
+  targets     14  (`^#print axioms` in de-commented source; theorems=14)
+  declaration research/gate-logs-2026-12-10-round34/S112CandidateGeomResidueZeroCriterion.lean.summary  [decl-dir(research/gate-logs-2026-12-10-round34)] exit_spelling=EXIT=
+  def:Prop    none
+  DEF_PROP all=0 bare=0 fake=0  <- recounted, never declared
+  DEF_PROP_DETAIL all=0 = param_real=0 + bare_real=0 + fake=0 (fake_param=0)
+  witnesses   s112_eval_24_mod4=[], s112_eval_zero_candidateGeom_false=[], s112_eval_zero_count_even=[], s112_even_not_candidateGeom_witness=[]  [0-axiom AND structurally inhabited]
+  WITNESS_STRUCT candidates=7 zero_axiom=4 (TYPE-read, not name-read)
+  WITNESS_CAND line=172   axiom_free=True  kinds=closed_numeric               name=s112_eval_24_mod4
+    type=24 % 4 = 0
+  WITNESS_CAND line=176   axiom_free=False kinds=closed_numeric               name=s112_eval_2842_count_even
+    type=s100_countTrue (S87.maskWord 0x2842) 24 % 2 = 0
+  WITNESS_CAND line=180   axiom_free=False kinds=closed_numeric               name=s112_eval_2842_candidateGeom
+    type=S87.candidateGeom 24 (S87.maskWord 0x2842) = true
+  WITNESS_CAND line=184   axiom_free=True  kinds=closed_eval                  name=s112_eval_zero_count_even
+    type=s100_countTrue (fun _ => false) 24 % 2 = 0
+  WITNESS_CAND line=189   axiom_free=True  kinds=closed_eval                  name=s112_eval_zero_candidateGeom_false
+    type=S87.candidateGeom 24 (fun _ => false) = false
+  WITNESS_CAND line=194   axiom_free=False kinds=exists_head                  name=s112_even_candidateGeom_witness
+    type=∃ P : Nat, ∃ w : Nat → Bool, P % 4 = 0 ∧ s100_countTrue w P % 2 = 0 ∧ S87.candidateGeom P w = true
+  WITNESS_CAND line=205   axiom_free=True  kinds=exists_head                  name=s112_even_not_candidateGeom_witness
+    type=∃ P : Nat, ∃ w : Nat → Bool, P % 4 = 0 ∧ s100_countTrue w P % 2 = 0 ∧ S87.candidateGeom P w = false
+  WITNESS_NAME_ONLY_RECLASSIFIED n=1 names=['s112_even_candidateGeom_witness'] (the legacy name regex matched, but the TYPE states no inhabitant or the row is not 0-axiom: NOT counted)
+  WITNESS_STRUCT_ONLY_RECLASSIFIED n=3 names=['s112_eval_24_mod4', 's112_eval_zero_candidateGeom_false', 's112_eval_zero_count_even'] (structurally inhabited at 0 axioms, no witness word in the name: NOW counted)
+  BASIS (EXIT=0(declared), printed=14/14, inhabited_witness=4(axiom_free=4))
+  VERDICT_INPUT fake_obligation=0 -> none
+  VERDICT_INPUT stated_obligation=0 -> none
+  MODULE_VERDICT S112CandidateGeomResidueZeroCriterion = PASS
+------------------------------------------------------------------------------
+MODULE BP148PortVoltageFiberCardinality
+  source      scratch-codex/persist-bprime/BP148PortVoltageFiberCardinality.lean  md5=0d23e8967383cfc90903120af54f4f17  [manifest(scratch-codex/persist-bprime/BP148PortVoltageFiberCardinality.lean)]
+  log         research/gate-logs-2026-12-10-round34/BP148PortVoltageFiberCardinality.lean.log  size=2144 md5=aefcf12ce9c7a5f7b3f08b500644a514
+  printed     27  = 21 `depends on axioms` + 6 `does not depend on any axioms`
+  zero_axiom  6 of 27 rows (rounded to `[]`)
+  naive_count 21  <-- the round-30 defect; it cannot see zero-axiom rows (under by 6)
+  sorryAx     0  (log bytes only)
+  targets     27  (`^#print axioms` in de-commented source; theorems=27)
+  declaration research/gate-logs-2026-12-10-round34/BP148PortVoltageFiberCardinality.lean.summary  [decl-dir(research/gate-logs-2026-12-10-round34)] exit_spelling=EXIT=
+  def:Prop    none
+  DEF_PROP all=0 bare=0 fake=0  <- recounted, never declared
+  DEF_PROP_DETAIL all=0 = param_real=0 + bare_real=0 + fake=0 (fake_param=0)
+  witnesses   bp148_witness_Q_extremes=[], bp148_witness_binomial_4_2=[], bp148_witness_fiber_2_1=[], bp148_witness_fiber_4_2=[]  [0-axiom AND structurally inhabited]
+  WITNESS_STRUCT candidates=5 zero_axiom=4 (TYPE-read, not name-read)
+  WITNESS_CAND line=440   axiom_free=True  kinds=closed_numeric               name=bp148_witness_fiber_2_1
+    type=bp148_fiberCount 2 1 = 2
+  WITNESS_CAND line=443   axiom_free=False kinds=closed_numeric               name=bp148_witness_voltage_2_0
+    type=bp148_voltageFiber 2 0 = 2
+  WITNESS_CAND line=446   axiom_free=True  kinds=closed_numeric               name=bp148_witness_binomial_4_2
+    type=bp148_binomial 4 2 = 6
+  WITNESS_CAND line=449   axiom_free=True  kinds=closed_numeric               name=bp148_witness_fiber_4_2
+    type=bp148_fiberCount 4 2 = 6
+  WITNESS_CAND line=452   axiom_free=True  kinds=closed_eval                  name=bp148_witness_Q_extremes
+    type=bp143_Q (fun _ => false) 4 = (4 : Int) ∧ bp143_Q (fun _ => true) 4 = -(4 : Int)
+  WITNESS_NAME_ONLY_RECLASSIFIED n=1 names=['bp148_witness_voltage_2_0'] (the legacy name regex matched, but the TYPE states no inhabitant or the row is not 0-axiom: NOT counted)
+  WITNESS_STRUCT_ONLY_RECLASSIFIED n=0 names=[] (structurally inhabited at 0 axioms, no witness word in the name: NOW counted)
+  BASIS (EXIT=0(declared), printed=27/27, inhabited_witness=4(axiom_free=4))
+  VERDICT_INPUT fake_obligation=0 -> none
+  VERDICT_INPUT stated_obligation=0 -> none
+  MODULE_VERDICT BP148PortVoltageFiberCardinality = PASS
+------------------------------------------------------------------------------
+MODULE Round144RankUsedLadderSixSevenEight
+  source      scratch-codex/persist-c/Round144RankUsedLadderSixSevenEight.lean  md5=48f32e6019fcdfa0baae9f73dcebfc66  [manifest(scratch-codex/persist-c/Round144RankUsedLadderSixSevenEight.lean)]
+  log         research/gate-logs-2026-12-10-round34/Round144RankUsedLadderSixSevenEight.lean.log  size=2428 md5=4d134f344781ae8938a03338b7f3a4a9
+  printed     31  = 5 `depends on axioms` + 26 `does not depend on any axioms`
+  zero_axiom  26 of 31 rows (rounded to `[]`)
+  naive_count 5  <-- the round-30 defect; it cannot see zero-axiom rows (under by 26)
+  sorryAx     0  (log bytes only)
+  targets     31  (`^#print axioms` in de-commented source; theorems=31)
+  declaration research/gate-logs-2026-12-10-round34/Round144RankUsedLadderSixSevenEight.lean.summary  [decl-dir(research/gate-logs-2026-12-10-round34)] exit_spelling=EXIT=
+  def:Prop    r144_blank_asymptotic_open(bare), r144_blank_linear_lower_open(bare)
+  DEF_PROP all=2 bare=2 fake=0  <- recounted, never declared
+  DEF_PROP_DETAIL all=2 = param_real=0 + bare_real=2 + fake=0 (fake_param=0)
+  witnesses   r144_blank_threshold_eight=[], r144_blank_threshold_seven=[], r144_blank_threshold_six=[], r144_firstReach_blank_eight=[], r144_firstReach_blank_seven=[], r144_firstReach_blank_six=[], r144_firstReach_sb_eight=[], r144_firstReach_sb_seven=[], r144_firstReach_sb_six=[], r144_firstReach_tb_eight=[], r144_firstReach_tb_seven=[], r144_firstReach_tb_six=[], r144_firstReach_tbd_eight=[], r144_firstReach_tbd_seven=[], r144_firstReach_tbd_six=[], r144_ladder_inhabited=[], r144_sb_threshold_eight=[], r144_sb_threshold_seven=[], r144_sb_threshold_six=[], r144_step_by_one_witness=[], r144_tb_threshold_eight=[], r144_tb_threshold_seven=[], r144_tb_threshold_six=[], r144_tbd_threshold_eight=[], r144_tbd_threshold_seven=[], r144_tbd_threshold_six=[]  [0-axiom AND structurally inhabited]
+  WITNESS_STRUCT candidates=26 zero_axiom=26 (TYPE-read, not name-read)
+  WITNESS_CAND line=201   axiom_free=True  kinds=closed_eval                  name=r144_blank_threshold_six
+    type=rUsedUpTo blank (T6_blank - 1) = 5 ∧ rUsedUpTo blank T6_blank = 6
+  WITNESS_CAND line=206   axiom_free=True  kinds=closed_eval                  name=r144_blank_threshold_seven
+    type=rUsedUpTo blank (T7_blank - 1) = 6 ∧ rUsedUpTo blank T7_blank = 7
+  WITNESS_CAND line=211   axiom_free=True  kinds=closed_eval                  name=r144_blank_threshold_eight
+    type=rUsedUpTo blank (T8_blank - 1) = 7 ∧ rUsedUpTo blank T8_blank = 8
+  WITNESS_CAND line=216   axiom_free=True  kinds=closed_eval                  name=r144_sb_threshold_six
+    type=rUsedUpTo sb (T6_sb - 1) = 5 ∧ rUsedUpTo sb T6_sb = 6
+  WITNESS_CAND line=221   axiom_free=True  kinds=closed_eval                  name=r144_sb_threshold_seven
+    type=rUsedUpTo sb (T7_sb - 1) = 6 ∧ rUsedUpTo sb T7_sb = 7
+  WITNESS_CAND line=226   axiom_free=True  kinds=closed_eval                  name=r144_sb_threshold_eight
+    type=rUsedUpTo sb (T8_sb - 1) = 7 ∧ rUsedUpTo sb T8_sb = 8
+  WITNESS_CAND line=231   axiom_free=True  kinds=closed_eval                  name=r144_tb_threshold_six
+    type=rUsedUpTo tb (T6_tb - 1) = 5 ∧ rUsedUpTo tb T6_tb = 6
+  WITNESS_CAND line=236   axiom_free=True  kinds=closed_eval                  name=r144_tb_threshold_seven
+    type=rUsedUpTo tb (T7_tb - 1) = 6 ∧ rUsedUpTo tb T7_tb = 7
+  WITNESS_CAND line=241   axiom_free=True  kinds=closed_eval                  name=r144_tb_threshold_eight
+    type=rUsedUpTo tb (T8_tb - 1) = 7 ∧ rUsedUpTo tb T8_tb = 8
+  WITNESS_CAND line=246   axiom_free=True  kinds=closed_eval                  name=r144_tbd_threshold_six
+    type=rUsedUpTo tbd (T6_tbd - 1) = 5 ∧ rUsedUpTo tbd T6_tbd = 6
+  WITNESS_CAND line=251   axiom_free=True  kinds=closed_eval                  name=r144_tbd_threshold_seven
+    type=rUsedUpTo tbd (T7_tbd - 1) = 6 ∧ rUsedUpTo tbd T7_tbd = 7
+  WITNESS_CAND line=256   axiom_free=True  kinds=closed_eval                  name=r144_tbd_threshold_eight
+    type=rUsedUpTo tbd (T8_tbd - 1) = 7 ∧ rUsedUpTo tbd T8_tbd = 8
+  WITNESS_CAND line=291   axiom_free=True  kinds=closed_numeric               name=r144_firstReach_blank_six
+    type=firstReachDec blank 6 T6_blank = true
+  WITNESS_CAND line=295   axiom_free=True  kinds=closed_numeric               name=r144_firstReach_blank_seven
+    type=firstReachDec blank 7 T7_blank = true
+  WITNESS_CAND line=299   axiom_free=True  kinds=closed_numeric               name=r144_firstReach_blank_eight
+    type=firstReachDec blank 8 T8_blank = true
+  WITNESS_CAND line=303   axiom_free=True  kinds=closed_numeric               name=r144_firstReach_sb_six
+    type=firstReachDec sb 6 T6_sb = true
+  WITNESS_CAND line=307   axiom_free=True  kinds=closed_numeric               name=r144_firstReach_sb_seven
+    type=firstReachDec sb 7 T7_sb = true
+  WITNESS_CAND line=311   axiom_free=True  kinds=closed_numeric               name=r144_firstReach_sb_eight
+    type=firstReachDec sb 8 T8_sb = true
+  WITNESS_CAND line=315   axiom_free=True  kinds=closed_numeric               name=r144_firstReach_tb_six
+    type=firstReachDec tb 6 T6_tb = true
+  WITNESS_CAND line=319   axiom_free=True  kinds=closed_numeric               name=r144_firstReach_tb_seven
+    type=firstReachDec tb 7 T7_tb = true
+  WITNESS_CAND line=324   axiom_free=True  kinds=closed_numeric               name=r144_firstReach_tb_eight
+    type=firstReachDec tb 8 T8_tb = true
+  WITNESS_CAND line=328   axiom_free=True  kinds=closed_numeric               name=r144_firstReach_tbd_six
+    type=firstReachDec tbd 6 T6_tbd = true
+  WITNESS_CAND line=332   axiom_free=True  kinds=closed_numeric               name=r144_firstReach_tbd_seven
+    type=firstReachDec tbd 7 T7_tbd = true
+  WITNESS_CAND line=336   axiom_free=True  kinds=closed_numeric               name=r144_firstReach_tbd_eight
+    type=firstReachDec tbd 8 T8_tbd = true
+  WITNESS_CAND line=344   axiom_free=True  kinds=closed_numeric               name=r144_step_by_one_witness
+    type=rUsedUpTo blank T6_blank = rUsedUpTo blank (T6_blank - 1) + 1
+  WITNESS_CAND line=351   axiom_free=True  kinds=exists_head                  name=r144_ladder_inhabited
+    type=∃ (s : State) (N : Nat), rUsedUpTo s N = 8
+  WITNESS_NAME_ONLY_RECLASSIFIED n=0 names=[] (the legacy name regex matched, but the TYPE states no inhabitant or the row is not 0-axiom: NOT counted)
+  WITNESS_STRUCT_ONLY_RECLASSIFIED n=24 names=['r144_blank_threshold_eight', 'r144_blank_threshold_seven', 'r144_blank_threshold_six', 'r144_firstReach_blank_eight', 'r144_firstReach_blank_seven', 'r144_firstReach_blank_six', 'r144_firstReach_sb_eight', 'r144_firstReach_sb_seven'] (structurally inhabited at 0 axioms, no witness word in the name: NOW counted)
+  BASIS (EXIT=0(declared), printed=31/31, inhabited_witness=26(axiom_free=26))
+  VERDICT_INPUT fake_obligation=0 -> none
+  VERDICT_INPUT stated_obligation=2 -> FLAG only, verdict unchanged
+  * FLAG DEF_PROP_STATED n=2 parameterised=[] bare=['r144_blank_asymptotic_open', 'r144_blank_linear_lower_open'] (real `def ... : Prop` statements: a FLAG only, verdict UNCHANGED -- an unasserted obligation is the record being honest about what it did not prove, not a fitness defect; DEF_PROP all=2 bare=2 fake=0)
+  MODULE_VERDICT Round144RankUsedLadderSixSevenEight = PASS
+------------------------------------------------------------------------------
+MODULE CaseI98Family19ClauseTable
+  source      scratch-codex/persist-d/CaseI98Family19ClauseTable.lean  md5=4b604cbc940c4e4423895c7d718eba2b  [manifest(scratch-codex/persist-d/CaseI98Family19ClauseTable.lean)]
+  log         research/gate-logs-2026-12-10-round34/CaseI98Family19ClauseTable.lean.log  size=1821 md5=37795501dd46c50cca38add78a508e43
+  printed     26  = 8 `depends on axioms` + 18 `does not depend on any axioms`
+  zero_axiom  18 of 26 rows (rounded to `[]`)
+  naive_count 8  <-- the round-30 defect; it cannot see zero-axiom rows (under by 18)
+  sorryAx     0  (log bytes only)
+  targets     26  (`^#print axioms` in de-commented source; theorems=26)
+  declaration research/gate-logs-2026-12-10-round34/CaseI98Family19ClauseTable.summary  [decl-dir(research/gate-logs-2026-12-10-round34)] exit_spelling=EXIT=
+  def:Prop    none
+  DEF_PROP all=0 bare=0 fake=0  <- recounted, never declared
+  DEF_PROP_DETAIL all=0 = param_real=0 + bare_real=0 + fake=0 (fake_param=0)
+  witnesses   ci98_E_b1_r1_t4=[], ci98_E_b1_r2_t4=[], ci98_E_b1_r3_t4=[], ci98_N_b1_r2_t4=[], ci98_N_b1_r3_t4=[], ci98_N_b1_r4_t4=[], ci98_N_b1_r4_t5=[], ci98_S_b1_r2_t4=[], ci98_S_b1_r3_t4=[], ci98_S_b1_r4_t4=[], ci98_W_b1_r1_t4=[], ci98_W_b1_r2_t4=[], ci98_W_b1_r3_t4=[], ci98_band1_inhabited=[], pred98_clause_count=[]  [0-axiom AND structurally inhabited]
+  WITNESS_STRUCT candidates=15 zero_axiom=15 (TYPE-read, not name-read)
+  WITNESS_CAND line=210   axiom_free=True  kinds=closed_eval                  name=ci98_band1_inhabited
+    type=k98 4 39 = 1 ∧ k98 4 (39 + lamPQ (a98 4) (b98 4) .south) = 0 ∧ k98 4 (39 + lamPQ (a98 4) (b98 4) .east) = 2
+  WITNESS_CAND line=297   axiom_free=True  kinds=closed_numeric               name=pred98_clause_count
+    type=eastClauseCount98 + northClauseCount98 + westClauseCount98 + southClauseCount98 = 12
+  WITNESS_CAND line=306   axiom_free=True  kinds=closed_numeric               name=ci98_E_b1_r1_t4
+    type=clauseE_b1_r1 4 43 = true
+  WITNESS_CAND line=307   axiom_free=True  kinds=closed_numeric               name=ci98_E_b1_r2_t4
+    type=clauseE_b1_r2 4 47 = true
+  WITNESS_CAND line=308   axiom_free=True  kinds=closed_numeric               name=ci98_E_b1_r3_t4
+    type=clauseE_b1_r3 4 51 = true
+  WITNESS_CAND line=309   axiom_free=True  kinds=closed_numeric               name=ci98_W_b1_r1_t4
+    type=clauseW_b1_r1 4 43 = true
+  WITNESS_CAND line=310   axiom_free=True  kinds=closed_numeric               name=ci98_W_b1_r2_t4
+    type=clauseW_b1_r2 4 47 = true
+  WITNESS_CAND line=311   axiom_free=True  kinds=closed_numeric               name=ci98_W_b1_r3_t4
+    type=clauseW_b1_r3 4 51 = true
+  WITNESS_CAND line=312   axiom_free=True  kinds=closed_numeric               name=ci98_N_b1_r2_t4
+    type=clauseN_b1_r2 4 47 = true
+  WITNESS_CAND line=313   axiom_free=True  kinds=closed_numeric               name=ci98_N_b1_r3_t4
+    type=clauseN_b1_r3 4 51 = true
+  WITNESS_CAND line=314   axiom_free=True  kinds=closed_numeric               name=ci98_N_b1_r4_t4
+    type=clauseN_b1_r4 4 55 = true
+  WITNESS_CAND line=315   axiom_free=True  kinds=closed_numeric               name=ci98_S_b1_r2_t4
+    type=clauseS_b1_r2 4 47 = true
+  WITNESS_CAND line=316   axiom_free=True  kinds=closed_numeric               name=ci98_S_b1_r3_t4
+    type=clauseS_b1_r3 4 51 = true
+  WITNESS_CAND line=317   axiom_free=True  kinds=closed_numeric               name=ci98_S_b1_r4_t4
+    type=clauseS_b1_r4 4 55 = true
+  WITNESS_CAND line=323   axiom_free=True  kinds=closed_numeric               name=ci98_N_b1_r4_t5
+    type=clauseN_b1_r4 5 69 = true
+  WITNESS_NAME_ONLY_RECLASSIFIED n=0 names=[] (the legacy name regex matched, but the TYPE states no inhabitant or the row is not 0-axiom: NOT counted)
+  WITNESS_STRUCT_ONLY_RECLASSIFIED n=14 names=['ci98_E_b1_r1_t4', 'ci98_E_b1_r2_t4', 'ci98_E_b1_r3_t4', 'ci98_N_b1_r2_t4', 'ci98_N_b1_r3_t4', 'ci98_N_b1_r4_t4', 'ci98_N_b1_r4_t5', 'ci98_S_b1_r2_t4'] (structurally inhabited at 0 axioms, no witness word in the name: NOW counted)
+  BASIS (EXIT=0(declared), printed=26/26, inhabited_witness=15(axiom_free=15))
+  VERDICT_INPUT fake_obligation=0 -> none
+  VERDICT_INPUT stated_obligation=0 -> none
+  MODULE_VERDICT CaseI98Family19ClauseTable = PASS
+------------------------------------------------------------------------------
+TABLE (round 34)
+  A304CutFreeClosedFormEight             PASS_PARTIAL  exit=0        printed=25        targets=25    zero_ax=2   naive=23  defProp=0(param=0 bare=0 fake=0) witness=0(afree=0,struct=8,named=3) md5ok=yes
+  A304bCutFreeTransferMatrix             PASS          exit=0        printed=63        targets=63    zero_ax=5   naive=58  defProp=2(param=1 bare=1 fake=0) witness=1(afree=1,struct=19,named=2) md5ok=n/a
+  A305CutFreeEqualityRegion              PASS_PARTIAL  exit=0        printed=47        targets=47    zero_ax=3   naive=44  defProp=3(param=1 bare=2 fake=0) witness=0(afree=0,struct=4,named=2) md5ok=yes
+  S112CandidateGeomResidueZeroCriterion  PASS          exit=0        printed=14        targets=14    zero_ax=6   naive=8   defProp=0(param=0 bare=0 fake=0) witness=4(afree=4,struct=7,named=2) md5ok=n/a
+  BP148PortVoltageFiberCardinality       PASS          exit=0        printed=27        targets=27    zero_ax=6   naive=21  defProp=0(param=0 bare=0 fake=0) witness=4(afree=4,struct=5,named=5) md5ok=yes
+  Round144RankUsedLadderSixSevenEight    PASS          exit=0        printed=31        targets=31    zero_ax=26  naive=5   defProp=2(param=0 bare=2 fake=0) witness=26(afree=26,struct=26,named=2) md5ok=n/a
+  CaseI98Family19ClauseTable             PASS          exit=0        printed=26        targets=26    zero_ax=18  naive=8   defProp=0(param=0 bare=0 fake=0) witness=15(afree=15,struct=15,named=1) md5ok=yes
+------------------------------------------------------------------------------
+DEF_PROP (round-35 axis: fake is a VERDICT INPUT, stated is a FLAG)
+DEF_PROP_ITEM module=A304CutFreeClosedFormEight             DEF_PROP all=0 bare=0 fake=0
+DEF_PROP_ITEM module=A304bCutFreeTransferMatrix             DEF_PROP all=2 bare=1 fake=0
+DEF_PROP_ITEM module=A305CutFreeEqualityRegion              DEF_PROP all=3 bare=2 fake=0
+DEF_PROP_ITEM module=S112CandidateGeomResidueZeroCriterion  DEF_PROP all=0 bare=0 fake=0
+DEF_PROP_ITEM module=BP148PortVoltageFiberCardinality       DEF_PROP all=0 bare=0 fake=0
+DEF_PROP_ITEM module=Round144RankUsedLadderSixSevenEight    DEF_PROP all=2 bare=2 fake=0
+DEF_PROP_ITEM module=CaseI98Family19ClauseTable             DEF_PROP all=0 bare=0 fake=0
+DEF_PROP all=7 bare=5 fake=0
+DEF_PROP_MANIFEST_DETAIL all=7 = param_real=2 + bare_real=5 + fake=0 (fake_param=0); fake is a `:= True` placeholder, never an open question
+DEF_PROP_VERDICT_SPLIT fake_verdict_input=0 stated_flag_input=7 (fake -> PASS_PARTIAL; stated -> FLAG, verdict unchanged)
+FLAG_ITEM module=A304bCutFreeTransferMatrix DEF_PROP_STATED n=2 parameterised=['a304b_MatchAtUniform'] bare=['a304b_C_lt_2_not_licensed'] (real `def ... : Prop` statements: a FLAG only, verdict UNCHANGED -- an unasserted obligation is the record being honest about what it did not prove, not a fitness defect; DEF_PROP all=2 bare=1 fake=0)
+FLAG_ITEM module=A305CutFreeEqualityRegion DEF_PROP_STATED n=3 parameterised=['a305_MatchAtUniform'] bare=['a305_C_lt_2_not_licensed', 'a305_all_L_equality_not_licensed'] (real `def ... : Prop` statements: a FLAG only, verdict UNCHANGED -- an unasserted obligation is the record being honest about what it did not prove, not a fitness defect; DEF_PROP all=3 bare=2 fake=0)
+FLAG_ITEM module=Round144RankUsedLadderSixSevenEight DEF_PROP_STATED n=2 parameterised=[] bare=['r144_blank_asymptotic_open', 'r144_blank_linear_lower_open'] (real `def ... : Prop` statements: a FLAG only, verdict UNCHANGED -- an unasserted obligation is the record being honest about what it did not prove, not a fitness defect; DEF_PROP all=2 bare=2 fake=0)
+------------------------------------------------------------------------------
+WITNESS (round-36 axis: STRUCTURAL TYPE + 0-AXIOM LOG ROW; a name regex is never a verdict input)
+WITNESS_ITEM module=A304CutFreeClosedFormEight             struct_candidates=8   struct_zero_axiom=0   legacy_name=3
+  WITNESS_NAME_ONLY module=A304CutFreeClosedFormEight name=a304_cutFree_witness_L12
+  WITNESS_NAME_ONLY module=A304CutFreeClosedFormEight name=a304_cutFree_witness_L8
+  WITNESS_NAME_ONLY module=A304CutFreeClosedFormEight name=a304_nonCutFree_witness_L8
+WITNESS_ITEM module=A304bCutFreeTransferMatrix             struct_candidates=19  struct_zero_axiom=1   legacy_name=2
+  WITNESS_LINE module=A304bCutFreeTransferMatrix line=871 kinds=exists_head name=a304b_run_inhabited
+  WITNESS_NAME_ONLY module=A304bCutFreeTransferMatrix name=a304b_cutFree_witness_L8
+WITNESS_ITEM module=A305CutFreeEqualityRegion              struct_candidates=4   struct_zero_axiom=0   legacy_name=2
+  WITNESS_NAME_ONLY module=A305CutFreeEqualityRegion name=a305_cutFree_witness_L7
+  WITNESS_NAME_ONLY module=A305CutFreeEqualityRegion name=a305_nonCutFree_witness_L7
+WITNESS_ITEM module=S112CandidateGeomResidueZeroCriterion  struct_candidates=7   struct_zero_axiom=4   legacy_name=2
+  WITNESS_LINE module=S112CandidateGeomResidueZeroCriterion line=172 kinds=closed_numeric name=s112_eval_24_mod4
+  WITNESS_LINE module=S112CandidateGeomResidueZeroCriterion line=184 kinds=closed_eval name=s112_eval_zero_count_even
+  WITNESS_LINE module=S112CandidateGeomResidueZeroCriterion line=189 kinds=closed_eval name=s112_eval_zero_candidateGeom_false
+  WITNESS_LINE module=S112CandidateGeomResidueZeroCriterion line=205 kinds=exists_head name=s112_even_not_candidateGeom_witness
+  WITNESS_NAME_ONLY module=S112CandidateGeomResidueZeroCriterion name=s112_even_candidateGeom_witness
+  WITNESS_STRUCT_ONLY module=S112CandidateGeomResidueZeroCriterion name=s112_eval_24_mod4
+  WITNESS_STRUCT_ONLY module=S112CandidateGeomResidueZeroCriterion name=s112_eval_zero_candidateGeom_false
+  WITNESS_STRUCT_ONLY module=S112CandidateGeomResidueZeroCriterion name=s112_eval_zero_count_even
+WITNESS_ITEM module=BP148PortVoltageFiberCardinality       struct_candidates=5   struct_zero_axiom=4   legacy_name=5
+  WITNESS_LINE module=BP148PortVoltageFiberCardinality line=440 kinds=closed_numeric name=bp148_witness_fiber_2_1
+  WITNESS_LINE module=BP148PortVoltageFiberCardinality line=446 kinds=closed_numeric name=bp148_witness_binomial_4_2
+  WITNESS_LINE module=BP148PortVoltageFiberCardinality line=449 kinds=closed_numeric name=bp148_witness_fiber_4_2
+  WITNESS_LINE module=BP148PortVoltageFiberCardinality line=452 kinds=closed_eval name=bp148_witness_Q_extremes
+  WITNESS_NAME_ONLY module=BP148PortVoltageFiberCardinality name=bp148_witness_voltage_2_0
+WITNESS_ITEM module=Round144RankUsedLadderSixSevenEight    struct_candidates=26  struct_zero_axiom=26  legacy_name=2
+  WITNESS_LINE module=Round144RankUsedLadderSixSevenEight line=201 kinds=closed_eval name=r144_blank_threshold_six
+  WITNESS_LINE module=Round144RankUsedLadderSixSevenEight line=206 kinds=closed_eval name=r144_blank_threshold_seven
+  WITNESS_LINE module=Round144RankUsedLadderSixSevenEight line=211 kinds=closed_eval name=r144_blank_threshold_eight
+  WITNESS_LINE module=Round144RankUsedLadderSixSevenEight line=216 kinds=closed_eval name=r144_sb_threshold_six
+  WITNESS_LINE module=Round144RankUsedLadderSixSevenEight line=221 kinds=closed_eval name=r144_sb_threshold_seven
+  WITNESS_LINE module=Round144RankUsedLadderSixSevenEight line=226 kinds=closed_eval name=r144_sb_threshold_eight
+  WITNESS_LINE module=Round144RankUsedLadderSixSevenEight line=231 kinds=closed_eval name=r144_tb_threshold_six
+  WITNESS_LINE module=Round144RankUsedLadderSixSevenEight line=236 kinds=closed_eval name=r144_tb_threshold_seven
+  WITNESS_LINE module=Round144RankUsedLadderSixSevenEight line=241 kinds=closed_eval name=r144_tb_threshold_eight
+  WITNESS_LINE module=Round144RankUsedLadderSixSevenEight line=246 kinds=closed_eval name=r144_tbd_threshold_six
+  WITNESS_LINE module=Round144RankUsedLadderSixSevenEight line=251 kinds=closed_eval name=r144_tbd_threshold_seven
+  WITNESS_LINE module=Round144RankUsedLadderSixSevenEight line=256 kinds=closed_eval name=r144_tbd_threshold_eight
+  WITNESS_LINE module=Round144RankUsedLadderSixSevenEight line=291 kinds=closed_numeric name=r144_firstReach_blank_six
+  WITNESS_LINE module=Round144RankUsedLadderSixSevenEight line=295 kinds=closed_numeric name=r144_firstReach_blank_seven
+  WITNESS_LINE module=Round144RankUsedLadderSixSevenEight line=299 kinds=closed_numeric name=r144_firstReach_blank_eight
+  WITNESS_LINE module=Round144RankUsedLadderSixSevenEight line=303 kinds=closed_numeric name=r144_firstReach_sb_six
+  WITNESS_LINE module=Round144RankUsedLadderSixSevenEight line=307 kinds=closed_numeric name=r144_firstReach_sb_seven
+  WITNESS_LINE module=Round144RankUsedLadderSixSevenEight line=311 kinds=closed_numeric name=r144_firstReach_sb_eight
+  WITNESS_LINE module=Round144RankUsedLadderSixSevenEight line=315 kinds=closed_numeric name=r144_firstReach_tb_six
+  WITNESS_LINE module=Round144RankUsedLadderSixSevenEight line=319 kinds=closed_numeric name=r144_firstReach_tb_seven
+  WITNESS_LINE module=Round144RankUsedLadderSixSevenEight line=324 kinds=closed_numeric name=r144_firstReach_tb_eight
+  WITNESS_LINE module=Round144RankUsedLadderSixSevenEight line=328 kinds=closed_numeric name=r144_firstReach_tbd_six
+  WITNESS_LINE module=Round144RankUsedLadderSixSevenEight line=332 kinds=closed_numeric name=r144_firstReach_tbd_seven
+  WITNESS_LINE module=Round144RankUsedLadderSixSevenEight line=336 kinds=closed_numeric name=r144_firstReach_tbd_eight
+  WITNESS_LINE module=Round144RankUsedLadderSixSevenEight line=344 kinds=closed_numeric name=r144_step_by_one_witness
+  WITNESS_LINE module=Round144RankUsedLadderSixSevenEight line=351 kinds=exists_head name=r144_ladder_inhabited
+  WITNESS_STRUCT_ONLY module=Round144RankUsedLadderSixSevenEight name=r144_blank_threshold_eight
+  WITNESS_STRUCT_ONLY module=Round144RankUsedLadderSixSevenEight name=r144_blank_threshold_seven
+  WITNESS_STRUCT_ONLY module=Round144RankUsedLadderSixSevenEight name=r144_blank_threshold_six
+  WITNESS_STRUCT_ONLY module=Round144RankUsedLadderSixSevenEight name=r144_firstReach_blank_eight
+  WITNESS_STRUCT_ONLY module=Round144RankUsedLadderSixSevenEight name=r144_firstReach_blank_seven
+  WITNESS_STRUCT_ONLY module=Round144RankUsedLadderSixSevenEight name=r144_firstReach_blank_six
+  WITNESS_STRUCT_ONLY module=Round144RankUsedLadderSixSevenEight name=r144_firstReach_sb_eight
+  WITNESS_STRUCT_ONLY module=Round144RankUsedLadderSixSevenEight name=r144_firstReach_sb_seven
+  WITNESS_STRUCT_ONLY module=Round144RankUsedLadderSixSevenEight name=r144_firstReach_sb_six
+  WITNESS_STRUCT_ONLY module=Round144RankUsedLadderSixSevenEight name=r144_firstReach_tb_eight
+  WITNESS_STRUCT_ONLY module=Round144RankUsedLadderSixSevenEight name=r144_firstReach_tb_seven
+  WITNESS_STRUCT_ONLY module=Round144RankUsedLadderSixSevenEight name=r144_firstReach_tb_six
+  WITNESS_STRUCT_ONLY module=Round144RankUsedLadderSixSevenEight name=r144_firstReach_tbd_eight
+  WITNESS_STRUCT_ONLY module=Round144RankUsedLadderSixSevenEight name=r144_firstReach_tbd_seven
+  WITNESS_STRUCT_ONLY module=Round144RankUsedLadderSixSevenEight name=r144_firstReach_tbd_six
+  WITNESS_STRUCT_ONLY module=Round144RankUsedLadderSixSevenEight name=r144_sb_threshold_eight
+  WITNESS_STRUCT_ONLY module=Round144RankUsedLadderSixSevenEight name=r144_sb_threshold_seven
+  WITNESS_STRUCT_ONLY module=Round144RankUsedLadderSixSevenEight name=r144_sb_threshold_six
+  WITNESS_STRUCT_ONLY module=Round144RankUsedLadderSixSevenEight name=r144_tb_threshold_eight
+  WITNESS_STRUCT_ONLY module=Round144RankUsedLadderSixSevenEight name=r144_tb_threshold_seven
+  WITNESS_STRUCT_ONLY module=Round144RankUsedLadderSixSevenEight name=r144_tb_threshold_six
+  WITNESS_STRUCT_ONLY module=Round144RankUsedLadderSixSevenEight name=r144_tbd_threshold_eight
+  WITNESS_STRUCT_ONLY module=Round144RankUsedLadderSixSevenEight name=r144_tbd_threshold_seven
+  WITNESS_STRUCT_ONLY module=Round144RankUsedLadderSixSevenEight name=r144_tbd_threshold_six
+WITNESS_ITEM module=CaseI98Family19ClauseTable             struct_candidates=15  struct_zero_axiom=15  legacy_name=1
+  WITNESS_LINE module=CaseI98Family19ClauseTable line=210 kinds=closed_eval name=ci98_band1_inhabited
+  WITNESS_LINE module=CaseI98Family19ClauseTable line=297 kinds=closed_numeric name=pred98_clause_count
+  WITNESS_LINE module=CaseI98Family19ClauseTable line=306 kinds=closed_numeric name=ci98_E_b1_r1_t4
+  WITNESS_LINE module=CaseI98Family19ClauseTable line=307 kinds=closed_numeric name=ci98_E_b1_r2_t4
+  WITNESS_LINE module=CaseI98Family19ClauseTable line=308 kinds=closed_numeric name=ci98_E_b1_r3_t4
+  WITNESS_LINE module=CaseI98Family19ClauseTable line=309 kinds=closed_numeric name=ci98_W_b1_r1_t4
+  WITNESS_LINE module=CaseI98Family19ClauseTable line=310 kinds=closed_numeric name=ci98_W_b1_r2_t4
+  WITNESS_LINE module=CaseI98Family19ClauseTable line=311 kinds=closed_numeric name=ci98_W_b1_r3_t4
+  WITNESS_LINE module=CaseI98Family19ClauseTable line=312 kinds=closed_numeric name=ci98_N_b1_r2_t4
+  WITNESS_LINE module=CaseI98Family19ClauseTable line=313 kinds=closed_numeric name=ci98_N_b1_r3_t4
+  WITNESS_LINE module=CaseI98Family19ClauseTable line=314 kinds=closed_numeric name=ci98_N_b1_r4_t4
+  WITNESS_LINE module=CaseI98Family19ClauseTable line=315 kinds=closed_numeric name=ci98_S_b1_r2_t4
+  WITNESS_LINE module=CaseI98Family19ClauseTable line=316 kinds=closed_numeric name=ci98_S_b1_r3_t4
+  WITNESS_LINE module=CaseI98Family19ClauseTable line=317 kinds=closed_numeric name=ci98_S_b1_r4_t4
+  WITNESS_LINE module=CaseI98Family19ClauseTable line=323 kinds=closed_numeric name=ci98_N_b1_r4_t5
+  WITNESS_STRUCT_ONLY module=CaseI98Family19ClauseTable name=ci98_E_b1_r1_t4
+  WITNESS_STRUCT_ONLY module=CaseI98Family19ClauseTable name=ci98_E_b1_r2_t4
+  WITNESS_STRUCT_ONLY module=CaseI98Family19ClauseTable name=ci98_E_b1_r3_t4
+  WITNESS_STRUCT_ONLY module=CaseI98Family19ClauseTable name=ci98_N_b1_r2_t4
+  WITNESS_STRUCT_ONLY module=CaseI98Family19ClauseTable name=ci98_N_b1_r3_t4
+  WITNESS_STRUCT_ONLY module=CaseI98Family19ClauseTable name=ci98_N_b1_r4_t4
+  WITNESS_STRUCT_ONLY module=CaseI98Family19ClauseTable name=ci98_N_b1_r4_t5
+  WITNESS_STRUCT_ONLY module=CaseI98Family19ClauseTable name=ci98_S_b1_r2_t4
+  WITNESS_STRUCT_ONLY module=CaseI98Family19ClauseTable name=ci98_S_b1_r3_t4
+  WITNESS_STRUCT_ONLY module=CaseI98Family19ClauseTable name=ci98_S_b1_r4_t4
+  WITNESS_STRUCT_ONLY module=CaseI98Family19ClauseTable name=ci98_W_b1_r1_t4
+  WITNESS_STRUCT_ONLY module=CaseI98Family19ClauseTable name=ci98_W_b1_r2_t4
+  WITNESS_STRUCT_ONLY module=CaseI98Family19ClauseTable name=ci98_W_b1_r3_t4
+  WITNESS_STRUCT_ONLY module=CaseI98Family19ClauseTable name=pred98_clause_count
+WITNESS_TOTAL struct_candidates=84 struct_zero_axiom=50 legacy_named=17 name_only_reclassified=8 struct_only_reclassified=41
+WITNESS_RULE: a witness is (a) a type headed by ∃/∃ᶠ/Exists, or (b) a type containing ⟨…⟩, or (c) a closed numeric equality/inequality, AND its #print axioms row is 0-axiom; the row name is printed for comparison only
+------------------------------------------------------------------------------
+ARCHIVE_COMPLETENESS
+MISSING_LOG=0
+MISSING_LOG_MODULES=[]
+RECORD_COMPLETE=yes
+AGGREGATE_7: all_pass=5 partial=2 rejected=0 failed=0
+GATE_VERDICT=PARTIAL_PRESENT
+------------------------------------------------------------------------------
+INPUT_SNAPSHOT (21 files consulted; re-verify with md5sum):
+  4bb241ef33ec4db92faa31ba76ca70e6  research/gate-logs-2026-12-10-round34/A304CutFreeClosedFormEight.lean.log
+  ddbcc394800a4d1099c963ddf84ea18d  research/gate-logs-2026-12-10-round34/A304CutFreeClosedFormEight.lean.summary
+  2e2e7ab29995474614ffb0b909f87589  research/gate-logs-2026-12-10-round34/A304bCutFreeTransferMatrix.lean.log
+  e808f8929cf69a2264144c243e8ce154  research/gate-logs-2026-12-10-round34/A304bCutFreeTransferMatrix.lean.summary
+  965049a1544e603165d86271888d3b1e  research/gate-logs-2026-12-10-round34/A305CutFreeEqualityRegion.lean.log
+  9b49c6fe3706217b15da9425c55848f7  research/gate-logs-2026-12-10-round34/A305CutFreeEqualityRegion.lean.summary
+  aefcf12ce9c7a5f7b3f08b500644a514  research/gate-logs-2026-12-10-round34/BP148PortVoltageFiberCardinality.lean.log
+  535deab08b5208662cc5456965747c38  research/gate-logs-2026-12-10-round34/BP148PortVoltageFiberCardinality.lean.summary
+  37795501dd46c50cca38add78a508e43  research/gate-logs-2026-12-10-round34/CaseI98Family19ClauseTable.lean.log
+  e4f41d3c5a65b3cd09943d57bc00e210  research/gate-logs-2026-12-10-round34/CaseI98Family19ClauseTable.summary
+  4d134f344781ae8938a03338b7f3a4a9  research/gate-logs-2026-12-10-round34/Round144RankUsedLadderSixSevenEight.lean.log
+  c1f786b3cf3a5fbb4758a2e8d4bc54c7  research/gate-logs-2026-12-10-round34/Round144RankUsedLadderSixSevenEight.lean.summary
+  edc37eed5d87f5eb84b69402ab4181a1  research/gate-logs-2026-12-10-round34/S112CandidateGeomResidueZeroCriterion.lean.log
+  dbaed05bcd3289bf4dd9ec8bbf9b6c63  research/gate-logs-2026-12-10-round34/S112CandidateGeomResidueZeroCriterion.lean.summary
+  a3c91201954d524d31eb50b8bbd9eb1b  scratch-codex/persist-a-width/A304CutFreeClosedFormEight.lean
+  a76ac017ae8d960e39bada7e095768aa  scratch-codex/persist-a-width/A304bCutFreeTransferMatrix.lean
+  f95bfbb4179971fd35f984aaded41b60  scratch-codex/persist-a-width/A305CutFreeEqualityRegion.lean
+  ba1bd81e9a99ddbebafae0c911888f00  scratch-codex/persist-b/S112CandidateGeomResidueZeroCriterion.lean
+  0d23e8967383cfc90903120af54f4f17  scratch-codex/persist-bprime/BP148PortVoltageFiberCardinality.lean
+  48f32e6019fcdfa0baae9f73dcebfc66  scratch-codex/persist-c/Round144RankUsedLadderSixSevenEight.lean
+  4b604cbc940c4e4423895c7d718eba2b  scratch-codex/persist-d/CaseI98Family19ClauseTable.lean
+INPUT_SNAPSHOT_MD5=6a8c484602a69f4aac184a281cb0e578
+------------------------------------------------------------------------------
+AST_AUDIT tool=scripts/gate_round36.py md5=75ab4f9ceb379071d770eeee5c6360a3 lines=4197 bytes=194408
+AST_AUDIT_LINES_RULE: lines = count of `\n` BYTES = `wc -l` (round 34 printed 4198 here, from `len(src.split(chr(10)))`)
+AST_AUDIT_PARSED=True SUBPROCESS_IMPORTED=False NETWORK_IMPORTS=none
+AST_AUDIT_SUBPROCESS_CALLS=0 AST_AUDIT_OUTSIDE_COMPILE_HELPER=0 (0/0 is the only acceptable answer)
+AST_AUDIT_CONTROLLED_EXCEPTION=none (there is no exception: this tool never imports `subprocess` at all, so it cannot start a compiler even by accident)
+AST_AUDIT_NETWORK=none (no socket/urllib/http/requests/ssl import; every input is a local file)
+SCOPE: byte-level audit of a gate RECORD. Nothing was compiled; no theorem is claimed true; no `.olean` was consulted; the Lead's transcribed numbers are never reused -- every count on this page was re-derived from bytes by this run.
+LEDGER_NOTE: line counts a human copied are checkable only by `--ledger-remeasure`; this audit does not re-measure the source line counts of modules, it audits records.

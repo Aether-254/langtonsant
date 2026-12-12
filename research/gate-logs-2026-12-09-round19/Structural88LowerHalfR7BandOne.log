@@ -1,0 +1,39 @@
+'LangtonsAnt.Structural88.Eres88_1' does not depend on any axioms
+'LangtonsAnt.Structural88.Wres88_1' does not depend on any axioms
+'LangtonsAnt.Structural88.F88_1' does not depend on any axioms
+'LangtonsAnt.Structural88.S88_1' does not depend on any axioms
+'LangtonsAnt.Structural88.X88_1' does not depend on any axioms
+'LangtonsAnt.Structural88.b_odd_of_mod14_1' depends on axioms: [propext]
+'LangtonsAnt.Structural88.b_not_seven_of_mod14_1' depends on axioms: [propext]
+'LangtonsAnt.Structural88.F88_1_E' does not depend on any axioms
+'LangtonsAnt.Structural88.F88_1_W' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural88.F88_1_0' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural88.F88_1_2' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural88.F88_1_4' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural88.F88_1_6' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural88.F88_1_8' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural88.F88_1_10' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural88.F88_1_12' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural88.eres88_1_to_wres88_1_of_ne_eonly' does not depend on any axioms
+'LangtonsAnt.Structural88.eres88_1_not_boundary' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural88.shift_add_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Structural88.shift_sub_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Structural88.shift_add_1_v' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Structural88.shift_sub_1_v' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Structural88.X88_1_cap_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Structural88.root_mem88_1' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural88.north_black_not_residue_boundary_88' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural88.south_white_not_residue_boundary_88' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural88.south_black_east_not_wrap_88' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural88.closure88_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Structural88.recurrence88_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Structural88.no_drift_of_depth88_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Structural88.lower_half_r7_odd_band_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Structural88.sixtyfive_twentynine_depth_onehundredfiftyseven' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Structural88.thirtyseven_fifteen_depth_eightyseven' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Structural88.band_one_arithmetic_witnesses' does not depend on any axioms
+'LangtonsAnt.Structural88.witness_root_65_29' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,70 @@
+=== attempt 2026-12-10T03:54:23+0800 md5_before=5a54e85c7395fa91d330aeaa227f3158 EXIT=0 wall=3.88s errors=0 memcap=0 sorryAx=0 verdict=PASS ===
+'LangtonsAnt.B149.b149_pvUpTo_no_strict_descent' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.B149.b149_pvUpTo_ceiling_absorbing' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.B149.b149_pvUpTo_ceiling_absorbing_le' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.B149.b149_stdHighway_saturates_at_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.B149.b149_stdHighway_rises' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.B149.b149_saturation_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.B149.b149_long_saturation_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.B149.b149_word_descent_master' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== attempt 2026-12-10T03:55:45+0800 md5_before=5a54e85c7395fa91d330aeaa227f3158 EXIT=0 wall=4.99s errors=0 memcap=0 sorryAx=0 verdict=PASS ===
+'LangtonsAnt.B149.b149_pvUpTo_no_strict_descent' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.B149.b149_pvUpTo_ceiling_absorbing' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.B149.b149_pvUpTo_ceiling_absorbing_le' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.B149.b149_stdHighway_saturates_at_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.B149.b149_stdHighway_rises' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.B149.b149_saturation_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.B149.b149_long_saturation_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.B149.b149_word_descent_master' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== attempt 2026-12-10T03:56:22+0800 md5_before=5a54e85c7395fa91d330aeaa227f3158 EXIT=0 wall=3.47s errors=0 memcap=0 sorryAx=0 verdict=PASS ===
+'LangtonsAnt.B149.b149_pvUpTo_no_strict_descent' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.B149.b149_pvUpTo_ceiling_absorbing' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.B149.b149_pvUpTo_ceiling_absorbing_le' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.B149.b149_stdHighway_saturates_at_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.B149.b149_stdHighway_rises' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.B149.b149_saturation_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.B149.b149_long_saturation_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.B149.b149_word_descent_master' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== attempt 2026-12-10T03:57:07+0800 md5_before=5a54e85c7395fa91d330aeaa227f3158 EXIT=0 wall=3.83s errors=0 memcap=0 sorryAx=0 verdict=PASS ===
+'LangtonsAnt.B149.b149_pvUpTo_no_strict_descent' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.B149.b149_pvUpTo_ceiling_absorbing' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.B149.b149_pvUpTo_ceiling_absorbing_le' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.B149.b149_stdHighway_saturates_at_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.B149.b149_stdHighway_rises' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.B149.b149_saturation_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.B149.b149_long_saturation_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.B149.b149_word_descent_master' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== attempt 2026-12-10T03:57:52+0800 md5_before=5a54e85c7395fa91d330aeaa227f3158 EXIT=0 wall=3.38s errors=0 memcap=0 sorryAx=0 verdict=PASS ===
+'LangtonsAnt.B149.b149_pvUpTo_no_strict_descent' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.B149.b149_pvUpTo_ceiling_absorbing' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.B149.b149_pvUpTo_ceiling_absorbing_le' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.B149.b149_stdHighway_saturates_at_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.B149.b149_stdHighway_rises' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.B149.b149_saturation_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.B149.b149_long_saturation_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.B149.b149_word_descent_master' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== attempt 2026-12-10T03:58:35+0800 md5_before=5a54e85c7395fa91d330aeaa227f3158 EXIT=0 wall=3.52s errors=0 memcap=0 sorryAx=0 verdict=PASS ===
+'LangtonsAnt.B149.b149_pvUpTo_no_strict_descent' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.B149.b149_pvUpTo_ceiling_absorbing' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.B149.b149_pvUpTo_ceiling_absorbing_le' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.B149.b149_stdHighway_saturates_at_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.B149.b149_stdHighway_rises' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.B149.b149_saturation_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.B149.b149_long_saturation_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.B149.b149_word_descent_master' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== attempt 2026-12-10T03:58:55+0800 md5_before=5a54e85c7395fa91d330aeaa227f3158 EXIT=0 wall=3.23s errors=0 memcap=0 sorryAx=0 verdict=PASS ===
+'LangtonsAnt.B149.b149_pvUpTo_no_strict_descent' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.B149.b149_pvUpTo_ceiling_absorbing' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.B149.b149_pvUpTo_ceiling_absorbing_le' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.B149.b149_stdHighway_saturates_at_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.B149.b149_stdHighway_rises' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.B149.b149_saturation_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.B149.b149_long_saturation_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.B149.b149_word_descent_master' depends on axioms: [propext, Classical.choice, Quot.sound]
+

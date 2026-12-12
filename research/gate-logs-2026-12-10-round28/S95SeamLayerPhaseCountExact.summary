@@ -1,0 +1,41 @@
+=== S95SeamLayerPhaseCountExact (scratch-codex/persist-b) ===
+GATE_TOOL=gate_round28.py
+file=scratch-codex/persist-b/S95SeamLayerPhaseCountExact.lean
+md5_before=6e2b6452070cd3e093a65ee57253708d md5_after=6e2b6452070cd3e093a65ee57253708d
+stable=yes
+MD5_STABLE=yes
+EXIT=0
+wall_monotonic=6.58s
+log_bytes=1375 log_lines=15
+lines=309 bytes=15247 crlf=0 bom=no
+errors=0 warnings=0 memcap=0 maxerrors=0
+forbidden_source=2
+SORRYAX_IN_LOG=0 sorryax_declarations=0
+sorries_in_source=0 custom_axioms_in_source=0
+--- #print axioms ---
+'LangtonsAnt.S95.seamPhaseCount_eq_visit' does not depend on any axioms
+'LangtonsAnt.S95.seamPhaseCount_eq_layerPhases_length' does not depend on any axioms
+'LangtonsAnt.S95.mem_seamPhases' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S95.seamPhases_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S95.s95_seam_count_additive_over_partition' depends on axioms: [propext]
+'LangtonsAnt.S95.s95_seam_additive_split' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S95.s95_seam_count_exact' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S95.s95_whiteS_seam_eq_bot_up' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S95.s95_seam_count_eq_whiteS_add_upB1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S95.s95_whiteS_seam_le_m' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S95.s95_whiteS_seam_eq_m_iff_botOccupied' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S95.s95_seam_std_highway_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S95.s95_seam_std_highway_attainment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S95.s95_arithmetic_witnesses' does not depend on any axioms
+'LangtonsAnt.S95.s95_seam_unconditional_open' depends on axioms: [propext, Quot.sound]
+--- static (source, comments/strings blanked) ---
+theorems_declared=14 defs_prop=1 prints=15
+theorems_printed=14 defs_prop_printed=1 UNPRINTED=0
+abbrev_prop_declared=0 abbrev_data_declared=0 defs_data_declared=2 other_decls=0
+print_directives_parsed=15 print_targets_distinct=15 print_rows=15
+rows_unbacked=0 axiom_free_rows=3
+unprinted_theorems=-
+unprinted_defs_prop=-
+private_theorems=0 private_theorems_printed=0 forbidden_code_hits=0
+--- verdict ---
+GATE_VERDICT=PASS

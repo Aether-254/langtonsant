@@ -1,0 +1,10 @@
+'LangtonsAnt.S80.s80_span_six_sharp_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S80.s80_span_six_sharp_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S80.s80_tight_models_attain_conclusion' does not depend on any axioms
+'LangtonsAnt.S80.s80_tight_models_attain' does not depend on any axioms
+'LangtonsAnt.S80.s80_sixteen_iff_growth_non_tight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S80.s80_span_six_sharp_master_conclusion' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S80.s80_span_six_sharp_master' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S80.s80_stdHighwaySE_hypotheses_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S80.s80_stdHighwaySE_sharp_bounds_witness' does not depend on any axioms
+'LangtonsAnt.S80.s80_stdHighwaySE_master_witness' depends on axioms: [propext, Classical.choice, Quot.sound]

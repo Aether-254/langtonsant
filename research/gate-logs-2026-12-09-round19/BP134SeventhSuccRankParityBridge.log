@@ -1,0 +1,10 @@
+'LangtonsAnt.BP134P.s5_black_iff_rank_odd_134' does not depend on any axioms
+'LangtonsAnt.BP134P.s5_white_iff_rank_even_134' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP134P.s5_geometry_134' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BP134P.s5_black_iff_lower_EN_gate_134' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BP134P.s0_white_excursion_8step_contra_rank_134' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BP134P.seventh_succ_rank_odd_iff_lower_EN_gate_134' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.BP134P.stdHighwaySE_witness_134' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BP134P.bp134_arithmetic_witnesses' does not depend on any axioms

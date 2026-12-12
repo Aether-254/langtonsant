@@ -1,0 +1,7 @@
+'LangtonsAnt.S89.s89_layer_B1_phi_B1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S89.s89_layer_B1_subset_bottom_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S89.s89_seam_census_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S89.s89_decide_crosscheck_table' does not depend on any axioms
+'LangtonsAnt.S89.s89_std_highway_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S89.s89_arithmetic_witnesses' does not depend on any axioms
+'LangtonsAnt.S89.s89_seam_unconditional_open' does not depend on any axioms

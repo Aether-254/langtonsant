@@ -1,0 +1,9 @@
+'LangtonsAnt.BP134D.bottomSheet_staircase_step_black' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP134D.bottomSheet_staircase_step_black_descent' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP134D.bottomSheet_staircase_white_cycle_positions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.BP134D.bottomSheet_displacement_of_black_first_step' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP134D.bottomSheet_displacement_open_equiv' does not depend on any axioms
+'LangtonsAnt.BP134D.stdHighwaySE_witness_134' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BP134D.bp134d_arithmetic_witnesses' does not depend on any axioms

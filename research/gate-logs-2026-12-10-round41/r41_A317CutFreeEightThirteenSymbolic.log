@@ -1,0 +1,10 @@
+scratch-codex/persist-a-width/A317CutFreeEightThirteenSymbolic.lean:1:0: error: unknown module prefix 'A229WidthParityMaster'
+
+No directory 'A229WidthParityMaster' or file 'A229WidthParityMaster.olean' in the search path entries:
+/root/langtonsant/.lake/build/lib/lean
+/root/langtonsant/scratch-codex/persist-a-width
+/root/langtonsant/scratch-codex/persist-b
+/root/langtonsant/scratch-codex/persist-c
+/root/langtonsant/scratch-codex/persist-d
+/root/langtonsant/scratch-codex/persist-bprime
+/root/lean-4.36.0-linux/lib/lean

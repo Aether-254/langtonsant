@@ -1,0 +1,23 @@
+=== LEAD GATE round23 B144PortVoltageFiniteWindowGate.lean (scratch-codex/persist-bprime) ===
+EXIT=0 wall=5s mem_errors=0 errors=0 sorryAx=0
+axiom_lines=13 axiomfree=1
+-- axiom sets --
+      6 [propext, Quot.sound]
+      5 [propext, Classical.choice, Quot.sound]
+      1 [propext]
+-- forbidden tokens in SOURCE (code lines only, crude) --
+51:  no `native_decide`, no `Lean.ofReduceBool`, no `unsafe`, no
+52:  `implemented_by`.  All arithmetic is linear (`omega`); the concrete window
+-- tail --
+'LangtonsAnt.BP144.everActiveUpTo_mono' does not depend on any axioms
+'LangtonsAnt.BP144.everActiveUpTo_false_eq_zero' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP144.everActiveUpTo_step_eq_of_ne' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP144.pvUpTo_mono' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP144.pvUpTo_increment' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP144.pvUpTo_le_four' depends on axioms: [propext]
+'LangtonsAnt.BP144.pvUpTo_interval' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP144.standard_window_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BP144.standard_window_contiguous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BP144.standard_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BP144.standard_nonvacuous_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BP144.bp144_finite_window_gate_master' depends on axioms: [propext, Classical.choice, Quot.sound]

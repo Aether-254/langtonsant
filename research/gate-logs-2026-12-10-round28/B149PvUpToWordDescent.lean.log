@@ -1,0 +1,8 @@
+'LangtonsAnt.B149.b149_pvUpTo_no_strict_descent' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.B149.b149_pvUpTo_ceiling_absorbing' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.B149.b149_pvUpTo_ceiling_absorbing_le' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.B149.b149_stdHighway_saturates_at_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.B149.b149_stdHighway_rises' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.B149.b149_saturation_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.B149.b149_long_saturation_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.B149.b149_word_descent_master' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,27 @@
+QUARANTINED 2026-12-09 19:55 (+08:00) by Lead (round 20:00 heartbeat).
+
+Files: zz_prefix.lean (15,823 B, 19:47) and zz_one_case.lean (18,327 B, 19:46)
+They are byte-identical prefixes of the quarantined CaseI80FourteenthFamily
+LinearExcessV2.lean (same module docstring, same defs a80/b80/m80/cap80/k80/
+o80/X80/c80/phi80, truncated at different points). They are assembly fragments
+left behind by the author, not modules: neither closes `end CaseI80`, neither
+imports anything but CaseI43/CaseI74, and every declaration they contain is
+already present in the (failed) parent.
+
+Hazard: `zz_`-prefixed names are NOT covered by the `_`-prefix scratch
+convention, so a future glob over persist-d/*.lean would sweep them into the
+audited frontier. No `sorry` in either file, so this is a naming hygiene
+quarantine, not an integrity one.
+
+Nothing was deleted; nothing here is counted in any theorem total.
+
+--- ADDENDUM 20:05, same round ---
+Also swept (naming-hygiene, pre-existing):
+  persist-c/zz.lean            (33 B, Dec 1)  -> zz.STRAY_IMPORT_SCRATCH.lean
+      content is literally `import Round63` + `def zz : Nat := 1`; imported by nothing.
+  persist-d/test_y5all.lean    (27,514 B, Dec 8, 67 decls) -> test_y5all.STRAY_PROBE_NO_OLEAN.lean
+      NO .olean ever produced, imported by nothing; a `test*`-named file in a frontier dir
+      would be swept by any persist-d/*.lean glob into a build that then fails.
+  persist-d/zz_one_case.olean  (908,312 B, 19:50) -> DELETED (not moved; binaries are not archived)
+      A .olean for a source this round quarantined; a .olean must never outlive a
+      source that is out of the frontier. No other zz_*.olean existed.

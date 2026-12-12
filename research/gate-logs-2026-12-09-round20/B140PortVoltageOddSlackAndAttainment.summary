@@ -1,0 +1,7 @@
+MODULE B140PortVoltageOddSlackAndAttainment DIR scratch-codex/persist-bprime EXIT=0 WALL=8s
+ERRORS=0
+PRINTS_FILE=45
+AXIOMFREE=22
+SORRYAX=0
+REDUCEBOOL=0
+MEMCAP=0

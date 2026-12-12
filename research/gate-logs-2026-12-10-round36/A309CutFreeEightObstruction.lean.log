@@ -1,0 +1,98 @@
+scratch-codex/persist-a-width/A309CutFreeEightObstruction.lean:66:8: error: (kernel) excessive memory consumption detected
+scratch-codex/persist-a-width/A309CutFreeEightObstruction.lean:72:8: error: (kernel) excessive memory consumption detected
+scratch-codex/persist-a-width/A309CutFreeEightObstruction.lean:78:8: error: (kernel) excessive memory consumption detected
+scratch-codex/persist-a-width/A309CutFreeEightObstruction.lean:85:8: error: (kernel) excessive memory consumption detected
+scratch-codex/persist-a-width/A309CutFreeEightObstruction.lean:90:8: error: (kernel) excessive memory consumption detected
+scratch-codex/persist-a-width/A309CutFreeEightObstruction.lean:95:8: error: (kernel) excessive memory consumption detected
+scratch-codex/persist-a-width/A309CutFreeEightObstruction.lean:100:8: error: (kernel) excessive memory consumption detected
+scratch-codex/persist-a-width/A309CutFreeEightObstruction.lean:105:8: error: (kernel) excessive memory consumption detected
+scratch-codex/persist-a-width/A309CutFreeEightObstruction.lean:110:8: error: (kernel) excessive memory consumption detected
+scratch-codex/persist-a-width/A309CutFreeEightObstruction.lean:115:8: error: (kernel) excessive memory consumption detected
+scratch-codex/persist-a-width/A309CutFreeEightObstruction.lean:120:8: error: (kernel) excessive memory consumption detected
+scratch-codex/persist-a-width/A309CutFreeEightObstruction.lean:125:8: error: (kernel) excessive memory consumption detected
+scratch-codex/persist-a-width/A309CutFreeEightObstruction.lean:130:8: error: (kernel) excessive memory consumption detected
+scratch-codex/persist-a-width/A309CutFreeEightObstruction.lean:135:8: error: (kernel) excessive memory consumption detected
+scratch-codex/persist-a-width/A309CutFreeEightObstruction.lean:140:8: error: (kernel) excessive memory consumption detected
+scratch-codex/persist-a-width/A309CutFreeEightObstruction.lean:145:8: error: (kernel) excessive memory consumption detected
+scratch-codex/persist-a-width/A309CutFreeEightObstruction.lean:150:8: error: (kernel) excessive memory consumption detected
+scratch-codex/persist-a-width/A309CutFreeEightObstruction.lean:155:8: error: (kernel) excessive memory consumption detected
+scratch-codex/persist-a-width/A309CutFreeEightObstruction.lean:160:8: error: (kernel) excessive memory consumption detected
+scratch-codex/persist-a-width/A309CutFreeEightObstruction.lean:165:8: error: (kernel) excessive memory consumption detected
+scratch-codex/persist-a-width/A309CutFreeEightObstruction.lean:170:8: error: (kernel) excessive memory consumption detected
+scratch-codex/persist-a-width/A309CutFreeEightObstruction.lean:210:8: error: (kernel) excessive memory consumption detected
+scratch-codex/persist-a-width/A309CutFreeEightObstruction.lean:220:8: error: (kernel) excessive memory consumption detected
+scratch-codex/persist-a-width/A309CutFreeEightObstruction.lean:230:8: error: (kernel) excessive memory consumption detected
+scratch-codex/persist-a-width/A309CutFreeEightObstruction.lean:332:2: error: No goals to be solved
+'LangtonsAnt.A309.a309_cutFree8_L6' depends on axioms: [propext, a309_cutFree8_L6]
+'LangtonsAnt.A309.a309_cutFree8_L8' depends on axioms: [propext, a309_cutFree8_L8]
+'LangtonsAnt.A309.a309_cutFree10_L8' depends on axioms: [propext, a309_cutFree10_L8]
+'LangtonsAnt.A309.a309_chunk9n8_0' depends on axioms: [propext, a309_chunk9n8_0]
+'LangtonsAnt.A309.a309_chunk9n8_1' depends on axioms: [propext, a309_chunk9n8_1]
+'LangtonsAnt.A309.a309_chunk10n8_00' depends on axioms: [propext, a309_chunk10n8_00]
+'LangtonsAnt.A309.a309_chunk10n8_01' depends on axioms: [propext, a309_chunk10n8_01]
+'LangtonsAnt.A309.a309_chunk10n8_10' depends on axioms: [propext, a309_chunk10n8_10]
+'LangtonsAnt.A309.a309_chunk10n8_11' depends on axioms: [propext, a309_chunk10n8_11]
+'LangtonsAnt.A309.a309_chunk10n10_00' depends on axioms: [propext, a309_chunk10n10_00]
+'LangtonsAnt.A309.a309_chunk10n10_01' depends on axioms: [propext, a309_chunk10n10_01]
+'LangtonsAnt.A309.a309_chunk10n10_10' depends on axioms: [propext, a309_chunk10n10_10]
+'LangtonsAnt.A309.a309_chunk10n10_11' depends on axioms: [propext, a309_chunk10n10_11]
+'LangtonsAnt.A309.a309_chunk11_000' depends on axioms: [sorryAx, a309_chunk11_000]
+'LangtonsAnt.A309.a309_chunk11_001' depends on axioms: [sorryAx, a309_chunk11_001]
+'LangtonsAnt.A309.a309_chunk11_010' depends on axioms: [sorryAx, a309_chunk11_010]
+'LangtonsAnt.A309.a309_chunk11_011' depends on axioms: [sorryAx, a309_chunk11_011]
+'LangtonsAnt.A309.a309_chunk11_100' depends on axioms: [sorryAx, a309_chunk11_100]
+'LangtonsAnt.A309.a309_chunk11_101' depends on axioms: [sorryAx, a309_chunk11_101]
+'LangtonsAnt.A309.a309_chunk11_110' depends on axioms: [sorryAx, a309_chunk11_110]
+'LangtonsAnt.A309.a309_chunk11_111' depends on axioms: [sorryAx, a309_chunk11_111]
+'LangtonsAnt.A309.a309_chunk12_0000' depends on axioms: [propext]
+'LangtonsAnt.A309.a309_chunk12_0001' depends on axioms: [propext]
+'LangtonsAnt.A309.a309_chunk12_0010' depends on axioms: [propext]
+'LangtonsAnt.A309.a309_chunk12_0011' depends on axioms: [propext]
+'LangtonsAnt.A309.a309_chunk12_0100' depends on axioms: [propext]
+'LangtonsAnt.A309.a309_chunk12_0101' depends on axioms: [propext]
+'LangtonsAnt.A309.a309_chunk12_0110' depends on axioms: [propext]
+'LangtonsAnt.A309.a309_chunk12_0111' depends on axioms: [propext, a309_chunk12_0111]
+'LangtonsAnt.A309.a309_chunk12_1000' depends on axioms: [propext]
+'LangtonsAnt.A309.a309_chunk12_1001' depends on axioms: [propext, a309_chunk12_1001]
+'LangtonsAnt.A309.a309_chunk12_1010' depends on axioms: [propext]
+'LangtonsAnt.A309.a309_chunk12_1011' depends on axioms: [propext, a309_chunk12_1011]
+'LangtonsAnt.A309.a309_chunk12_1100' depends on axioms: [propext]
+'LangtonsAnt.A309.a309_chunk12_1101' depends on axioms: [propext]
+'LangtonsAnt.A309.a309_chunk12_1110' depends on axioms: [propext]
+'LangtonsAnt.A309.a309_chunk12_1111' depends on axioms: [propext]
+'LangtonsAnt.A309.a309_cutFree8_L9' depends on axioms: [propext, a309_chunk9n8_0, a309_chunk9n8_1]
+'LangtonsAnt.A309.a309_cutFree8_L10' depends on axioms: [propext,
+ a309_chunk10n8_00,
+ a309_chunk10n8_01,
+ a309_chunk10n8_10,
+ a309_chunk10n8_11]
+'LangtonsAnt.A309.a309_cutFree10_L10' depends on axioms: [propext,
+ a309_chunk10n10_00,
+ a309_chunk10n10_01,
+ a309_chunk10n10_10,
+ a309_chunk10n10_11]
+'LangtonsAnt.A309.a309_cutFree8_L11' depends on axioms: [propext, a309_cutFree8_L11]
+'LangtonsAnt.A309.a309_cutFree8_L12' depends on axioms: [propext,
+ a309_chunk12_0111,
+ a309_chunk12_1001,
+ a309_chunk12_1011]
+'LangtonsAnt.A309.a309_eight_doubling_holds_L8_to_L11' depends on axioms: [propext,
+ a309_chunk10n8_00,
+ a309_chunk10n8_01,
+ a309_chunk10n8_10,
+ a309_chunk10n8_11,
+ a309_chunk9n8_0,
+ a309_chunk9n8_1,
+ a309_cutFree8_L11,
+ a309_cutFree8_L8]
+'LangtonsAnt.A309.a309_eight_doubling_breaks_at_L12' depends on axioms: [propext,
+ a309_chunk12_0111,
+ a309_chunk12_1001,
+ a309_chunk12_1011,
+ a309_cutFree8_L11]
+'LangtonsAnt.A309.a309_cutFree8_L6_density_three_quarters' depends on axioms: [propext, a309_cutFree8_L6]
+'LangtonsAnt.A309.a309_cutFree_witness_L8' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A309.a309_nonCutFree_witness_L8' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A309.a309_width6_witness_cutFree5' does not depend on any axioms
+'LangtonsAnt.A309.a309_width6_witness_not_cutFree8' does not depend on any axioms
+'LangtonsAnt.A309.a309_width6_witness_in5_not_in8' depends on axioms: [propext, Quot.sound]

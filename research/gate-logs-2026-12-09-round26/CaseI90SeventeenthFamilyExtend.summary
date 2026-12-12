@@ -1,0 +1,16 @@
+=== CaseI90SeventeenthFamilyExtend (scratch-codex/persist-d) ===
+md5_before=e784eed1c730c6604c34558ba8ac1fe1 md5_after=e784eed1c730c6604c34558ba8ac1fe1 stable=yes
+EXIT=0 wall=18s lines=984
+errors=0 memcap=0
+forbidden_source=2
+--- #print axioms ---
+'LangtonsAnt.CaseI90.pred90' does not depend on any axioms
+'LangtonsAnt.CaseI90.X90_r7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.CaseI90.case90_E_b1_r4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.CaseI90.case90_W_b1_r4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.CaseI90.case90_N_b1_r5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.CaseI90.case90_S_b1_r5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.CaseI90.witness_E_b1_r4_white_t4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.CaseI90.witness_W_b1_r4_white_t4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.CaseI90.witness_N_b1_r5_white_t4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.CaseI90.witness_S_b1_r5_black_t4' depends on axioms: [propext, Classical.choice, Quot.sound]

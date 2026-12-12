@@ -1,0 +1,144 @@
+CaseI83Fam14StepClosures.lean:918:78: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  c ≥ 0
+  a ≥ 4
+  a - c ≥ 3
+  13*a - b ≤ 1
+  1 ≤ 13*a - b + c ≤ 2
+where
+ a := t
+ b := L
+ c := m81 t
+CaseI83Fam14StepClosures.lean:934:111: error: Application type mismatch: The argument
+  Or.inl ⟨hk', ⟨hlo', ⟨hhi', hpar'⟩⟩⟩
+has type
+  k81 t (L + 6 * t - 1) = 3 ∧
+      1 * t + 1 ≤ L + 6 * t - 1 - 3 * (6 * t - 1) ∧
+        L + 6 * t - 1 - 3 * (6 * t - 1) ≤ 1 * t + 1 * m81 t - 1 ∧ (L + 6 * t - 1 - 3 * (6 * t - 1) + 1 * t) % 2 = 1 ∨
+    ?m.256
+but is expected to have type
+  k81 t (L + 6 * t - 1) = 3 ∧
+    1 * t + 1 ≤ L + 6 * t - 1 - 3 * (6 * t - 1) ∧
+      L + 6 * t - 1 - 3 * (6 * t - 1) ≤ 1 * t + 1 * m81 t - 1 ∧ (L + 6 * t - 1 - 3 * (6 * t - 1) + 1 * t) % 2 = 1
+in the application
+  Or.inr (Or.inl ⟨hk', ⟨hlo', ⟨hhi', hpar'⟩⟩⟩)
+CaseI83Fam14StepClosures.lean:943:78: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  c ≥ 0
+  a ≥ 4
+  a - c ≥ 3
+  13*a - b ≤ 1
+  1 ≤ 13*a - b + c ≤ 2
+where
+ a := t
+ b := L
+ c := m81 t
+CaseI83Fam14StepClosures.lean:956:78: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  c ≥ 0
+  a ≥ 4
+  a - c ≥ 3
+  13*a - b ≤ 1
+  1 ≤ 13*a - b + c ≤ 2
+where
+ a := t
+ b := L
+ c := m81 t
+CaseI83Fam14StepClosures.lean:1307:111: error: Application type mismatch: The argument
+  Or.inl ⟨hk', ⟨hlo', ⟨hhi', hpar'⟩⟩⟩
+has type
+  k81 t (L + -6 * t + 1) = 2 ∧
+      1 * t ≤ L + -6 * t + 1 - 2 * (6 * t - 1) ∧
+        L + -6 * t + 1 - 2 * (6 * t - 1) ≤ 1 * t + 1 * m81 t ∧ (L + -6 * t + 1 - 2 * (6 * t - 1) + 1 * t) % 2 = 0 ∨
+    ?m.248
+but is expected to have type
+  k81 t (L + -6 * t + 1) = 2 ∧
+    1 * t ≤ L + -6 * t + 1 - 2 * (6 * t - 1) ∧
+      L + -6 * t + 1 - 2 * (6 * t - 1) ≤ 1 * t + 1 * m81 t ∧ (L + -6 * t + 1 - 2 * (6 * t - 1) + 1 * t) % 2 = 0
+in the application
+  Or.inr (Or.inl ⟨hk', ⟨hlo', ⟨hhi', hpar'⟩⟩⟩)
+CaseI83Fam14StepClosures.lean:1472:2: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  b ≥ 0
+  a ≥ 4
+  a - b ≥ 3
+  a - c ≤ 0
+  2*a + b - 2*c ≥ 0
+  21*a + b - 2*c ≥ 4
+where
+ a := t
+ b := m81 t
+ c := (L - 1 * (6 * t - 1) + 1 * t) / 2
+CaseI83Fam14StepClosures.lean:1923:103: error: Application type mismatch: The argument
+  Or.inl ⟨hk', ⟨hlo', ⟨hhi', hpar'⟩⟩⟩
+has type
+  k81 t (L + 7 * t - 1) = 3 ∧
+      1 * t ≤ L + 7 * t - 1 - 3 * (6 * t - 1) ∧
+        L + 7 * t - 1 - 3 * (6 * t - 1) ≤ 1 * t + 1 * m81 t ∧ (L + 7 * t - 1 - 3 * (6 * t - 1) + 1 * t) % 2 = 0 ∨
+    ?m.218
+but is expected to have type
+  k81 t (L + 7 * t - 1) = 3 ∧
+    1 * t ≤ L + 7 * t - 1 - 3 * (6 * t - 1) ∧
+      L + 7 * t - 1 - 3 * (6 * t - 1) ≤ 1 * t + 1 * m81 t ∧ (L + 7 * t - 1 - 3 * (6 * t - 1) + 1 * t) % 2 = 0
+in the application
+  Or.inr (Or.inl ⟨hk', ⟨hlo', ⟨hhi', hpar'⟩⟩⟩)
+CaseI83Fam14StepClosures.lean:2424:103: error: Application type mismatch: The argument
+  Or.inl ⟨hk', ⟨hlo', ⟨hhi', hpar'⟩⟩⟩
+has type
+  k81 t (L + -7 * t + 1) = 2 ∧
+      1 ≤ L + -7 * t + 1 - 2 * (6 * t - 1) ∧
+        L + -7 * t + 1 - 2 * (6 * t - 1) ≤ 1 * m81 t - 1 ∧ (L + -7 * t + 1 - 2 * (6 * t - 1)) % 2 = 1 ∨
+    ?m.248
+but is expected to have type
+  k81 t (L + -7 * t + 1) = 2 ∧
+    1 ≤ L + -7 * t + 1 - 2 * (6 * t - 1) ∧
+      L + -7 * t + 1 - 2 * (6 * t - 1) ≤ 1 * m81 t - 1 ∧ (L + -7 * t + 1 - 2 * (6 * t - 1)) % 2 = 1
+in the application
+  Or.inr (Or.inl ⟨hk', ⟨hlo', ⟨hhi', hpar'⟩⟩⟩)
+CaseI83Fam14StepClosures.lean:4618:74: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  c ≥ 0
+  a ≥ 4
+  a - c ≥ 3
+  12*a - b ≤ 2
+  0 ≤ 12*a - b + c ≤ 1
+where
+ a := t
+ b := L
+ c := m81 t
+CaseI83Fam14StepClosures.lean:4634:103: error: Application type mismatch: The argument
+  Or.inl ⟨hk', ⟨hlo', ⟨hhi', hpar'⟩⟩⟩
+has type
+  k81 t (L + 7 * t - 1) = 3 ∧
+      1 * t ≤ L + 7 * t - 1 - 3 * (6 * t - 1) ∧
+        L + 7 * t - 1 - 3 * (6 * t - 1) ≤ 1 * t + 1 * m81 t ∧ (L + 7 * t - 1 - 3 * (6 * t - 1) + 1 * t) % 2 = 0 ∨
+    ?m.224
+but is expected to have type
+  k81 t (L + 7 * t - 1) = 3 ∧
+    1 * t ≤ L + 7 * t - 1 - 3 * (6 * t - 1) ∧
+      L + 7 * t - 1 - 3 * (6 * t - 1) ≤ 1 * t + 1 * m81 t ∧ (L + 7 * t - 1 - 3 * (6 * t - 1) + 1 * t) % 2 = 0
+in the application
+  Or.inr (Or.inl ⟨hk', ⟨hlo', ⟨hhi', hpar'⟩⟩⟩)
+CaseI83Fam14StepClosures.lean:4643:74: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  c ≥ 0
+  a ≥ 4
+  a - c ≥ 3
+  12*a - b ≤ 2
+  0 ≤ 12*a - b + c ≤ 1
+where
+ a := t
+ b := L
+ c := m81 t
+CaseI83Fam14StepClosures.lean:4656:74: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  c ≥ 0
+  a ≥ 4
+  a - c ≥ 3
+  12*a - b ≤ 2
+  0 ≤ 12*a - b + c ≤ 1
+where
+ a := t
+ b := L
+ c := m81 t
+EXIT=1 wall=70s mem=0

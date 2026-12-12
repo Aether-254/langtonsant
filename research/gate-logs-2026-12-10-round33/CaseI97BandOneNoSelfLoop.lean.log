@@ -1,0 +1,13 @@
+'LangtonsAnt.CaseI97.a97_spec' does not depend on any axioms
+'LangtonsAnt.CaseI97.b97_spec' does not depend on any axioms
+'LangtonsAnt.CaseI97.k97_r0' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.CaseI97.k97_r1' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.CaseI97.k97_r2' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.CaseI97.k97_r3' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.CaseI97.k97_eq1_ge' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.CaseI97.k97_eq1_le' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.CaseI97.k97_mono' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.CaseI97.ci97_band1_succ_not_band1' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.CaseI97.ci97_band1_inhabited' does not depend on any axioms
+'LangtonsAnt.CaseI97.ci97_band1_keep_count_zero' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.CaseI97.ci97_band_lipschitz_strong_false' depends on axioms: [propext, Quot.sound]

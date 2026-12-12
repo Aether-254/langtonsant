@@ -1,0 +1,27 @@
+'LangtonsAnt.BP148.bp148_range_succ_head' depends on axioms: [propext]
+'LangtonsAnt.BP148.bp148_popcount_cons' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP148.bp148_extend_popcount' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP148.bp148_binomial_zero_right' does not depend on any axioms
+'LangtonsAnt.BP148.bp148_binomial_zero_succ' does not depend on any axioms
+'LangtonsAnt.BP148.bp148_binomial_gt' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP148.bp148_binomial_self' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP148.bp148_countTrue_cons_false' depends on axioms: [propext]
+'LangtonsAnt.BP148.bp148_countTrue_cons_true' depends on axioms: [propext]
+'LangtonsAnt.BP148.bp148_countP_congr' depends on axioms: [propext]
+'LangtonsAnt.BP148.bp148_countP_zero_of' depends on axioms: [propext]
+'LangtonsAnt.BP148.bp148_words_mem_length' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP148.bp148_fiberCount_succ' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP148.bp148_fiberCount_eq_binomial' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP148.bp148_Q_eq_p_iff' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP148.bp148_Q_parity' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP148.bp148_voltageFiber_eq_binomial' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP148.bp148_voltageFiber_parity_zero' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP148.bp148_voltageFiber_N' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP148.bp148_voltageFiber_negN' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP148.bp148_voltageFiber_zero_even' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP148.bp148_Q_extremal_iff' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP148.bp148_witness_fiber_2_1' does not depend on any axioms
+'LangtonsAnt.BP148.bp148_witness_voltage_2_0' depends on axioms: [propext]
+'LangtonsAnt.BP148.bp148_witness_binomial_4_2' does not depend on any axioms
+'LangtonsAnt.BP148.bp148_witness_fiber_4_2' does not depend on any axioms
+'LangtonsAnt.BP148.bp148_witness_Q_extremes' does not depend on any axioms

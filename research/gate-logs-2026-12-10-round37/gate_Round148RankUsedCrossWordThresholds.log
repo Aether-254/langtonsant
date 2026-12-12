@@ -1,0 +1,26 @@
+'LangtonsAnt.Round148.r148_threshold_def' does not depend on any axioms
+'LangtonsAnt.Round148.r148_step_by_one' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round148.r148_nondecreasing' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round148.r148_monotone' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round148.r148_T_blank' does not depend on any axioms
+'LangtonsAnt.Round148.r148_T_single' does not depend on any axioms
+'LangtonsAnt.Round148.r148_T_twoBlack' does not depend on any axioms
+'LangtonsAnt.Round148.r148_T_twoBlackDiag' does not depend on any axioms
+'LangtonsAnt.Round148.r148_threshold_def_total' does not depend on any axioms
+'LangtonsAnt.Round148.r148_threshold_blank_cert' does not depend on any axioms
+'LangtonsAnt.Round148.r148_threshold_single_cert' does not depend on any axioms
+'LangtonsAnt.Round148.r148_threshold_twoBlack_cert' does not depend on any axioms
+'LangtonsAnt.Round148.r148_threshold_twoBlackDiag_cert' does not depend on any axioms
+'LangtonsAnt.Round148.r148_minimal_of_prev_three' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round148.r148_threshold_def_spec_all' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round148.r148_blank_dominates' does not depend on any axioms
+'LangtonsAnt.Round148.r148_blank_value_at_56' does not depend on any axioms
+'LangtonsAnt.Round148.r148_tb_value_at_56' does not depend on any axioms
+'LangtonsAnt.Round148.r148_dominance_refutation_witness' does not depend on any axioms
+'LangtonsAnt.Round148.r148_blank_dominates_refuted' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round148.r148_dominance_refuted_explicit' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round148.r148_thresholds_ordered' does not depend on any axioms
+'LangtonsAnt.Round148.r148_thresholds_coincide' does not depend on any axioms
+'LangtonsAnt.Round148.r148_inhabited_witness_closed' does not depend on any axioms
+'LangtonsAnt.Round148.r148_inhabited_witness' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round148.r148_cross_word_global_open' does not depend on any axioms

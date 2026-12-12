@@ -1,0 +1,7 @@
+FILE=S106CandidateGeomParityResidueTwo.lean ROUND=31 LANE=P1 GATE_TOOL=manual-by-lead
+EXIT=0 lines=220 targets=12 printed=12 zero_axiom=3 err=0 warn=0 memcap=0 sorryAx=0 ofReduceBool=0 choice=0 private=0
+MD5=47f2709c7e2a452483d779d78d63476c (before == after)
+VERDICT=PASS. P % 4 = 2 & candidateGeom -> countTrue odd; witness (P,w) = (26, maskWord 1) with popcount 1 and
+candidateGeom = true, so the implication is inhabited. Dual of S103's residue-0 law.
+NOT LICENSED: sufficiency. `def s106_open` states odd popcount -> candidateGeom and is a BARE CONJECTURE,
+never asserted and NOT checked to be true; do not cite it as a result.

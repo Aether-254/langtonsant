@@ -1,0 +1,54 @@
+# A304bCutFreeTransferMatrix.lean — gate summary (round 34, lane P2 transfer-matrix route)
+
+## Compile gate
+- Command: `lean -M1536 -DwarningAsError=true scratch-codex/persist-a-width/A304bCutFreeTransferMatrix.lean`
+- EXIT = 0
+- errors = 0, warnings = 0, no memory-cap hit
+- printed `#print axioms` lines = 63, total theorems = 63 (1:1, no extras)
+- sorryAx = 0, Lean.ofReduceBool = 0, Lean.trustCompiler = 0, Classical.choice = 0
+- no custom axiom, no private theorem, no `native_decide`
+- md5 (source file) = a76ac017ae8d960e39bada7e095768aa
+
+## Zero-axiom theorems (5)
+- a304b_toList_length
+- a304b_toBlock_eq
+- a304b_cnt_pair_eq_one
+- a304b_bnot_eq_true
+- a304b_run_inhabited        (explicit nonempty witness: ∃ w : a296_Word 8, a304b_run w = [false×8])
+
+## Answers to the task questions
+1. The k=2 / k=4 forbidden matched-prefix conditions are translated to explicit
+   local-pattern predicates over `List` prefixes:
+   - k=2 (`a304b_k2_matched`): `b0 ≠ b2 ∧ b1 ≠ b3`
+   - k=4 (`a304b_k4_matched`): `cnt [b0,b2,b4,b6] = 2 ∧ cnt [b1,b3,b5,b7] = 2`
+   (exactly `a296_prefixMatchedDec 2` / `a296_prefixMatchedDec 4`; proved by
+   `a304b_match2_eq_prefixMatched` / `a304b_match4_eq_prefixMatched`).
+2. Finite-depth state class: state = `List Bool` prefix of length ≤ 8
+   (`a304b_step` / `a304b_run`, run = `take 8` of the word). `cutFreeDec` is proved
+   to satisfy the recurrence (append-invariance for `L ≥ 8`, `a304b_cutFreeBelowDec_push`).
+3. Recurrence collapse for `L ≥ 8`: `a304b_transfer_doubling` proves
+   `|cutFreeList 5 (L+1)| = 2 · |cutFreeList 5 L|` (kernel proof, not a long `decide`).
+   Closed form `a304b_count_from_eight`: `|cutFreeList 5 L| = 172 · 2^(L-8)`.
+4. Forbidden conditions are **window-local / prefix-local**, NOT merely suffix-local:
+   both patterns are anchored at the word start (bits 0..3 and 0..7).
+   - window length w = 8 (constant, independent of L; proved)
+   - reachable live state count = 367 (prefix lengths 0..8: 1+2+4+8+12+24+48+96+172)
+   - length-8 live layer = 172
+5. Independent Python check, L = 6..14:
+   [48, 96, 172, 344, 688, 1376, 2752, 5504, 11008] — exact alignment with the
+   Lean census points and `172 · 2^(L-8)`.
+
+## Main recurrence kernel-held?
+YES. `a304b_transfer_doubling` (and `a304b_count_from_eight`) hold in the pure
+Lean 4 kernel; their only axioms are `propext` and `Quot.sound` (no `Classical.choice`,
+no `sorryAx`, no `native_decide`, no `Lean.trustCompiler`).
+
+## What this does NOT license
+- NO `C < 2` counting law over any richer word→block map: for the uniform transport
+  `a296_toBlock` the growth rate is exactly 2 from `L ≥ 8`, so a `C < 2` law for
+  THIS transport is false (see disclaimed `def a304b_C_lt_2_not_licensed`).
+- NO trajectory / density-of-states conclusion about the ant; only closed-block
+  combinatorics over the uniform transport.
+- NO two-sided subshift claim: `367` / `172` count *anchored prefixes*, not a
+  bi-infinite subshift.
+- NO negative `¬ ∃ w` statement about windows is asserted or needed.

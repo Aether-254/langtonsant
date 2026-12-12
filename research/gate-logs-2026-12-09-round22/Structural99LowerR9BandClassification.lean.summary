@@ -1,0 +1,8 @@
+=== LEAD GATE round22 Structural99LowerR9BandClassification.lean ===
+EXIT=0 wall=3s mem_errors=0 errors=0 sorryAx=0
+print_targets=17 axiomfree=8
+      2 depends on axioms: [propext]
+      7 depends on axioms: [propext, Quot.sound]
+45:Everything below is pure kernel: no `sorry`, no `admit`, no custom `axiom`, no
+46:`opaque`, no `native_decide`, no `Lean.ofReduceBool`, no `unsafe`, no
+47:`implemented_by`, no Mathlib.  `decide` is used only on closed numerals and is

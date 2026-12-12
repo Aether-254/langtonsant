@@ -1,0 +1,7 @@
+'LangtonsAnt.S96.s96_dir_right_ne_left' depends on axioms: [propext]
+'LangtonsAnt.S96.s96_prunePrefix_locality' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S96.s96_finalHeading_sensitive_last_bit' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S96.s96_witness_prunePrefix' depends on axioms: [propext]
+'LangtonsAnt.S96.s96_pruner_not_window_local' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S96.s96_window_is_exactly_P' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S96.s96_no_consistent_word_24_of_complete' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,47 @@
+[2026-12-07 15:28:47] START P (/root/sat/sweepL_.cnf)
+[2026-12-07 15:28:47] START P (/root/sat/sweepL_.cnf)
+[2026-12-07 15:28:47] START P (/root/sat/sweepL_.cnf)
+[2026-12-07 15:28:47] START P (/root/sat/sweepL_.cnf)
+[2026-12-07 15:28:47] START P (/root/sat/sweepL_.cnf)
+[2026-12-07 15:28:47] START P (/root/sat/sweepL_.cnf)
+[2026-12-07 15:28:47] START p104_cpu (/root/sat/p104_block_plain.cnf)
+[2026-12-07 15:28:49] DONE P winner=none elapsed=2s result=ERROR
+[2026-12-07 15:28:49] DONE P winner=none elapsed=2s result=ERROR
+[2026-12-07 15:28:49] DONE P winner=none elapsed=2s result=ERROR
+[2026-12-07 15:28:49] DONE P winner=none elapsed=2s result=ERROR
+[2026-12-07 15:28:49] DONE P winner=none elapsed=2s result=ERROR
+[2026-12-07 15:28:49] DONE P winner=none elapsed=2s result=ERROR
+[2026-12-07 15:31:36] START p104_parafrost_gpu
+[2026-12-07 15:32:23] START P80 (/root/sat/sweepL_80.cnf)
+[2026-12-07 15:32:23] START P84 (/root/sat/sweepL_84.cnf)
+[2026-12-07 15:32:23] START P88 (/root/sat/sweepL_88.cnf)
+[2026-12-07 15:32:23] START P100 (/root/sat/sweepL_100.cnf)
+[2026-12-07 15:32:23] START P96 (/root/sat/sweepL_96.cnf)
+[2026-12-07 15:32:23] START P92 (/root/sat/sweepL_92.cnf)
+[2026-12-07 16:09:34] [SCHED] Scheduler started (target_cpu=14, queued_P=29)
+[2026-12-08 12:05:05] DONE P80 winner=kissat elapsed=73962s result=s UNSATISFIABLE
+[2026-12-08 12:05:14] [SCHED] Generating sweepL_50.cnf ...
+[2026-12-08 12:05:15] [SCHED] Launched CPU race (Kissat+CaDiCaL) for P=50
+[2026-12-08 12:05:15] START P50 (/root/sat/sweepL_50.cnf)
+[2026-12-08 12:09:56] DONE P50 winner=kissat elapsed=281s result=s UNSATISFIABLE
+[2026-12-08 12:10:04] [SCHED] Generating sweepL_62.cnf ...
+[2026-12-08 12:10:06] [SCHED] Launched CPU race (Kissat+CaDiCaL) for P=62
+[2026-12-08 12:10:06] START P62 (/root/sat/sweepL_62.cnf)
+[2026-12-08 12:25:35] DONE P62 winner=kissat elapsed=929s result=s UNSATISFIABLE
+[2026-12-08 12:25:42] [SCHED] Generating sweepL_64.cnf ...
+[2026-12-08 12:25:45] [SCHED] Launched CPU race (Kissat+CaDiCaL) for P=64
+[2026-12-08 12:25:45] START P64 (/root/sat/sweepL_64.cnf)
+[2026-12-08 13:56:00] DONE P64 winner=cadical elapsed=5415s result=s UNSATISFIABLE
+[2026-12-08 13:56:01] [SCHED] Generating sweepL_70.cnf ...
+[2026-12-08 13:56:04] [SCHED] Launched CPU race (Kissat+CaDiCaL) for P=70
+[2026-12-08 13:56:04] START P70 (/root/sat/sweepL_70.cnf)
+[2026-12-08 14:25:29] DONE P70 winner=kissat elapsed=1765s result=s UNSATISFIABLE
+[2026-12-08 14:25:44] [SCHED] Generating sweepL_74.cnf ...
+[2026-12-08 14:25:47] [SCHED] Launched CPU race (Kissat+CaDiCaL) for P=74
+[2026-12-08 14:25:47] START P74 (/root/sat/sweepL_74.cnf)
+[2026-12-08 15:18:35] DONE p104_parafrost_gpu rc=0 elapsed=85619s result=s UNKNOWN
+[2026-12-08 15:18:48] [SCHED] Launched RTX 5090 ParaFROST for P=100
+[2026-12-08 15:18:48] START P100_parafrost_gpu
+[2026-12-08 15:19:48] [SCHED] Launched RTX 5090 ParaFROST for P=96
+[2026-12-08 15:19:48] START P96_parafrost_gpu
+[2026-12-08 15:23:34] DONE P74 winner=cadical elapsed=3467s result=s UNSATISFIABLE

@@ -1,0 +1,28 @@
+FILE=scratch-codex/persist-d/CaseI93SecondFamilyWitness.lean
+ROUND=29 LANE=P7
+MD5_BEFORE=a0959dd611eaca3aaa8032b4d6faf615
+MD5_AFTER=a0959dd611eaca3aaa8032b4d6faf615
+MD5_STABLE=yes
+EXIT=0
+WALL_S=1
+ERROR_LINES=0
+WARNING_LINES=0
+CAP_HITS=0
+SORRYAX_IN_LOG=0
+LINES=169
+THEOREMS=9
+PRINT_ROWS=9
+PRIVATE=0
+DEF_PROP=0
+GATE_VERDICT=PASS
+NOTE=independently re-run by Lead at 07:59 on the bytes; 6 hypothesis atoms axiom-free; `inhabited` axiom-free; choice inherited from imported case91_N_b3_B and disclosed. Hypothesis atoms diff-verified against CaseI91SeventeenthFamilyClasses.lean:theorem case91_N_b3_B (identical binder guard, nothing weakened). (t,L,c)=(5,123,true) matches research/F8_ROUND28.md:133 row `N/b3/B#18`.
+--- axiom rows (per declaration) ---
+'LangtonsAnt.CaseI93.case93_N_b3_B_ht' does not depend on any axioms
+'LangtonsAnt.CaseI93.case93_N_b3_B_hk' does not depend on any axioms
+'LangtonsAnt.CaseI93.case93_N_b3_B_h1' does not depend on any axioms
+'LangtonsAnt.CaseI93.case93_N_b3_B_h2' does not depend on any axioms
+'LangtonsAnt.CaseI93.case93_N_b3_B_h3' does not depend on any axioms
+'LangtonsAnt.CaseI93.case93_N_b3_B_hleg' does not depend on any axioms
+'LangtonsAnt.CaseI93.case93_N_b3_B_concl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.CaseI93.case93_N_b3_B_inhabited' does not depend on any axioms
+'LangtonsAnt.CaseI93.case93_N_b3_B_class_witness' depends on axioms: [propext, Classical.choice, Quot.sound]

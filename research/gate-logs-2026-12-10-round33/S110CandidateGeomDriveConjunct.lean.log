@@ -1,0 +1,43 @@
+'LangtonsAnt.S110.s110_right4_eq_id' does not depend on any axioms
+'LangtonsAnt.S110.s110_iter_mul4' does not depend on any axioms
+'LangtonsAnt.S110.s110_dirOf_mod4' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S110.s110_dirOf_north_iff' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S110.s110_heading_north_iff' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S110.s110_mod4_zero_forces_even' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S110.s110_residue2_forces_odd' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S110.s110_mod4_zero_forces_even_P' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S110.s110_driftPhase_iff_driftConj' depends on axioms: [propext]
+'LangtonsAnt.S110.s110_candidateGeom_implies_driftPhase' depends on axioms: [propext]
+'LangtonsAnt.S110.s110_move_fst_vertical_heading' depends on axioms: [propext]
+'LangtonsAnt.S110.s110_move_fst_horizontal_heading' depends on axioms: [propext]
+'LangtonsAnt.S110.s110_wordPos_x_two_step' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S110.s110_mod2_add_one' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S110.s110_mod2_sub_one' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S110.s110_wordPos_x_mod2' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S110.s110_drift_nonzero_residue2' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S110.s110_heading_north_of_residue2_odd' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S110.s110_candidateGeom_popcount_odd' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S110.s110_candidateGeom_of_residue2_odd' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S110.s110_candidateGeom_iff_odd_residue2' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S110.s110_candidateGeom_forces_even_P' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S110.s110_eval_24_mod4' does not depend on any axioms
+'LangtonsAnt.S110.s110_eval_26_mod4' does not depend on any axioms
+'LangtonsAnt.S110.s110_eval_28_mod4' does not depend on any axioms
+'LangtonsAnt.S110.s110_eval_30_mod4' does not depend on any axioms
+'LangtonsAnt.S110.s110_eval_2842_count_even' depends on axioms: [propext]
+'LangtonsAnt.S110.s110_eval_2842_candidateGeom' depends on axioms: [propext]
+'LangtonsAnt.S110.s110_eval_2842_driftConj' depends on axioms: [propext]
+'LangtonsAnt.S110.s110_eval_mask1_count_odd' depends on axioms: [propext]
+'LangtonsAnt.S110.s110_eval_mask1_candidateGeom' depends on axioms: [propext]
+'LangtonsAnt.S110.s110_eval_mask1_driftConj' depends on axioms: [propext]
+'LangtonsAnt.S110.s110_eval_2842_candidateGeom_28' depends on axioms: [propext]
+'LangtonsAnt.S110.s110_eval_mask1_candidateGeom_30' depends on axioms: [propext]
+'LangtonsAnt.S110.s110_eval_zero_candidateGeom_false' does not depend on any axioms
+'LangtonsAnt.S110.s110_eval_zero_driftConj_false' does not depend on any axioms
+'LangtonsAnt.S110.s110_truth_2842_24' depends on axioms: [propext]
+'LangtonsAnt.S110.s110_truth_mask1_26' depends on axioms: [propext]
+'LangtonsAnt.S110.s110_truth_zero_24' does not depend on any axioms
+'LangtonsAnt.S110.s110_truth_2842_28' depends on axioms: [propext]
+'LangtonsAnt.S110.s110_truth_mask1_30' depends on axioms: [propext]
+'LangtonsAnt.S110.s110_witness_residue0' depends on axioms: [propext]
+'LangtonsAnt.S110.s110_witness_residue2' depends on axioms: [propext]

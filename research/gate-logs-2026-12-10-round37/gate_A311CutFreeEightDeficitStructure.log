@@ -1,0 +1,29 @@
+'LangtonsAnt.A311.a311_evOd_length_sum' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A311.a311_toList_length' does not depend on any axioms
+'LangtonsAnt.A311.a311_row_lengths' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A311.a311_le_of_take_length' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A311.a311_matchAt_uniform_iff' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A311.a311_prefBlock_uniform' depends on axioms: [propext]
+'LangtonsAnt.A311.a311_matchAt_iff_criterion' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A311.a311_matchAt_uniform_odd_impossible' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A311.a311_odd_widths_dead_every_word' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A311.a311_k6_needs_twelve' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A311.a311_range_nine' does not depend on any axioms
+'LangtonsAnt.A311.a311_k2_witness_matches' does not depend on any axioms
+'LangtonsAnt.A311.a311_k4_witness_matches' does not depend on any axioms
+'LangtonsAnt.A311.a311_k6_witness_matches' does not depend on any axioms
+'LangtonsAnt.A311.a311_k6_prefix11_no_match' does not depend on any axioms
+'LangtonsAnt.A311.a311_k6_witness_not_at_2' does not depend on any axioms
+'LangtonsAnt.A311.a311_k6_witness_not_at_4' does not depend on any axioms
+'LangtonsAnt.A311.a311_allfalse12_not_at_2' does not depend on any axioms
+'LangtonsAnt.A311.a311_allfalse12_not_at_4' does not depend on any axioms
+'LangtonsAnt.A311.a311_allfalse12_not_at_6' does not depend on any axioms
+'LangtonsAnt.A311.a311_live_widths_eight' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A311.a311_width_six_first_live_at_twelve' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A311.a311_count_5_12' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A311.a311_deficit_arithmetic' does not depend on any axioms
+'LangtonsAnt.A311.a311_cutByOnly6Dec_iff' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A311.a311_k6_witness_cutByOnly6' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A311.a311_allfalse12_not_cut_any_live' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A311.a311_cutByOnly6_inhabited' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A311.a311_notCutAnyLiveWidth_inhabited' depends on axioms: [propext, Quot.sound]

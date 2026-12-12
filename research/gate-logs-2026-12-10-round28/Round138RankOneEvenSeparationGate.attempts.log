@@ -1,0 +1,23 @@
+=== attempt 2026-12-10T04:06:56+0800 md5_before=c2230479200d46c5c97b1ed9d08189fc EXIT=0 wall=1.17s errors=0 memcap=0 sorryAx=0 verdict=PASS_PARTIAL ===
+'LangtonsAnt.Round138.two_le_mult_iff_exists_two_occ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Round138.evenSep_iff_two_le_undMult' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Round138.revisit_ge_one_iff_exists_repeat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Round138.revisit_ge_one_iff_exists_evenSep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Round138.evenSep_productive_direction_iff_residual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Round138.not_gate_iff_evenSep_and_third' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Round138.gate_iff_not_evenSep_or_not_third' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Round138.r138_rank_one_counterexample_obstruction_N_ge_nine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Round138.r138_counterexample_N_ge_nine_via_even_sep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Round138.blank_rank_zero_witness' does not depend on any axioms
+'LangtonsAnt.Round138.tb_rank_one_witness' does not depend on any axioms
+'LangtonsAnt.Round138.blank_evenSep_witness' does not depend on any axioms
+'LangtonsAnt.Round138.tb_evenSep_witness_9' does not depend on any axioms
+'LangtonsAnt.Round138.evenSep_not_refutes_unicyclic' does not depend on any axioms
+'LangtonsAnt.Round138.r138_rank_one_even_sep_master' depends on axioms: [propext, Classical.choice, Quot.sound]
+

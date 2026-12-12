@@ -1,0 +1,14 @@
+'LangtonsAnt.S111.s111_shift_compose' does not depend on any axioms
+'LangtonsAnt.S111.s111_shift_compose_dirArg' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S111.s111_layerTable_additive' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S111.s111_orbit_closed' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S111.s111_orbit_closed_8points' does not depend on any axioms
+'LangtonsAnt.S111.s111_diagonal_eq_3n' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S111.s111_diagonal_period' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S111.s111_diagonal_period_not_1' does not depend on any axioms
+'LangtonsAnt.S111.s111_diagonal_period_not_2' does not depend on any axioms
+'LangtonsAnt.S111.s111_diagonal_minimal' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S111.s111_diagonal_witness' does not depend on any axioms
+'LangtonsAnt.S111.s111_shift_not_free' does not depend on any axioms
+'LangtonsAnt.S111.s111_shift_not_injective' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S111.s111_dirOf_evals' does not depend on any axioms

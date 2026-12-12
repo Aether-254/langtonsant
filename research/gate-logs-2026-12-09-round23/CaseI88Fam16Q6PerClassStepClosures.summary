@@ -1,0 +1,22 @@
+=== LEAD GATE round23 CaseI88Fam16Q6PerClassStepClosures.lean (scratch-codex/persist-d) ===
+EXIT=0 wall=31s mem_errors=0 errors=0 sorryAx=0
+axiom_lines=65 axiomfree=4
+-- axiom sets --
+     44 [propext, Classical.choice, Quot.sound]
+     17 [propext, Quot.sound]
+-- forbidden tokens in SOURCE (code lines only, crude) --
+29:Pure kernel throughout: no `sorry`, no `axiom`, no `opaque`, no `native_decide`,
+30:no `implemented_by`, no `unsafe`, no `Lean.ofReduceBool`.  `decide` appears only
+-- tail --
+'LangtonsAnt.CaseI88.case88_S_b0_r6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.CaseI88.case88_S_b1_A' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.CaseI88.case88_S_b1_r1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.CaseI88.case88_S_b1_r2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.CaseI88.case88_S_b1_r3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.CaseI88.case88_S_b1_r4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.CaseI88.witness_E_b1_r1_white_t4_numerals' does not depend on any axioms
+'LangtonsAnt.CaseI88.witness_E_b1_r1_white_t4' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.CaseI88.witness_E_b1_r1_black_t4_numerals' does not depend on any axioms
+'LangtonsAnt.CaseI88.witness_E_b1_r1_black_t4' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.CaseI88.caseI88_closed_count_ok' does not depend on any axioms
+'LangtonsAnt.CaseI88.caseI88_closed_count' does not depend on any axioms

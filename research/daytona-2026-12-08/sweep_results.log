@@ -1,0 +1,417 @@
+=== CAMPAIGN START Tue Dec  8 15:20:09 UTC 2026 ===
+
+>>> STAGE R=32 board=512 max_steps=500000 batch=32768 start=Tue Dec  8 15:20:09 UTC 2026
+=== ant_gpu: Langton's Ant state explorer ===
+rule                 : white=turn right, black=turn left, flip, move (LangtonsAnt.lean)
+device               : NVIDIA GeForce RTX 5090 (sm_120, 170 SMs, 31.4 GiB)
+board                : 512 x 512 bits (32768 bytes/thread)
+black cells          : 2   radius: 32   cells: 4225
+states               : 8923200 (unordered pairs)
+max steps            : 500000   lock: 5 x 104 = 520 steps
+canonical word       : LLRLRRRRLRLLLLRRRRLRRLRRRRLLLLRLRRRRLRRRRLLLLRLRRRRLRLLRRLLLLRRLLRRRRLLRRLRLLRLLRLRLLRRRRLLRLLRRRRLLRRRR
+
+=== Langton's Ant scan summary ===
+states                 : 8923200
+standard 104-highway   : 8923200  (100.000000%)
+  drift (-2,-2)        : 5877943
+  drift (-2, 2)        : 1248278
+  drift ( 2,-2)        : 870572
+  drift ( 2, 2)        : 926407
+locked, other word     : 0
+locked, other drift    : 0
+timeouts (no lock)     : 0
+boundary hits          : 0
+T_entry  min / median / mean / max : 162 / 9977 / 10570.6 / 207883
+T_entry histogram      :  <1000: 72830  <2000: 238494  <5000: 691331  <10000: 5598492  <20000: 1806231  <50000: 491000  <100000: 23667  <200000: 1151  >=200000: 4
+steps executed         : 99882778835
+wall time              : 9.760 s  (10233.81 Mstep/s)
+
+--- top 50 longest highway-entry delays ---
+rank    T_entry    drift    cell1    cell2  class
+   1     207883 ( 2, 2) (-11,-19) (-11,  0)  standard
+   2     204938 (-2,-2) (-11, 13) (-14, 22)  standard
+   3     203875 (-2,-2) (  7,  7) (-23, 16)  standard
+   4     201937 (-2, 2) (  7,  7) (-26,  8)  standard
+   5     193653 (-2, 2) (-11, 13) (-15, 27)  standard
+   6     193522 (-2, 2) (  7,  7) ( 26, 19)  standard
+   7     185851 ( 2, 2) (-11,-21) ( -8, -3)  standard
+   8     182992 (-2,-2) ( 19,-21) (  7,  7)  standard
+   9     182273 (-2, 2) (-13,  6) (-19, 25)  standard
+  10     181829 (-2, 2) ( 16,-21) ( 16, 12)  standard
+  11     179946 ( 2,-2) (  7,  7) ( 30, 22)  standard
+  12     173508 ( 2, 2) ( 29,-23) (  7,  7)  standard
+  13     172724 (-2, 2) ( 13,  1) ( 13,  3)  standard
+  14     169611 (-2,-2) ( 32, -4) (  4, 11)  standard
+  15     167908 (-2, 2) ( -8,-21) (  7,  8)  standard
+  16     166583 ( 2,-2) (  7,  7) ( 21, 26)  standard
+  17     165003 (-2, 2) (-26,-13) (  7,  7)  standard
+  18     164660 ( 2, 2) (-29, -3) (-11, 13)  standard
+  19     164237 ( 2,-2) (-13,  6) (-32,  9)  standard
+  20     162785 ( 2, 2) ( 15, -3) (  9, 28)  standard
+  21     162711 ( 2, 2) (  7,  7) ( 25, 16)  standard
+  22     161558 ( 2, 2) (  6, 15) ( 29, 28)  standard
+  23     160728 ( 2,-2) (  2, -9) (-14, -1)  standard
+  24     159418 (-2,-2) ( 19,-25) (-11, 13)  standard
+  25     159399 (-2, 2) ( 18,  5) (-11, 15)  standard
+  26     159225 ( 2,-2) ( 12,-27) ( -8,  0)  standard
+  27     157683 ( 2, 2) (  5,-30) (-10, 14)  standard
+  28     157642 (-2,-2) ( -1, -8) ( -6, 12)  standard
+  29     156537 ( 2, 2) (  2,-12) ( -9, -5)  standard
+  30     155599 (-2,-2) ( -3,-10) ( 14, -5)  standard
+  31     155153 (-2, 2) (-11, -5) (-27,  5)  standard
+  32     155132 ( 2, 2) (  7,  7) ( 23, 13)  standard
+  33     155004 ( 2,-2) ( 22,-23) (  7,  7)  standard
+  34     152922 (-2, 2) ( -1,  2) ( -3, 15)  standard
+  35     152898 ( 2,-2) (  7,  7) ( 27, 25)  standard
+  36     152630 (-2,-2) (  6,-25) (-14, -4)  standard
+  37     152436 ( 2,-2) (  7,  7) ( 23, 25)  standard
+  38     152120 ( 2,-2) (-11, -1) (-24, 23)  standard
+  39     151943 ( 2, 2) ( 16,  8) (-16, 14)  standard
+  40     151639 (-2,-2) (-13,  6) ( 27, 30)  standard
+  41     151191 (-2,-2) (  7,  7) ( 27, 31)  standard
+  42     150329 (-2,-2) (  7,  7) (-32,  8)  standard
+  43     150114 ( 2,-2) ( -2, -6) ( 23,  4)  standard
+  44     149939 (-2,-2) (-11, 13) (-12, 26)  standard
+  45     149173 ( 2, 2) ( 14, -2) (-11, 12)  standard
+  46     148427 (-2,-2) (-19, -1) ( 16,  8)  standard
+  47     146781 ( 2, 2) ( -8, 12) (  2, 24)  standard
+  48     146773 (-2,-2) (-32, -9) (  7,  7)  standard
+  49     146622 (-2, 2) ( 10,-21) (-13,  6)  standard
+  50     146450 ( 2,-2) ( 29, -7) (  6, 15)  standard
+
+--- non-standard states (showing 0 of 0) ---
+none
+>>> STAGE R=32 DONE end=Tue Dec  8 15:20:19 UTC 2026
+
+>>> STAGE R=50 board=512 max_steps=500000 batch=32768 start=Tue Dec  8 15:20:19 UTC 2026
+=== ant_gpu: Langton's Ant state explorer ===
+rule                 : white=turn right, black=turn left, flip, move (LangtonsAnt.lean)
+device               : NVIDIA GeForce RTX 5090 (sm_120, 170 SMs, 31.4 GiB)
+board                : 512 x 512 bits (32768 bytes/thread)
+black cells          : 2   radius: 50   cells: 10201
+states               : 52025100 (unordered pairs)
+max steps            : 500000   lock: 5 x 104 = 520 steps
+canonical word       : LLRLRRRRLRLLLLRRRRLRRLRRRRLLLLRLRRRRLRRRRLLLLRLRRRRLRLLRRLLLLRRLLRRRRLLRRLRLLRLLRLRLLRRRRLLRLLRRRRLLRRRR
+
+=== Langton's Ant scan summary ===
+states                 : 52025100
+standard 104-highway   : 52025100  (100.000000%)
+  drift (-2,-2)        : 44076720
+  drift (-2, 2)        : 3326529
+  drift ( 2,-2)        : 2224694
+  drift ( 2, 2)        : 2397157
+locked, other word     : 0
+locked, other drift    : 0
+timeouts (no lock)     : 0
+boundary hits          : 0
+T_entry  min / median / mean / max : 162 / 9977 / 10284.3 / 239559
+T_entry histogram      :  <1000: 180398  <2000: 597038  <5000: 1759956  <10000: 43119176  <20000: 4974555  <50000: 1326708  <100000: 61796  <200000: 5464  >=200000: 9
+steps executed         : 567451716669
+wall time              : 49.781 s  (11398.99 Mstep/s)
+
+--- top 50 longest highway-entry delays ---
+rank    T_entry    drift    cell1    cell2  class
+   1     239559 (-2,-2) (-34,-40) (  7,  7)  standard
+   2     222379 ( 2, 2) ( -8, -3) ( 48,  8)  standard
+   3     208540 ( 2, 2) (  7,  7) (-47,  9)  standard
+   4     207883 ( 2, 2) (-11,-19) (-11,  0)  standard
+   5     204938 (-2,-2) (-11, 13) (-14, 22)  standard
+   6     203875 (-2,-2) (  7,  7) (-23, 16)  standard
+   7     203752 (-2,-2) (  8,-40) (  7,  7)  standard
+   8     202800 (-2, 2) ( -9,  1) (  5, 34)  standard
+   9     201937 (-2, 2) (  7,  7) (-26,  8)  standard
+  10     199707 ( 2, 2) (  2,-43) (  7,  7)  standard
+  11     198731 (-2,-2) (  1,-46) (  7,  7)  standard
+  12     196230 (-2,-2) ( 14,-39) (  7,  7)  standard
+  13     193653 (-2, 2) (-11, 13) (-15, 27)  standard
+  14     193522 (-2, 2) (  7,  7) ( 26, 19)  standard
+  15     192581 (-2,-2) (  7,  7) ( 22, 33)  standard
+  16     185851 ( 2, 2) (-11,-21) ( -8, -3)  standard
+  17     182992 (-2,-2) ( 19,-21) (  7,  7)  standard
+  18     182273 (-2, 2) (-13,  6) (-19, 25)  standard
+  19     181829 (-2, 2) ( 16,-21) ( 16, 12)  standard
+  20     180092 ( 2, 2) (  7,  7) (-42, 31)  standard
+  21     179946 ( 2,-2) (  7,  7) ( 30, 22)  standard
+  22     177908 (-2,-2) (-13,  6) ( 17, 40)  standard
+  23     177163 ( 2, 2) ( 19,-33) (  7,  7)  standard
+  24     174415 ( 2,-2) (  7,  7) ( 21, 42)  standard
+  25     173650 (-2,-2) (-11, -5) ( 18, 42)  standard
+  26     173508 ( 2, 2) ( 29,-23) (  7,  7)  standard
+  27     173344 (-2, 2) (-34, -9) (  7,  7)  standard
+  28     172724 (-2, 2) ( 13,  1) ( 13,  3)  standard
+  29     172389 ( 2, 2) (  7,  7) (-48, 13)  standard
+  30     171239 ( 2, 2) (-49,-14) ( -9,  1)  standard
+  31     170748 (-2,-2) (  7,  7) (-26, 48)  standard
+  32     170327 (-2, 2) (  1,-45) (  7,  7)  standard
+  33     170057 ( 2, 2) (-43, -2) ( -9,  1)  standard
+  34     169611 (-2,-2) ( 32, -4) (  4, 11)  standard
+  35     168268 ( 2, 2) ( -8,-39) (  7,  7)  standard
+  36     167908 (-2, 2) ( -8,-21) (  7,  8)  standard
+  37     166583 ( 2,-2) (  7,  7) ( 21, 26)  standard
+  38     166033 ( 2, 2) (  0, -6) (  8, 34)  standard
+  39     165003 (-2, 2) (-26,-13) (  7,  7)  standard
+  40     164660 ( 2, 2) (-29, -3) (-11, 13)  standard
+  41     164475 ( 2, 2) (  0,-45) (  7,  7)  standard
+  42     164237 ( 2,-2) (-13,  6) (-32,  9)  standard
+  43     164046 ( 2,-2) (  7,  7) (-49,  8)  standard
+  44     163726 (-2, 2) ( -4,-49) (  7,  7)  standard
+  45     163523 ( 2, 2) ( -9,  8) (-34, 26)  standard
+  46     163387 ( 2,-2) (  7,  7) ( 22, 50)  standard
+  47     163135 ( 2, 2) ( 22, -1) ( 50, -1)  standard
+  48     162785 ( 2, 2) ( 15, -3) (  9, 28)  standard
+  49     162711 ( 2, 2) (  7,  7) ( 25, 16)  standard
+  50     162228 (-2, 2) (  3,-41) (  7,  7)  standard
+
+--- non-standard states (showing 0 of 0) ---
+none
+>>> STAGE R=50 DONE end=Tue Dec  8 15:21:11 UTC 2026
+
+>>> STAGE R=64 board=512 max_steps=500000 batch=32768 start=Tue Dec  8 15:21:11 UTC 2026
+=== ant_gpu: Langton's Ant state explorer ===
+rule                 : white=turn right, black=turn left, flip, move (LangtonsAnt.lean)
+device               : NVIDIA GeForce RTX 5090 (sm_120, 170 SMs, 31.4 GiB)
+board                : 512 x 512 bits (32768 bytes/thread)
+black cells          : 2   radius: 64   cells: 16641
+states               : 138453120 (unordered pairs)
+max steps            : 500000   lock: 5 x 104 = 520 steps
+canonical word       : LLRLRRRRLRLLLLRRRRLRRLRRRRLLLLRLRRRRLRRRRLLLLRLRRRRLRLLRRLLLLRRLLRRRRLLRRLRLLRLLRLRLLRRRRLLRLLRRRRLLRRRR
+
+=== Langton's Ant scan summary ===
+states                 : 138453120
+standard 104-highway   : 138453120  (100.000000%)
+  drift (-2,-2)        : 125218002
+  drift (-2, 2)        : 5568026
+  drift ( 2,-2)        : 3680004
+  drift ( 2, 2)        : 3987088
+locked, other word     : 0
+locked, other drift    : 0
+timeouts (no lock)     : 0
+boundary hits          : 0
+T_entry  min / median / mean / max : 162 / 9977 / 10174.6 / 248607
+T_entry histogram      :  <1000: 296318  <2000: 983438  <5000: 2912716  <10000: 123538571  <20000: 8393777  <50000: 2215796  <100000: 101062  <200000: 11424  >=200000: 18
+steps executed         : 1494957211843
+wall time              : 126.462 s  (11821.37 Mstep/s)
+
+--- top 50 longest highway-entry delays ---
+rank    T_entry    drift    cell1    cell2  class
+   1     248607 ( 2, 2) ( 16,  8) (-17, 60)  standard
+   2     239559 (-2,-2) (-34,-40) (  7,  7)  standard
+   3     236925 (-2, 2) ( 16,  8) (-17, 62)  standard
+   4     236907 ( 2,-2) (  7,  7) ( 11, 55)  standard
+   5     233318 (-2, 2) (-16,-53) (  7,  7)  standard
+   6     222379 ( 2, 2) ( -8, -3) ( 48,  8)  standard
+   7     219623 (-2,-2) ( 16,  8) (-20, 61)  standard
+   8     210339 (-2,-2) (  0,-51) (  7,  7)  standard
+   9     209318 (-2, 2) ( 16,  8) (-18, 62)  standard
+  10     208540 ( 2, 2) (  7,  7) (-47,  9)  standard
+  11     207883 ( 2, 2) (-11,-19) (-11,  0)  standard
+  12     204938 (-2,-2) (-11, 13) (-14, 22)  standard
+  13     204445 (-2, 2) ( 16,  8) (-22, 64)  standard
+  14     203875 (-2,-2) (  7,  7) (-23, 16)  standard
+  15     203752 (-2,-2) (  8,-40) (  7,  7)  standard
+  16     203132 (-2, 2) ( 16,  8) (-23, 63)  standard
+  17     202800 (-2, 2) ( -9,  1) (  5, 34)  standard
+  18     201937 (-2, 2) (  7,  7) (-26,  8)  standard
+  19     199707 ( 2, 2) (  2,-43) (  7,  7)  standard
+  20     198731 (-2,-2) (  1,-46) (  7,  7)  standard
+  21     198376 (-2, 2) ( 16,  8) (-20, 60)  standard
+  22     198045 ( 2,-2) ( 16,  8) (-21, 61)  standard
+  23     196230 (-2,-2) ( 14,-39) (  7,  7)  standard
+  24     194830 (-2,-2) ( 17,-63) (  7,  7)  standard
+  25     193653 (-2, 2) (-11, 13) (-15, 27)  standard
+  26     193522 (-2, 2) (  7,  7) ( 26, 19)  standard
+  27     192581 (-2,-2) (  7,  7) ( 22, 33)  standard
+  28     191042 (-2,-2) ( 16,  8) ( -3, 52)  standard
+  29     188542 (-2, 2) ( 16,  8) (-21, 60)  standard
+  30     187432 (-2,-2) ( 16,  8) (-22, 63)  standard
+  31     186792 (-2, 2) ( 16,  8) (-15, 64)  standard
+  32     185851 ( 2, 2) (-11,-21) ( -8, -3)  standard
+  33     184080 (-2, 2) ( 16,  8) (-14, 63)  standard
+  34     183680 ( 2,-2) (  7,  7) ( 13, 52)  standard
+  35     182992 (-2,-2) ( 19,-21) (  7,  7)  standard
+  36     182273 (-2, 2) (-13,  6) (-19, 25)  standard
+  37     181829 (-2, 2) ( 16,-21) ( 16, 12)  standard
+  38     180092 ( 2, 2) (  7,  7) (-42, 31)  standard
+  39     179946 ( 2,-2) (  7,  7) ( 30, 22)  standard
+  40     177908 (-2,-2) (-13,  6) ( 17, 40)  standard
+  41     177299 (-2,-2) (  4,-54) (  7,  7)  standard
+  42     177163 ( 2, 2) ( 19,-33) (  7,  7)  standard
+  43     176556 (-2,-2) (  5,-57) (  7,  7)  standard
+  44     174415 ( 2,-2) (  7,  7) ( 21, 42)  standard
+  45     174085 (-2, 2) ( 16,  8) (-14, 60)  standard
+  46     173650 (-2,-2) (-11, -5) ( 18, 42)  standard
+  47     173508 ( 2, 2) ( 29,-23) (  7,  7)  standard
+  48     173445 ( 2, 2) ( -2,-53) (  7,  7)  standard
+  49     173344 (-2, 2) (-34, -9) (  7,  7)  standard
+  50     172757 (-2, 2) ( 16,  8) (-13, 61)  standard
+
+--- non-standard states (showing 0 of 0) ---
+none
+>>> STAGE R=64 DONE end=Tue Dec  8 15:23:22 UTC 2026
+
+>>> STAGE R=80 board=1024 max_steps=500000 batch=32768 start=Tue Dec  8 15:23:22 UTC 2026
+=== ant_gpu: Langton's Ant state explorer ===
+rule                 : white=turn right, black=turn left, flip, move (LangtonsAnt.lean)
+device               : NVIDIA GeForce RTX 5090 (sm_120, 170 SMs, 31.4 GiB)
+board                : 1024 x 1024 bits (131072 bytes/thread)
+black cells          : 2   radius: 80   cells: 25921
+states               : 335936160 (unordered pairs)
+max steps            : 500000   lock: 5 x 104 = 520 steps
+canonical word       : LLRLRRRRLRLLLLRRRRLRRLRRRRLLLLRLRRRRLRRRRLLLLRLRRRRLRLLRRLLLLRRLLRRRRLLRRLRLLRLLRLRLLRRRRLLRLLRRRRLLRRRR
+
+=== Langton's Ant scan summary ===
+states                 : 335936160
+standard 104-highway   : 335936160  (100.000000%)
+  drift (-2,-2)        : 315082198
+  drift (-2, 2)        : 8797609
+  drift ( 2,-2)        : 5777442
+  drift ( 2, 2)        : 6278911
+locked, other word     : 0
+locked, other drift    : 0
+timeouts (no lock)     : 0
+boundary hits          : 0
+T_entry  min / median / mean / max : 162 / 9977 / 10107.2 / 248607
+T_entry histogram      :  <1000: 463358  <2000: 1540238  <5000: 4573836  <10000: 312363371  <20000: 13321457  <50000: 3496306  <100000: 156845  <200000: 20729  >=200000: 20
+steps executed         : 3604649599526
+wall time              : 341.330 s  (10560.59 Mstep/s)
+
+--- top 50 longest highway-entry delays ---
+rank    T_entry    drift    cell1    cell2  class
+   1     248607 ( 2, 2) ( 16,  8) (-17, 60)  standard
+   2     239559 (-2,-2) (-34,-40) (  7,  7)  standard
+   3     236925 (-2, 2) ( 16,  8) (-17, 62)  standard
+   4     236907 ( 2,-2) (  7,  7) ( 11, 55)  standard
+   5     233318 (-2, 2) (-16,-53) (  7,  7)  standard
+   6     222379 ( 2, 2) ( -8, -3) ( 48,  8)  standard
+   7     219623 (-2,-2) ( 16,  8) (-20, 61)  standard
+   8     213950 (-2, 2) ( 16,  8) (-26, 67)  standard
+   9     210664 (-2, 2) ( 16,  8) (-27, 66)  standard
+  10     210339 (-2,-2) (  0,-51) (  7,  7)  standard
+  11     209318 (-2, 2) ( 16,  8) (-18, 62)  standard
+  12     208540 ( 2, 2) (  7,  7) (-47,  9)  standard
+  13     207883 ( 2, 2) (-11,-19) (-11,  0)  standard
+  14     204938 (-2,-2) (-11, 13) (-14, 22)  standard
+  15     204445 (-2, 2) ( 16,  8) (-22, 64)  standard
+  16     203875 (-2,-2) (  7,  7) (-23, 16)  standard
+  17     203752 (-2,-2) (  8,-40) (  7,  7)  standard
+  18     203132 (-2, 2) ( 16,  8) (-23, 63)  standard
+  19     202800 (-2, 2) ( -9,  1) (  5, 34)  standard
+  20     201937 (-2, 2) (  7,  7) (-26,  8)  standard
+  21     199707 ( 2, 2) (  2,-43) (  7,  7)  standard
+  22     198731 (-2,-2) (  1,-46) (  7,  7)  standard
+  23     198376 (-2, 2) ( 16,  8) (-20, 60)  standard
+  24     198045 ( 2,-2) ( 16,  8) (-21, 61)  standard
+  25     196502 ( 2, 2) ( 16,  8) (-16, 65)  standard
+  26     196230 (-2,-2) ( 14,-39) (  7,  7)  standard
+  27     194830 (-2,-2) ( 17,-63) (  7,  7)  standard
+  28     193653 (-2, 2) (-11, 13) (-15, 27)  standard
+  29     193522 (-2, 2) (  7,  7) ( 26, 19)  standard
+  30     192581 (-2,-2) (  7,  7) ( 22, 33)  standard
+  31     191042 (-2,-2) ( 16,  8) ( -3, 52)  standard
+  32     188542 (-2, 2) ( 16,  8) (-21, 60)  standard
+  33     187945 (-2, 2) ( 16,  8) (-20, 66)  standard
+  34     187432 (-2,-2) ( 16,  8) (-22, 63)  standard
+  35     186792 (-2, 2) ( 16,  8) (-15, 64)  standard
+  36     185851 ( 2, 2) (-11,-21) ( -8, -3)  standard
+  37     184080 (-2, 2) ( 16,  8) (-14, 63)  standard
+  38     183680 ( 2,-2) (  7,  7) ( 13, 52)  standard
+  39     182992 (-2,-2) ( 19,-21) (  7,  7)  standard
+  40     182273 (-2, 2) (-13,  6) (-19, 25)  standard
+  41     181829 (-2, 2) ( 16,-21) ( 16, 12)  standard
+  42     180092 ( 2, 2) (  7,  7) (-42, 31)  standard
+  43     179946 ( 2,-2) (  7,  7) ( 30, 22)  standard
+  44     177908 (-2,-2) (-13,  6) ( 17, 40)  standard
+  45     177299 (-2,-2) (  4,-54) (  7,  7)  standard
+  46     177163 ( 2, 2) ( 19,-33) (  7,  7)  standard
+  47     176967 ( 2, 2) ( 16,  8) (-23, 65)  standard
+  48     176556 (-2,-2) (  5,-57) (  7,  7)  standard
+  49     175678 (-2, 2) ( 16,  8) (-29, 69)  standard
+  50     174631 ( 2, 2) ( 16,  8) (-28, 70)  standard
+
+--- non-standard states (showing 0 of 0) ---
+none
+>>> STAGE R=80 DONE end=Tue Dec  8 15:29:15 UTC 2026
+
+>>> STAGE R=100 board=1024 max_steps=500000 batch=32768 start=Tue Dec  8 15:29:15 UTC 2026
+=== ant_gpu: Langton's Ant state explorer ===
+rule                 : white=turn right, black=turn left, flip, move (LangtonsAnt.lean)
+device               : NVIDIA GeForce RTX 5090 (sm_120, 170 SMs, 31.4 GiB)
+board                : 1024 x 1024 bits (131072 bytes/thread)
+black cells          : 2   radius: 100   cells: 40401
+states               : 816100200 (unordered pairs)
+max steps            : 500000   lock: 5 x 104 = 520 steps
+canonical word       : LLRLRRRRLRLLLLRRRRLRRLRRRRLLLLRLRRRRLRRRRLLLLRLRRRRLRLLRRLLLLRRLLRRRRLLRRLRLLRLLRLRLLRRRRLLRLLRRRRLLRRRR
+
+=== Langton's Ant scan summary ===
+states                 : 816100200
+standard 104-highway   : 816100200  (100.000000%)
+  drift (-2,-2)        : 783358158
+  drift (-2, 2)        : 13836695
+  drift ( 2,-2)        : 9050013
+  drift ( 2, 2)        : 9855334
+locked, other word     : 0
+locked, other drift    : 0
+timeouts (no lock)     : 0
+boundary hits          : 0
+T_entry  min / median / mean / max : 162 / 9977 / 10061.9 / 248607
+T_entry histogram      :  <1000: 723998  <2000: 2409038  <5000: 7165756  <10000: 779017571  <20000: 21010337  <50000: 5494447  <100000: 243824  <200000: 35209  >=200000: 20
+steps executed         : 8719929573884
+wall time              : 808.926 s  (10779.64 Mstep/s)
+
+--- top 50 longest highway-entry delays ---
+rank    T_entry    drift    cell1    cell2  class
+   1     248607 ( 2, 2) ( 16,  8) (-17, 60)  standard
+   2     239559 (-2,-2) (-34,-40) (  7,  7)  standard
+   3     236925 (-2, 2) ( 16,  8) (-17, 62)  standard
+   4     236907 ( 2,-2) (  7,  7) ( 11, 55)  standard
+   5     233318 (-2, 2) (-16,-53) (  7,  7)  standard
+   6     222379 ( 2, 2) ( -8, -3) ( 48,  8)  standard
+   7     219623 (-2,-2) ( 16,  8) (-20, 61)  standard
+   8     213950 (-2, 2) ( 16,  8) (-26, 67)  standard
+   9     210664 (-2, 2) ( 16,  8) (-27, 66)  standard
+  10     210339 (-2,-2) (  0,-51) (  7,  7)  standard
+  11     209318 (-2, 2) ( 16,  8) (-18, 62)  standard
+  12     208540 ( 2, 2) (  7,  7) (-47,  9)  standard
+  13     207883 ( 2, 2) (-11,-19) (-11,  0)  standard
+  14     204938 (-2,-2) (-11, 13) (-14, 22)  standard
+  15     204445 (-2, 2) ( 16,  8) (-22, 64)  standard
+  16     203875 (-2,-2) (  7,  7) (-23, 16)  standard
+  17     203752 (-2,-2) (  8,-40) (  7,  7)  standard
+  18     203132 (-2, 2) ( 16,  8) (-23, 63)  standard
+  19     202800 (-2, 2) ( -9,  1) (  5, 34)  standard
+  20     201937 (-2, 2) (  7,  7) (-26,  8)  standard
+  21     199707 ( 2, 2) (  2,-43) (  7,  7)  standard
+  22     198731 (-2,-2) (  1,-46) (  7,  7)  standard
+  23     198376 (-2, 2) ( 16,  8) (-20, 60)  standard
+  24     198045 ( 2,-2) ( 16,  8) (-21, 61)  standard
+  25     196502 ( 2, 2) ( 16,  8) (-16, 65)  standard
+  26     196230 (-2,-2) ( 14,-39) (  7,  7)  standard
+  27     194830 (-2,-2) ( 17,-63) (  7,  7)  standard
+  28     193653 (-2, 2) (-11, 13) (-15, 27)  standard
+  29     193522 (-2, 2) (  7,  7) ( 26, 19)  standard
+  30     192581 (-2,-2) (  7,  7) ( 22, 33)  standard
+  31     191042 (-2,-2) ( 16,  8) ( -3, 52)  standard
+  32     188542 (-2, 2) ( 16,  8) (-21, 60)  standard
+  33     187945 (-2, 2) ( 16,  8) (-20, 66)  standard
+  34     187432 (-2,-2) ( 16,  8) (-22, 63)  standard
+  35     186792 (-2, 2) ( 16,  8) (-15, 64)  standard
+  36     185851 ( 2, 2) (-11,-21) ( -8, -3)  standard
+  37     184080 (-2, 2) ( 16,  8) (-14, 63)  standard
+  38     183680 ( 2,-2) (  7,  7) ( 13, 52)  standard
+  39     182992 (-2,-2) ( 19,-21) (  7,  7)  standard
+  40     182273 (-2, 2) (-13,  6) (-19, 25)  standard
+  41     181829 (-2, 2) ( 16,-21) ( 16, 12)  standard
+  42     180092 ( 2, 2) (  7,  7) (-42, 31)  standard
+  43     179946 ( 2,-2) (  7,  7) ( 30, 22)  standard
+  44     177908 (-2,-2) (-13,  6) ( 17, 40)  standard
+  45     177299 (-2,-2) (  4,-54) (  7,  7)  standard
+  46     177163 ( 2, 2) ( 19,-33) (  7,  7)  standard
+  47     176967 ( 2, 2) ( 16,  8) (-23, 65)  standard
+  48     176556 (-2,-2) (  5,-57) (  7,  7)  standard
+  49     175678 (-2, 2) ( 16,  8) (-29, 69)  standard
+  50     174631 ( 2, 2) ( 16,  8) (-28, 70)  standard
+
+--- non-standard states (showing 0 of 0) ---
+none
+>>> STAGE R=100 DONE end=Tue Dec  8 15:43:11 UTC 2026
+=== CAMPAIGN ALL DONE Tue Dec  8 15:43:11 UTC 2026 ===

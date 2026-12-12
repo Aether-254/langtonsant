@@ -1,0 +1,119 @@
+=== attempt 2026-12-10T03:54:19+0800 md5_before=6e2b6452070cd3e093a65ee57253708d EXIT=0 wall=7.44s errors=0 memcap=0 sorryAx=0 verdict=PASS ===
+'LangtonsAnt.S95.seamPhaseCount_eq_visit' does not depend on any axioms
+'LangtonsAnt.S95.seamPhaseCount_eq_layerPhases_length' does not depend on any axioms
+'LangtonsAnt.S95.mem_seamPhases' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S95.seamPhases_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S95.s95_seam_count_additive_over_partition' depends on axioms: [propext]
+'LangtonsAnt.S95.s95_seam_additive_split' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S95.s95_seam_count_exact' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S95.s95_whiteS_seam_eq_bot_up' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S95.s95_seam_count_eq_whiteS_add_upB1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S95.s95_whiteS_seam_le_m' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S95.s95_whiteS_seam_eq_m_iff_botOccupied' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S95.s95_seam_std_highway_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S95.s95_seam_std_highway_attainment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S95.s95_arithmetic_witnesses' does not depend on any axioms
+'LangtonsAnt.S95.s95_seam_unconditional_open' depends on axioms: [propext, Quot.sound]
+
+=== attempt 2026-12-10T03:55:40+0800 md5_before=6e2b6452070cd3e093a65ee57253708d EXIT=0 wall=8.25s errors=0 memcap=0 sorryAx=0 verdict=PASS ===
+'LangtonsAnt.S95.seamPhaseCount_eq_visit' does not depend on any axioms
+'LangtonsAnt.S95.seamPhaseCount_eq_layerPhases_length' does not depend on any axioms
+'LangtonsAnt.S95.mem_seamPhases' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S95.seamPhases_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S95.s95_seam_count_additive_over_partition' depends on axioms: [propext]
+'LangtonsAnt.S95.s95_seam_additive_split' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S95.s95_seam_count_exact' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S95.s95_whiteS_seam_eq_bot_up' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S95.s95_seam_count_eq_whiteS_add_upB1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S95.s95_whiteS_seam_le_m' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S95.s95_whiteS_seam_eq_m_iff_botOccupied' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S95.s95_seam_std_highway_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S95.s95_seam_std_highway_attainment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S95.s95_arithmetic_witnesses' does not depend on any axioms
+'LangtonsAnt.S95.s95_seam_unconditional_open' depends on axioms: [propext, Quot.sound]
+
+=== attempt 2026-12-10T03:56:19+0800 md5_before=6e2b6452070cd3e093a65ee57253708d EXIT=0 wall=7.39s errors=0 memcap=0 sorryAx=0 verdict=PASS ===
+'LangtonsAnt.S95.seamPhaseCount_eq_visit' does not depend on any axioms
+'LangtonsAnt.S95.seamPhaseCount_eq_layerPhases_length' does not depend on any axioms
+'LangtonsAnt.S95.mem_seamPhases' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S95.seamPhases_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S95.s95_seam_count_additive_over_partition' depends on axioms: [propext]
+'LangtonsAnt.S95.s95_seam_additive_split' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S95.s95_seam_count_exact' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S95.s95_whiteS_seam_eq_bot_up' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S95.s95_seam_count_eq_whiteS_add_upB1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S95.s95_whiteS_seam_le_m' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S95.s95_whiteS_seam_eq_m_iff_botOccupied' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S95.s95_seam_std_highway_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S95.s95_seam_std_highway_attainment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S95.s95_arithmetic_witnesses' does not depend on any axioms
+'LangtonsAnt.S95.s95_seam_unconditional_open' depends on axioms: [propext, Quot.sound]
+
+=== attempt 2026-12-10T03:57:03+0800 md5_before=6e2b6452070cd3e093a65ee57253708d EXIT=0 wall=7.18s errors=0 memcap=0 sorryAx=0 verdict=PASS ===
+'LangtonsAnt.S95.seamPhaseCount_eq_visit' does not depend on any axioms
+'LangtonsAnt.S95.seamPhaseCount_eq_layerPhases_length' does not depend on any axioms
+'LangtonsAnt.S95.mem_seamPhases' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S95.seamPhases_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S95.s95_seam_count_additive_over_partition' depends on axioms: [propext]
+'LangtonsAnt.S95.s95_seam_additive_split' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S95.s95_seam_count_exact' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S95.s95_whiteS_seam_eq_bot_up' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S95.s95_seam_count_eq_whiteS_add_upB1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S95.s95_whiteS_seam_le_m' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S95.s95_whiteS_seam_eq_m_iff_botOccupied' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S95.s95_seam_std_highway_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S95.s95_seam_std_highway_attainment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S95.s95_arithmetic_witnesses' does not depend on any axioms
+'LangtonsAnt.S95.s95_seam_unconditional_open' depends on axioms: [propext, Quot.sound]
+
+=== attempt 2026-12-10T03:57:49+0800 md5_before=6e2b6452070cd3e093a65ee57253708d EXIT=0 wall=8.46s errors=0 memcap=0 sorryAx=0 verdict=PASS ===
+'LangtonsAnt.S95.seamPhaseCount_eq_visit' does not depend on any axioms
+'LangtonsAnt.S95.seamPhaseCount_eq_layerPhases_length' does not depend on any axioms
+'LangtonsAnt.S95.mem_seamPhases' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S95.seamPhases_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S95.s95_seam_count_additive_over_partition' depends on axioms: [propext]
+'LangtonsAnt.S95.s95_seam_additive_split' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S95.s95_seam_count_exact' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S95.s95_whiteS_seam_eq_bot_up' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S95.s95_seam_count_eq_whiteS_add_upB1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S95.s95_whiteS_seam_le_m' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S95.s95_whiteS_seam_eq_m_iff_botOccupied' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S95.s95_seam_std_highway_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S95.s95_seam_std_highway_attainment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S95.s95_arithmetic_witnesses' does not depend on any axioms
+'LangtonsAnt.S95.s95_seam_unconditional_open' depends on axioms: [propext, Quot.sound]
+
+=== attempt 2026-12-10T03:58:31+0800 md5_before=6e2b6452070cd3e093a65ee57253708d EXIT=0 wall=7.08s errors=0 memcap=0 sorryAx=0 verdict=PASS ===
+'LangtonsAnt.S95.seamPhaseCount_eq_visit' does not depend on any axioms
+'LangtonsAnt.S95.seamPhaseCount_eq_layerPhases_length' does not depend on any axioms
+'LangtonsAnt.S95.mem_seamPhases' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S95.seamPhases_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S95.s95_seam_count_additive_over_partition' depends on axioms: [propext]
+'LangtonsAnt.S95.s95_seam_additive_split' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S95.s95_seam_count_exact' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S95.s95_whiteS_seam_eq_bot_up' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S95.s95_seam_count_eq_whiteS_add_upB1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S95.s95_whiteS_seam_le_m' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S95.s95_whiteS_seam_eq_m_iff_botOccupied' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S95.s95_seam_std_highway_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S95.s95_seam_std_highway_attainment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S95.s95_arithmetic_witnesses' does not depend on any axioms
+'LangtonsAnt.S95.s95_seam_unconditional_open' depends on axioms: [propext, Quot.sound]
+
+=== attempt 2026-12-10T03:58:52+0800 md5_before=6e2b6452070cd3e093a65ee57253708d EXIT=0 wall=6.58s errors=0 memcap=0 sorryAx=0 verdict=PASS ===
+'LangtonsAnt.S95.seamPhaseCount_eq_visit' does not depend on any axioms
+'LangtonsAnt.S95.seamPhaseCount_eq_layerPhases_length' does not depend on any axioms
+'LangtonsAnt.S95.mem_seamPhases' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S95.seamPhases_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S95.s95_seam_count_additive_over_partition' depends on axioms: [propext]
+'LangtonsAnt.S95.s95_seam_additive_split' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S95.s95_seam_count_exact' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S95.s95_whiteS_seam_eq_bot_up' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S95.s95_seam_count_eq_whiteS_add_upB1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S95.s95_whiteS_seam_le_m' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S95.s95_whiteS_seam_eq_m_iff_botOccupied' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S95.s95_seam_std_highway_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S95.s95_seam_std_highway_attainment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S95.s95_arithmetic_witnesses' does not depend on any axioms
+'LangtonsAnt.S95.s95_seam_unconditional_open' depends on axioms: [propext, Quot.sound]
+

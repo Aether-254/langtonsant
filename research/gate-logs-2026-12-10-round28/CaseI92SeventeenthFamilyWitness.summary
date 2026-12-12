@@ -1,0 +1,26 @@
+FILE=scratch-codex/persist-d/CaseI92SeventeenthFamilyWitness.lean
+ROUND=28 LANE=P7
+MD5_BEFORE=d292fdd7c1393b3c1b6b7ef5522e2f7e
+MD5_AFTER=d292fdd7c1393b3c1b6b7ef5522e2f7e
+MD5_STABLE=yes
+EXIT=0
+WALL_S=1
+ERROR_LINES=0
+WARNING_LINES=0
+CAP_HITS=0
+SORRYAX_IN_LOG=0
+LINES=166
+THEOREMS=9
+PRINT_ROWS=9
+DEF_PROP=0
+GATE_VERDICT=PASS
+--- axiom rows (per declaration) ---
+'LangtonsAnt.CaseI92.case92_E_b1_r1_ht' does not depend on any axioms
+'LangtonsAnt.CaseI92.case92_E_b1_r1_hk' does not depend on any axioms
+'LangtonsAnt.CaseI92.case92_E_b1_r1_h1' does not depend on any axioms
+'LangtonsAnt.CaseI92.case92_E_b1_r1_h2' does not depend on any axioms
+'LangtonsAnt.CaseI92.case92_E_b1_r1_h3' does not depend on any axioms
+'LangtonsAnt.CaseI92.case92_E_b1_r1_hleg' does not depend on any axioms
+'LangtonsAnt.CaseI92.case92_E_b1_r1_concl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.CaseI92.case92_E_b1_r1_inhabited' does not depend on any axioms
+'LangtonsAnt.CaseI92.case92_E_b1_r1_class_witness' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,10 @@
+'LangtonsAnt.Round141.r141_threshold_blank' does not depend on any axioms
+'LangtonsAnt.Round141.r141_threshold_sb' does not depend on any axioms
+'LangtonsAnt.Round141.r141_threshold_tb' does not depend on any axioms
+'LangtonsAnt.Round141.r141_threshold_tbd' does not depend on any axioms
+'LangtonsAnt.Round141.r141_threshold_table_dec_true' does not depend on any axioms
+'LangtonsAnt.Round141.r141_threshold_table_members' depends on axioms: [propext]
+'LangtonsAnt.Round141.r141_threshold_table_cross' depends on axioms: [propext]
+'LangtonsAnt.Round141.r141_monotone_step' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round141.r141_nondecreasing' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round141.r141_threshold_master' depends on axioms: [propext, Quot.sound]

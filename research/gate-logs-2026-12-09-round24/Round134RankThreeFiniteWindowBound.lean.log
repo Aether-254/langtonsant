@@ -1,0 +1,28 @@
+'LangtonsAnt.Round134.undMult_round126_eq' does not depend on any axioms
+'LangtonsAnt.Round134.r134_finwindow_iff_rankcap' does not depend on any axioms
+'LangtonsAnt.Round134.r134_rank_one_cap_three_finite_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Round134.r134_rank_two_cap_three_finite_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Round134.r134_finwindow_antimono' does not depend on any axioms
+'LangtonsAnt.Round134.r134_rank_window_table' does not depend on any axioms
+'LangtonsAnt.Round134.r134_tbBoard_peak_le_three' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round134.r134_tbBoard_rank12_cap_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Round134.r134_window_monotone' does not depend on any axioms
+'LangtonsAnt.Round134.r134_boundary_flip' does not depend on any axioms
+'LangtonsAnt.Round134.r134_witness_tight' does not depend on any axioms
+'LangtonsAnt.Round134.r134_rank_one_inhabitant' does not depend on any axioms
+'LangtonsAnt.Round134.r134_rank_two_inhabitant' does not depend on any axioms
+'LangtonsAnt.Round134.r134_master' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Round134.undMult_round126_eq' does not depend on any axioms
+'LangtonsAnt.Round134.r134_finwindow_iff_rankcap' does not depend on any axioms
+'LangtonsAnt.Round134.r134_rank_one_cap_three_finite_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Round134.r134_rank_two_cap_three_finite_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Round134.r134_finwindow_antimono' does not depend on any axioms
+'LangtonsAnt.Round134.r134_rank_window_table' does not depend on any axioms
+'LangtonsAnt.Round134.r134_tbBoard_peak_le_three' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round134.r134_tbBoard_rank12_cap_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Round134.r134_window_monotone' does not depend on any axioms
+'LangtonsAnt.Round134.r134_boundary_flip' does not depend on any axioms
+'LangtonsAnt.Round134.r134_witness_tight' does not depend on any axioms
+'LangtonsAnt.Round134.r134_rank_one_inhabitant' does not depend on any axioms
+'LangtonsAnt.Round134.r134_rank_two_inhabitant' does not depend on any axioms
+'LangtonsAnt.Round134.r134_master' depends on axioms: [propext, Classical.choice, Quot.sound]

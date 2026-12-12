@@ -1,0 +1,11 @@
+'LangtonsAnt.A297.a297_cutFree_count_L6' depends on axioms: [propext]
+'LangtonsAnt.A297.a297_L6_not_43' depends on axioms: [propext]
+'LangtonsAnt.A297.a297_cutFree_count_L8' depends on axioms: [propext]
+'LangtonsAnt.A297.a297_cutFree_count_L10' depends on axioms: [propext]
+'LangtonsAnt.A297.a297_density_law_three_points' depends on axioms: [propext]
+'LangtonsAnt.A297.a297_density_law_three_points_map' depends on axioms: [propext]
+'LangtonsAnt.A297.a297_C_lower_bound_L10' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A297.a297_C_threshold_achieved_L10' does not depend on any axioms
+'LangtonsAnt.A297.a297_C_threshold_not_below_L10' does not depend on any axioms
+'LangtonsAnt.A297.a297_cutFree_witness_L6' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A297.a297_cutFree_omits_L6' depends on axioms: [propext, Quot.sound]

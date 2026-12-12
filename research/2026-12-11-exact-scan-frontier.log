@@ -1,0 +1,25 @@
+=== PUSHING EXACT C FRONTIER: m=2 all-span (48,52), m=3 all-span (54), span=6 m=2 (60..72) & m=3 (58..66), span=4 m=7 (P<=98) ===
+DONE m=2 P=48 exactSpan=0 spanCap=20 N=11 L=[10,22] nodes=269158964 leaves=7213684 hits=0 time=9.874s
+DONE m=2 P=52 exactSpan=0 spanCap=22 N=12 L=[10,24] nodes=1586875094 leaves=43265053 hits=0 time=54.155s
+DONE m=2 P=60 exactSpan=6 spanCap=6 N=14 L=[10,28] nodes=34933932 leaves=3540 hits=0 time=0.771s
+DONE m=2 P=64 exactSpan=6 spanCap=6 N=15 L=[10,30] nodes=80765026 leaves=5030 hits=0 time=1.801s
+DONE m=2 P=68 exactSpan=6 spanCap=6 N=16 L=[10,32] nodes=185114991 leaves=5922 hits=0 time=4.130s
+DONE m=2 P=72 exactSpan=6 spanCap=6 N=17 L=[10,34] nodes=421102306 leaves=8040 hits=0 time=9.435s
+DONE m=3 P=58 exactSpan=6 spanCap=6 N=13 L=[11,25] nodes=48313983 leaves=9856 hits=0 time=1.132s
+DONE m=3 P=62 exactSpan=6 spanCap=6 N=14 L=[11,27] nodes=118154511 leaves=14470 hits=0 time=2.661s
+DONE m=3 P=66 exactSpan=6 spanCap=6 N=15 L=[11,29] nodes=284442343 leaves=24118 hits=0 time=6.702s
+DONE m=7 P=46 exactSpan=4 spanCap=4 N=8 L=[15,15] nodes=120990 leaves=30 hits=0 time=0.003s
+DONE m=7 P=50 exactSpan=4 spanCap=4 N=9 L=[15,17] nodes=267632 leaves=4 hits=0 time=0.006s
+DONE m=7 P=54 exactSpan=4 spanCap=4 N=10 L=[15,19] nodes=562017 leaves=14 hits=0 time=0.012s
+DONE m=7 P=58 exactSpan=4 spanCap=4 N=11 L=[15,21] nodes=1133302 leaves=0 hits=0 time=0.023s
+DONE m=7 P=62 exactSpan=4 spanCap=4 N=12 L=[15,23] nodes=2210541 leaves=0 hits=0 time=0.044s
+DONE m=7 P=66 exactSpan=4 spanCap=4 N=13 L=[15,25] nodes=4182062 leaves=0 hits=0 time=0.085s
+DONE m=7 P=70 exactSpan=4 spanCap=4 N=14 L=[15,27] nodes=7683898 leaves=0 hits=0 time=0.162s
+DONE m=7 P=74 exactSpan=4 spanCap=4 N=15 L=[15,29] nodes=13708961 leaves=0 hits=0 time=0.279s
+DONE m=7 P=78 exactSpan=4 spanCap=4 N=16 L=[15,31] nodes=23823802 leaves=0 hits=0 time=0.483s
+DONE m=7 P=82 exactSpan=4 spanCap=4 N=17 L=[15,33] nodes=40361153 leaves=0 hits=0 time=0.845s
+DONE m=7 P=86 exactSpan=4 spanCap=4 N=18 L=[15,35] nodes=66896489 leaves=0 hits=0 time=1.414s
+DONE m=7 P=90 exactSpan=4 spanCap=4 N=19 L=[15,37] nodes=108842427 leaves=0 hits=0 time=2.373s
+DONE m=7 P=94 exactSpan=4 spanCap=4 N=20 L=[15,39] nodes=174332966 leaves=0 hits=0 time=3.649s
+DONE m=7 P=98 exactSpan=4 spanCap=4 N=21 L=[15,41] nodes=275938379 leaves=0 hits=0 time=5.776s
+DONE m=3 P=54 exactSpan=0 spanCap=20 N=12 L=[11,23] nodes=3488994576 leaves=64040320 hits=0 time=112.087s

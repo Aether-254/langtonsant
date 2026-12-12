@@ -1,0 +1,18 @@
+=== Round136RankOneUnconditional (scratch-codex/persist-c) ===
+md5_before=f54082e734746f12f5a6934f3b6d5aec md5_after=f54082e734746f12f5a6934f3b6d5aec stable=yes
+EXIT=0 wall=5s lines=346
+errors=0 memcap=0
+forbidden_source=1
+--- #print axioms ---
+'LangtonsAnt.Round136.r136_rank_zero_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Round136.r136_rank_one_envelope_of_revisit_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Round136.r136_rank_one_envelope_of_small_horizon' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Round136.r136_rank_one_envelope_of_two_regimes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Round136.r136_rank_one_dichotomy_implies_regimes' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Round136.r136_rank_one_envelope_dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Round136.r136_rank_one_counterexample_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Round136.r136_rank_one_envelope_of_global_revisit_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Round136.r136_rank_zero_witness' does not depend on any axioms
+'LangtonsAnt.Round136.r136_rank_one_witness' does not depend on any axioms
+'LangtonsAnt.Round136.r136_envelope_nonvacuous' does not depend on any axioms
+'LangtonsAnt.Round136.r136_rank_one_master' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,27 @@
+'LangtonsAnt.A295.cutFreeBelow_five_iff_cutFree' does not depend on any axioms
+'LangtonsAnt.A295.cutFreeBelow_mono' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A295.cf10_1_cutFreeBelow_five' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A295.not_cutFreeBelow_six_cf10_1' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A295.cutFreeBelow_reverse_mono_fails' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A295.halfWidth_suffBlock' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A295.noCutBelow_of_ne_halfWidth' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A295.n10CutOneWitness_halfWidth' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A295.noCutBelow_six_n10CutOneWitness' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A295.not_noCutBelow_five_n10CutOneWitness' does not depend on any axioms
+'LangtonsAnt.A295.noCutBelow_not_monotone_witness' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A295.noCutBelow_mono_fails' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A295.cutFreeBelow_implies_noCutBelow' does not depend on any axioms
+'LangtonsAnt.A295.cutFree_implies_noCutBelow_five_agree' does not depend on any axioms
+'LangtonsAnt.A295.prefix_one_matched_n10CutOneWitness' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A295.not_cutFreeBelow_five_n10CutOneWitness' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A295.not_cutFreeBelow_six_n10CutOneWitness' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A295.cutFreeBelow_iff_noCutBelow_succ_fails' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A295.noCutBelow_not_implies_cutFreeBelow' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A295.allEightCutFree10_length_census' does not depend on any axioms
+'LangtonsAnt.A295.allEightCutFree10_nodup_census' does not depend on any axioms
+'LangtonsAnt.A295.allEightCutFree10_cutfree_count' does not depend on any axioms
+'LangtonsAnt.A295.allEightCutFree10_cutfree_count_eq_length' does not depend on any axioms
+'LangtonsAnt.A295.allEightCutFree10_census_master' does not depend on any axioms
+'LangtonsAnt.A295.exists_cutFreeBelow_five' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A295.exists_noCutBelow_six' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.A295.exists_cutAtM_five_one' does not depend on any axioms

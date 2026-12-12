@@ -1,0 +1,33 @@
+FILE=scratch-codex/persist-b/S102BotOccupiedArcWordDecision.lean
+ROUND=29 LANE=P3
+MD5_BEFORE=e82d1d1272e061ab022bb0f8ff22ea10
+MD5_AFTER=e82d1d1272e061ab022bb0f8ff22ea10
+MD5_STABLE=yes
+EXIT=0
+WALL_S=7
+ERROR_LINES=0
+WARNING_LINES=0
+CAP_HITS=0
+SORRYAX_IN_LOG=0
+LINES=294
+THEOREMS=12
+PRINT_ROWS=12
+PRIVATE=0
+DEF_PROP=1
+GATE_VERDICT=PASS_PARTIAL
+GATE_TOOL=manual-by-lead
+DEF_PROP_NAMES=s102_decides (:150, parameterised `def ... : Prop`, LABELLED in-file as "not a theorem"; lane report claimed "0 def : Prop" -- MIS-REPORT)
+NOTE=Lead re-run at 08:1x. 3 rewrites: unfold s102_decides; s102_botPhaseCount_eq_layerPhases_length; S43.botOccupied_iff_botPhases_eq_m. Definitions verified free of wordPos/wordTrace/upDepartures (awk over all defs) => genuinely bit-indexed: s102_dir = inDir recursion, s102_layerAt = running layerDelta sum. Bridge lemmas are inductions, so the LHS is bit data and the simulation enters only in proofs. CONDITIONAL on ConsistentWord, 0<m, wordDrift = diagDrift m (disclosed by the lane). CEILING: does not decide BotOccupied on arbitrary consistent words; headings (inDir/outDir) are still the trajectory recursion, only POSITIONS are eliminated.
+--- axiom rows ---
+'LangtonsAnt.S102.s102_dir_eq_inDir' does not depend on any axioms
+'LangtonsAnt.S102.s102_outDir_eq_outDir' does not depend on any axioms
+'LangtonsAnt.S102.s102_layerAt_eq_layer_wordPos' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S102.s102_arcMult_eq_map' does not depend on any axioms
+'LangtonsAnt.S102.s102_botPhaseCount_eq_filter_length' does not depend on any axioms
+'LangtonsAnt.S102.filter_map_length' depends on axioms: [propext]
+'LangtonsAnt.S102.s102_botLayer_eq_botLayer' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S102.s102_botPhaseCount_eq_layerPhases_length' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.S102.s102_decides_iff_botOccupied' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S102.s102_stdHighway_botOccupied' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S102.s102_stdHighway_decides' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S102.s102_stdHighway_upDepartures' depends on axioms: [propext, Classical.choice, Quot.sound]

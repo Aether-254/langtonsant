@@ -1,0 +1,31 @@
+'LangtonsAnt.Structural91.Eres91_9' does not depend on any axioms
+'LangtonsAnt.Structural91.Wres91_9' does not depend on any axioms
+'LangtonsAnt.Structural91.F91_9' does not depend on any axioms
+'LangtonsAnt.Structural91.S91_9' does not depend on any axioms
+'LangtonsAnt.Structural91.X91_9' does not depend on any axioms
+'LangtonsAnt.Structural91.b_odd_of_mod14_9' depends on axioms: [propext]
+'LangtonsAnt.Structural91.b_not_seven_of_mod14_9' depends on axioms: [propext]
+'LangtonsAnt.Structural91.F91_9_E' does not depend on any axioms
+'LangtonsAnt.Structural91.F91_9_1' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural91.F91_9_7' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural91.F91_9_9' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural91.F91_9_11' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural91.F91_9_13' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural91.eres91_9_to_wres91_9_of_ne_eonly' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural91.eres91_9_not_boundary' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural91.shift_add_9' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Structural91.shift_sub_9' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Structural91.shift_add_9_v' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Structural91.shift_sub_9_v' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Structural91.X91_9_cap_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Structural91.root_mem91_9' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural91.north_black_not_residue_boundary_9' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural91.south_white_not_residue_boundary_9' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural91.south_black_east_not_wrap_9' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Structural91.closure91_9' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Structural91.recurrence91_9' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Structural91.no_drift_of_depth91_9' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Structural91.lower_half_r7_odd_band_nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Structural91.fiftythree_twentythree_depth_onehundredtwenty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

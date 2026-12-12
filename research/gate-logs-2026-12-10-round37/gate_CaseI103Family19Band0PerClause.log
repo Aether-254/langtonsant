@@ -1,0 +1,59 @@
+10
+10
+20
+'LangtonsAnt.CaseI103.a103_spec' does not depend on any axioms
+'LangtonsAnt.CaseI103.b103_spec' does not depend on any axioms
+'LangtonsAnt.CaseI103.cap103_spec' does not depend on any axioms
+'LangtonsAnt.CaseI103.m103_4' does not depend on any axioms
+'LangtonsAnt.CaseI103.m103_5' does not depend on any axioms
+'LangtonsAnt.CaseI103.ci103_band0W_count_eq' does not depend on any axioms
+'LangtonsAnt.CaseI103.ci103_band0S_count_eq' does not depend on any axioms
+'LangtonsAnt.CaseI103.ci103_band0_count_measured_eq' does not depend on any axioms
+'LangtonsAnt.CaseI103.ci103_band1_count_eq' does not depend on any axioms
+'LangtonsAnt.CaseI103.ci103_band2_count_eq' does not depend on any axioms
+'LangtonsAnt.CaseI103.ci103_band3_count_eq' does not depend on any axioms
+'LangtonsAnt.CaseI103.ci103_partition_total_measured' does not depend on any axioms
+'LangtonsAnt.CaseI103.ci103_clauseW_b0_A_t5' does not depend on any axioms
+'LangtonsAnt.CaseI103.ci103_clauseW_b0_r1_t5' does not depend on any axioms
+'LangtonsAnt.CaseI103.ci103_clauseW_b0_r2_t5' does not depend on any axioms
+'LangtonsAnt.CaseI103.ci103_clauseW_b0_r3_t5' does not depend on any axioms
+'LangtonsAnt.CaseI103.ci103_clauseW_b0_r4_t5' does not depend on any axioms
+'LangtonsAnt.CaseI103.ci103_clauseW_b0_r5_t5' does not depend on any axioms
+'LangtonsAnt.CaseI103.ci103_clauseW_b0_r6_t5' does not depend on any axioms
+'LangtonsAnt.CaseI103.ci103_clauseW_b0_r7_t5' does not depend on any axioms
+'LangtonsAnt.CaseI103.ci103_clauseW_b0_r8_t5' does not depend on any axioms
+'LangtonsAnt.CaseI103.ci103_clauseW_b0_r9_t5' does not depend on any axioms
+'LangtonsAnt.CaseI103.ci103_clauseS_b0_A_t5' does not depend on any axioms
+'LangtonsAnt.CaseI103.ci103_clauseS_b0_r1_t5' does not depend on any axioms
+'LangtonsAnt.CaseI103.ci103_clauseS_b0_r2_t5' does not depend on any axioms
+'LangtonsAnt.CaseI103.ci103_clauseS_b0_r3_t5' does not depend on any axioms
+'LangtonsAnt.CaseI103.ci103_clauseS_b0_r4_t5' does not depend on any axioms
+'LangtonsAnt.CaseI103.ci103_clauseS_b0_r5_t5' does not depend on any axioms
+'LangtonsAnt.CaseI103.ci103_clauseS_b0_r6_t5' does not depend on any axioms
+'LangtonsAnt.CaseI103.ci103_clauseS_b0_r7_t5' does not depend on any axioms
+'LangtonsAnt.CaseI103.ci103_clauseS_b0_r8_t5' does not depend on any axioms
+'LangtonsAnt.CaseI103.ci103_clauseS_b0_r9_t5' does not depend on any axioms
+'LangtonsAnt.CaseI103.ci103_clauseW_b0_A_t4' does not depend on any axioms
+'LangtonsAnt.CaseI103.ci103_clauseW_b0_r1_t4' does not depend on any axioms
+'LangtonsAnt.CaseI103.ci103_clauseW_b0_r2_t4' does not depend on any axioms
+'LangtonsAnt.CaseI103.ci103_clauseW_b0_r3_t4' does not depend on any axioms
+'LangtonsAnt.CaseI103.ci103_clauseW_b0_r4_t4' does not depend on any axioms
+'LangtonsAnt.CaseI103.ci103_clauseW_b0_r5_t4' does not depend on any axioms
+'LangtonsAnt.CaseI103.ci103_clauseW_b0_r6_t4' does not depend on any axioms
+'LangtonsAnt.CaseI103.ci103_clauseW_b0_r7_t4' does not depend on any axioms
+'LangtonsAnt.CaseI103.ci103_clauseW_b0_r8_t4' does not depend on any axioms
+'LangtonsAnt.CaseI103.ci103_clauseW_b0_r9_t4' does not depend on any axioms
+'LangtonsAnt.CaseI103.ci103_clauseS_b0_A_t4' does not depend on any axioms
+'LangtonsAnt.CaseI103.ci103_clauseS_b0_r1_t4' does not depend on any axioms
+'LangtonsAnt.CaseI103.ci103_clauseS_b0_r2_t4' does not depend on any axioms
+'LangtonsAnt.CaseI103.ci103_clauseS_b0_r3_t4' does not depend on any axioms
+'LangtonsAnt.CaseI103.ci103_clauseS_b0_r4_t4' does not depend on any axioms
+'LangtonsAnt.CaseI103.ci103_clauseS_b0_r5_t4' does not depend on any axioms
+'LangtonsAnt.CaseI103.ci103_clauseS_b0_r6_t4' does not depend on any axioms
+'LangtonsAnt.CaseI103.ci103_clauseS_b0_r7_t4' does not depend on any axioms
+'LangtonsAnt.CaseI103.ci103_clauseS_b0_r8_t4' does not depend on any axioms
+'LangtonsAnt.CaseI103.ci103_clauseS_b0_r9_t4' does not depend on any axioms
+'LangtonsAnt.CaseI103.ci103_band0_all_hold_5' depends on axioms: [propext]
+'LangtonsAnt.CaseI103.ci103_family_identity_from_source' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.CaseI103.ci103_source_params_in_ladder' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.CaseI103.ci103_enters_no_ledger' depends on axioms: [propext]

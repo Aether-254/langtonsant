@@ -1,0 +1,3 @@
+'LangtonsAnt.S88.s88_residual_gap_three_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S88.s88_seam_refuted_stdHighway' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S88.s88_stdHighway_consistent_witness' depends on axioms: [propext, Classical.choice, Quot.sound]

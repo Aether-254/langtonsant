@@ -1,0 +1,9 @@
+=== LEAD GATE round22 CaseI84SixteenthFamilyPrefix.lean (scratch-codex/persist-d) ===
+EXIT=0 wall=17s mem_errors=0 errors=0 sorryAx=0
+print_targets=10 axiomfree=3
+      1 depends on axioms: [propext]
+      3 depends on axioms: [propext, Classical.choice, Quot.sound]
+      3 depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.CaseI84.pred84_clause_count' does not depend on any axioms
+'LangtonsAnt.CaseI84.a84_spec' does not depend on any axioms
+'LangtonsAnt.CaseI84.b84_spec' does not depend on any axioms

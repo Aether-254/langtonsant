@@ -1,0 +1,7 @@
+'LangtonsAnt.BP133.stableRank_odd_iff_black_133' does not depend on any axioms
+'LangtonsAnt.BP133.stableRank_even_iff_white_133' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.BP133.north_on_B3_white_133' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BP133.s0_black_descent_dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BP133.s0_white_excursion_8step_contra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BP133.stdHighwaySE_witness_133' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BP133.bp133_arithmetic_witnesses' does not depend on any axioms

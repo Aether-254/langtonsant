@@ -1,0 +1,11 @@
+'LangtonsAnt.B146.window_step' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.B146.b146_window_step_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.B146.b146_window_induction' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.B146.b146_std_window_k3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.B146.b146_std_window_k3_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.B146.b146_std_window_k5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.B146.b146_std_window_k5_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.B146.b146_std_highway_unbounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.B146.b146_std_highway_unbounded_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.B146.b146_induction_needs_legality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.B146.b146_full_lower_bound_open_unfold' does not depend on any axioms

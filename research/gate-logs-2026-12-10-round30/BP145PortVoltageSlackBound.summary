@@ -1,0 +1,10 @@
+FILE=BP145PortVoltageSlackBound.lean ROUND=31 LANE=P5 GATE_TOOL=manual-by-lead
+EXIT=0 lines=287 targets=10 printed=10 zero_axiom=3 err=0 warn=0 memcap=0 sorryAx=0 ofReduceBool=0 choice=0 private=0
+MD5=11eebb38a0b119d2660ed49c192f2ddc (before == after)
+VERDICT=PASS, and it CORRECTS THE LEAD'S BRIEF. The brief asked for bp143_Q w (N+1) = bp143_Q w N + (if w N then -2 else 0).
+That is false: from bp144_Q_eq_popcount, Q = N - 2p, and p increments by 1 on black, so the kernel law is
+  bp145_Q_step : bp143_Q w (N+1) = bp143_Q w N + (if w N then -1 else +1)
+and the requested form is refuted as a theorem (bp145_Q_step_requested_form_false) with the all-white N = 1 witness.
+Also proved: |Q| <= N; exact slack N - |Q| = 2*min(p, N-p); off-extremes slack >= 2.
+NOT LICENSED: any revival of Front B' (still retired), any o(N) port-voltage bound. The slack is a re-encoding
+of the popcount, not new information.

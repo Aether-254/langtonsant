@@ -1,0 +1,9 @@
+'LangtonsAnt.CaseI94.case94_W_b2_A_ht' does not depend on any axioms
+'LangtonsAnt.CaseI94.case94_W_b2_A_hk' does not depend on any axioms
+'LangtonsAnt.CaseI94.case94_W_b2_A_h1' does not depend on any axioms
+'LangtonsAnt.CaseI94.case94_W_b2_A_h2' does not depend on any axioms
+'LangtonsAnt.CaseI94.case94_W_b2_A_h3' does not depend on any axioms
+'LangtonsAnt.CaseI94.case94_W_b2_A_hleg' does not depend on any axioms
+'LangtonsAnt.CaseI94.case94_W_b2_A_concl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.CaseI94.case94_W_b2_A_inhabited' does not depend on any axioms
+'LangtonsAnt.CaseI94.case94_W_b2_A_class_witness' depends on axioms: [propext, Classical.choice, Quot.sound]

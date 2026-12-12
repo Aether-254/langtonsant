@@ -1,0 +1,149 @@
+AST_AUDIT: tokens=('subprocess', 'socket', 'urllib', 'requests', 'shutil') sanctioned=1 outside=0 detail={'subprocess': [(1381, 'subprocess.run', 'gate_one')]}
+AST_AUDIT_OK=yes sanctioned=1 outside=0
+SELFTEST_ENCODES_ARTIFACT=0
+REGRESSION_CASES: S102=defs_prop:s102_decides unprinted:s102_decides | S98=defs_prop:BotFluxOccupied unprinted:BotFluxOccupied
+SELFTEST_PASS=50/44  (positive=50/50 negative=44/44 total=94)
+SELFTEST_COUNTS=positive=50 negative=44 total=94 failed=0
+LEAN_PATH=/root/langtonsant/.lake/build/lib/lean:/root/langtonsant/scratch-codex/audit-v21/build:/root/langtonsant/scratch-codex/persist-a-width:/root/langtonsant/scratch-codex/persist-b:/root/langtonsant/scratch-codex/persist-bprime:/root/langtonsant/scratch-codex/persist-c:/root/langtonsant/scratch-codex/persist-d
+ARCHIVE=/tmp/lead_gate30
+
+--- gate scratch-codex/persist-b/S96PrunerSurvivorCompleteness.lean
+    EXIT=0 errors=0 warnings=0 memcap=0 SORRYAX_IN_LOG=0 printed=7/7 defs_prop=0/2 PRIVATE_DECLS=0 UNPRINTED=2 verdict=PASS_PARTIAL
+    MODULE_VERDICT=S96PrunerSurvivorCompleteness PASS_PARTIAL
+    reason: UNPRINTED def:Prop=2 (open obligation with no axiom row): s96_no_consistent_word_24, s96_survivorComplete_24
+
+--- gate scratch-codex/persist-b/S97RankParityBPlusTwoFour.lean
+    EXIT=0 errors=0 warnings=0 memcap=0 SORRYAX_IN_LOG=0 printed=11/12 defs_prop=1/1 PRIVATE_DECLS=1 UNPRINTED=1 verdict=REJECTED_PRIVATE_DECL
+    MODULE_VERDICT=S97RankParityBPlusTwoFour REJECTED_PRIVATE_DECL
+    reason: PRIVATE_DECLS=1: a private declaration is addressable only INSIDE its own module (measured: #print axioms <source name> prints '_private.<Module>.0.<Name>' there, while the mangled spelling, the guillemet spelling and every import-time reference fail with unknownIdentifier); therefore it cannot be re-audited from ANY other module, and a coverage figure that counts it as audited is inflated: en_gate_black
+    reason: UNPRINTED theorems=1: en_gate_black
+
+--- gate scratch-codex/persist-b/S98BotOccupiedWordCharacterization.lean
+    EXIT=0 errors=0 warnings=0 memcap=0 SORRYAX_IN_LOG=0 printed=11/15 defs_prop=0/1 PRIVATE_DECLS=4 UNPRINTED=5 verdict=REJECTED_PRIVATE_DECL
+    MODULE_VERDICT=S98BotOccupiedWordCharacterization REJECTED_PRIVATE_DECL
+    reason: PRIVATE_DECLS=4: a private declaration is addressable only INSIDE its own module (measured: #print axioms <source name> prints '_private.<Module>.0.<Name>' there, while the mangled spelling, the guillemet spelling and every import-time reference fail with unknownIdentifier); therefore it cannot be re-audited from ANY other module, and a coverage figure that counts it as audited is inflated: downDepartures_even_layer_split, filter_or_length_of_disjoint, inDir_vertical_of_even_layer, outDir_down_iff_on_even
+    reason: UNPRINTED theorems=4: downDepartures_even_layer_split, filter_or_length_of_disjoint, inDir_vertical_of_even_layer, outDir_down_iff_on_even
+    reason: UNPRINTED def:Prop=1 (open obligation with no axiom row): BotFluxOccupied
+
+--- gate scratch-codex/persist-b/S99StaircaseNetXWitness.lean
+    EXIT=0 errors=0 warnings=0 memcap=0 SORRYAX_IN_LOG=0 printed=16/16 defs_prop=0/0 PRIVATE_DECLS=0 UNPRINTED=0 verdict=PASS
+    MODULE_VERDICT=S99StaircaseNetXWitness PASS
+
+--- gate scratch-codex/persist-a-width/A295CutFreenessWidthStructure.lean
+    EXIT=0 errors=0 warnings=0 memcap=0 SORRYAX_IN_LOG=0 printed=27/27 defs_prop=0/1 PRIVATE_DECLS=0 UNPRINTED=1 verdict=PASS_PARTIAL
+    MODULE_VERDICT=A295CutFreenessWidthStructure PASS_PARTIAL
+    reason: UNPRINTED def:Prop=1 (open obligation with no axiom row): CutFreeBelow
+
+--- gate scratch-codex/persist-a-width/A296CutFreeSurvivorType.lean
+    EXIT=0 errors=0 warnings=0 memcap=0 SORRYAX_IN_LOG=0 printed=17/17 defs_prop=1/1 PRIVATE_DECLS=0 UNPRINTED=0 verdict=PASS
+    MODULE_VERDICT=A296CutFreeSurvivorType PASS
+
+--- gate scratch-codex/persist-c/Round138RankOneEvenSeparationGate.lean
+    EXIT=0 errors=0 warnings=0 memcap=0 SORRYAX_IN_LOG=0 printed=15/15 defs_prop=0/2 PRIVATE_DECLS=0 UNPRINTED=2 verdict=PASS_PARTIAL
+    MODULE_VERDICT=Round138RankOneEvenSeparationGate PASS_PARTIAL
+    reason: UNPRINTED def:Prop=2 (open obligation with no axiom row): EvenSep, ThirdTraversal
+
+--- gate scratch-codex/persist-d/CaseI92SeventeenthFamilyWitness.lean
+    EXIT=0 errors=0 warnings=0 memcap=0 SORRYAX_IN_LOG=0 printed=9/9 defs_prop=0/0 PRIVATE_DECLS=0 UNPRINTED=0 verdict=PASS
+    MODULE_VERDICT=CaseI92SeventeenthFamilyWitness PASS
+
+--- gate scratch-codex/persist-d/CaseI93SecondFamilyWitness.lean
+    EXIT=0 errors=0 warnings=0 memcap=0 SORRYAX_IN_LOG=0 printed=9/9 defs_prop=0/0 PRIVATE_DECLS=0 UNPRINTED=0 verdict=PASS
+    MODULE_VERDICT=CaseI93SecondFamilyWitness PASS
+
+--- gate scratch-codex/persist-bprime/BP143NonMonotonePortQuantity.lean
+    EXIT=0 errors=0 warnings=0 memcap=0 SORRYAX_IN_LOG=0 printed=16/16 defs_prop=0/0 PRIVATE_DECLS=0 UNPRINTED=0 verdict=PASS
+    MODULE_VERDICT=BP143NonMonotonePortQuantity PASS
+
+--- gate scratch-codex/persist-b/S100FinalHeadingCountDetermined.lean
+    EXIT=0 errors=0 warnings=0 memcap=0 SORRYAX_IN_LOG=0 printed=19/19 defs_prop=0/0 PRIVATE_DECLS=0 UNPRINTED=0 verdict=PASS
+    MODULE_VERDICT=S100FinalHeadingCountDetermined PASS
+
+--- gate scratch-codex/persist-b/S101SurvivorCountStratification.lean
+    EXIT=0 errors=0 warnings=0 memcap=0 SORRYAX_IN_LOG=0 printed=72/72 defs_prop=0/0 PRIVATE_DECLS=0 UNPRINTED=0 verdict=PASS
+    MODULE_VERDICT=S101SurvivorCountStratification PASS
+
+--- gate scratch-codex/persist-b/S102BotOccupiedArcWordDecision.lean
+    EXIT=0 errors=0 warnings=0 memcap=0 SORRYAX_IN_LOG=0 printed=12/12 defs_prop=0/1 PRIVATE_DECLS=0 UNPRINTED=1 verdict=PASS_PARTIAL
+    MODULE_VERDICT=S102BotOccupiedArcWordDecision PASS_PARTIAL
+    reason: UNPRINTED def:Prop=1 (open obligation with no axiom row): s102_decides
+
+--- gate scratch-codex/persist-b/S103BotLayerFluxWitness.lean
+    EXIT=-1 errors=0 warnings=0 memcap=0 SORRYAX_IN_LOG=0 printed=0/0 defs_prop=0/0 PRIVATE_DECLS=0 UNPRINTED=0 verdict=MISSING
+    MODULE_VERDICT=S103BotLayerFluxWitness MISSING
+    reason: MISSING: source file does not exist -- not a FAIL, and not evidence for anything (round-30 rule; round 29 called this FAIL)
+
+--- gate scratch-codex/persist-b/S104SubwordTransport.lean
+    EXIT=-1 errors=0 warnings=0 memcap=0 SORRYAX_IN_LOG=0 printed=0/0 defs_prop=0/0 PRIVATE_DECLS=0 UNPRINTED=0 verdict=MISSING
+    MODULE_VERDICT=S104SubwordTransport MISSING
+    reason: MISSING: source file does not exist -- not a FAIL, and not evidence for anything (round-30 rule; round 29 called this FAIL)
+
+--- gate scratch-codex/persist-b/S105ResidualFluxBudget.lean
+    EXIT=-1 errors=0 warnings=0 memcap=0 SORRYAX_IN_LOG=0 printed=0/0 defs_prop=0/0 PRIVATE_DECLS=0 UNPRINTED=0 verdict=MISSING
+    MODULE_VERDICT=S105ResidualFluxBudget MISSING
+    reason: MISSING: source file does not exist -- not a FAIL, and not evidence for anything (round-30 rule; round 29 called this FAIL)
+
+--- gate scratch-codex/persist-bprime/BP144NonMonotoneMonotoneGap.lean
+    EXIT=-1 errors=0 warnings=0 memcap=0 SORRYAX_IN_LOG=0 printed=0/0 defs_prop=0/0 PRIVATE_DECLS=0 UNPRINTED=0 verdict=MISSING
+    MODULE_VERDICT=BP144NonMonotoneMonotoneGap MISSING
+    reason: MISSING: source file does not exist -- not a FAIL, and not evidence for anything (round-30 rule; round 29 called this FAIL)
+
+--- gate scratch-codex/persist-a-width/A297CutFreeRankDefect.lean
+    EXIT=-1 errors=0 warnings=0 memcap=0 SORRYAX_IN_LOG=0 printed=0/0 defs_prop=0/0 PRIVATE_DECLS=0 UNPRINTED=0 verdict=MISSING
+    MODULE_VERDICT=A297CutFreeRankDefect MISSING
+    reason: MISSING: source file does not exist -- not a FAIL, and not evidence for anything (round-30 rule; round 29 called this FAIL)
+
+--- gate scratch-codex/persist-c/Round140RankOneOddSeparationGate.lean
+    EXIT=-1 errors=0 warnings=0 memcap=0 SORRYAX_IN_LOG=0 printed=0/0 defs_prop=0/0 PRIVATE_DECLS=0 UNPRINTED=0 verdict=MISSING
+    MODULE_VERDICT=Round140RankOneOddSeparationGate MISSING
+    reason: MISSING: source file does not exist -- not a FAIL, and not evidence for anything (round-30 rule; round 29 called this FAIL)
+
+#file	md5_before	md5_after	exit	errors	printed/total	defs_prop/sorryAx	private	verdict
+scratch-codex/persist-b/S96PrunerSurvivorCompleteness.lean	8314909dab0b83283cfeca76a019c0a1	8314909dab0b83283cfeca76a019c0a1	0	0	7/7	0/2	0	MODULE_VERDICT=PASS_PARTIAL
+scratch-codex/persist-b/S97RankParityBPlusTwoFour.lean	8c376cb80b16b3b68c4ec1919ff483e4	8c376cb80b16b3b68c4ec1919ff483e4	0	0	11/12	1/1	1	MODULE_VERDICT=REJECTED_PRIVATE_DECL
+scratch-codex/persist-b/S98BotOccupiedWordCharacterization.lean	7e96c129945de0cc59ece830eaa2ed62	7e96c129945de0cc59ece830eaa2ed62	0	0	11/15	0/1	4	MODULE_VERDICT=REJECTED_PRIVATE_DECL
+scratch-codex/persist-b/S99StaircaseNetXWitness.lean	c34a273668d79d121ce4b1265c1095ca	c34a273668d79d121ce4b1265c1095ca	0	0	16/16	0/0	0	MODULE_VERDICT=PASS
+scratch-codex/persist-a-width/A295CutFreenessWidthStructure.lean	021b511a6a990051ff0bd933812ce92f	021b511a6a990051ff0bd933812ce92f	0	0	27/27	0/1	0	MODULE_VERDICT=PASS_PARTIAL
+scratch-codex/persist-a-width/A296CutFreeSurvivorType.lean	356e00e71652c7ccdeda48055456dcdb	356e00e71652c7ccdeda48055456dcdb	0	0	17/17	1/1	0	MODULE_VERDICT=PASS
+scratch-codex/persist-c/Round138RankOneEvenSeparationGate.lean	c2230479200d46c5c97b1ed9d08189fc	c2230479200d46c5c97b1ed9d08189fc	0	0	15/15	0/2	0	MODULE_VERDICT=PASS_PARTIAL
+scratch-codex/persist-d/CaseI92SeventeenthFamilyWitness.lean	d292fdd7c1393b3c1b6b7ef5522e2f7e	d292fdd7c1393b3c1b6b7ef5522e2f7e	0	0	9/9	0/0	0	MODULE_VERDICT=PASS
+scratch-codex/persist-d/CaseI93SecondFamilyWitness.lean	a0959dd611eaca3aaa8032b4d6faf615	a0959dd611eaca3aaa8032b4d6faf615	0	0	9/9	0/0	0	MODULE_VERDICT=PASS
+scratch-codex/persist-bprime/BP143NonMonotonePortQuantity.lean	8b0d5cd104f6a27571ca6ace470e06ff	8b0d5cd104f6a27571ca6ace470e06ff	0	0	16/16	0/0	0	MODULE_VERDICT=PASS
+scratch-codex/persist-b/S100FinalHeadingCountDetermined.lean	4cf0c1270fbe8dd0d05249976296bd69	4cf0c1270fbe8dd0d05249976296bd69	0	0	19/19	0/0	0	MODULE_VERDICT=PASS
+scratch-codex/persist-b/S101SurvivorCountStratification.lean	cf9de8db3dee4d9c566e0e3bcb027a11	cf9de8db3dee4d9c566e0e3bcb027a11	0	0	72/72	0/0	0	MODULE_VERDICT=PASS
+scratch-codex/persist-b/S102BotOccupiedArcWordDecision.lean	e82d1d1272e061ab022bb0f8ff22ea10	e82d1d1272e061ab022bb0f8ff22ea10	0	0	12/12	0/1	0	MODULE_VERDICT=PASS_PARTIAL
+scratch-codex/persist-b/S103BotLayerFluxWitness.lean	-	-	-1	0	0/0	0/0	0	MODULE_VERDICT=MISSING
+scratch-codex/persist-b/S104SubwordTransport.lean	-	-	-1	0	0/0	0/0	0	MODULE_VERDICT=MISSING
+scratch-codex/persist-b/S105ResidualFluxBudget.lean	-	-	-1	0	0/0	0/0	0	MODULE_VERDICT=MISSING
+scratch-codex/persist-bprime/BP144NonMonotoneMonotoneGap.lean	-	-	-1	0	0/0	0/0	0	MODULE_VERDICT=MISSING
+scratch-codex/persist-a-width/A297CutFreeRankDefect.lean	-	-	-1	0	0/0	0/0	0	MODULE_VERDICT=MISSING
+scratch-codex/persist-c/Round140RankOneOddSeparationGate.lean	-	-	-1	0	0/0	0/0	0	MODULE_VERDICT=MISSING
+MODULE_VERDICT=S96PrunerSurvivorCompleteness PASS_PARTIAL
+MODULE_VERDICT=S97RankParityBPlusTwoFour REJECTED_PRIVATE_DECL
+MODULE_VERDICT=S98BotOccupiedWordCharacterization REJECTED_PRIVATE_DECL
+MODULE_VERDICT=S99StaircaseNetXWitness PASS
+MODULE_VERDICT=A295CutFreenessWidthStructure PASS_PARTIAL
+MODULE_VERDICT=A296CutFreeSurvivorType PASS
+MODULE_VERDICT=Round138RankOneEvenSeparationGate PASS_PARTIAL
+MODULE_VERDICT=CaseI92SeventeenthFamilyWitness PASS
+MODULE_VERDICT=CaseI93SecondFamilyWitness PASS
+MODULE_VERDICT=BP143NonMonotonePortQuantity PASS
+MODULE_VERDICT=S100FinalHeadingCountDetermined PASS
+MODULE_VERDICT=S101SurvivorCountStratification PASS
+MODULE_VERDICT=S102BotOccupiedArcWordDecision PASS_PARTIAL
+MODULE_VERDICT=S103BotLayerFluxWitness MISSING
+MODULE_VERDICT=S104SubwordTransport MISSING
+MODULE_VERDICT=S105ResidualFluxBudget MISSING
+MODULE_VERDICT=BP144NonMonotoneMonotoneGap MISSING
+MODULE_VERDICT=A297CutFreeRankDefect MISSING
+MODULE_VERDICT=Round140RankOneOddSeparationGate MISSING
+AGGREGATE_PARTITION: all_pass=7 partial=4 rejected=2 failed=0 missing=6
+MISSING=6 (file does not exist: not a FAIL, and not evidence)
+  missing: scratch-codex/persist-b/S103BotLayerFluxWitness.lean
+  missing: scratch-codex/persist-b/S104SubwordTransport.lean
+  missing: scratch-codex/persist-b/S105ResidualFluxBudget.lean
+  missing: scratch-codex/persist-bprime/BP144NonMonotoneMonotoneGap.lean
+  missing: scratch-codex/persist-a-width/A297CutFreeRankDefect.lean
+  missing: scratch-codex/persist-c/Round140RankOneOddSeparationGate.lean
+AGGREGATE_REASON=2 module(s) compiled but cannot be audited: scratch-codex/persist-b/S97RankParityBPlusTwoFour.lean=REJECTED_PRIVATE_DECL, scratch-codex/persist-b/S98BotOccupiedWordCharacterization.lean=REJECTED_PRIVATE_DECL
+GATE_VERDICT=REJECTED_PRESENT  (aggregate; modules=19, selftest_pass=True, ast_audit=True, missing=6)

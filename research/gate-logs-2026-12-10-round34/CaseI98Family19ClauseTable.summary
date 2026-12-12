@@ -1,0 +1,90 @@
+CaseI98Family19ClauseTable.summary
+==================================
+
+Lane: P7 · Front D (single owned file), round 34.
+File: scratch-codex/persist-d/CaseI98Family19ClauseTable.lean
+
+GATE (exact command) result
+---------------------------
+  cd /root/langtonsant && LEAN_PATH=... /usr/local/bin/lean -M1536 -DwarningAsError=true \
+    scratch-codex/persist-d/CaseI98Family19ClauseTable.lean
+
+  EXIT      = 0
+  errors    = 0
+  warnings  = 0
+  memcap    = none
+  printed   = 26   (26 `theorem`, 26 `#print axioms`; printed == total)
+  zero_axiom= 18   (18 rows `does not depend on any axioms`)
+
+FILE=CaseI98Family19ClauseTable.lean
+EXIT=0
+printed=26/total=26
+zero_axiom=18
+def:Prop=0
+private=0
+sorryAx_in_log=0
+native_decide=0
+Lean.ofReduceBool=0
+axiom_decl=0
+sorry=0
+md5=4b604cbc940c4e4423895c7d718eba2b
+
+Axioms (all PASS)
+-----------------
+  allowed-only: propext, Quot.sound (repository-wide allowed set), or none.
+    - axiom-free (18): a98_spec, b98_spec, cap98_spec, ci98_band1_inhabited,
+      pred98_clause_count, all 12 `_t4` clause witnesses, ci98_N_b1_r4_t5.
+    - rest (8) on {propext, Quot.sound} via `omega`.
+  sorryAx        = 0
+  ofReduceBool   = 0
+  trustCompiler  = 0
+  custom axiom   = 0
+  private theorem= 0
+  native_decide  = 0
+  sorry/admit    = 0
+  `decide` used only on closed numerals (introduces no axiom)
+  NO `def : Prop` anywhere in the file (no `:= True` placeholder, no bare
+  obligation asserted).
+
+Main result (theorem, all-kernel)
+---------------------------------
+  ci98_band1_succ_not_band1 :
+    ∀ t ≥ 4, ∀ L d, k98 t L = 1 → k98 t (L + lamPQ (a98 t) (b98 t) d) ≠ 1
+  => of the 4 directions, exactly 0 keep a band-1 state in band 1
+     (ci98_band1_keep_count_zero, labelled COUNTING, NOT COMPLETENESS).
+  This is the family-19 (q = 9) analogue of CaseI97's q = 8 result.
+
+Definitions (types: t, L : Int)
+--------------------------------
+  a98 t = 11t - 1,  b98 t = 10t - 1,  m98 t = 2*((t-1)/2) - 2
+  cap98 t = 31t - 3 + m98 t   (BFS-derived evidence, NOT a theorem)
+  k98 (t L) : Int   cuts: <=10t-2 -> 0, <=20t-3 -> 1, <=30t-4 -> 2, else 3
+  pred98 : band-1 12-clause PREFIX table (the exact CaseI96 shape).
+
+Witness (non-vacuous, explicit)
+-------------------------------
+  ci98_band1_inhabited : k98 4 39 = 1 ∧ k98 4 (39 + lamPQ (a98 4) (b98 4) .south) = 0
+                         ∧ k98 4 (39 + lamPQ (a98 4) (b98 4) .east) = 2
+  i.e. t=4, L=39=10t-1 is in band 1; S-step -> band 0, E-step -> band 2.
+
+Clause satisfiability measurement (kernel `decide`, t = 4 and t = 5)
+--------------------------------------------------------------------
+  At t = 4 all twelve band-1 prefix clauses are INHABITED (12 explicit
+  witnesses), so NONE of the twelve becomes empty at t = 4:
+    E_b1_r1=43, E_b1_r2=47, E_b1_r3=51, W_b1_r1=43, W_b1_r2=47, W_b1_r3=51,
+    N_b1_r2=47, N_b1_r3=51, N_b1_r4=55, S_b1_r2=47, S_b1_r3=51, S_b1_r4=55.
+  t = 5 inhabitant: ci98_N_b1_r4_t5 : clauseN_b1_r4 5 69 = true (offset o = 20,
+    m98 5 = 2, 20 <= o <= 2 + 1 + 20).
+
+  => The "family 19 needs t = 5" claim is an EXTRAPOLATION, not a measurement:
+     the only clause table that exists for family 19 (the band-1 12-clause
+     prefix) is already fully inhabited at t = 4.
+
+What this does NOT license
+--------------------------
+  - Family 19 (q = 9, (11t-1, 10t-1)) is NOT proved.  族 19 未证明，禁止计入族账。
+  - pred98_clause_count = 12 is COUNTING, NOT COMPLETENESS.  The full multi-band
+    q = 9 successor table remains OPEN and does not exist per the F9 census.
+  - This file kills only the single-band-closure route (band-1 has no band-1
+    successor); no family proof, no drift bound, no linear-excess bound is given.
+  - cap98 is BFS-derived evidence, not a theorem.

@@ -1,0 +1,16 @@
+ROUND_RESOLVED=35 (source=flag)
+ARCHIVE_CHECK archive=research/gate-logs-2026-12-10-round35 modules=7
+ARCHIVE_EXISTS=yes
+ARCHIVE_CHECK_RULE: a module's log is `<M>.log` or `<M>.lean.log` in the archive; bytes are never borrowed from another round, and a missing record is NEVER back-filled
+LOG_OK module=A306RefuteCutFreeCountingObligation path=research/gate-logs-2026-12-10-round35/A306RefuteCutFreeCountingObligation.lean.log size=1446
+LOG_OK module=A307CutFreeWindowWidthSharp path=research/gate-logs-2026-12-10-round35/A307CutFreeWindowWidthSharp.lean.log size=4059
+LOG_OK module=S113LayerTableMinimalPeriodSelfContained path=research/gate-logs-2026-12-10-round35/S113LayerTableMinimalPeriodSelfContained.lean.log size=1036
+LOG_OK module=Round145RankUsedStrictIncrease path=research/gate-logs-2026-12-10-round35/Round145RankUsedStrictIncrease.lean.log size=1493
+LOG_OK module=CaseI99Family19Q9ClauseTable path=research/gate-logs-2026-12-10-round35/CaseI99Family19Q9ClauseTable.lean.log size=7845
+LOG_OK module=BP149VoltageBinomialTotal path=research/gate-logs-2026-12-10-round35/BP149VoltageBinomialTotal.lean.log size=2665
+LOG_OK module=CaseI100Family20Prefix path=research/gate-logs-2026-12-10-round35/CaseI100Family20Prefix.lean.log size=4160
+LOG_PRESENT=7
+LOG_EMPTY=0
+MISSING_LOG=0
+MISSING_DECL=0 (informational; a missing `<M>.summary` or `<M>.lean.summary` is NOT a missing log)
+ARCHIVE_CHECK_VERDICT=COMPLETE
