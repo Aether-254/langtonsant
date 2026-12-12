@@ -1,0 +1,10 @@
+'LangtonsAnt.Period104Certified.small_diagonal_or_114' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Period104Certified.no_nonstandard_short_period_except_114' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Period104Certified.all_short_period_tails_of_clock' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Period104Certified.nonstandard_period_ge_120_of_clock' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

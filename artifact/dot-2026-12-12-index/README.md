@@ -9,6 +9,11 @@
   both the minimum and the standard form at equality, not universal
   eventual periodicity.
 
+* [Short-period classification through 116](../dot-2026-12-12-period-116/):
+  only 104 and a possible nonaxial 114 remain; a period of 104 is
+  standard. Every nonstandard finite-support orbit with periodic reads
+  has period at least 114. No period-114 example is established.
+
 * [Certified span twelve and thirteen](../dot-2026-12-12-certified-width-twelve/):
   113,906 projected frontier rows, all 890 Lean kernel chunks, and the
   combined theorem certify standard behavior for every finite-support
@@ -117,6 +122,9 @@
   bounds approaches to any fixed board, even with infinite support.
   [Two-cell excursions](../dot-2026-12-12-hamming-lane/) show that
   Hamming distance two itself places no uniform bound on elapsed time.
+  [Multiscale counting](../dot-2026-12-12-hamming-scales/) bounds visits
+  to every fixed Hamming ball by a sublinear power, including when both
+  boards have infinite support.
 
 ## What remains open
 

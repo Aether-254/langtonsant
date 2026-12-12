@@ -1,0 +1,37 @@
+import ScalePower
+
+#print axioms LangtonsAnt.Hamming.Scales.count_mono
+#print axioms LangtonsAnt.Hamming.Scales.count_union_scaled
+#print axioms LangtonsAnt.Hamming.Scales.lower
+#print axioms LangtonsAnt.Hamming.Scales.frozen
+#print axioms LangtonsAnt.Hamming.Scales.far_block
+#print axioms LangtonsAnt.Hamming.Scales.quota_step
+#print axioms LangtonsAnt.Hamming.Scales.degree_pos
+#print axioms LangtonsAnt.Hamming.Scales.quota_mono
+#print axioms LangtonsAnt.Hamming.Scales.degree_cap
+#print axioms LangtonsAnt.Hamming.Scales.classify
+#print axioms LangtonsAnt.Hamming.Scales.mem_part
+#print axioms LangtonsAnt.Hamming.Scales.cheap
+#print axioms LangtonsAnt.Hamming.Scales.mem_shapes
+#print axioms LangtonsAnt.Hamming.Scales.shapes_length
+#print axioms LangtonsAnt.Hamming.Scales.in_patterns
+#print axioms LangtonsAnt.Hamming.Scales.patterns_length
+#print axioms LangtonsAnt.Hamming.Scales.key_unique
+#print axioms LangtonsAnt.Hamming.Scales.key_of_marks
+#print axioms LangtonsAnt.Hamming.Scales.projected_count
+#print axioms LangtonsAnt.Hamming.Scales.label_ball
+#print axioms LangtonsAnt.Hamming.Scales.project
+#print axioms LangtonsAnt.Hamming.Scales.labeled_count
+#print axioms LangtonsAnt.Hamming.Scales.coeff_step
+#print axioms LangtonsAnt.Hamming.Scales.coeff_next
+#print axioms LangtonsAnt.Hamming.Scales.coeff_mono
+#print axioms LangtonsAnt.Hamming.Scales.coeff_pos
+#print axioms LangtonsAnt.Hamming.Scales.ball_bound
+#print axioms LangtonsAnt.Hamming.Scales.sparse
+#print axioms LangtonsAnt.Hamming.Scales.power_of_bound
+#print axioms LangtonsAnt.Hamming.Scales.ball_power
+#print axioms LangtonsAnt.Hamming.Scales.sample_power
+#print axioms LangtonsAnt.Hamming.Scales.low_power
+#print axioms LangtonsAnt.Hamming.Scales.radius_four
+#print axioms LangtonsAnt.Hamming.Scales.radius_five
+#print axioms LangtonsAnt.Hamming.Scales.radius_six
