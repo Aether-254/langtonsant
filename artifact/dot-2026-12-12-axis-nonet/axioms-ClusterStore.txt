@@ -1,0 +1,3 @@
+'LangtonsAnt.FreshPieces.Cluster.Stash.take' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FreshPieces.Cluster.Linked.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Cluster.split_guard' depends on axioms: [propext, Classical.choice, Quot.sound]

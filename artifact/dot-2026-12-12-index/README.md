@@ -62,6 +62,11 @@
   18-column advance if either diagonal orientation is allowed. Its
   [streaming checker](../dot-2026-12-12-octet-online/) finds the first
   qualifying observation in one trajectory simulation.
+  The [nine-entry extension](../dot-2026-12-12-axis-nonet/) works with
+  advance 27, so any nonstandard continuation at a fresh cut must
+  have at least ten entries by then. In [short three-column traffic](../dot-2026-12-12-short-traffic/)
+  this excludes the nine-entry profile at period 126 and gives the
+  full list of arithmetic candidates through period 134.
 
 * [Certified fixed width](../dot-2026-12-12-certified-width-ten/):
   every finite-support orbit eventually contained in a diagonal strip
