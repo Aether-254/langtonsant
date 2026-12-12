@@ -18,7 +18,7 @@ private theorem mem_times {s : State} {N i : Nat} {X : Int} {d : Bool} :
     i∈cutTimes s N X d ↔ i<N ∧ (run s (i+1)).dir=cutDir d ∧ cutOf s i d=X := by
   simp only [cutTimes,List.mem_filter,List.mem_range,decide_eq_true_eq]
 
-private theorem mem_phases {s : State} {P i : Nat} {c : Int} {d : Bool} :
+theorem mem_phases {s : State} {P i : Nat} {c : Int} {d : Bool} :
     i∈cutPhases s P c d ↔ i<P ∧ (run s (i+1)).dir=cutDir d ∧ cutOf s i d%3=c%3 := by
   simp only [cutPhases,List.mem_filter,List.mem_range,decide_eq_true_eq]
 
@@ -148,7 +148,7 @@ private theorem cut_bool_neg (s : State) (e : Nat) (X : Int) :
     simp only [hd,move] at hmx <;>
     simp [-run_succ,cutDir,cutOf,hmx] <;> omega
 
-private theorem east_is_times (s : State) (N : Nat) (X : Int) :
+theorem east_is_times (s : State) (N : Nat) (X : Int) :
     eastEntries X s N = cutTimes s N X true := by
   unfold eastEntries cutTimes
   apply List.filter_congr
