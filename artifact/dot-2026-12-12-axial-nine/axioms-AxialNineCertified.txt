@@ -1,0 +1,5 @@
+'LangtonsAnt.AxialNine.Certified.fresh_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.AxialNine.Certified.fresh_slab_spread' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.AxialNine.Certified.escapes_nine_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.AxialNine.Certified.escapes_nine_columns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.AxialNine.Certified.horizontal_phase_spread' depends on axioms: [propext, Classical.choice, Quot.sound]
