@@ -1,0 +1,8 @@
+'LangtonsAnt.Period104Certified.checked_band124' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Period104Certified.translation_cases_124' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Period104Certified.diagonal_translation_124' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Period104Certified.read_period_cases_124' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Period104Certified.consistent_period_cases_124' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Period104Certified.nonstandard_period_ge_126_assuming_clock' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

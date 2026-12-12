@@ -1,0 +1,5 @@
+'LangtonsAnt.Period104Certified.shortCheck_iff_126' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Period104Certified.shortCheck_eq_checkConsistentWord_126' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Period104Certified.member_roster_iff_126' depends on axioms: [propext, Classical.choice, Quot.sound]

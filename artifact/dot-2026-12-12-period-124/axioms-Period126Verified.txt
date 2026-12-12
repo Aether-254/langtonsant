@@ -1,0 +1,6 @@
+'LangtonsAnt.Period104Certified.nonstandard_period_at_least_126' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Period104Certified.period_below_126' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Period104Certified.read_period_below_126' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Period104Certified.consistent_period_below_126' depends on axioms: [propext, Classical.choice, Quot.sound]
