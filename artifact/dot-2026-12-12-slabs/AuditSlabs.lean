@@ -1,0 +1,40 @@
+import PassageStripNormal
+
+#print axioms LangtonsAnt.FinitePassage.mass_mono
+#print axioms LangtonsAnt.FinitePassage.mass_compare
+#print axioms LangtonsAnt.FinitePassage.mass_full
+#print axioms LangtonsAnt.FinitePassage.last_hit
+#print axioms LangtonsAnt.FinitePassage.toll_bound
+#print axioms LangtonsAnt.FinitePassage.band_toll
+#print axioms LangtonsAnt.FinitePassage.band_split
+#print axioms LangtonsAnt.FinitePassage.band_floor
+#print axioms LangtonsAnt.FinitePassage.slab_bound
+#print axioms LangtonsAnt.FinitePassage.periodic_of_cheap_slabs
+#print axioms LangtonsAnt.FinitePassage.cone_visit_bound
+#print axioms LangtonsAnt.FinitePassage.precedes_x
+#print axioms LangtonsAnt.FinitePassage.Thin.shorten
+#print axioms LangtonsAnt.FinitePassage.Thin.vertical
+#print axioms LangtonsAnt.FinitePassage.visit_rotate
+#print axioms LangtonsAnt.FinitePassage.Thin.cell_bound
+#print axioms LangtonsAnt.FinitePassage.hits_length
+#print axioms LangtonsAnt.FinitePassage.Thin.column_bound
+#print axioms LangtonsAnt.FinitePassage.band_ceiling
+#print axioms LangtonsAnt.FinitePassage.cheap_of_thin
+#print axioms LangtonsAnt.FinitePassage.periodic_of_thin_slabs
+#print axioms LangtonsAnt.FinitePassage.Thin.axis_pair
+#print axioms LangtonsAnt.FinitePassage.ThinSlabs.inside
+#print axioms LangtonsAnt.FinitePassage.thin_tail_components
+#print axioms LangtonsAnt.FinitePassage.nonaxial_of_thin
+#print axioms LangtonsAnt.FinitePassage.bounded_periodic
+#print axioms LangtonsAnt.FinitePassage.tube_of_nonaxial
+#print axioms LangtonsAnt.FinitePassage.cone_of_tube
+#print axioms LangtonsAnt.FinitePassage.cofinal_direction
+#print axioms LangtonsAnt.FinitePassage.ConeBound.rotate
+#print axioms LangtonsAnt.FinitePassage.thin_of_cone
+#print axioms LangtonsAnt.FinitePassage.thin_iff_nonaxial
+#print axioms LangtonsAnt.FinitePassage.cone_iff_nonaxial
+#print axioms LangtonsAnt.FinitePassage.tube_iff_nonaxial
+#print axioms LangtonsAnt.FinitePassage.bounded_form_zero_on_drift
+#print axioms LangtonsAnt.FinitePassage.nonaxial_parallel_of_strip
+#print axioms LangtonsAnt.FinitePassage.oblique_strip_translation
+
