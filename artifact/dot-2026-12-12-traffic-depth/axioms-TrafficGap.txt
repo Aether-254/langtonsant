@@ -1,0 +1,5 @@
+'LangtonsAnt.FreshPieces.east_gap_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.AdjacentEast.window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.AdjacentEast.peak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.returning_peak_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.earlier_launch_peak' depends on axioms: [propext, Classical.choice, Quot.sound]

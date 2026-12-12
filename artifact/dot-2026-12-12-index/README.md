@@ -24,6 +24,9 @@
   transports complete crossing lists and limits every earlier return
   to less than one period; the [flight budget](../dot-2026-12-12-flight-budget/)
   also bounds the spatial search box.
+  [Nested traffic bounds](../dot-2026-12-12-traffic-depth/) quantify the
+  exact time shift and the decreasing entry counts at successive
+  drift-spaced cuts, with no strip-width hypothesis.
 
 * [Certified span twelve and thirteen](../dot-2026-12-12-certified-width-twelve/):
   113,906 projected frontier rows, all 890 Lean kernel chunks, and the
@@ -145,8 +148,10 @@
   rules out genuinely unequal normals at width 14 itself. The
   [rational gap](../dot-2026-12-12-gap/) raises their lower bound to 14.4,
   with only two possible normal ratios at equality. It also reduces
-  both span-fourteen rim intervals to 18 columns. The diagonal
-  span-fourteen case itself remains open.
+  both span-fourteen rim intervals to 18 columns. The subsequent
+  [fresh-record gap](../dot-2026-12-12-record/) raises the unequal-normal
+  minimum to 130/9, with only the 9:11 normal ratio possible at equality.
+  The diagonal span-fourteen case itself remains open.
   [Three-to-one normals](../dot-2026-12-12-triple/) require normalized
   width at least 26; the [short-period orientation bridge](../dot-2026-12-12-oblique-normalize/)
   lists exactly which signed drift shapes still need checking.
