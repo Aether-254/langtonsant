@@ -151,8 +151,10 @@
   one-ended escape under permanent four-column confinement.
 * [Twelve-cell floor](../dot-2026-12-12-low-twelve/) proves that on any
   orbit, every sufficiently late board has at least twelve black cells
-  outside any prescribed finite set. It strengthens the earlier
-  [eight-cell floor](../dot-2026-12-12-low-eight/).
+  outside any prescribed finite set. The [thirteen-cell floor](../dot-2026-12-12-low-thirteen/)
+  strengthens the whole-board statement to at least thirteen, but does
+  not claim thirteen outside an arbitrary fixed set. At a cap of thirteen
+  any putative cofinal cluster must have exactly one persistent mark.
   [Sharp local frontier examples](../dot-2026-12-12-frontier-sharp/)
   delimit the fresh-region charging method at the first four depths. [Hamming escape](../dot-2026-12-12-hamming-four/)
   bounds approaches to any fixed board, even with infinite support.
