@@ -1,0 +1,3 @@
+'LangtonsAnt.RankPorts.ChartWork.chart_eq' depends on axioms: [propext]
+'LangtonsAnt.RankPorts.ChartWork.bottom_eq' depends on axioms: [propext]
+'LangtonsAnt.RankPorts.ChartWork.Work.dive' depends on axioms: [propext, Classical.choice, Quot.sound]
