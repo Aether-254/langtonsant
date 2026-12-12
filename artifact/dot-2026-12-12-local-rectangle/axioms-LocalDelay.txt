@@ -1,0 +1,5 @@
+'LangtonsAnt.WhiteBarrier.RecordDelay.Local.nine_entries' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.WhiteBarrier.RecordDelay.Local.eleven_entries' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.WhiteBarrier.RecordDelay.Local.nonseed_delay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.WhiteBarrier.RecordDelay.Local.delay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.WhiteBarrier.RecordDelay.Local.fast_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
