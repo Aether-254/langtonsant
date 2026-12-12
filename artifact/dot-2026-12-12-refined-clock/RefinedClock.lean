@@ -6,7 +6,7 @@ namespace LangtonsAnt.FrontClock.Refined
 def Matches (X Y : Int) (v : View) (b : Board) : Prop :=
   ∀ x y c, v x y = some c → b (X+x,Y+y) = c
 
-private theorem matches_flip {X Y x y : Int} {v : View} {b : Board} {c : Bool}
+theorem matches_flip {X Y x y : Int} {v : View} {b : Board} {c : Bool}
     (h : Matches X Y v b) (hc : b (X+x,Y+y) = c) :
     Matches X Y (put v x y (!c)) (flip b (X+x,Y+y)) := by
   intro i j d hd
@@ -21,7 +21,7 @@ private theorem matches_flip {X Y x y : Int} {v : View} {b : Board} {c : Bool}
     rw [flip_other _ hn]
     exact h i j d (by simpa only [put, ite_eq_right he] using hd)
 
-private theorem use_read {v : Option Bool} {b : Bool} {k : Bool → List Bool → Bool}
+theorem use_read {v : Option Bool} {b : Bool} {k : Bool → List Bool → Bool}
     (h : ∀ c, v = some c → b = c) (hb : branch v [] k = true) :
     k b [] = true := by
   cases v with
@@ -77,7 +77,7 @@ private theorem low_le {X Y x y : Int} {s : State} {v : View}
 
 def face (e : Bool) : Direction := if e then .east else .west
 
-private theorem two_steps {s : State} {X Y x y : Int} {e c d : Bool}
+theorem two_steps {s : State} {X Y x y : Int} {e c d : Bool}
     (hp : s.pos = (X+x,Y+y)) (hd : s.dir = face e)
     (hc : s.board (X+x,Y+y) = c)
     (hb : (flip s.board (X+x,Y+y)) (X+x,Y+(y+dy e c)) = d) :
@@ -107,7 +107,7 @@ private theorem two_steps {s : State} {X Y x y : Int} {e c d : Bool}
 
 private def ax (s : State) : Int := if s.dir.horizontal then 1 else 0
 
-private theorem hor_length (s : State) {e : Bool} (hd : s.dir = face e) (n : Nat) :
+theorem hor_length (s : State) {e : Bool} (hd : s.dir = face e) (n : Nat) :
     2 * ((run s n).pos.1 - s.pos.1) ≤ (n:Int) := by
   have h (q : State) :
       2 * ((step q).pos.1 - q.pos.1) ≤ 1 + ax (step q) - ax q := by
@@ -184,7 +184,7 @@ theorem sound {X Y : Int} {f : Nat} {v : View} {s : State} {x y : Int} {e : Bool
 def FreshEast (s : State) : Prop :=
   s.dir = .east ∧ ∀ p : Point, s.pos.1 ≤ p.1 → s.board p = false
 
-private theorem origin_fresh {s : State} (h : FreshEast s) :
+theorem origin_fresh {s : State} (h : FreshEast s) :
     Matches s.pos.1 s.pos.2 fresh s.board := by
   intro x y c hc
   unfold fresh at hc
@@ -248,7 +248,7 @@ theorem record_spacing {s : State} {n : Nat}
     exact local_bound (origin_seed h he) safe_p2
   · exact local_bound (origin_fresh h) safe_blank
 
-private theorem first_hit {s : State} {A : Int} {n : Nat}
+theorem first_hit {s : State} {A : Int} {n : Nat}
     (h : A < (run s n).pos.1) :
     ∃ t, t ≤ n ∧ A < (run s t).pos.1 ∧ ∀ j, j < t → (run s j).pos.1 ≤ A := by
   induction n using Nat.strongRecOn with
@@ -321,7 +321,7 @@ theorem east_progress {s : State} {A : Int}
   rw [← run_add,show t+(n-t)=n by omega] at hp
   omega
 
-private theorem finite_half_plane {s : State} (hf : FiniteSupport s.board) :
+theorem finite_half_plane {s : State} (hf : FiniteSupport s.board) :
     ∃ A : Int, s.pos.1 ≤ A ∧ ∀ p : Point, A < p.1 → s.board p = false := by
   obtain ⟨cells,hc⟩ := hf
   let L := s.pos.1 :: cells.map Prod.fst
