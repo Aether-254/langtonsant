@@ -1,0 +1,11 @@
+'LangtonsAnt.FrontClock.safe_fresh' does not depend on any axioms
+'LangtonsAnt.FrontClock.safe_five' does not depend on any axioms
+'LangtonsAnt.FrontClock.safe_eight' depends on axioms: [propext]
+'LangtonsAnt.FrontClock.credit_le' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FrontClock.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FrontClock.record_spacing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FrontClock.fresh_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FrontClock.fresh_progress' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FrontClock.east_progress' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FrontClock.finite_speed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FrontClock.period_ge_sixteen_linf' depends on axioms: [propext, Classical.choice, Quot.sound]
