@@ -1,0 +1,1 @@
+'LangtonsAnt.WhiteBarrier.SubDelay.Twelve.wait4' depends on axioms: [propext, Classical.choice, Quot.sound]

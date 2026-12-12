@@ -1,0 +1,3 @@
+'LangtonsAnt.WhiteBarrier.SubDelay.paired_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.WhiteBarrier.SubDelay.guardNat_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.WhiteBarrier.SubDelay.nextNat' depends on axioms: [propext, Classical.choice, Quot.sound]

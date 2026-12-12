@@ -1,0 +1,41 @@
+import ReturnCaps
+import ReturnHoles
+
+#print axioms LangtonsAnt.Returns.visits_le
+#print axioms LangtonsAnt.Returns.visits_step
+#print axioms LangtonsAnt.Returns.row_budget
+#print axioms LangtonsAnt.Returns.light_endpoint
+#print axioms LangtonsAnt.Returns.averaged_current_sharp
+#print axioms LangtonsAnt.Returns.averaged_current
+#print axioms LangtonsAnt.Returns.sparse_iff
+#print axioms LangtonsAnt.Returns.frequent_iff
+#print axioms LangtonsAnt.Returns.Quiet.sparse
+#print axioms LangtonsAnt.Returns.Frequent.often
+#print axioms LangtonsAnt.Returns.visits_rotate
+#print axioms LangtonsAnt.Returns.Sparse.rotate
+#print axioms LangtonsAnt.Returns.sparse_rotate_iff
+#print axioms LangtonsAnt.Returns.Sparse.southwest
+#print axioms LangtonsAnt.Returns.sparse_quadrant
+#print axioms LangtonsAnt.Returns.sparse_ray
+#print axioms LangtonsAnt.Returns.sparse_oriented_ray
+#print axioms LangtonsAnt.Returns.sparse_of_quiet_ray
+#print axioms LangtonsAnt.Returns.Frequent.every_ray
+#print axioms LangtonsAnt.Returns.sparse_ne
+#print axioms LangtonsAnt.Returns.sparse_ns
+#print axioms LangtonsAnt.Returns.sparse_closed
+#print axioms LangtonsAnt.Returns.frequent_rotate_iff
+#print axioms LangtonsAnt.Returns.Component.rotate_sparse
+#print axioms LangtonsAnt.Returns.Frequent.east_barrier
+#print axioms LangtonsAnt.Returns.Frequent.bounded_sparse
+#print axioms LangtonsAnt.Returns.Component.to_sparse
+#print axioms LangtonsAnt.Returns.Frequent.bounded_quiet
+#print axioms LangtonsAnt.Returns.sparse_of_unbounded_hole
+#print axioms LangtonsAnt.Returns.scale_step
+#print axioms LangtonsAnt.Returns.scale_lower
+#print axioms LangtonsAnt.Returns.ClearCap.restrict
+#print axioms LangtonsAnt.Returns.ClearCap.budget
+#print axioms LangtonsAnt.Returns.ceiling_visits
+#print axioms LangtonsAnt.Returns.strip_visits
+#print axioms LangtonsAnt.Returns.Strip.late_sparse
+#print axioms LangtonsAnt.Returns.visits_add
+#print axioms LangtonsAnt.Returns.Strip.uniform_sparse

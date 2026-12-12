@@ -1,0 +1,7 @@
+'LangtonsAnt.Subband.gate_examples' depends on axioms: [propext]
+'LangtonsAnt.Subband.project_bit' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Subband.Mask.project_eleven' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Subband.Mask.flip_at' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Subband.gate_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Subband.gate_standard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Subband.aligned_twelve' depends on axioms: [propext, Quot.sound]
