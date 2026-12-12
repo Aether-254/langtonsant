@@ -16,12 +16,12 @@
   transient is arbitrary. This supersedes the narrower strip
   classification, while the short thirteen-column detector below remains
   the shorter observation when the observed span is eleven.
-* [Tight wider-window detector](../dot-2026-12-12-tight-window/):
-  445 more kernel chunks verify that a suitable finite observation
-  of 55 columns at span twelve or 56 columns at span thirteen suffices.
-  No future-confinement condition is imposed by the finite detector.
-  As a further obstruction in span fourteen, both rims must appear in
-  each suitably fresh observation window.
+* [Energy-graded window detector](../dot-2026-12-12-energy-window/):
+  343 new kernel chunks certify a finite observation of just 17 columns
+  at span twelve or 18 at span thirteen, with no future-confinement
+  assumption. For a nonstandard span-fourteen diagonal translating
+  tail, both rims must occur in every block of 25 horizontal residues.
+  This improves the earlier [55/56-column certificate](../dot-2026-12-12-tight-window/).
 
 * [Certified fixed width](../dot-2026-12-12-certified-width-ten/):
   every finite-support orbit eventually contained in a diagonal strip
