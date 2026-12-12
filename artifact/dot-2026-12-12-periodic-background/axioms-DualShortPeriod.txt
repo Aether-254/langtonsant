@@ -1,0 +1,4 @@
+'LangtonsAnt.Wake.opposite_highway' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Wake.white_trace_iff_opposite_ink' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Wake.period_below_126_of_finite_holes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Wake.non104_short_needs_both_colors' depends on axioms: [propext, Classical.choice, Quot.sound]

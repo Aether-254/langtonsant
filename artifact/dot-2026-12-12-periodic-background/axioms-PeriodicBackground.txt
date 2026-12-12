@@ -1,0 +1,4 @@
+'LangtonsAnt.Wake.FirstQuery.read_initial' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Wake.FirstQuery.shift' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Wake.initial_background_on_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Wake.periodic_color_on_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
