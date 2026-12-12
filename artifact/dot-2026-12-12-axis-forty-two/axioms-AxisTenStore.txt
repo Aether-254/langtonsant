@@ -1,0 +1,3 @@
+'LangtonsAnt.FreshPieces.Tenth.Stash.take' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FreshPieces.Tenth.Linked.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Tenth.split_piece' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -9,10 +9,13 @@
   both the minimum and the standard form at equality, not universal
   eventual periodicity.
 
-* [Short-period classification through 116](../dot-2026-12-12-period-116/):
-  only 104 and a possible nonaxial 114 remain; a period of 104 is
-  standard. Every nonstandard finite-support orbit with periodic reads
-  has period at least 114. No period-114 example is established.
+* [Short-period classification below 120](../dot-2026-12-12-clock42-corollaries/):
+  only 104 is possible, and the orbit is standard. The
+  [42-clock](../dot-2026-12-12-axis-forty-two/) removes the last
+  nonaxial 114 case left by the [earlier classifier](../dot-2026-12-12-period-116/).
+  Its [first three-cell boundary](../dot-2026-12-12-profile-126/)
+  imposes three exact cyclic traffic profiles at period 126,
+  without asserting that any is realizable.
 
 * [Certified span twelve and thirteen](../dot-2026-12-12-certified-width-twelve/):
   113,906 projected frontier rows, all 890 Lean kernel chunks, and the

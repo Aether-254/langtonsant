@@ -1,0 +1,5 @@
+'LangtonsAnt.Period104Certified.axial_drift_below_168' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Period104Certified.axial_period_cases_below_168' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Period104Certified.nonstandard_reads_ge_120_of_clock' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
