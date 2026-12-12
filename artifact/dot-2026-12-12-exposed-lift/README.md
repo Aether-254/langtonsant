@@ -25,3 +25,8 @@ record, not to all future visits of the column.
 Run `bash check.sh <precompiled-LEAN_PATH>` with Lean 4.36.0 and
 compiled `GapTriangleReplay`, `ExposedBallot`, `ExposedPorts`
 and `LocalFront` with their dependencies.
+
+`ExposedPacked` connects the same 428 masks to stride-15 cut integers
+using `SubbandMask`. Extracting the low 15 bits of an active column,
+or of a suffix shifted to that column, gives a member of the checked
+codebook. No condition is placed on bits in subsequent columns.

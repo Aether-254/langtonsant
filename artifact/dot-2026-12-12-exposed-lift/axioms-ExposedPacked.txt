@@ -1,0 +1,5 @@
+'LangtonsAnt.ExposedColumn.Lift.codes14_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.ExposedColumn.Lift.codes14_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.ExposedColumn.Lift.pack_mask' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.ExposedColumn.Lift.packed14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.ExposedColumn.Lift.suffix14' depends on axioms: [propext, Classical.choice, Quot.sound]
