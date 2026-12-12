@@ -149,7 +149,10 @@
   all finite-support orbits, the [black centroid's limiting velocity](../dot-2026-12-12-centroid-velocity/)
   is exactly half the ant's, including when both are zero. The
   [checkerboard-resolved law](../dot-2026-12-12-checker-moment/) gives
-  signed moments and an exact 8/4 split of standard period growth.
+  signed moments and an exact 8/4 split of standard period growth. The
+  [raw second moment](../dot-2026-12-12-square-moment/) is exactly cubic
+  on a translating tail, and the [variance numerator](../dot-2026-12-12-black-variance/)
+  is exactly quartic.
 
 ## What remains open
 
