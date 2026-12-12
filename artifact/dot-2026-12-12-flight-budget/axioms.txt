@@ -1,0 +1,5 @@
+'LangtonsAnt.FreshPieces.x_peak_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.earlier_excursion_peak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.terminal_period_peak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.period_segment_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.terminal_peak_134' depends on axioms: [propext, Classical.choice, Quot.sound]

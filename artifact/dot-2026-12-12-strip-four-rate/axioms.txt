@@ -1,0 +1,4 @@
+'LangtonsAnt.StripFour.rise_by_exact_dwell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.StripFour.period_le_34_drift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.StripFour.period_le_34_abs_drift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.StripFour.finite_support_not_four_columns' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -21,7 +21,8 @@
   imposes three exact cyclic traffic profiles at period 126,
   without asserting that any is realizable. The [terminal-launch lemma](../dot-2026-12-12-periodic-terminal/)
   transports complete crossing lists and limits every earlier return
-  to less than one period.
+  to less than one period; the [flight budget](../dot-2026-12-12-flight-budget/)
+  also bounds the spatial search box.
 
 * [Certified span twelve and thirteen](../dot-2026-12-12-certified-width-twelve/):
   113,906 projected frontier rows, all 890 Lean kernel chunks, and the
