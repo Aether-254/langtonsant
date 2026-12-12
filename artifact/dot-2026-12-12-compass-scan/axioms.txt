@@ -1,0 +1,4 @@
+'LangtonsAnt.FreshPieces.CutSearch.Compass.project_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.CutSearch.compassSeek_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.CutSearch.compassNonet_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.CutSearch.compassSeek_complete' depends on axioms: [propext, Classical.choice, Quot.sound]

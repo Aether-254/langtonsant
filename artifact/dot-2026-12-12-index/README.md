@@ -68,7 +68,9 @@
   this excludes the nine-entry profile at period 126 and gives the
   full list of arithmetic candidates through period 134.
   The [nine-entry streaming search](../dot-2026-12-12-nonet-online/)
-  has a checked one-black-cell example at step 1,775.
+  has a checked one-black-cell example at step 1,775. The
+  [compass scan](../dot-2026-12-12-compass-scan/) searches all four
+  orientations with one board simulation.
 
 * [Certified fixed width](../dot-2026-12-12-certified-width-ten/):
   every finite-support orbit eventually contained in a diagonal strip
@@ -172,7 +174,9 @@
   For arbitrary widths, the [robust five-column core](../dot-2026-12-12-strip-leak/)
   gives a uniform rectangular residence bound with degree floor(W/2)
   in the height H, and the transposed bound. It permits arbitrary
-  initial boards.
+  initial boards. [Open-pocket bounds](../dot-2026-12-12-open-mouth/) also
+  allow arbitrarily long departures below a cut and bound subsequent
+  crossings and occupation in terms of visits missing the upper pocket.
 * [Twelve-cell floor](../dot-2026-12-12-low-twelve/) proves that on any
   orbit, every sufficiently late board has at least twelve black cells
   outside any prescribed finite set. The [thirteen-cell floor](../dot-2026-12-12-low-thirteen/)
