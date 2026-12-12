@@ -1,0 +1,4 @@
+'LangtonsAnt.Wake.card_of_settled_tile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Wake.finite_wake' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Wake.stack_tiles' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Wake.standard_wake' depends on axioms: [propext, Classical.choice, Quot.sound]

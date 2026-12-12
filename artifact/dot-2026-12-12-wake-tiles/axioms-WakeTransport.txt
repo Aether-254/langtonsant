@@ -1,0 +1,4 @@
+'LangtonsAnt.Wake.forward_escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Wake.history_agrees_in_forward_region' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Wake.exists_settled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Wake.settled_eventually_periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
