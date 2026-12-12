@@ -1,0 +1,4 @@
+'LangtonsAnt.WideWindow.fast_twelve_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.WideWindow.rectangle_thirteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.WideWindow.fast_thirteen_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.WideWindow.conjecture_iff_fast_thirteen' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,31 @@
+import ReturnPressure
+
+#print axioms LangtonsAnt.Returns.particle_bit
+#print axioms LangtonsAnt.Returns.particle_head
+#print axioms LangtonsAnt.Returns.axis_here
+#print axioms LangtonsAnt.Returns.axis_turn
+#print axioms LangtonsAnt.Returns.step_away
+#print axioms LangtonsAnt.Returns.particle_off
+#print axioms LangtonsAnt.Returns.particle_source
+#print axioms LangtonsAnt.Returns.particle_target
+#print axioms LangtonsAnt.Returns.vertical_static
+#print axioms LangtonsAnt.Returns.Traverses.horizontal
+#print axioms LangtonsAnt.Returns.arrival_north
+#print axioms LangtonsAnt.Returns.exposed_swap
+#print axioms LangtonsAnt.Returns.Highest.exchange
+#print axioms LangtonsAnt.Returns.Highest.north_visits
+#print axioms LangtonsAnt.Returns.Highest.crosses
+#print axioms LangtonsAnt.Returns.traffic_mono
+#print axioms LangtonsAnt.Returns.particle_continuity
+#print axioms LangtonsAnt.Returns.window_balance
+#print axioms LangtonsAnt.Returns.Highest.local_balance
+#print axioms LangtonsAnt.Returns.Highest.sync
+#print axioms LangtonsAnt.Returns.Highest.unbounded
+#print axioms LangtonsAnt.Returns.section_split
+#print axioms LangtonsAnt.Returns.section_budget
+#print axioms LangtonsAnt.Returns.Exposed.shorten
+#print axioms LangtonsAnt.Returns.Exposed.link
+#print axioms LangtonsAnt.Returns.Exposed.triangle
+#print axioms LangtonsAnt.Returns.Exposed.pressure
+#print axioms LangtonsAnt.Returns.ceiling_exposed
+#print axioms LangtonsAnt.Returns.ceiling_pressure

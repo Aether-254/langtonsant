@@ -1,0 +1,3 @@
+'LangtonsAnt.WideWindow.fast_eq_detect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.WideWindow.detect_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.WideWindow.detect_eventually' depends on axioms: [propext, Classical.choice, Quot.sound]
