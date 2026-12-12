@@ -1,0 +1,27 @@
+import S122ExtremalLedger
+#print axioms LangtonsAnt.S120.crossing_at_step
+#print axioms LangtonsAnt.S120.crossing_prefix
+#print axioms LangtonsAnt.S120.crossing_balance
+#print axioms LangtonsAnt.S120.arrive_eq_leave
+#print axioms LangtonsAnt.S120.flow_arrive
+#print axioms LangtonsAnt.S120.flow_bound_iff
+#print axioms LangtonsAnt.S120.flow_outer
+#print axioms LangtonsAnt.S120.wall_flow
+#print axioms LangtonsAnt.S120.first_inner_white_exact
+#print axioms LangtonsAnt.S120.first_inner_flow_exact
+#print axioms LangtonsAnt.S120.odd_flow_exact
+#print axioms LangtonsAnt.S120.second_inner_flow_exact
+#print axioms LangtonsAnt.S120.wallFlow_zero
+#print axioms LangtonsAnt.S120.wallFlow_one
+#print axioms LangtonsAnt.S120.wallFlow_two
+#print axioms LangtonsAnt.S120.wallFlow_three
+#print axioms LangtonsAnt.S120.wallFlow_four
+#print axioms LangtonsAnt.S120.wallFlow_eq_opposite
+#print axioms LangtonsAnt.S120.east_le_odd_flow
+#print axioms LangtonsAnt.S120.oddFlow_sum_ten
+#print axioms LangtonsAnt.S120.span_ten_profile_cap
+#print axioms LangtonsAnt.S120.span_ten_extremal_slack_cap
+#print axioms LangtonsAnt.S120.saturated_radius_two
+#print axioms LangtonsAnt.S120.extreme_cuts_le
+#print axioms LangtonsAnt.S120.span_ten_near_cap_rims
+#print axioms LangtonsAnt.S120.stdHighwaySE_outer_profile
