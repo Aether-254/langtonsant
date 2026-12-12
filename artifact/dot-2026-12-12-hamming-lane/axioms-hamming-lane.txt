@@ -1,0 +1,7 @@
+'LangtonsAnt.Hamming.Lane.row' depends on axioms: [propext]
+'LangtonsAnt.Hamming.Lane.away' depends on axioms: [propext]
+'LangtonsAnt.Hamming.Lane.sandwich' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Hamming.Lane.excursion' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Hamming.Lane.finite' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Hamming.Lane.ready' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Hamming.Lane.distant_domino' depends on axioms: [propext, Classical.choice, Quot.sound]
