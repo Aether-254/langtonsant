@@ -1,0 +1,89 @@
+import FreshMachine
+
+/-!
+# Kernel check of the fresh-cut library
+
+All 46 entries below are guesses. Their sufficiency follows by the
+checker, not by trusting the enumerator used to find them. The five
+residue classes partition large late merges for memory use.
+-/
+
+namespace LangtonsAnt.FreshPieces
+
+def catalog : Pool
+  | 1 => [
+      0x101000000000000000000]
+  | 2 => [
+      0x20301000000000000000000]
+  | 3 => [
+      0x1000001000000000000000000,
+      0x205040201000000000000000000]
+  | 4 => [
+      0x20300000100000000000000,
+      0x1020201000000000000000000,
+      0x40b0804030000000000000000,
+      0x203000001000000000000000000,
+      0x205040404020100000000000000,
+      0x10005070201000000000000000000,
+      0xc1e2c232220130c0000000000000000,
+      0x60912110902141c090600000000000000]
+  | 5 => [
+      0x20101030100000000000000,
+      0x20300050702010000000000,
+      0x20302020100000000000000,
+      0x1000000000100000000000000,
+      0x1020404020100000000000000,
+      0x1020707020100000000000000,
+      0x40b0804010103000000000000,
+      0x60913120a03141c0906000000,
+      0x2000b0e04030000000000000000,
+      0x203020201000000000000000000,
+      0x205040200000100000000000000,
+      0x205040404040402010000000000,
+      0x205040505020100000000000000,
+      0x3060b0908080403000000000000,
+      0xc1e2f242725140f000000000000,
+      0x10000000001000000000000000000,
+      0x1000500171c090600000000000000,
+      0x10005070404020100000000000000,
+      0x60912100802141c09060000000000,
+      0x60f16111110090600000000000000,
+      0x2030005070201000000000000000000,
+      0x2050402000001000000000000000000,
+      0x3060b09080804030000000000000000,
+      0xc1e2c212020130c0000000000000000,
+      0xc1e2c232224170c0000000000000000,
+      0x3366b3884415b4fc8b814a141c390600,
+      0x60811110b050704020100000000000000,
+      0x60912110902141c101009060000000000,
+      0x60913120a03141c090600000000000000,
+      0x60c16120a03141c090600000000000000,
+      0x70c17100902141c090600000000000000,
+      0xc12272514072938120c0000000000000000,
+      0x609121109020202141c090600000000000000,
+      0x60912110902141e0b06000000000000000000]
+  | _ => []
+
+set_option maxRecDepth 12000
+set_option maxHeartbeats 15000000
+
+private theorem shard0 : check catalog (pick 0) 200 1 0 (0,0) .east = true := by decide +kernel
+private theorem shard1 : check catalog (pick 1) 200 1 0 (0,0) .east = true := by decide +kernel
+private theorem shard2 : check catalog (pick 2) 200 1 0 (0,0) .east = true := by decide +kernel
+private theorem shard3 : check catalog (pick 3) 200 1 0 (0,0) .east = true := by decide +kernel
+private theorem shard4 : check catalog (pick 4) 200 1 0 (0,0) .east = true := by decide +kernel
+
+theorem checked : Passes catalog 200 1 0 (0,0) .east := by
+  rw [Passes,ite_eq_left (by decide : 1<5)]
+  intro i hi
+  have : i=0 ∨ i=1 ∨ i=2 ∨ i=3 ∨ i=4 := by omega
+  rcases this with rfl|rfl|rfl|rfl|rfl
+  · exact shard0
+  · exact shard1
+  · exact shard2
+  · exact shard3
+  · exact shard4
+
+#print axioms checked
+
+end LangtonsAnt.FreshPieces

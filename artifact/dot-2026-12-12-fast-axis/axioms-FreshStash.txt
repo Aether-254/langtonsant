@@ -1,0 +1,2 @@
+'LangtonsAnt.FreshPieces.Linked.choose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Linked.close' depends on axioms: [propext, Quot.sound]

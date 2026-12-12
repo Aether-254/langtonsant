@@ -1,0 +1,3 @@
+'LangtonsAnt.FreshPieces.finite_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.HighwayFrom.twenty_six_mul_linf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.ConsistentWord.twenty_six_mul_linf' depends on axioms: [propext, Classical.choice, Quot.sound]

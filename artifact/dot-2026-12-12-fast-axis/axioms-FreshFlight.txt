@@ -1,0 +1,2 @@
+'LangtonsAnt.FreshPieces.pass_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.launch' depends on axioms: [propext, Classical.choice, Quot.sound]
