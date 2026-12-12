@@ -1,0 +1,8 @@
+'LangtonsAnt.AxialWindow.Eight.safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.AxialWindow.Eight.fresh_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.AxialWindow.Eight.fresh_slab_spread' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.AxialWindow.Eight.escapes_eight_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.AxialWindow.Eight.escapes_eight_columns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.AxialWindow.Eight.horizontal_phase_spread' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.AxialWindow.Eight.horizontal_period_ge_32' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.AxialWindow.Eight.vertical_period_ge_32' depends on axioms: [propext, Classical.choice, Quot.sound]
