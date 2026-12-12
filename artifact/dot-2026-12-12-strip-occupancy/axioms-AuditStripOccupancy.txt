@@ -1,0 +1,6 @@
+'LangtonsAnt.StripRow.no_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.StripRow.aligned_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.StripRow.score_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.StripRow.middle_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.StripRow.rectangle_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.StripRow.rectangle_escape' depends on axioms: [propext, Classical.choice, Quot.sound]
