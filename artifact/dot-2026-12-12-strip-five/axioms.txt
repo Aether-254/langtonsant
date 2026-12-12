@@ -1,0 +1,18 @@
+'LangtonsAnt.StripFive.checked' depends on axioms: [propext]
+'LangtonsAnt.StripFive.Pass.balance' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.StripFive.row_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.StripFive.charge_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.StripFive.crossings' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.StripFive.rectangle_moves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.StripFive.rectangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.StripFive.escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.StripFive.Barrier.sealed' does not depend on any axioms
+'LangtonsAnt.StripFive.Barrier.three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.StripFive.Barrier.four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.StripFive.Support.spread' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.StripFive.initial_row_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.StripFive.initial_rows_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.StripFive.escape_black' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.StripFive.inspected_black' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.StripFive.escape_white' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.StripFive.white_sharp' does not depend on any axioms

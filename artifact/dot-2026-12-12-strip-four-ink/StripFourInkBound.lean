@@ -12,7 +12,7 @@ open Tariff.Ink
 
 variable {X : Int} {s t : State} {n : Nat} {cells : List Point}
 
-private theorem replay (hp : s.pos=t.pos) (hd : s.dir=t.dir)
+theorem replay_on_queries (hp : s.pos=t.pos) (hd : s.dir=t.dir)
     (hc : ∀ i, i<n → s.board (run s i).pos = t.board (run s i).pos) :
     ∀ i, i≤n → (run s i).pos=(run t i).pos := by
   induction n generalizing s t with
@@ -50,7 +50,7 @@ theorem initial_black_budget
   | succ n =>
     let t : State := { s with board := fun p => if p∈cells then s.board p else false }
     have he : ∀ i, i≤n → (run s i).pos=(run t i).pos := by
-      apply replay (s:=s) (t:=t) rfl rfl
+      apply replay_on_queries (s:=s) (t:=t) rfl rfl
       intro i hi
       by_cases h : (run s i).pos∈cells
       · simp [t,h]

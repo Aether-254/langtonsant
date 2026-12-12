@@ -163,6 +163,10 @@
   [initial-ink budget](../dot-2026-12-12-strip-four-ink/) gives the
   sharp affine bound 30M+26 positions for M distinct initially black
   queries, even on an otherwise arbitrary board.
+  [Five columns](../dot-2026-12-12-strip-five/) admit the quadratic
+  bound 24⌊H²/4⌋+4H−2 positions in H rows; a distinct queried-row budget
+  gives a second quadratic bound without prescribed height. The all-white
+  threshold is exactly 55 positions.
 * [Twelve-cell floor](../dot-2026-12-12-low-twelve/) proves that on any
   orbit, every sufficiently late board has at least twelve black cells
   outside any prescribed finite set. The [thirteen-cell floor](../dot-2026-12-12-low-thirteen/)
