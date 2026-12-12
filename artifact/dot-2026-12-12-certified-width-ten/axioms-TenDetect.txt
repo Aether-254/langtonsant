@@ -1,0 +1,4 @@
+'LangtonsAnt.WidthTen.detectWindow_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.WidthTen.detectWindow_eventually' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.WidthTen.standard_iff_detectWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.WidthTen.detectWindow_dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]

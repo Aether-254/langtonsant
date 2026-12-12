@@ -1,0 +1,18 @@
+'LangtonsAnt.WidthTen.Certified.width_ten_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.WidthTen.Certified.span_eleven_standard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.WidthTen.Certified.finite_eleven_rectangle_standard' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.WidthTen.Certified.conjecture_iff_speed_and_width' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.WidthTen.Certified.standard_iff_finite_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.WidthTen.Certified.conjecture_iff_finite_windows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.WidthTen.Certified.standard_iff_executable_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.WidthTen.Certified.standard_iff_detector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.WidthTen.Certified.detector_dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.WidthTen.Certified.conjecture_iff_detector' depends on axioms: [propext, Classical.choice, Quot.sound]

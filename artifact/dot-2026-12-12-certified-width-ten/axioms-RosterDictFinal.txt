@@ -1,0 +1,2 @@
+'LangtonsAnt.WidthTen.GeneratedDict.checkedRoster' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.WidthTen.GeneratedDict.widthTen_standard' depends on axioms: [propext, Classical.choice, Quot.sound]

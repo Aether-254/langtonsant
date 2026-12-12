@@ -1,0 +1,9 @@
+Lean 4.36.0; budget 217; chunk width 128 (four 32-row checks); dict block width 32
+TSV SHA256: c14908c377b72432d1fd6cb65e854fa5070186ad2d9f62c353ac2bdbc67e7415
+Generated RosterDictFinal.lean SHA256: 387137f227fa9b5230b3f01c4aae78a48c4579c85875833e57242ad10c6a9b61
+Generated RosterDictData.lean SHA256: a2bfd948db9d9a79eca3faa5a3551f431c2c67c4309194cc3b06b0d49655deb7
+All source/output digests independently rechecked: Counter({'Chunk': 922, 'Values': 54, 'Table': 29, 'Data': 1, 'Final': 1})
+Kernel-compiled chunks: 922 / 922
+Largest measured module RSS in KiB: 1276112
+Initial generator transcript: 117907 suffix rows; 54008 nonempty waiting lanes; 301473 nonempty entering lanes
+Full RosterDictFinal compilation succeeded.
