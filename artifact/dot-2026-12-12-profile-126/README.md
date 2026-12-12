@@ -18,6 +18,7 @@ class and its cyclic predecessor must together contribute at least
 22 entries. The remaining class is then exactly eleven.
 
 `LangtonsAnt.FreshPieces.phase_east_at_126` and `Profile126.budget`
-are in `Profile126.lean`. Run `bash check.sh <LEAN_PATH>` with the
+are in `Profile126.lean`. The general phase-count identity
+`four_mul_phase_mass` gives 4(a+b+c) = P+6 at any period P. Run `bash check.sh <LEAN_PATH>` with the
 precompiled `PeriodCutHistogram` and `AxisTenTransfer` modules and
 their dependencies, using Lean 4.36.0.

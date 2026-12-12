@@ -1,0 +1,4 @@
+'LangtonsAnt.FreshPieces.far_mirror' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.EasternTile.highway' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FreshPieces.LightTerminal.tile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.LightTerminal.ink' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'LangtonsAnt.FreshPieces.light_among_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.light_return_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.light_terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.far_light_terminal' depends on axioms: [propext, Classical.choice, Quot.sound]

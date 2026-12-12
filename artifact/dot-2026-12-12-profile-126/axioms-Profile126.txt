@@ -1,2 +1,3 @@
+'LangtonsAnt.FreshPieces.four_mul_phase_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
 'LangtonsAnt.FreshPieces.phase_east_at_126' depends on axioms: [propext, Classical.choice, Quot.sound]
 'LangtonsAnt.FreshPieces.Profile126.budget' depends on axioms: [propext, Classical.choice, Quot.sound]

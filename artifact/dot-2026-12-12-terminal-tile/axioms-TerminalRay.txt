@@ -1,0 +1,5 @@
+'LangtonsAnt.FreshPieces.EasternTile.reconstruct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.LightTerminal.ray_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.rayInk.hit' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FreshPieces.LightTerminal.ink_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.LightTerminal.rect' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -33,17 +33,18 @@ private theorem allEast_clock (s : State) (N : Nat) :
       (↑(N+1):Int)+2*(step (run s N)).pos.1+phase (step (run s N))
     by_cases he : (step (run s N)).dir=.east <;> simp [he] at h ⊢ <;> omega
 
-private theorem three_phase_budget {s : State} {y : Int}
-    (h : HighwayFrom s 0 126 (3,y)) (c : Int) :
-    (cutPhases s 126 c true).length + (cutPhases s 126 (c+1) true).length +
-      (cutPhases s 126 (c+2) true).length ≤ 33 := by
-  let a := cutPhases s 126 c true
-  let b := cutPhases s 126 (c+1) true
-  let d := cutPhases s 126 (c+2) true
-  have hnd (z : Int) : (cutPhases s 126 z true).Nodup :=
+/-- Total number of east-headed phases in the three congruence classes. -/
+theorem four_mul_phase_mass {s : State} {P : Nat} {y : Int}
+    (h : HighwayFrom s 0 P (3,y)) (c : Int) :
+    4*((cutPhases s P c true).length + (cutPhases s P (c+1) true).length +
+      (cutPhases s P (c+2) true).length) = P+6 := by
+  let a := cutPhases s P c true
+  let b := cutPhases s P (c+1) true
+  let d := cutPhases s P (c+2) true
+  have hnd (z : Int) : (cutPhases s P z true).Nodup :=
     List.filter_sublist.nodup List.nodup_range
-  have hd (x y : Int) (hne : x%3≠y%3) (i : Nat) (hi : i∈cutPhases s 126 x true)
-      (j : Nat) (hj : j∈cutPhases s 126 y true) : i≠j := by
+  have hd (x y : Int) (hne : x%3≠y%3) (i : Nat) (hi : i∈cutPhases s P x true)
+      (j : Nat) (hj : j∈cutPhases s P y true) : i≠j := by
     intro hij
     subst j
     exact hne ((mem_phases.1 hi).2.2.symm.trans (mem_phases.1 hj).2.2)
@@ -54,9 +55,9 @@ private theorem three_phase_budget {s : State} {y : Int}
     rcases List.mem_append.1 hi with hi | hi
     · exact hd _ _ (by omega : c%3≠(c+2)%3) i hi j hj
     · exact hd _ _ (by omega : (c+1)%3≠(c+2)%3) i hi j hj
-  have hsub : a++b++d⊆allEast s 126 := by
+  have hsub : a++b++d⊆allEast s P := by
     intro i hi
-    have hv (z : Int) (hi : i∈cutPhases s 126 z true) : i∈allEast s 126 := by
+    have hv (z : Int) (hi : i∈cutPhases s P z true) : i∈allEast s P := by
       obtain ⟨hj,hdir,_⟩ := mem_phases.1 hi
       exact List.mem_filter.2 ⟨List.mem_range.2 hj,decide_eq_true hdir⟩
     rcases List.mem_append.1 hi with hi | hi
@@ -65,13 +66,28 @@ private theorem three_phase_budget {s : State} {y : Int}
       · exact hv (c+1) hi
     · exact hv (c+2) hi
   have hle := hall.length_le_of_subset hsub
-  have hclock := allEast_clock s 126
+  have hall' : (allEast s P).Nodup := List.filter_sublist.nodup List.nodup_range
+  have hback : allEast s P ⊆ a++b++d := by
+    intro i hi
+    obtain ⟨hl,hh⟩ := List.mem_filter.mp hi
+    have hlt := List.mem_range.mp hl
+    have hdir : (run s (i+1)).dir=cutDir true := of_decide_eq_true hh
+    have hc : cutOf s i true%3=c%3 ∨ cutOf s i true%3=(c+1)%3 ∨
+        cutOf s i true%3=(c+2)%3 := by omega
+    rcases hc with h₀|h₁|h₂
+    · exact List.mem_append.mpr (.inl (List.mem_append.mpr
+        (.inl (mem_phases.mpr ⟨hlt,hdir,h₀⟩))))
+    · exact List.mem_append.mpr (.inl (List.mem_append.mpr
+        (.inr (mem_phases.mpr ⟨hlt,hdir,h₁⟩))))
+    · exact List.mem_append.mpr (.inr (mem_phases.mpr ⟨hlt,hdir,h₂⟩))
+  have hge := hall'.length_le_of_subset hback
+  have hclock := allEast_clock s P
   have hx := congrArg Prod.fst (h 0 (Nat.le_refl _)).1
   have hp := (h 0 (Nat.le_refl _)).2
   simp only [Nat.zero_add,run_zero] at hx hp
-  change (run s 126).pos.1=s.pos.1+3 at hx
-  rw [hx,show phase (run s 126)=phase s by unfold phase; rw [hp]] at hclock
-  simpa only [a,b,d,List.length_append] using (show (a++b++d).length≤33 by omega)
+  change (run s P).pos.1=s.pos.1+3 at hx
+  rw [hx,show phase (run s P)=phase s by unfold phase; rw [hp]] at hclock
+  simpa only [a,b,d,List.length_append] using (show 4*(a++b++d).length=P+6 by omega)
 
 def Oriented126 (a b c : Nat) : Prop :=
   ∃ d : Nat, d ≤ 2 ∧ a+d=11 ∧ b=11 ∧ c=11+d
@@ -146,7 +162,9 @@ theorem phase_east_at_126 {s : State} {y : Int}
       hM₅ _ (by dsimp [k]; omega),hX,hX₂,hX₅] at he
     have := Tenth.disjoint_credit (cutPhases s 126 (z+2) true).length
     omega
-  apply cyclic_budget (hfloor c) (hfloor (c+1)) (hfloor (c+2)) (three_phase_budget h c) (charge c)
+  apply cyclic_budget (hfloor c) (hfloor (c+1)) (hfloor (c+2)) (by
+    have := four_mul_phase_mass h c
+    omega) (charge c)
   · simpa only [cutPhases,show (c+1+2)%3=c%3 by omega] using charge (c+1)
   · simpa only [cutPhases,show (c+2+2)%3=(c+1)%3 by omega] using charge (c+2)
 
@@ -154,6 +172,7 @@ theorem Profile126.budget {a b c : Nat} (h : Profile126 a b c) :
     a+b+c=33 ∧ 9≤a ∧ a≤13 ∧ (a=11 ∨ b=11 ∨ c=11) := by
   rcases h with ⟨d,hd,h₁,h₂,h₃⟩|⟨d,hd,h₁,h₂,h₃⟩|⟨d,hd,h₁,h₂,h₃⟩ <;> omega
 
+#print axioms four_mul_phase_mass
 #print axioms phase_east_at_126
 #print axioms Profile126.budget
 end LangtonsAnt.FreshPieces
