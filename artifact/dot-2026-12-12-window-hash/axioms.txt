@@ -1,0 +1,2 @@
+'LangtonsAnt.WideWindow.Online.Hashed.Head.step_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.WideWindow.Online.Hashed.seek_eq' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -24,6 +24,8 @@
   This improves the earlier [55/56-column certificate](../dot-2026-12-12-tight-window/).
   [Streaming search](../dot-2026-12-12-window-stream/) finds the first
   accepting observation within a time budget without replaying each prefix.
+  Its [hash-set implementation](../dot-2026-12-12-window-hash/) is
+  verified to give exactly the same answers for every budget and seed.
 
 * [Certified fixed width](../dot-2026-12-12-certified-width-ten/):
   every finite-support orbit eventually contained in a diagonal strip
@@ -93,6 +95,8 @@
 
 * [Narrow rational strips](../dot-2026-12-12-tilt-standard/) of
   normalized width at most twelve also lead to the standard highway.
+  [Unequal tilted strips at normalized width thirteen](../dot-2026-12-12-sector/)
+  must lie in the remaining angular sector 16/15 ≤ a/b ≤ 5/3.
   [Axial rectangles](../dot-2026-12-12-axial-nine/) exclude eventual
   confinement to nine rows or columns. The [axial traffic certificate](../dot-2026-12-12-axial-traffic/)
   independently rules out any positive axial translating period below 140.
