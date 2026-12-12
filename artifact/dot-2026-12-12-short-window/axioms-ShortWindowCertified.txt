@@ -1,0 +1,9 @@
+'LangtonsAnt.WidthTen.Certified.conjecture_iff_detector_thirteen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.WidthTen.Certified.standard_iff_detector_thirteen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.WidthTen.Certified.nonstandard_thirteen_column_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

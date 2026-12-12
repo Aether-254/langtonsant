@@ -12,8 +12,8 @@ These are kernel-checked implications.
 
 An independent executable count of all active lanes found c=9 for
 nonseed outcomes. The corresponding full cap computation is separate
-from the already-complete width-ten roster proof. It is not treated
-as a proof premise until the generated final module passes the kernel.
+from the already-complete width-ten roster proof. The full 922-chunk cap proof was subsequently checked in the kernel;
+see the sibling [short-window package](../dot-2026-12-12-short-window/).
 
 To verify the semantic modules alone and optionally run the proof, first
 build the published certified-width-ten package in a dedicated work

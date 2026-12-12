@@ -1,0 +1,5 @@
+checked chunks: 922/922
+final compilation and all source/product hashes verified
+FootprintFinal.lean SHA256: 0b24ff6017c8a0ecfde6212e2a0edabbc2531f93be407fc9ec7f68582896f5bf
+FootprintFinal.olean SHA256: b52ff938b643362ed235573a40c5db3cdc7d1afc605b11e33e9734dc7a3b1dbc
+Rosterdict input TSV SHA256: c14908c377b72432d1fd6cb65e854fa5070186ad2d9f62c353ac2bdbc67e7415

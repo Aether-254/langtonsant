@@ -1,0 +1,2 @@
+'LangtonsAnt.WidthTen.GeneratedDict.checkedFootprint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.WidthTen.GeneratedDict.short_rectangle_standard' depends on axioms: [propext, Classical.choice, Quot.sound]

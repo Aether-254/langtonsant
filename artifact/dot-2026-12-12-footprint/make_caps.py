@@ -5,7 +5,7 @@ from pathlib import Path
 
 def choose(lo,hi):
     if hi==lo+1:
-        return f'(BlockSpan.one (p := obligation) (j := {lo}) checked{lo:05d})'
+        return f'(BlockSpan.one (p := capObligation) (j := {lo}) checked{lo:05d})'
     mid=(lo+hi)//2
     return f'(BlockSpan.join {choose(lo,mid)} {choose(mid,hi)})'
 
@@ -31,11 +31,11 @@ def main():
         (d/f'FootprintChunk{i:05d}.lean').write_text("\n".join(s)+"\n",encoding="utf-8")
     s=[f"import FootprintChunk{i:05d}" for i in range(N)]+["import CertifiedWidthTen",f"namespace {ns}",
        "set_option maxRecDepth 100000","set_option maxHeartbeats 0","",
-       "def obligation (j : Nat) : Prop := fastFootprintChunk width size budget 10 rows j = true",
-       f"theorem allRanges : BlockSpan obligation 0 {N} := {choose(0,N)}",
+       "def capObligation (j : Nat) : Prop := fastFootprintChunk width size budget 10 rows j = true",
+       f"theorem capAllRanges : BlockSpan capObligation 0 {N} := {choose(0,N)}",
        "theorem checkedFootprint : FootprintRight (RowAt rows size) budget 9 :=",
        "  footprintRight_of_fast_chunks (w := width) (cap := 10) (by decide)",
-       "    (fun j hj => allRanges j (Nat.zero_le _) hj)",
+       "    (fun j hj => capAllRanges j (Nat.zero_le _) hj)",
        "",
        "theorem short_rectangle_standard {X B : Int} {s : State} {N : Nat}",
        "    (hw : s.pos.1 < X) (hb : ClearBand s X B (B+11))",

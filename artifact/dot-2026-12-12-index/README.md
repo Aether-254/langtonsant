@@ -12,6 +12,9 @@
   for standard finite configurations. Searching successively later
   observation times terminates on standard inputs; universal acceptance
   is not claimed.
+* [Short window detector](../dot-2026-12-12-short-window/): a second full
+  922-chunk kernel certificate reduces the required forward advance
+  to 13 columns; universal detector acceptance remains unproved.
 * [Upper speed and periodicity](../dot-2026-12-12-speed/):
   positive upper speed is equivalent to a translating tail; every
   nonperiodic finite-support orbit has sublinear radial displacement.
