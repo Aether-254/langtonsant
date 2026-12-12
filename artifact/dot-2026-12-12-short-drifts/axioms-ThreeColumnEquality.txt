@@ -1,0 +1,2 @@
+'LangtonsAnt.FreshPieces.three_columns_exact_nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.far_nine_crossings' depends on axioms: [propext, Classical.choice, Quot.sound]

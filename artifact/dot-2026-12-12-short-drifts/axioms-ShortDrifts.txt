@@ -1,0 +1,2 @@
+'LangtonsAnt.HighwayFrom.short_drift_trichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.ConsistentWord.short_drift_trichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]

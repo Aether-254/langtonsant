@@ -1,0 +1,10 @@
+'LangtonsAnt.Twelve.Certified.Tight.aligned_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Twelve.Certified.Tight.detector_span_twelve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Twelve.Certified.Tight.detector_span_thirteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Twelve.Certified.Tight.highway_iff_wide_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Twelve.Certified.Tight.nonstandard_span_fourteen_rim_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Twelve.Certified.Tight.nonstandard_span_fourteen_ink' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

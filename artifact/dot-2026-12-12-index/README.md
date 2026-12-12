@@ -9,6 +9,12 @@
   transient is arbitrary. This supersedes the narrower strip
   classification, while the short thirteen-column detector below remains
   the shorter observation when the observed span is eleven.
+* [Tight wider-window detector](../dot-2026-12-12-tight-window/):
+  445 more kernel chunks verify that a suitable finite observation
+  of 55 columns at span twelve or 56 columns at span thirteen suffices.
+  No future-confinement condition is imposed by the finite detector.
+  As a further obstruction in span fourteen, both rims must appear in
+  each suitably fresh observation window.
 
 * [Certified fixed width](../dot-2026-12-12-certified-width-ten/):
   every finite-support orbit eventually contained in a diagonal strip
@@ -38,8 +44,12 @@
   and board, reconstructs the current pose and bounds displacement.
 * [General speed bounds](../dot-2026-12-12-record-gates/) and the
   [prefix clock](../dot-2026-12-12-prefix-clock/) constrain axial and
-  oblique drift. In particular the latter gives minimum positive
-  translating period 56. [Period-104 trail arithmetic](../dot-2026-12-12-trail-clock/)
+  oblique drift. The stronger [fresh axis clock](../dot-2026-12-12-axis-thirty/)
+  gives a universal lower bound of 60 for translating periods and a
+  bound of 30 times maximum coordinate displacement per period.
+  [Short drift shapes](../dot-2026-12-12-short-drifts/) then restricts
+  genuinely oblique tails of period at most 105 to (3,1) up to symmetry,
+  at periods 90, 94, 98 or 102. [Period-104 trail arithmetic](../dot-2026-12-12-trail-clock/)
   imposes additional growth and direction constraints.
 
 * [Span-12 rim constraints](../dot-2026-12-12-span-twelve-rims/) and
