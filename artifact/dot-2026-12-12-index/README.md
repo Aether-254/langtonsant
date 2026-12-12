@@ -113,9 +113,9 @@
   The existence of a 104-period tail for every input remains open.
 
 * [Narrow rational strips](../dot-2026-12-12-tilt-standard/) of
-  normalized width at most twelve also lead to the standard highway.
-  [Unequal tilted strips at normalized width thirteen](../dot-2026-12-12-sector/)
-  must lie in the remaining angular sector 16/15 ≤ a/b ≤ 5/3.
+  normalized width strictly below fourteen lead to the standard highway:
+  the [mirrored certificate](../dot-2026-12-12-mirror/) excludes all
+  unequal normals in that range, including the earlier remaining sector.
   [Axial rectangles](../dot-2026-12-12-axial-nine/) exclude eventual
   confinement to nine rows or columns. The [axial traffic certificate](../dot-2026-12-12-axial-traffic/)
   gives a lower bound of 140. The stronger [saturation certificate](../dot-2026-12-12-axial-saturation/)
@@ -130,8 +130,10 @@
   [Four columns](../dot-2026-12-12-strip-four/) still give a linear
   dwell bound, a sharp 21-crossing cap at each cut, and eventual
   one-ended escape under permanent four-column confinement.
-* [Five-cell floor](../dot-2026-12-12-low-five/) proves an eventual
-  lower bound of five black cells; [Hamming escape](../dot-2026-12-12-hamming-four/)
+* [Eight-cell floor](../dot-2026-12-12-low-eight/) proves that on any
+  orbit, every sufficiently late board has at least eight black cells
+  outside any prescribed finite set. The earlier five-cell floor and
+  conditional six-cell versions are superseded. [Hamming escape](../dot-2026-12-12-hamming-four/)
   bounds approaches to any fixed board, even with infinite support.
   [Two-cell excursions](../dot-2026-12-12-hamming-lane/) show that
   Hamming distance two itself places no uniform bound on elapsed time.
