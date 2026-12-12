@@ -44,12 +44,14 @@
   and board, reconstructs the current pose and bounds displacement.
 * [General speed bounds](../dot-2026-12-12-record-gates/) and the
   [prefix clock](../dot-2026-12-12-prefix-clock/) constrain axial and
-  oblique drift. The stronger [fresh axis clock](../dot-2026-12-12-axis-thirty/)
-  gives a universal lower bound of 60 for translating periods and a
-  bound of 30 times maximum coordinate displacement per period.
+  oblique drift. The stronger [fresh axis clock](../dot-2026-12-12-axis-thirty-four/)
+  gives a universal lower bound of 68 for translating periods and a
+  bound of 34 times maximum coordinate displacement per period.
   [Short drift shapes](../dot-2026-12-12-short-drifts/) then restricts
   genuinely oblique tails of period at most 105 to (3,1) up to symmetry,
-  at periods 90, 94, 98 or 102. [Period-104 trail arithmetic](../dot-2026-12-12-trail-clock/)
+  at periods 90, 94, 98 or 102 using the 30-clock. The 34-clock
+  leaves only [period 102](../dot-2026-12-12-oblique-short/) and
+  forces exactly nine entries at each sufficiently far cut. [Period-104 trail arithmetic](../dot-2026-12-12-trail-clock/)
   imposes additional growth and direction constraints.
 
 * [Span-12 rim constraints](../dot-2026-12-12-span-twelve-rims/) and
