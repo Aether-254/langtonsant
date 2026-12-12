@@ -1,0 +1,13 @@
+'LangtonsAnt.FreshPieces.Seven.Rendezvous.Online.counts_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FreshPieces.Seven.Rendezvous.Online.query_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Seven.Rendezvous.Online.query_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Seven.Rendezvous.Online.seek_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Seven.Rendezvous.Online.seek_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Seven.Rendezvous.Online.seek_complete' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FreshPieces.Seven.Rendezvous.Online.query_witness_of_sparse_cut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
