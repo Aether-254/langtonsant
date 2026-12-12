@@ -11,10 +11,11 @@
   [infinite checkerboard](../dot-2026-12-12-background-passage/) shows
   that the sharp minimum is only two.
 
-* [Short-period classification below 120](../dot-2026-12-12-clock42-corollaries/):
-  only 104 is possible, and the orbit is standard. There are
-  [exactly 104 distinct consistent short words](../dot-2026-12-12-short-roster/),
-  all cyclic shifts of the standard word. The
+* [Short-period classification below 126](../dot-2026-12-12-period-124/):
+  only 104 is possible, and the orbit is standard. There are exactly
+  104 distinct consistent short words, all cyclic shifts of the
+  standard word. This extends the [classification below 120](../dot-2026-12-12-clock42-corollaries/).
+  The
   [42-clock](../dot-2026-12-12-axis-forty-two/) removes the last
   nonaxial 114 case left by the [earlier classifier](../dot-2026-12-12-period-116/).
   Its [first three-cell boundary](../dot-2026-12-12-profile-126/)
@@ -148,7 +149,10 @@
   is 10H − 12 − (H mod 2) for H ≥ 3, with finite-board witnesses.
   [Four columns](../dot-2026-12-12-strip-four/) still give a linear
   dwell bound, a sharp 21-crossing cap at each cut, and eventual
-  one-ended escape under permanent four-column confinement.
+  one-ended escape under permanent four-column confinement. The
+  [initial-ink budget](../dot-2026-12-12-strip-four-ink/) gives the
+  sharp affine bound 30M+26 positions for M distinct initially black
+  queries, even on an otherwise arbitrary board.
 * [Twelve-cell floor](../dot-2026-12-12-low-twelve/) proves that on any
   orbit, every sufficiently late board has at least twelve black cells
   outside any prescribed finite set. The [thirteen-cell floor](../dot-2026-12-12-low-thirteen/)
@@ -176,6 +180,13 @@
   [raw second moment](../dot-2026-12-12-square-moment/) is exactly cubic
   on a translating tail, and the [variance numerator](../dot-2026-12-12-black-variance/)
   is exactly quartic.
+
+* [Settled translating wakes](../dot-2026-12-12-wake-tiles/) are
+  eventually periodic in space, with exactly one period's growth per
+  displacement-width slab. [Wake residues](../dot-2026-12-12-wake-residues/)
+  determine each forward cell by the visit parity of its full displacement
+  class. An arbitrary board has a perfect finite-seed replay exactly when
+  its trace queries only finitely many initially black cells.
 
 * [Drift shapes below period 148](../dot-2026-12-12-mid-period/) reduce
   to signed component magnitudes (2,2), (3,1) up to exchange, or (3,3).

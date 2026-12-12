@@ -1,0 +1,4 @@
+'LangtonsAnt.Wake.classHit_iff' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Wake.visit_color' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Wake.periodic_pose_scale' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Wake.settled_color_of_phases' depends on axioms: [propext, Classical.choice, Quot.sound]

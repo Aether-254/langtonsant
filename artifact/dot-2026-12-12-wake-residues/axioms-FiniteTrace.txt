@@ -1,0 +1,5 @@
+'LangtonsAnt.Wake.TraceEq.highway' does not depend on any axioms
+'LangtonsAnt.Wake.TraceEq.initial_reads' depends on axioms: [propext]
+'LangtonsAnt.Wake.finite_trace_iff_finite_replay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Wake.finite_trace_of_forward_support' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Wake.finite_replay_of_forward_support' depends on axioms: [propext, Classical.choice, Quot.sound]
