@@ -1,0 +1,36 @@
+import PassageRate
+
+#print axioms LangtonsAnt.FinitePassage.Catalogue.normalized_cons
+#print axioms LangtonsAnt.FinitePassage.Catalogue.capacity_zero
+#print axioms LangtonsAnt.FinitePassage.Catalogue.capacity_pos
+#print axioms LangtonsAnt.FinitePassage.Catalogue.capacity_step
+#print axioms LangtonsAnt.FinitePassage.Catalogue.capacity_mono
+#print axioms LangtonsAnt.FinitePassage.Catalogue.shelf_ne_nil
+#print axioms LangtonsAnt.FinitePassage.Catalogue.shelf_length
+#print axioms LangtonsAnt.FinitePassage.Catalogue.library_ne_nil
+#print axioms LangtonsAnt.FinitePassage.Catalogue.library_length
+#print axioms LangtonsAnt.FinitePassage.Catalogue.fee_mono
+#print axioms LangtonsAnt.FinitePassage.Catalogue.fee_segment
+#print axioms LangtonsAnt.FinitePassage.Catalogue.short_valid
+#print axioms LangtonsAnt.FinitePassage.Catalogue.occupied_reached
+#print axioms LangtonsAnt.FinitePassage.Catalogue.reached_occupied
+#print axioms LangtonsAnt.FinitePassage.Catalogue.slot_bound
+#print axioms LangtonsAnt.FinitePassage.Catalogue.totalFee_step
+#print axioms LangtonsAnt.FinitePassage.Catalogue.totalFee_bound
+#print axioms LangtonsAnt.FinitePassage.Catalogue.totalFee_floor
+#print axioms LangtonsAnt.FinitePassage.Catalogue.expired_bound
+#print axioms LangtonsAnt.FinitePassage.catalogue_bound
+#print axioms LangtonsAnt.FinitePassage.catalogue_reach
+#print axioms LangtonsAnt.FinitePassage.catalogue_trigger
+#print axioms LangtonsAnt.FinitePassage.slack_bound
+#print axioms LangtonsAnt.FinitePassage.scale_fits
+#print axioms LangtonsAnt.FinitePassage.loglog_reach
+#print axioms LangtonsAnt.FinitePassage.seed_box
+#print axioms LangtonsAnt.FinitePassage.SeedBox.fresh
+#print axioms LangtonsAnt.FinitePassage.direction_of_box
+#print axioms LangtonsAnt.FinitePassage.Witnessed.periodic
+#print axioms LangtonsAnt.FinitePassage.loglog_trigger
+#print axioms LangtonsAnt.FinitePassage.rate_trigger
+#print axioms LangtonsAnt.FinitePassage.nonperiodic_rate
+#print axioms LangtonsAnt.FinitePassage.nonperiodic_records
+#print axioms LangtonsAnt.FinitePassage.finite_support_rate
