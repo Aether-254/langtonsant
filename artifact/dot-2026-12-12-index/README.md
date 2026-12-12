@@ -89,6 +89,18 @@
   consistent 104-step word is a cyclic phase of the standard word.
   The existence of a 104-period tail for every input remains open.
 
+* [Narrow rational strips](../dot-2026-12-12-tilt-standard/) of
+  normalized width at most twelve also lead to the standard highway.
+  [Axial rectangles](../dot-2026-12-12-axial-nine/) exclude eventual
+  confinement to nine rows or columns.
+* [Square dwell](../dot-2026-12-12-box-dwell/) bounds the length of
+  any finite path segment in a square of radius R by
+  40(R+2)·4^R, even on arbitrary infinite boards. This gives a
+  uniform logarithmic lower bound on the largest visited radius.
+* [Five-cell floor](../dot-2026-12-12-low-five/) proves an eventual
+  lower bound of five black cells; [Hamming escape](../dot-2026-12-12-hamming-four/)
+  bounds approaches to any fixed board, even with infinite support.
+
 ## What remains open
 
 The general finite-support highway conjecture is **not proved**.

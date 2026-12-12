@@ -1,0 +1,4 @@
+'LangtonsAnt.S120.Dwell.square_dwell_four_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S120.Dwell.square_dwell_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S120.Dwell.square_dwell_base_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.S120.Dwell.square_exit' depends on axioms: [propext, Classical.choice, Quot.sound]
