@@ -1,0 +1,5 @@
+'LangtonsAnt.BlackMoment.subquadratic_of_nonperiodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BlackMoment.not_subquadratic_of_translation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BlackMoment.subquadratic_iff_nonperiodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BlackMoment.positive_iff_not_subquadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.BlackMoment.periodic_iff_quadratic_moment' depends on axioms: [propext, Classical.choice, Quot.sound]

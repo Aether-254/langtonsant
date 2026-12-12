@@ -1,0 +1,5 @@
+'LangtonsAnt.StripRow.Witness.tile_check' does not depend on any axioms
+'LangtonsAnt.StripRow.Witness.iterate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.StripRow.Witness.extremal_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.StripRow.rectangle_extremal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.StripRow.rectangle_residence_iff' depends on axioms: [propext, Classical.choice, Quot.sound]

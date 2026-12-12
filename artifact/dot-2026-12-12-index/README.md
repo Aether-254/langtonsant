@@ -36,6 +36,8 @@
   different standard-highway trigger: a fresh 18-column advance with
   at most seven entries through the first cut. It assumes no
   transverse bound, not even finite support in the western half-plane.
+  The [streaming variant](../dot-2026-12-12-axis-capture-online/)
+  finds the first such observation within a budget.
 
 * [Certified fixed width](../dot-2026-12-12-certified-width-ten/):
   every finite-support orbit eventually contained in a diagonal strip
@@ -116,7 +118,8 @@
   40(R+2)·4^R, even on arbitrary infinite boards. This gives a
   uniform logarithmic lower bound on the largest visited radius. In
   [three-column rectangles](../dot-2026-12-12-strip-occupancy/), the
-  dwell bound improves to 10H − 6 consecutive positions for height H ≥ 2.
+  dwell bound improves to linear in H. The [exact capacity](../dot-2026-12-12-strip-sharp/)
+  is 10H − 12 − (H mod 2) for H ≥ 3, with finite-board witnesses.
 * [Five-cell floor](../dot-2026-12-12-low-five/) proves an eventual
   lower bound of five black cells; [Hamming escape](../dot-2026-12-12-hamming-four/)
   bounds approaches to any fixed board, even with infinite support.
@@ -124,7 +127,13 @@
   Hamming distance two itself places no uniform bound on elapsed time.
   [Multiscale counting](../dot-2026-12-12-hamming-scales/) bounds visits
   to every fixed Hamming ball by a sublinear power, including when both
-  boards have infinite support.
+  boards have infinite support. The [mean bound](../dot-2026-12-12-hamming-mean/)
+  gives uniform double-logarithmic divergence of mean black counts,
+  not pointwise divergence.
+* [Black-cell moments](../dot-2026-12-12-black-moment/) have exact quadratic
+  evolution on translating tails, and the black centroid stays a bounded
+  distance from half the ant position. [Quadratic upper growth](../dot-2026-12-12-moment-escape/)
+  of either coordinate moment is equivalent to a translating tail.
 
 ## What remains open
 

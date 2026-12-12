@@ -1,0 +1,5 @@
+'LangtonsAnt.StripRow.Endpoint.low_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.StripRow.Endpoint.high_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.StripRow.middle_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.StripRow.rectangle_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.StripRow.escape_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
