@@ -1,0 +1,7 @@
+'LangtonsAnt.WidthTen.Certified.fresh_span_twelve_rims' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.WidthTen.Certified.span_twelve_periodic_covers_residues' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.WidthTen.Certified.span_twelve_periodic_rim_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
