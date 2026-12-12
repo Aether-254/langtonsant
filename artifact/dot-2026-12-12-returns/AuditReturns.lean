@@ -1,0 +1,29 @@
+import ReturnRows
+
+#print axioms LangtonsAnt.Returns.Quiet.eventual
+#print axioms LangtonsAnt.Returns.Often.either_color
+#print axioms LangtonsAnt.Returns.gap_comm
+#print axioms LangtonsAnt.Returns.gap_one
+#print axioms LangtonsAnt.Returns.quiet_closed
+#print axioms LangtonsAnt.Returns.Component.mem
+#print axioms LangtonsAnt.Returns.Component.base
+#print axioms LangtonsAnt.Returns.Component.trans
+#print axioms LangtonsAnt.Returns.Component.symm
+#print axioms LangtonsAnt.Returns.Closed.component
+#print axioms LangtonsAnt.Returns.Closed.swap
+#print axioms LangtonsAnt.Returns.Closed.copy
+#print axioms LangtonsAnt.Returns.Closed.extend
+#print axioms LangtonsAnt.Returns.Closed.enclose
+#print axioms LangtonsAnt.Returns.Closed.rectangle
+#print axioms LangtonsAnt.Returns.Closed.product
+#print axioms LangtonsAnt.Returns.Closed.separation
+#print axioms LangtonsAnt.Returns.quiet_rectangle
+#print axioms LangtonsAnt.Returns.quiet_separation
+#print axioms LangtonsAnt.Returns.collar
+#print axioms LangtonsAnt.Returns.highest_exists
+#print axioms LangtonsAnt.Returns.Highest.pair
+#print axioms LangtonsAnt.Returns.recurrent_rows
+#print axioms LangtonsAnt.Returns.transient_iff
+#print axioms LangtonsAnt.Returns.Strip.recurrent_bound
+#print axioms LangtonsAnt.Returns.Strip.escape
+#print axioms LangtonsAnt.Returns.Strip.trichotomy
