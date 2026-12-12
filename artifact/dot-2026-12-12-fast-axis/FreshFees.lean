@@ -14,7 +14,7 @@ open EastExcursionReplay
 
 variable {s : State} {X Y : Int} {N n : Nat}
 
-private theorem entry {t : Nat} (he : X ≤ (run s N).pos.1)
+theorem entry {t : Nat} (he : X ≤ (run s N).pos.1)
     (ht : t ≤ N) (hw : (run s t).pos.1 < X) :
     ∃ e, t ≤ e ∧ e+1 ≤ N ∧ Crossing X s e ∧
       Boards X (run s t).board (run s (e+1)).board := by
