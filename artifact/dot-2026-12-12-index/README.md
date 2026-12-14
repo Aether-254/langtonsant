@@ -56,7 +56,8 @@ accepted signature and its primitive circuit without a visited-table.
   [Exact 138-step reduction](../dot-2026-12-12-crest-138-reduction/)
   proves the soundness of two finite tests for the two period-138
   widths. Both interpreter preflights close, but this does not replace
-  complete numerical kernel verification.
+  complete numerical kernel verification. [Gulf](../dot-2026-12-12-gulf/)
+  strengthens the large-width three-lane slope to `11W+76 ≤ 2P`.
   The [general exact diagonal frame and parity ledger](../dot-2026-12-12-diagonal-ledger/)
   describe any signed equal-component drift and its actual attained
   width, not just a containing strip. The [thin-row](../dot-2026-12-12-light-rows/)
@@ -188,12 +189,19 @@ accepted signature and its primitive circuit without a visited-table.
   boards, with an optimal intercept at that coefficient. A rate of
   one visit per eight steps cannot hold at every prefix up to 81;
   a finite witness achieves it at every prefix through 80.
+  [The stronger occupation profile](../dot-2026-12-12-root-nine/)
+  proves `100V ≤ 11n+305` and all optimal affine intercepts above
+  that slope. The exact simultaneous 1/9 prefix threshold is 135
+  attainable queries, with failure by 136.
   [Parity-class occupancy](../dot-2026-12-12-root-phase/) converts this
   to an explicit lower bound on queries outside any eleven chosen
   sites, even when the sites are chosen after the window.
   [Opposite-corner deletion](../dot-2026-12-12-root-peel/) uses disjoint
   exterior half-planes to delete two cells for a single factor-three
   charge. It gives explicit temporal leakage even for larger lists.
+  [The 11/100 phase refinement](../dot-2026-12-12-root-nine-phase/)
+  gives a long-window exterior fraction of at least 3% for eleven
+  selected sites and at least 1% for thirteen.
 * [Stronger record envelopes](../dot-2026-12-12-rate-envelope/)
   quantitatively bound every finite-support trajectory without a
   translating tail. [The frontier-event dichotomy](../dot-2026-12-12-rate-span/)
