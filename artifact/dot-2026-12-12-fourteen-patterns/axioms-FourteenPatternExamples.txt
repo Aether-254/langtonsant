@@ -1,0 +1,2 @@
+'LangtonsAnt.Fourteen.Table.west_example_valid' depends on axioms: [propext]
+'LangtonsAnt.Fourteen.Table.seed_example_valid' depends on axioms: [propext]

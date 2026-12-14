@@ -1,0 +1,2 @@
+'LangtonsAnt.Fourteen.Table.Pattern.west' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Fourteen.Table.Pattern.done' depends on axioms: [propext, Quot.sound]
