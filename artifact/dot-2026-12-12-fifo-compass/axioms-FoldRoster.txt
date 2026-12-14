@@ -1,0 +1,4 @@
+'LangtonsAnt.FreshPieces.Fold.mem_axes' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.mem_box_of_highway' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.periodRoster_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.periodRoster_time_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
