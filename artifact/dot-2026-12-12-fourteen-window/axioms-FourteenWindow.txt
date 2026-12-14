@@ -1,0 +1,4 @@
+'LangtonsAnt.Fourteen.Window.OddGuard.to_guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Fourteen.Window.capture_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Fourteen.Window.capture_slices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Fourteen.Window.capture32' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -87,7 +87,10 @@ accepted signature and its primitive circuit without a visited-table.
   and binary-backed data](../dot-2026-12-12-fourteen-patterns/) and their
   [Nat fast path](../dot-2026-12-12-fourteen-fast-pattern/) verify
   actual replay verdicts on many tapes sharing a pattern, not coverage
-  of the complete reachable graph.
+  of the complete reachable graph. The [localized detector](../dot-2026-12-12-fourteen-window/)
+  restricts the band hypothesis to selected odd levels near the cut.
+  It permits arbitrary farther-west excursions and still assumes the
+  controller is certified.
 * The [sixteen-cell exterior floor](../dot-2026-12-12-low-sixteen/)
   holds at every sufficiently late time outside any prescribed
   finite set, for every initial state. The sixteen sites may change
@@ -101,6 +104,9 @@ accepted signature and its primitive circuit without a visited-table.
   [Pinnacle](../dot-2026-12-12-pinnacle/) strengthens the normalized
   lower bound to `218/15`, with the equality case limited to the
   17:15 normal up to scaling and orientation; no orbit there is asserted.
+  [Tilted extrema](../dot-2026-12-12-meridian/) force white unit-square
+  readings and, at sufficiently steep exact extremal ranks, a BWWWWB
+  factor. An executable necessary test works on consistent cyclic words.
 * The [ten-column open-mouth barrier](../dot-2026-12-12-axial-ten/)
   also yields [escape from moving axial crosses](../dot-2026-12-12-cross-ten/):
   the number of distinct queried cells outside the union of a
