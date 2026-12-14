@@ -1,0 +1,4 @@
+'LangtonsAnt.Fourteen.seed_standard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Fourteen.seed_standard_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Fourteen.seed_stays' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Fourteen.seed_leftmost' depends on axioms: [propext, Classical.choice, Quot.sound]
