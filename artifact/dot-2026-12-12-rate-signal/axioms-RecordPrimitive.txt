@@ -1,0 +1,5 @@
+'LangtonsAnt.FinitePassage.Span.axis_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.SignalCycle.odd_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.SignalCycle.even_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.SignalCycle.twice_divides' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.primitive_signal' depends on axioms: [propext, Classical.choice, Quot.sound]

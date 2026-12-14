@@ -1,0 +1,4 @@
+'LangtonsAnt.FinitePassage.Span.record_axes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.SignalCycle.axes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.rise_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.rise_repeat' depends on axioms: [propext, Classical.choice, Quot.sound]

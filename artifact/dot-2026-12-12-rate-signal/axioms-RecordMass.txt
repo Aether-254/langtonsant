@@ -1,0 +1,6 @@
+'LangtonsAnt.FinitePassage.Span.SignalCycle.mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.SignalCycle.divisor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.SignalCycle.quiet_count' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.SignalCycle.quiet_rate' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.SignalCycle.quiet_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.SignalCycle.twenty' depends on axioms: [propext, Classical.choice, Quot.sound]
