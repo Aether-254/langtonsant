@@ -1,0 +1,3 @@
+'LangtonsAnt.Palette.stacks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Palette.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Palette.record_cost' depends on axioms: [propext, Classical.choice, Quot.sound]

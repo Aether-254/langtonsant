@@ -1,0 +1,3 @@
+'LangtonsAnt.Palette.peak_single' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Palette.find_peak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Palette.Single.back' depends on axioms: [propext, Quot.sound]

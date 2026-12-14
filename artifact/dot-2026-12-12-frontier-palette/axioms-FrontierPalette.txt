@@ -1,0 +1,4 @@
+'LangtonsAnt.Palette.road' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Palette.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Palette.pair16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Palette.highwater16' depends on axioms: [propext, Classical.choice, Quot.sound]

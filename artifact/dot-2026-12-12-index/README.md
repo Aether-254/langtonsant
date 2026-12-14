@@ -71,6 +71,9 @@ accepted signature and its primitive circuit without a visited-table.
   odd rows with just four visits each, without a period bound.
   [Shore](../dot-2026-12-12-shore/) refines the asymptotic constraint
   for two-cell diagonal drift to `11W+64 ≤ 2P`.
+  [Harbor](../dot-2026-12-12-harbor/) adds a seam parity constraint
+  and excludes one remaining directed profile, giving
+  `17W+88 ≤ 3P`.
 * In aligned diagonal span 14, [two](../dot-2026-12-12-duet/) and
   [three-column](../dot-2026-12-12-trio/) frontiers prove a cap of
   17 or 12 west returns with five or twelve initially blank columns
@@ -96,6 +99,9 @@ accepted signature and its primitive circuit without a visited-table.
   includes kernel-checked verifier soundness and a deterministic generator
   with independent untrusted validation. This is not a claim that its
   complete numerical obligations have been checked by Lean.
+  [The frontier palette](../dot-2026-12-12-frontier-palette/) gives
+  fresh-passage constraints and counts outer-height singleton black
+  marks at later observations; it does not assume that controller.
 * The [sixteen-cell exterior floor](../dot-2026-12-12-low-sixteen/)
   holds at every sufficiently late time outside any prescribed
   finite set, for every initial state. The sixteen sites may change

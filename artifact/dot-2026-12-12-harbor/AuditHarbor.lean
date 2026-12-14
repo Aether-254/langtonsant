@@ -1,0 +1,29 @@
+import HarborCertified
+
+#print axioms LangtonsAnt.OddTransit.Harbor.closed
+#print axioms LangtonsAnt.OddTransit.Harbor.survivor
+#print axioms LangtonsAnt.OddTransit.Spark.Scene.one_turn
+#print axioms LangtonsAnt.OddTransit.Spark.Scene.both_returns
+#print axioms LangtonsAnt.OddTransit.Spark.Scene.directed
+#print axioms LangtonsAnt.OddTransit.Harbor.one_spare
+#print axioms LangtonsAnt.OddTransit.Harbor.alignment
+#print axioms LangtonsAnt.OddTransit.Harbor.first_lane
+#print axioms LangtonsAnt.OddTransit.Harbor.through
+#print axioms LangtonsAnt.OddTransit.Harbor.parity_step
+#print axioms LangtonsAnt.OddTransit.Harbor.parity_seam
+#print axioms LangtonsAnt.OddTransit.Harbor.pay_table
+#print axioms LangtonsAnt.OddTransit.Harbor.paid
+#print axioms LangtonsAnt.OddTransit.Harbor.range
+#print axioms LangtonsAnt.OddTransit.Harbor.cheap
+#print axioms LangtonsAnt.OddTransit.Harbor.deficit
+#print axioms LangtonsAnt.OddTransit.Harbor.revenue
+#print axioms LangtonsAnt.OddTransit.Harbor.low_ticket
+#print axioms LangtonsAnt.OddTransit.Harbor.high_ticket
+#print axioms LangtonsAnt.OddTransit.Harbor.ticket_bound
+#print axioms LangtonsAnt.OddTransit.Harbor.conserved
+#print axioms LangtonsAnt.OddTransit.Harbor.seam
+#print axioms LangtonsAnt.OddTransit.Harbor.splice
+#print axioms LangtonsAnt.RankPorts.TwinWall.harbor_interior
+#print axioms LangtonsAnt.RankPorts.TwinWall.harbor_flank
+#print axioms LangtonsAnt.RankPorts.TwinWall.harbor_profile
+#print axioms LangtonsAnt.RankPorts.TwinWall.harbor_flank_difference
