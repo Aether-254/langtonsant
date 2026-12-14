@@ -1,0 +1,45 @@
+import QuarterExamples
+import QuarterFill
+
+#print axioms LangtonsAnt.ReadClock.Quadrant.charge
+#print axioms LangtonsAnt.ReadClock.Quadrant.port_rule
+#print axioms LangtonsAnt.ReadClock.Quadrant.column_spec
+#print axioms LangtonsAnt.ReadClock.Quadrant.block_spec
+#print axioms LangtonsAnt.ReadClock.Quadrant.block_size
+#print axioms LangtonsAnt.ReadClock.Quadrant.changed_visit
+#print axioms LangtonsAnt.ReadClock.Quadrant.charge_list
+#print axioms LangtonsAnt.ReadClock.Quadrant.charge_both
+#print axioms LangtonsAnt.ReadClock.Quadrant.near_run
+#print axioms LangtonsAnt.ReadClock.Quadrant.far_run
+#print axioms LangtonsAnt.ReadClock.Quadrant.port_run
+#print axioms LangtonsAnt.ReadClock.Quadrant.paired_bounds
+#print axioms LangtonsAnt.ReadClock.Quadrant.turn_table_step
+#print axioms LangtonsAnt.ReadClock.Quadrant.turn_table
+#print axioms LangtonsAnt.ReadClock.Quadrant.empty_pair
+#print axioms LangtonsAnt.ReadClock.Quadrant.unique_corner
+#print axioms LangtonsAnt.ReadClock.Quadrant.fee_run
+#print axioms LangtonsAnt.ReadClock.Quadrant.port_sum
+#print axioms LangtonsAnt.ReadClock.Quadrant.portLower_run
+#print axioms LangtonsAnt.ReadClock.Quadrant.cost_two
+#print axioms LangtonsAnt.ReadClock.Quadrant.paid
+#print axioms LangtonsAnt.ReadClock.Quadrant.near_two
+#print axioms LangtonsAnt.ReadClock.Quadrant.far_two
+#print axioms LangtonsAnt.ReadClock.Quadrant.odd_quadrant
+#print axioms LangtonsAnt.ReadClock.Quadrant.blank_block
+#print axioms LangtonsAnt.ReadClock.Quadrant.area
+#print axioms LangtonsAnt.ReadClock.Quadrant.rim_spec
+#print axioms LangtonsAnt.ReadClock.Quadrant.rim_size
+#print axioms LangtonsAnt.ReadClock.Quadrant.rim_paid
+#print axioms LangtonsAnt.ReadClock.Quadrant.region_charge
+#print axioms LangtonsAnt.ReadClock.Quadrant.full_area
+#print axioms LangtonsAnt.ReadClock.Quadrant.odd_area
+#print axioms LangtonsAnt.ReadClock.Quadrant.four_or_eight
+#print axioms LangtonsAnt.ReadClock.Quadrant.footprint
+#print axioms LangtonsAnt.ReadClock.Quadrant.fresh_area
+#print axioms LangtonsAnt.ReadClock.Quadrant.isolated
+#print axioms LangtonsAnt.ReadClock.Quadrant.Sample.decoded
+#print axioms LangtonsAnt.ReadClock.Quadrant.Sample.requires
+#print axioms LangtonsAnt.ReadClock.Quadrant.Sample.reached
+#print axioms LangtonsAnt.ReadClock.Quadrant.Sample.one_change
+#print axioms LangtonsAnt.ReadClock.Quadrant.Sample.tight_patch
+#print axioms LangtonsAnt.ReadClock.Quadrant.Sample.concentrated_case
