@@ -102,6 +102,11 @@ accepted signature and its primitive circuit without a visited-table.
   with time; this is not a claim of unbounded pointwise growth. The
   separate [seventeen-cell floor](../dot-2026-12-12-low-seventeen/)
   holds on the whole board, without an exterior claim.
+  [Discovery clocks](../dot-2026-12-12-contact-power/) give uniform
+  sublinear Hamming-ball hit counts, including O(√n) at radius four.
+  They also lower-bound the mean number of black cells for finite
+  seeds by `max(0,2 floor(log₂ floor(log₂ n))−12)`. This is a
+  time-average guarantee, not pointwise divergence.
 * An [unequal positive rational strip](../dot-2026-12-12-crown/)
   that confines a finite-support orbit has normalized width at
   least 14.5. With the [steep wedge refinement](../dot-2026-12-12-wedge/),

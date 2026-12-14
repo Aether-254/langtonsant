@@ -1,0 +1,47 @@
+import ContactPower
+import ContactMean
+
+#print axioms LangtonsAnt.Hamming.Contact.earliest
+#print axioms LangtonsAnt.Hamming.Contact.delayed_block
+#print axioms LangtonsAnt.Hamming.Contact.discrepancy_set
+#print axioms LangtonsAnt.Hamming.Contact.avoids
+#print axioms LangtonsAnt.Hamming.Contact.delete_mark
+#print axioms LangtonsAnt.Hamming.Contact.degree_step
+#print axioms LangtonsAnt.Hamming.Contact.degree_pos
+#print axioms LangtonsAnt.Hamming.Contact.degree_next
+#print axioms LangtonsAnt.Hamming.Contact.degree_mono
+#print axioms LangtonsAnt.Hamming.Contact.degree_cap
+#print axioms LangtonsAnt.Hamming.Contact.cost_sum
+#print axioms LangtonsAnt.Hamming.Contact.cost_all
+#print axioms LangtonsAnt.Hamming.Contact.peel
+#print axioms LangtonsAnt.Hamming.Contact.classify
+#print axioms LangtonsAnt.Hamming.Contact.code_count
+#print axioms LangtonsAnt.Hamming.Contact.regular_count
+#print axioms LangtonsAnt.Hamming.Contact.coeff_step
+#print axioms LangtonsAnt.Hamming.Contact.coeff_next
+#print axioms LangtonsAnt.Hamming.Contact.coeff_mono
+#print axioms LangtonsAnt.Hamming.Contact.coeff_pos
+#print axioms LangtonsAnt.Hamming.Contact.small_degree
+#print axioms LangtonsAnt.Hamming.Contact.ball_bound
+#print axioms LangtonsAnt.Hamming.Contact.sparse
+#print axioms LangtonsAnt.Hamming.Contact.ball_power
+#print axioms LangtonsAnt.Hamming.Contact.sample_power
+#print axioms LangtonsAnt.Hamming.Contact.low_power
+#print axioms LangtonsAnt.Hamming.Contact.radius_four
+#print axioms LangtonsAnt.Hamming.Contact.radius_five
+#print axioms LangtonsAnt.Hamming.Contact.radius_six
+#print axioms LangtonsAnt.Hamming.Contact.radius_seven
+#print axioms LangtonsAnt.Hamming.Contact.radius_eight
+#print axioms LangtonsAnt.Hamming.Contact.degree_growth
+#print axioms LangtonsAnt.Hamming.Contact.coeff_bound
+#print axioms LangtonsAnt.Hamming.Contact.budget_bound
+#print axioms LangtonsAnt.Hamming.Contact.cutoff_sparse
+#print axioms LangtonsAnt.Hamming.Contact.cutoff_square
+#print axioms LangtonsAnt.Hamming.Contact.cutoff_le
+#print axioms LangtonsAnt.Hamming.Contact.level_cutoff
+#print axioms LangtonsAnt.Hamming.Contact.level_sparse
+#print axioms LangtonsAnt.Hamming.Contact.level_mean
+#print axioms LangtonsAnt.Hamming.Contact.snapshot_mean
+#print axioms LangtonsAnt.Hamming.Contact.black_mean
+#print axioms LangtonsAnt.Hamming.Contact.finite_mean
+#print axioms LangtonsAnt.Hamming.Contact.imbalance_mean
