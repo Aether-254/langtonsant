@@ -1,0 +1,3 @@
+'LangtonsAnt.FreshPieces.Fold.Code.back_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.Code.build_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.Code.plant_spec' depends on axioms: [propext, Classical.choice, Quot.sound]

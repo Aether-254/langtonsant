@@ -1,0 +1,3 @@
+'LangtonsAnt.FreshPieces.Fold.Code.index_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.Code.board_paint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.Code.unpack_tick' depends on axioms: [propext, Classical.choice, Quot.sound]

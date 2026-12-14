@@ -1,0 +1,5 @@
+'LangtonsAnt.FreshPieces.Fold.same_test_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.same_test_horizon' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.test_all_translations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.Code.find_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.Complete.all_translations' depends on axioms: [propext, Classical.choice, Quot.sound]

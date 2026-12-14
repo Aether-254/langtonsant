@@ -1,0 +1,2 @@
+'LangtonsAnt.FreshPieces.Fold.Code.walk_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.Code.check_eq' depends on axioms: [propext, Classical.choice, Quot.sound]

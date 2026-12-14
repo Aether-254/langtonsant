@@ -1,0 +1,4 @@
+'LangtonsAnt.FreshPieces.Fold.Code.route_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.Code.find_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.Code.find_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.Code.find_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
