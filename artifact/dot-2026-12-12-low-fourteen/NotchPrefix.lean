@@ -88,7 +88,8 @@ private theorem Prefix.escape {v : State} {T L R k : Nat} {z : Point}
   omega
 
 private theorem hull {v : State} {n R : Nat} {z : Point}
-    (h : Light v n R) (h₀ : Small R v.pos) (he : Small R (run v n).pos)
+    (hfresh : ∀ p, (run v n).board p = true → Small R p)
+    (h₀ : Small R v.pos) (he : Small R (run v n).pos)
     (hz : z.1 ≤ -(R : Int) ∧ z.2 ≤ -(R : Int))
     (hs : ∀ p, v.board p = true → NorthEast z p) (j : Nat) (hj : j ≤ n) :
     NorthEast z (run v j).pos := by
@@ -103,27 +104,32 @@ private theorem hull {v : State} {n R : Nat} {z : Point}
     · by_cases hm : v.board (run v a).pos = true
       · exact hs _ hm
       · apply ha
-        apply h.fresh
+        apply hfresh
         cases hu : (run v n).board (run v a).pos <;> cases hw : v.board (run v a).pos <;>
           simp [hu,hw] at ht hm ⊢
   simp only [rotatePoint,NorthEast] at hx hy hh ⊢
   omega
 
-theorem Light.blocked {v : State} {n R T L : Nat} (h : Light v n R)
-    (h₀ : Small R v.pos) (he : Small R (run v n).pos) (hw : Spread R v)
+/-- Generic obstruction: fresh final exterior and the local corner suffice,
+regardless of how the corner was located. -/
+theorem blocked_of_patch {v : State} {n R T L : Nat}
+    (hfresh : ∀ p, (run v n).board p = true → Small R p)
+    (h₀ : Small R v.pos) (he : Small R (run v n).pos)
     (hr : 12080 ≤ R) (ht : -(R : Int) ≤ v.pos.1-T)
     (hp : Prefix v T L) (hin : T+L ≤ n)
     (hf : (run blank (12080+L)).pos.1 ≤ -(R : Int)-300 ∧
       (run blank (12080+L)).pos.2 ≤ -(R : Int)-300)
-    (hb : v.board (run blank (12080+L)).pos = true) : False := by
-  obtain ⟨z,hs,hm,hv⟩ := h.patch hw ⟨by omega,by omega⟩ hb
+    (hb : v.board (run blank (12080+L)).pos = true)
+    (patch : ∃ z, (∀ r, v.board r = true → NorthEast z r) ∧
+      Near z (run blank (12080+L)).pos ∧ Clear z v) : False := by
+  obtain ⟨z,hs,hm,hv⟩ := patch
   have hz := hs _ hb
   unfold NorthEast at hz
   have hn : T+L+268 ≤ n := by
     have hx := (run_displacement_bounds (run v (T+L)) (n-(T+L))).2.1
     rw [← run_add,Nat.add_sub_of_le hin,(hp L (Nat.le_refl _)).1] at hx
     unfold Small at he;omega
-  have ha := hull h h₀ he (z := z) ⟨by omega,by omega⟩ hs
+  have ha := hull hfresh h₀ he (z := z) ⟨by omega,by omega⟩ hs
   obtain ⟨k,hk,hz'⟩ := locate (by omega) (by omega) hm (by
     intro j hj
     by_cases hj' : j < 12080
@@ -139,5 +145,13 @@ theorem Light.blocked {v : State} {n R T L : Nat} (h : Light v n R)
   have hk' : 104*(k+4) ≤ L := Nat.le_of_add_le_add_left hk
   exact hx (ha _ (Nat.le_trans (Nat.add_le_add (Nat.add_le_add_left hk' T) hu) hn))
 
-end LangtonsAnt.LowBlack.Caps
+theorem Light.blocked {v : State} {n R T L : Nat} (h : Light v n R)
+    (h₀ : Small R v.pos) (he : Small R (run v n).pos) (hw : Spread R v)
+    (hr : 12080 ≤ R) (ht : -(R : Int) ≤ v.pos.1-T)
+    (hp : Prefix v T L) (hin : T+L ≤ n)
+    (hf : (run blank (12080+L)).pos.1 ≤ -(R : Int)-300 ∧
+      (run blank (12080+L)).pos.2 ≤ -(R : Int)-300)
+    (hb : v.board (run blank (12080+L)).pos = true) : False := by
+  exact blocked_of_patch h.fresh h₀ he hr ht hp hin hf hb (h.patch hw ⟨by omega,by omega⟩ hb)
 
+end LangtonsAnt.LowBlack.Caps
