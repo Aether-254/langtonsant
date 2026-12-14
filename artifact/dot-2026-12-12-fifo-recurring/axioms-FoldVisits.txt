@@ -1,0 +1,3 @@
+'LangtonsAnt.FreshPieces.Fold.visits_entries' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.visits_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.visits_shift' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,4 @@
+'LangtonsAnt.FreshPieces.Fold.test_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.test_visits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.test_recurs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.test_signature' depends on axioms: [propext, Classical.choice, Quot.sound]

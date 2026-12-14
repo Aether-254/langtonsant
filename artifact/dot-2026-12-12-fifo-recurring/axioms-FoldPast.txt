@@ -1,0 +1,3 @@
+'LangtonsAnt.FreshPieces.Fold.duration_at' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.past_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.past_off' depends on axioms: [propext, Classical.choice, Quot.sound]
