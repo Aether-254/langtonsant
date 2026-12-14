@@ -1,5 +1,28 @@
 # Verification map: finite-support Langton ant progress
 
+## Exact folded search for a specified period
+
+The [FIFO fold](../dot-2026-12-12-fifo-fold/) removes excursions
+outside a fresh panel from the search description. Its
+[constructive converse](../dot-2026-12-12-fifo-exact/) makes the
+Boolean test exact for existence of a finite-support translating
+seed with the given positive eastward displacement and period.
+The [compass roster](../dot-2026-12-12-fifo-compass/) checks arbitrary
+signed displacements, gives an exact finite list for each fixed
+positive period, and checks a concrete nine-height input for the
+104-step seed. This is a decision criterion at fixed period, not
+a method shown to be efficient at large periods and not a proof
+that every initial seed eventually translates.
+
+The [reference reconstruction](../dot-2026-12-12-fifo-reference/)
+matches any physical translating tail sufficiently far along by
+the read sequence and the appropriate shared eastern region.
+[Recurrence](../dot-2026-12-12-fifo-recurring/) tracks the exact
+chronological normalized list, including repetitions, across
+sufficiently far drift-spaced cuts. [Class bounds](../dot-2026-12-12-fifo-class/)
+show that a read block determines the input at a fixed phase and
+bound how many distinct lists can share a cyclic read block.
+
 ## Strongest recent results
 
 * [Below 128 steps](../dot-2026-12-12-dawn/), the only positive
@@ -15,7 +38,9 @@
   widths 14/16 at period 138 and 14/16/18 at periods 142 and 146.
   The [general exact diagonal frame and parity ledger](../dot-2026-12-12-diagonal-ledger/)
   describe any signed equal-component drift and its actual attained
-  width, not just a containing strip.
+  width, not just a containing strip. The [thin-row](../dot-2026-12-12-light-rows/)
+  and [nine-halves](../dot-2026-12-12-ember/) inequalities apply to
+  all nonzero signed diagonal windings; the latter gives `9W ≤ 2P+8`.
 * In aligned diagonal span 14, [two](../dot-2026-12-12-duet/) and
   [three-column](../dot-2026-12-12-trio/) frontiers prove a cap of
   17 or 12 west returns with five or twelve initially blank columns
@@ -38,7 +63,12 @@
   even when the strips are repositioned after each prefix.
   [The support fraction](../dot-2026-12-12-support-flux/) is eventually
   at least any rational less than `1/201` for finite initial support.
-  This counts distinct sites, not fractions of time.
+  This counts distinct sites, not fractions of time. The
+  [two-sided local barrier](../dot-2026-12-12-moat/) gives a lower
+  fraction of distinct sites in each coordinate residue mod 11
+  separately, and a [polynomial deadline](../dot-2026-12-12-mod-time/)
+  gives a visit-count lower bound with multiplicity, not positive
+  temporal density.
 
 ## Earlier foundations and related results
 
