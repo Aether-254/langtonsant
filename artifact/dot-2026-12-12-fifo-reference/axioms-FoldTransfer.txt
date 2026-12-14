@@ -1,0 +1,5 @@
+'LangtonsAnt.FreshPieces.Fold.Reference.highway_iff' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.Reference.standard_iff' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.Reference.eventual_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.standard_iff_seeds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.nonstandard_iff_seed' depends on axioms: [propext, Classical.choice, Quot.sound]

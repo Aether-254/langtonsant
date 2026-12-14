@@ -1,0 +1,3 @@
+'LangtonsAnt.FreshPieces.Fold.next_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.eastern_board_fixed' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.flight_between' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'LangtonsAnt.FreshPieces.Fold.test_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.possible_iff_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.ConsistentWord.fold_cyclic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.consistentWord_iff_fold' depends on axioms: [propext, Classical.choice, Quot.sound]
