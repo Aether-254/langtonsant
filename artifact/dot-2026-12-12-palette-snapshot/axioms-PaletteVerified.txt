@@ -1,0 +1,6 @@
+'LangtonsAnt.Palette.Verified.route' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Palette.Verified.two_snapshots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Palette.Verified.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Palette.Verified.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Palette.Verified.stabilizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Palette.Verified.reduction' depends on axioms: [propext, Classical.choice, Quot.sound]

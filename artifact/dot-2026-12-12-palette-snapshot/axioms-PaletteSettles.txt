@@ -1,0 +1,3 @@
+'LangtonsAnt.Palette.signal_of_footprint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Palette.footprint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Palette.signal_late' depends on axioms: [propext, Classical.choice, Quot.sound]

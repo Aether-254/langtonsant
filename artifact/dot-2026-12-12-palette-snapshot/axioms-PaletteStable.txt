@@ -1,0 +1,4 @@
+'LangtonsAnt.Palette.watch_late' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Palette.watch_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Palette.watch_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Palette.all_late' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'LangtonsAnt.Palette.Separated.envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Palette.scan_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Palette.Road.scan_fails' depends on axioms: [propext, Classical.choice, Quot.sound]

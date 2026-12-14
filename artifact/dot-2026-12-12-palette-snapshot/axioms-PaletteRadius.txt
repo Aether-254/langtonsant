@@ -1,0 +1,3 @@
+'LangtonsAnt.Palette.radius_rotate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Palette.inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Palette.radius_grows' depends on axioms: [propext, Classical.choice, Quot.sound]

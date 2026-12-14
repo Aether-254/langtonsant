@@ -77,7 +77,9 @@ accepted signature and its primitive circuit without a visited-table.
   for two-cell diagonal drift to `11W+64 ≤ 2P`.
   [Harbor](../dot-2026-12-12-harbor/) adds a seam parity constraint
   and excludes one remaining directed profile, giving
-  `17W+88 ≤ 3P`.
+  `17W+88 ≤ 3P`. [Exact rail currents](../dot-2026-12-12-rail-current/)
+  recover the phase gap and the lane offset of a single transit pair
+  from the signed prefix accounts, including the period wrap.
 * In aligned diagonal span 14, [two](../dot-2026-12-12-duet/) and
   [three-column](../dot-2026-12-12-trio/) frontiers prove a cap of
   17 or 12 west returns with five or twelve initially blank columns
@@ -106,6 +108,10 @@ accepted signature and its primitive circuit without a visited-table.
   [The frontier palette](../dot-2026-12-12-frontier-palette/) gives
   fresh-passage constraints and counts outer-height singleton black
   marks at later observations; it does not assume that controller.
+  [A snapshot-only flag](../dot-2026-12-12-palette-snapshot/) stabilizes
+  to eventual standardness along each finite-support orbit. The
+  settling time is not bounded here, and an early negative flag
+  does not certify failure.
 * The [sixteen-cell exterior floor](../dot-2026-12-12-low-sixteen/)
   holds at every sufficiently late time outside any prescribed
   finite set, for every initial state. The sixteen sites may change
