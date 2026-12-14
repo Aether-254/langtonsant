@@ -1,0 +1,2 @@
+'LangtonsAnt.Fourteen.ReplayMask.loop_from_flight' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Fourteen.ReplayMask.replay_seed_of_flight' depends on axioms: [propext, Quot.sound]

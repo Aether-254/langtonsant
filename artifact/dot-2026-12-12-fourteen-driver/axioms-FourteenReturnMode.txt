@@ -1,0 +1,5 @@
+'LangtonsAnt.Fourteen.first_segment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Fourteen.Segment.launch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Fourteen.Segment.direct' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Fourteen.Segment.initial' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Fourteen.Segment.resume' depends on axioms: [propext, Classical.choice, Quot.sound]

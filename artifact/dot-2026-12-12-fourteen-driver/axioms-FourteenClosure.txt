@@ -1,0 +1,6 @@
+'LangtonsAnt.Fourteen.Control.span_fifteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Fourteen.Control.captured_fifteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Fourteen.LocalCapture.east' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Fourteen.LocalCapture.aligned' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Fourteen.LocalCapture.span_fifteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Fourteen.LocalCapture.captured_fifteen' depends on axioms: [propext, Classical.choice, Quot.sound]
