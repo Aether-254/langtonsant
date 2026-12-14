@@ -1,1 +1,2 @@
 'LangtonsAnt.FinitePassage.twin_delay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.crossing_delay_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

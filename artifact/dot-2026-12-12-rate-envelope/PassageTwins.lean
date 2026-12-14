@@ -95,6 +95,16 @@ theorem twin_delay {s : State} {X a b : Int} {N : Nat}
       have hm := fee_mono s X [[0]] (show n≤n+1 by omega)
       exact ⟨by omega,z,by omega⟩
 
+/-- Any two eastward entries at one cut are separated by at least four
+ticks. Their height difference is even and its absolute value is at
+most half the elapsed time; intervening entries are allowed. -/
+theorem crossing_delay_bound {s : State} {X : Int} {e f : Nat}
+    (he : Crossing X s e) (hf : Crossing X s f) (hl : e<f) :
+    4 ≤ f-e ∧ ∃ z : Int, height s e-height s f = 2*z ∧
+      -(↑(f-e):Int) ≤ 4*z ∧ 4*z ≤ (↑(f-e):Int) :=
+  crossing_delay he hf hl
+
 end LangtonsAnt.FinitePassage
 
 #print axioms LangtonsAnt.FinitePassage.twin_delay
+#print axioms LangtonsAnt.FinitePassage.crossing_delay_bound
