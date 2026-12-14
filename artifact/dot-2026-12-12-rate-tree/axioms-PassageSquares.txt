@@ -1,0 +1,2 @@
+'LangtonsAnt.FinitePassage.Catalogue.gained_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Catalogue.weighted_cap' depends on axioms: [propext, Classical.choice, Quot.sound]

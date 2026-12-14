@@ -1,0 +1,4 @@
+'LangtonsAnt.FinitePassage.adaptive_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.adaptive_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.adaptive_events' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.adaptive_alternative' depends on axioms: [propext, Classical.choice, Quot.sound]

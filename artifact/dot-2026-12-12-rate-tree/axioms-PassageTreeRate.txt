@@ -1,0 +1,2 @@
+'LangtonsAnt.FinitePassage.tree_reach' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.tree_opposite' depends on axioms: [propext, Classical.choice, Quot.sound]

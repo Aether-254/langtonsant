@@ -1,0 +1,5 @@
+'LangtonsAnt.FinitePassage.Catalogue.branchCap_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Catalogue.descendant_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Catalogue.descendant_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Catalogue.level_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Catalogue.level_power' depends on axioms: [propext, Classical.choice, Quot.sound]

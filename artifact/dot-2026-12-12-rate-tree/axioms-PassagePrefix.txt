@@ -1,0 +1,3 @@
+'LangtonsAnt.FinitePassage.Catalogue.Desc.now' depends on axioms: [propext]
+'LangtonsAnt.FinitePassage.Catalogue.Desc.next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Catalogue.top_desc' depends on axioms: [propext, Quot.sound]

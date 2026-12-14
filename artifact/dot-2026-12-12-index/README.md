@@ -141,7 +141,11 @@ accepted signature and its primitive circuit without a visited-table.
   [Connected blocks](../dot-2026-12-12-cloud-blocks/) retain one fixed
   connected cloud across an infinite sequence of windows and, under
   recurrence or prefix upper frequency, across consecutive blocks with
-  no gaps.
+  no gaps. [Matched-pose blocks](../dot-2026-12-12-loop-harvest/)
+  add agreement on growing finite board probes and congruence clocks.
+  Under upper prefix frequency, corresponding returns can also leave
+  arbitrarily many newly touched color discrepancies outside specified
+  finite regions.
 * [Stronger record envelopes](../dot-2026-12-12-rate-envelope/)
   quantitatively bound every finite-support trajectory without a
   translating tail. [The frontier-event dichotomy](../dot-2026-12-12-rate-span/)
@@ -149,6 +153,10 @@ accepted signature and its primitive circuit without a visited-table.
   in every long window unless a translating tail exists. For a
   translating tail, the record indicator is eventually periodic and
   each late period has exactly the drift's Manhattan length of events.
+  [Adaptive prefix-tree charges](../dot-2026-12-12-rate-tree/) give
+  sharper finite-horizon bounds, including an excess of at most 81,017
+  beyond the initial radius by one million steps without an earlier
+  translation witness. This is a scalar bound, not a simulation.
 
 ## Earlier foundations and related results
 

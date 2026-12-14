@@ -1,0 +1,6 @@
+'LangtonsAnt.FinitePassage.adaptive_le' depends on axioms: [propext]
+'LangtonsAnt.FinitePassage.menu_le' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.adaptive_reach' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.adaptive_opposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.adaptive_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.adaptive_trigger' depends on axioms: [propext, Classical.choice, Quot.sound]

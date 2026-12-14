@@ -21,6 +21,13 @@ do not need a band bound; the initial ant may be outside the band.
 `capture_odd` also accepts the weaker exact visible-tape and observer-triangle
 whiteness condition `Clear X B`.
 
+The companion module `FourteenWindowPairs` treats a fresh aligned width-16
+window. If the passage is nonstandard, and its 36 odd levels are guarded as
+in `paired_rims32`, then before its far hit a single one of 36 even levels
+contains visits at both heights B and B+2. A possibly different even
+level contains visits at both B+14 and B+16. This is a necessary local
+obstruction, also conditional on `Control 32`, not width-16 closure.
+
 Run `bash check.sh "$prior_olean_paths"` with Lean 4.36.0 and the absolute
-paths to the compiled span-14 driver and its prerequisites. The four
+paths to the compiled span-14 driver and its prerequisites. The six
 modules and their recorded axiom reports are checked in a fresh directory.
