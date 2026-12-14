@@ -1,0 +1,5 @@
+'LangtonsAnt.FreshPieces.Fold.Panel.column_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.test_column_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.test_accepted_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.climb_add' does not depend on any axioms
+'LangtonsAnt.FreshPieces.Fold.winding_add' depends on axioms: [propext]

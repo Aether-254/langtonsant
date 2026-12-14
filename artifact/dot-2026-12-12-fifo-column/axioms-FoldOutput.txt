@@ -1,0 +1,3 @@
+'LangtonsAnt.FreshPieces.Fold.Panel.full_visits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.Panel.all_visits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.Panel.output_eq' depends on axioms: [propext, Classical.choice, Quot.sound]

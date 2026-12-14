@@ -1,0 +1,4 @@
+'LangtonsAnt.FreshPieces.Fold.heights_injective' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.Emits.unique' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.Panel.emits_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.Panel.successor' depends on axioms: [propext, Classical.choice, Quot.sound]

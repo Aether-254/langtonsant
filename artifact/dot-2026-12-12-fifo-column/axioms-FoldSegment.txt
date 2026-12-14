@@ -1,0 +1,3 @@
+'LangtonsAnt.FreshPieces.Fold.mirror_visits' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.Panel.return_time' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.Panel.visits_between' depends on axioms: [propext, Classical.choice, Quot.sound]
