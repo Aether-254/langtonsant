@@ -1,0 +1,3 @@
+'LangtonsAnt.FreshPieces.Fold.accepts_launch104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.exact_seed104' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.roster104_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

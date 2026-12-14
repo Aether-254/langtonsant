@@ -9,7 +9,7 @@ export LEAN_PATH="$out:$1" LEAN_NUM_THREADS=1
 lean --version | grep -F 'version 4.36.0,'
 cp "$here/"*.lean "$out/"
 cd "$out"
-for f in FoldCompass FoldRoster; do
+for f in FoldCompass FoldRoster FoldExample; do
   lean -j1 -M1500 -DwarningAsError=true -o "$f.olean" "$f.lean" | tee "$f.log"
   ! grep -Eq 'sorryAx|ofReduceBool' "$f.log" || exit 1
   diff -u "$here/axioms-$f.txt" "$f.log"

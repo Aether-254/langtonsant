@@ -22,3 +22,12 @@ and `periodRoster_time_zero`. The constructors are exposed in
 Replay using Lean 4.36.0 and `bash check.sh "$prior_olean_paths"`.
 Direct external imports include `FoldExact`, `AxisTenSpeed`,
 and the release's `BoundedMemory`.
+
+`FoldExample` checks a literal nine-height list for period 104
+and drift `(2,2)`. Its synthesized seed has a verified eastern tile
+and translates from time zero. By rotation and the earlier
+short-period geometry, the 104-step roster is exactly the four
+signed diagonal displacements. `propose_example.py` is an optional
+simulation that suggests the list; Lean checks the literal list
+without trusting that script. Replay of this example also imports
+the previously checked `MidPeriodCases`.
