@@ -126,6 +126,10 @@ accepted signature and its primitive circuit without a visited-table.
   They also lower-bound the mean number of black cells for finite
   seeds by `max(0,2 floor(log₂ floor(log₂ n))−12)`. This is a
   time-average guarantee, not pointwise divergence.
+  [Thin same-pose returns](../dot-2026-12-12-ridge/) prove that any
+  nonempty segment returning to its initial position and heading
+  with at most five changed sites changes precisely the four
+  corners of a rectangle of unit thickness on at least one axis.
 * An [unequal positive rational strip](../dot-2026-12-12-crown/)
   that confines a finite-support orbit has normalized width at
   least 14.5. With the [steep wedge refinement](../dot-2026-12-12-wedge/),

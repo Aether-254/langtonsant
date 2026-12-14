@@ -9,7 +9,7 @@ cp "$here/"*.lean "$out/"
 export LEAN_PATH="$out:$1" LEAN_NUM_THREADS=1
 cd "$out"
 lean --version | grep -F 'version 4.36.0,'
-for f in Crest138Limits Crest138Search Crest138Work Crest138Whole Crest138Transport Crest138Strip Crest138Projection Crest138Comparison Crest138Partner Crest138Near Crest138FullWork Crest138Reduction; do
+for f in Crest138Limits Crest138Search Crest138Work Crest138Whole Crest138Transport Crest138Strip Crest138Projection Crest138Comparison Crest138Partner Crest138Near Crest138FullWork Crest138Reduction CrestWideReuse; do
   lean -j1 -M1850 -DwarningAsError=true -o "$f.olean" "$f.lean" | tee "$f.log"
   if [[ -f "$here/axioms-$f.txt" ]]; then cmp "$here/axioms-$f.txt" "$f.log"; else test ! -s "$f.log"; fi
   ! grep -Eq 'sorryAx|ofReduceBool' "$f.log"

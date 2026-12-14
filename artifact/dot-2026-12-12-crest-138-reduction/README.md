@@ -12,6 +12,11 @@ period by itself.
   29, so the last crossing is small enough for the existing exact
   trimmed-clock representation. `Vault.Short138.width16_of_check`
   needs only the successful depth-nine search from that representation.
+* The same width-16 checker suffices to exclude width 18 at every
+  period up to 146 for displacement (3,−3). The four additional units
+  of half-period budget are paid by the stronger upper-wall charge.
+  This reuse is proved by `Vault.Short138.Reuse.width18_of_check`;
+  it requires no new search.
 * Width 14: the whole clock is retargeted to a 138-step horizon.
   The old unrestricted upper-wall chart still applies: exact and
   trimmed clocks have identical port lengths on the same ranked
