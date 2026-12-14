@@ -1,0 +1,31 @@
+import MeshWindow
+
+#print axioms LangtonsAnt.Picket.Mesh.sites_le
+#print axioms LangtonsAnt.Picket.Mesh.halo_zero
+#print axioms LangtonsAnt.Picket.Mesh.halo_step
+#print axioms LangtonsAnt.Picket.Mesh.Spaced.halo
+#print axioms LangtonsAnt.Picket.Mesh.adjacent_visits
+#print axioms LangtonsAnt.Picket.Mesh.propagate
+#print axioms LangtonsAnt.Picket.Mesh.four_columns
+#print axioms LangtonsAnt.Picket.Mesh.encounter
+#print axioms LangtonsAnt.Picket.Mesh.tally_add
+#print axioms LangtonsAnt.Picket.Mesh.blocks
+#print axioms LangtonsAnt.Picket.Mesh.time_cover
+#print axioms LangtonsAnt.Picket.Mesh.mixed
+#print axioms LangtonsAnt.Picket.Mesh.charge_mono
+#print axioms LangtonsAnt.Picket.Mesh.deadline_mono
+#print axioms LangtonsAnt.Picket.Mesh.paid
+#print axioms LangtonsAnt.Picket.Mesh.force
+#print axioms LangtonsAnt.Picket.Mesh.polynomial
+#print axioms LangtonsAnt.Picket.Mesh.rate
+#print axioms LangtonsAnt.Picket.Mesh.growth
+#print axioms LangtonsAnt.Picket.Mesh.modular
+#print axioms LangtonsAnt.Picket.Mesh.every_other
+#print axioms LangtonsAnt.Picket.Mesh.linear
+#print axioms LangtonsAnt.Picket.Mesh.endpoint
+#print axioms LangtonsAnt.Picket.Mesh.window_ink
+#print axioms LangtonsAnt.Picket.Mesh.debit_le
+#print axioms LangtonsAnt.Picket.Mesh.window
+#print axioms LangtonsAnt.Picket.Mesh.suffix
+#print axioms LangtonsAnt.Picket.Mesh.spaced_outside
+#print axioms LangtonsAnt.Picket.Mesh.strip
