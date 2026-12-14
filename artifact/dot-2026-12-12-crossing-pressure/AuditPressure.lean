@@ -5,7 +5,9 @@ open LangtonsAnt.Mouth
 #print axioms above_mono
 #print axioms ladder
 #print axioms comparison
+#print axioms sum_compare
 #print axioms averaged
+#print axioms optimize
 #print axioms localized_square
 #print axioms square_with_gaps
 #print axioms Strip.clear

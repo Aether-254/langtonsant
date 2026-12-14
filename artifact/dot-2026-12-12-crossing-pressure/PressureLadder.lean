@@ -95,7 +95,7 @@ theorem comparison (X Y : Int) (m : Nat) (s : State) (n : Nat) :
     have := ih (step s)
     omega
 
-private theorem sum_compare (hk : above X Y s n ≤ above X (Y+m) s n + K) :
+theorem sum_compare (hk : above X Y s n ≤ above X (Y+m) s n + K) :
     m * crossings Y s n ≤ 5 * traffic 0 Y s n m + 6*(m*(m+1)) + 2*m + 22*(m*K) := by
   induction m with
   | zero => simp [traffic]

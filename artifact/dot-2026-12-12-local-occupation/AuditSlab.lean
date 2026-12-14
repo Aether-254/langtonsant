@@ -1,0 +1,45 @@
+import SlabUniform
+import SlabSquare
+
+#print axioms LangtonsAnt.Mouth.Local.slab_mono
+#print axioms LangtonsAnt.Mouth.Local.slab_le
+#print axioms LangtonsAnt.Mouth.Local.leaks_mono
+#print axioms LangtonsAnt.Mouth.Local.slab_mirror
+#print axioms LangtonsAnt.Mouth.Local.leaks_mirror
+#print axioms LangtonsAnt.Mouth.Local.five_difference
+#print axioms LangtonsAnt.Mouth.Local.column_succ
+#print axioms LangtonsAnt.Mouth.Local.light
+#print axioms LangtonsAnt.Mouth.Local.slab_succ
+#print axioms LangtonsAnt.Mouth.Local.row_balance
+#print axioms LangtonsAnt.Mouth.Local.inflow_succ
+#print axioms LangtonsAnt.Mouth.Local.balance
+#print axioms LangtonsAnt.Mouth.Local.average
+#print axioms LangtonsAnt.Mouth.Local.square_front
+#print axioms LangtonsAnt.Mouth.Local.square_budget
+#print axioms LangtonsAnt.Mouth.Local.square
+#print axioms LangtonsAnt.Mouth.Local.square_clear
+#print axioms LangtonsAnt.Mouth.Local.scale_succ
+#print axioms LangtonsAnt.Mouth.Local.span_le
+#print axioms LangtonsAnt.Mouth.Local.scale_le
+#print axioms LangtonsAnt.Mouth.Local.push
+#print axioms LangtonsAnt.Mouth.Local.side
+#print axioms LangtonsAnt.Mouth.Local.side_column
+#print axioms LangtonsAnt.Mouth.Local.side_shelf
+#print axioms LangtonsAnt.Mouth.Local.core
+#print axioms LangtonsAnt.Mouth.Local.factor_lower
+#print axioms LangtonsAnt.Mouth.Local.cost_lower
+#print axioms LangtonsAnt.Mouth.Local.radius_le
+#print axioms LangtonsAnt.Mouth.Local.price
+#print axioms LangtonsAnt.Mouth.Local.estimate
+#print axioms LangtonsAnt.Mouth.Local.pressure_plus
+#print axioms LangtonsAnt.Mouth.Local.pressure
+#print axioms LangtonsAnt.Mouth.Local.sparse
+#print axioms LangtonsAnt.Mouth.Local.clear
+#print axioms LangtonsAnt.Mouth.Local.outside_le
+#print axioms LangtonsAnt.Mouth.Local.upper_pressure
+#print axioms LangtonsAnt.Mouth.Local.upper_row
+#print axioms LangtonsAnt.Mouth.Local.upper_band
+#print axioms LangtonsAnt.Mouth.Local.sparse_cut
+#print axioms LangtonsAnt.Mouth.Local.sparse_band
+#print axioms LangtonsAnt.Mouth.Local.strip_band
+#print axioms LangtonsAnt.Mouth.Local.forced_leak

@@ -20,7 +20,7 @@ open scoped Classical
 
 variable {X Y : Int} {s : State} {n K : Nat}
 
-private theorem optimize (A C K m : Nat) (hm : m=(C-22*K-1)/12)
+theorem optimize (A C K m : Nat) (hm : m=(C-22*K-1)/12)
     (h : (2*m+5)*C ≤ 12*(m*m)+16*m+44*(m*K)+5*(A+1)) :
     (C-22*K)*(C-22*K) + 44*(C-22*K) ≤ 60*A+45 := by
   let d := C-22*K
