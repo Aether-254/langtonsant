@@ -1,0 +1,5 @@
+'LangtonsAnt.FinitePassage.Span.signal_of_standard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.PulseFrom.cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.PulseFrom.alignment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.PulseFrom.divides' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.StandardSignal.translation' depends on axioms: [propext, Classical.choice, Quot.sound]

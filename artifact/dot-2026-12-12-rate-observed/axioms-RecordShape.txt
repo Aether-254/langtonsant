@@ -1,0 +1,4 @@
+'LangtonsAnt.FinitePassage.Span.PulseFrom.shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.StandardSignal.shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.StandardSignal.physical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.StandardSignal.short' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -222,6 +222,10 @@ accepted signature and its primitive circuit without a visited-table.
   [The 11/100 phase refinement](../dot-2026-12-12-root-nine-phase/)
   gives a long-window exterior fraction of at least 3% for eleven
   selected sites and at least 1% for thirteen.
+  [Band escape](../dot-2026-12-12-root-bands/) gives a direct
+  finite-horizon bound for any number of chosen sites and an
+  explicit logarithmic lower bound on the number of distinct
+  sites queried, without assuming finite support.
 * [Stronger record envelopes](../dot-2026-12-12-rate-envelope/)
   quantitatively bound every finite-support trajectory without a
   translating tail. [The frontier-event dichotomy](../dot-2026-12-12-rate-span/)
@@ -248,6 +252,10 @@ accepted signature and its primitive circuit without a visited-table.
   [Phase synchronization](../dot-2026-12-12-rate-sync/) proves that 46
   consecutive bits are exactly what is needed to recover the phase
   on the sufficiently late standard signal.
+  [The converse reduction](../dot-2026-12-12-rate-observed/) shows
+  that seeing this pulse train forces physical translating periods
+  `104m` and drift magnitudes `(2m,2m)`. It does not establish
+  `m=1` from the signal alone.
   [Record-factor complexity](../dot-2026-12-12-rate-factors/)
   grows more than n plus any fixed offset on every nontranslating suffix.
   This is a count of different binary length-n factors, not of visits.
