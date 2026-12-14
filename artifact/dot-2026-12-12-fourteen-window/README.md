@@ -30,7 +30,13 @@ obstruction, also conditional on `Control 32`, not width-16 closure.
 With one additional outer guard level, `FourteenWindowInk` sharpens
 each exact rim visit to a singleton white read that leaves a black mark
 through the end of the observed passage.
+`FourteenWindowRate` accumulates distinct rim marks over disjoint forward
+windows. Under the aligned eventual width-16 and nonstandard hypotheses,
+`tariff32` bounds a preceding high-water mark by `L+44+18·|ps|`,
+strictly, when `ps` covers the black rim cells in the corresponding
+range at the comparison endpoint. It does not assume monotone movement
+or require the head to stay at that mark.
 
 Run `bash check.sh "$prior_olean_paths"` with Lean 4.36.0 and the absolute
-paths to the compiled span-14 driver and its prerequisites. The eight
+paths to the compiled span-14 driver and its prerequisites. The ten
 modules and their recorded axiom reports are checked in a fresh directory.

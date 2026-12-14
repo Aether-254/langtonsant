@@ -147,7 +147,10 @@ accepted signature and its primitive circuit without a visited-table.
   add agreement on growing finite board probes and congruence clocks.
   Under upper prefix frequency, corresponding returns can also leave
   arbitrarily many newly touched color discrepancies outside specified
-  finite regions.
+  finite regions. [Rooted compactness](../dot-2026-12-12-root-compact/)
+  makes uniform strict local-time bounds equivalent to finite prefix
+  obstructions, or else gives a limiting board with a matching lower
+  rate at every prefix. The limiting board need not have finite support.
 * [Stronger record envelopes](../dot-2026-12-12-rate-envelope/)
   quantitatively bound every finite-support trajectory without a
   translating tail. [The frontier-event dichotomy](../dot-2026-12-12-rate-span/)

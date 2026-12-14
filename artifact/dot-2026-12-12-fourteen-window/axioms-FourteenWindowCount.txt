@@ -1,0 +1,2 @@
+'LangtonsAnt.Fourteen.Window.many_rims' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Fourteen.Window.combined' depends on axioms: [propext, Classical.choice, Quot.sound]

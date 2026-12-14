@@ -1,0 +1,31 @@
+import RootUniform
+
+#print axioms LangtonsAnt.RangePower.Root.start
+#print axioms LangtonsAnt.RangePower.Root.split
+#print axioms LangtonsAnt.RangePower.Root.budget
+#print axioms LangtonsAnt.RangePower.Root.strict
+#print axioms LangtonsAnt.RangePower.Root.gap_of_test
+#print axioms LangtonsAnt.RangePower.Root.uniform_of_test
+#print axioms LangtonsAnt.RangePower.Root.Match.visits_eq
+#print axioms LangtonsAnt.RangePower.Root.Match.through
+#print axioms LangtonsAnt.RangePower.Root.realize
+#print axioms LangtonsAnt.RangePower.Root.compact
+#print axioms LangtonsAnt.RangePower.Root.Limit.forever
+#print axioms LangtonsAnt.RangePower.Root.compact_prefixes
+#print axioms LangtonsAnt.RangePower.Root.incompatible
+#print axioms LangtonsAnt.RangePower.Root.gap_iff_test
+#print axioms LangtonsAnt.RangePower.Root.Late.transfer
+#print axioms LangtonsAnt.RangePower.Root.Late.no_gap
+#print axioms LangtonsAnt.RangePower.Root.no_gap_iff
+#print axioms LangtonsAnt.RangePower.Root.margin
+#print axioms LangtonsAnt.RangePower.Root.dilute
+#print axioms LangtonsAnt.RangePower.Root.vanishes_iff_gaps
+#print axioms LangtonsAnt.RangePower.Root.vanishes_iff
+#print axioms LangtonsAnt.RangePower.Root.normalized
+#print axioms LangtonsAnt.RangePower.Root.normalized_visits
+#print axioms LangtonsAnt.RangePower.Root.Through.normalize
+#print axioms LangtonsAnt.RangePower.Root.uniform_iff_test
+#print axioms LangtonsAnt.RangePower.Root.no_uniform_iff
+#print axioms LangtonsAnt.RangePower.Root.uniform_finite
+#print axioms LangtonsAnt.RangePower.Root.uniform_thresholds
+#print axioms LangtonsAnt.RangePower.Root.uniform_pointwise
