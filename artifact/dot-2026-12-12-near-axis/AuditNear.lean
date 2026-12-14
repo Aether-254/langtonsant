@@ -1,0 +1,30 @@
+import NearEnvelope
+
+#print axioms LangtonsAnt.NearAxis.aperture
+#print axioms LangtonsAnt.NearAxis.alignment
+#print axioms LangtonsAnt.NearAxis.shift_level
+#print axioms LangtonsAnt.NearAxis.slab_geometry
+#print axioms LangtonsAnt.NearAxis.eight
+#print axioms LangtonsAnt.NearAxis.nine
+#print axioms LangtonsAnt.NearAxis.ten
+#print axioms LangtonsAnt.NearAxis.placement
+#print axioms LangtonsAnt.NearAxis.south_cost
+#print axioms LangtonsAnt.NearAxis.signed_cost
+#print axioms LangtonsAnt.NearAxis.south_width
+#print axioms LangtonsAnt.NearAxis.unbounded
+#print axioms LangtonsAnt.NearAxis.one_side
+#print axioms LangtonsAnt.NearAxis.unsigned
+#print axioms LangtonsAnt.NearAxis.strip_width
+#print axioms LangtonsAnt.NearAxis.escape
+#print axioms LangtonsAnt.NearAxis.separation
+#print axioms LangtonsAnt.NearAxis.highway_span
+#print axioms LangtonsAnt.NearAxis.highway_width
+#print axioms LangtonsAnt.NearAxis.consistent_span
+#print axioms LangtonsAnt.NearAxis.orthogonal_width
+#print axioms LangtonsAnt.NearAxis.consistent_width
+#print axioms LangtonsAnt.NearAxis.gap_dvd
+#print axioms LangtonsAnt.NearAxis.seven
+#print axioms LangtonsAnt.NearAxis.improvement
+#print axioms LangtonsAnt.NearAxis.combined_width
+#print axioms LangtonsAnt.NearAxis.envelope_le
+#print axioms LangtonsAnt.NearAxis.separated_envelope
