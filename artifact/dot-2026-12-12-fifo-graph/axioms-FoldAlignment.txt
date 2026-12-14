@@ -1,0 +1,4 @@
+'LangtonsAnt.FreshPieces.Fold.test_fits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.test_fits_of_survives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.circuit_calibrated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.circuit_fits' depends on axioms: [propext, Classical.choice, Quot.sound]

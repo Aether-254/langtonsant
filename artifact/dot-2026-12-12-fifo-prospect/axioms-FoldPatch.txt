@@ -1,0 +1,3 @@
+'LangtonsAnt.FreshPieces.Fold.Patch.extend' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.Patch.compose' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.Patch.highway' depends on axioms: [propext, Quot.sound]

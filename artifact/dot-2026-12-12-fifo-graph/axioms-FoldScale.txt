@@ -1,0 +1,6 @@
+'LangtonsAnt.FreshPieces.Fold.circuit_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.horizon_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.horizon_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.circuit_power' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.test_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.horizon_power' depends on axioms: [propext, Classical.choice, Quot.sound]

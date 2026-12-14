@@ -1,0 +1,4 @@
+'LangtonsAnt.FreshPieces.Fold.test_horizon' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.test_horizon_iterate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.test_horizon_live' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.test_horizon_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]

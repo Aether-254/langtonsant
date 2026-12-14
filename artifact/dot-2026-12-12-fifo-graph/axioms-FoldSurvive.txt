@@ -1,0 +1,3 @@
+'LangtonsAnt.FreshPieces.Fold.Patch.after' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.Prospects.survives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.circuit_survives' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'LangtonsAnt.FreshPieces.Fold.Panel.return_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.test_delay_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.Panel.settled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.test_settled' depends on axioms: [propext, Classical.choice, Quot.sound]

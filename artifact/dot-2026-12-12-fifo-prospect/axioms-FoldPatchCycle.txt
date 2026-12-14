@@ -1,0 +1,4 @@
+'LangtonsAnt.FreshPieces.Fold.Patch.emits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.Patch.to_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.Prospects.patch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.Prospects.to_test' depends on axioms: [propext, Classical.choice, Quot.sound]

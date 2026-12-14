@@ -1,0 +1,3 @@
+'LangtonsAnt.FreshPieces.Fold.Film.build' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.Film.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.Film.head' depends on axioms: [propext, Classical.choice, Quot.sound]
