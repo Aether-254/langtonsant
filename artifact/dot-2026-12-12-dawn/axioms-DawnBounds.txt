@@ -1,0 +1,2 @@
+'LangtonsAnt.FreshPieces.Dawn.choose_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Dawn.Data.reserves' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'LangtonsAnt.FreshPieces.Dawn.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Dawn.three_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Dawn.rotated_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Dawn.short_linf' depends on axioms: [propext, Classical.choice, Quot.sound]

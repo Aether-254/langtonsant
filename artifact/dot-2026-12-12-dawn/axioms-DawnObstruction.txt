@@ -1,0 +1,6 @@
+'LangtonsAnt.MidPeriod.no_three_east_of_dawn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.MidPeriod.period_below_128_assuming_dawn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.MidPeriod.read_period_below_128_assuming_dawn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.MidPeriod.consistent_period_below_128_assuming_dawn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

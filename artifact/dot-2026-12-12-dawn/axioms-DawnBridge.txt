@@ -1,0 +1,3 @@
+'LangtonsAnt.MidPeriod.translation_roster_below_138_of_dawn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.MidPeriod.physical_period_below_128_of_dawn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.MidPeriod.physical_period_below_136_of_dawn' depends on axioms: [propext, Classical.choice, Quot.sound]
