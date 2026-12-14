@@ -1,0 +1,11 @@
+'LangtonsAnt.ExposedColumn.Duet.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.ExposedColumn.Duet.Certified.closed' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.ExposedColumn.Duet.Certified.size' does not depend on any axioms
+'LangtonsAnt.ExposedColumn.Duet.Certified.nodup' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.ExposedColumn.Duet.Certified.codes_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.ExposedColumn.Duet.Certified.codes_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.ExposedColumn.Duet.Certified.stats_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.ExposedColumn.Duet.Certified.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.ExposedColumn.Duet.Certified.endpoint353' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.ExposedColumn.Duet.Certified.capacity17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.ExposedColumn.Duet.Certified.record18' depends on axioms: [propext, Classical.choice, Quot.sound]
