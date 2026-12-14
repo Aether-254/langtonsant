@@ -1,0 +1,3 @@
+'LangtonsAnt.Pigment.Coast.retreat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Pigment.Coast.trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Pigment.extent_coast' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'LangtonsAnt.Pigment.extent_rotate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Pigment.radius_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Pigment.extent_grows' depends on axioms: [propext, Classical.choice, Quot.sound]

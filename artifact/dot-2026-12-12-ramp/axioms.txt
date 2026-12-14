@@ -1,0 +1,13 @@
+'LangtonsAnt.Oblique.Meridian.boundary' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Oblique.Ramp.Edge.guard' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Oblique.Ramp.Edge.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Oblique.Ramp.Edge.exit_black' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Oblique.Ramp.Edge.motifs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Oblique.Ramp.Ten.of_once' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Oblique.Ramp.Ten.word' does not depend on any axioms
+'LangtonsAnt.Oblique.Ramp.Edge.ten' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Oblique.Tube.ramp_east' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Oblique.Tube.ramp_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Oblique.Ramp.center' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Oblique.Ramp.upper' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Oblique.Ramp.lower' depends on axioms: [propext, Quot.sound]

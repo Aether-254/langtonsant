@@ -1,0 +1,6 @@
+'LangtonsAnt.Pigment.Verified.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Pigment.Verified.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Pigment.Verified.stabilizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Pigment.Verified.finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Pigment.Verified.shared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Pigment.Verified.reduction' depends on axioms: [propext, Classical.choice, Quot.sound]

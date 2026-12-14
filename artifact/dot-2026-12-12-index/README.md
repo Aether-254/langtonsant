@@ -111,7 +111,10 @@ accepted signature and its primitive circuit without a visited-table.
   [A snapshot-only flag](../dot-2026-12-12-palette-snapshot/) stabilizes
   to eventual standardness along each finite-support orbit. The
   settling time is not bounded here, and an early negative flag
-  does not certify failure.
+  does not certify failure. [A black-coordinates-only flag](../dot-2026-12-12-pigment/)
+  removes even the head position. In particular, two orbits with
+  coincident full boards at arbitrarily late times share eventual
+  standardness, without requiring matching poses.
 * The [sixteen-cell exterior floor](../dot-2026-12-12-low-sixteen/)
   holds at every sufficiently late time outside any prescribed
   finite set, for every initial state. The sixteen sites may change
@@ -133,6 +136,10 @@ accepted signature and its primitive circuit without a visited-table.
   [Tilted extrema](../dot-2026-12-12-meridian/) force white unit-square
   readings and, at sufficiently steep exact extremal ranks, a BWWWWB
   factor. An executable necessary test works on consistent cyclic words.
+  [The shallow ramp](../dot-2026-12-12-ramp/) forces an exact
+  ten-letter block at eligible first-arrival peaks and a specified
+  earlier partner, with finite column-spacing bounds for several
+  necessary slope families.
 * The [ten-column open-mouth barrier](../dot-2026-12-12-axial-ten/)
   also yields [escape from moving axial crosses](../dot-2026-12-12-cross-ten/):
   the number of distinct queried cells outside the union of a
@@ -177,6 +184,9 @@ accepted signature and its primitive circuit without a visited-table.
   boards, with an optimal intercept at that coefficient. A rate of
   one visit per eight steps cannot hold at every prefix up to 81;
   a finite witness achieves it at every prefix through 80.
+  [Parity-class occupancy](../dot-2026-12-12-root-phase/) converts this
+  to an explicit lower bound on queries outside any eleven chosen
+  sites, even when the sites are chosen after the window.
 * [Stronger record envelopes](../dot-2026-12-12-rate-envelope/)
   quantitatively bound every finite-support trajectory without a
   translating tail. [The frontier-event dichotomy](../dot-2026-12-12-rate-span/)

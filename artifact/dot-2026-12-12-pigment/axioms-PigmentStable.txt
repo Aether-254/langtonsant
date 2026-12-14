@@ -1,0 +1,4 @@
+'LangtonsAnt.Pigment.has_coast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Pigment.flag_late' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Pigment.flag_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Pigment.flag_witness' depends on axioms: [propext, Classical.choice, Quot.sound]

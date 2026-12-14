@@ -1,0 +1,3 @@
+'LangtonsAnt.Pigment.lookout_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Pigment.flag_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Pigment.candidate_close' depends on axioms: [propext, Classical.choice, Quot.sound]

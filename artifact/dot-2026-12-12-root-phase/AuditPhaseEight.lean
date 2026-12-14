@@ -1,0 +1,30 @@
+import PhaseEight
+
+#print axioms LangtonsAnt.RangePower.Root.Phase.same_hue
+#print axioms LangtonsAnt.RangePower.Root.Phase.change
+#print axioms LangtonsAnt.RangePower.Root.Phase.change_two
+#print axioms LangtonsAnt.RangePower.Root.Phase.change_three
+#print axioms LangtonsAnt.RangePower.Root.Phase.one_in_block
+#print axioms LangtonsAnt.RangePower.Root.Phase.class_cap
+#print axioms LangtonsAnt.RangePower.Root.Phase.complement
+#print axioms LangtonsAnt.RangePower.Root.Phase.part_lengths
+#print axioms LangtonsAnt.RangePower.Root.Phase.part_inside
+#print axioms LangtonsAnt.RangePower.Root.Phase.part_bound
+#print axioms LangtonsAnt.RangePower.Root.Phase.list_bound
+#print axioms LangtonsAnt.RangePower.Root.Phase.class_min
+#print axioms LangtonsAnt.RangePower.Root.Phase.class_line
+#print axioms LangtonsAnt.RangePower.Root.Phase.mass_line
+#print axioms LangtonsAnt.RangePower.Root.Phase.escape
+#print axioms LangtonsAnt.RangePower.Root.Phase.chord
+#print axioms LangtonsAnt.RangePower.Root.Phase.sum_freq
+#print axioms LangtonsAnt.RangePower.Root.Phase.complete_block
+#print axioms LangtonsAnt.RangePower.Root.Phase.class_floor
+#print axioms LangtonsAnt.RangePower.Root.Phase.floor_pay
+#print axioms LangtonsAnt.RangePower.Root.Phase.per_hue
+#print axioms LangtonsAnt.RangePower.Root.Phase.any_list
+#print axioms LangtonsAnt.RangePower.Root.Phase.rounded
+#print axioms LangtonsAnt.RangePower.Root.Phase.chord_cost
+#print axioms LangtonsAnt.RangePower.Root.Phase.nine
+#print axioms LangtonsAnt.RangePower.Root.Phase.ten
+#print axioms LangtonsAnt.RangePower.Root.Phase.eleven
+#print axioms LangtonsAnt.RangePower.Root.Phase.eleven_windows

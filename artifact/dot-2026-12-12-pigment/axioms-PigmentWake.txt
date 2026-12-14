@@ -1,0 +1,3 @@
+'LangtonsAnt.Pigment.far_remote' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Pigment.candidate_accepts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Pigment.Coast.lookout_late' depends on axioms: [propext, Classical.choice, Quot.sound]
