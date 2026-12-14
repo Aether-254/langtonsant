@@ -1,0 +1,2 @@
+'LangtonsAnt.FreshPieces.Fold.Chain.append' does not depend on any axioms
+'LangtonsAnt.FreshPieces.Fold.Trip.copy' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,4 @@
+'LangtonsAnt.FreshPieces.Fold.Account.tick' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.Account.reload' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.Account.replay' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.Account.close' depends on axioms: [propext]

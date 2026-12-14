@@ -1,0 +1,4 @@
+'LangtonsAnt.FreshPieces.Fold.returned_run' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.returned_at' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.seed_finite' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.seed_pose' does not depend on any axioms

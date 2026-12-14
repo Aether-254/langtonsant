@@ -1,0 +1,3 @@
+'LangtonsAnt.FreshPieces.Fold.Account.unroll' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.test_tile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.test_highway' depends on axioms: [propext, Classical.choice, Quot.sound]
