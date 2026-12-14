@@ -25,7 +25,15 @@ bound how many distinct lists can share a cyclic read block. The
 [intrinsic route criterion](../dot-2026-12-12-fifo-intrinsic/)
 characterizes a successful fixed-period test by a positive circuit of
 physically witnessed adjacent-cut transitions; it does not assume that
-an arbitrary numerical circuit has such witnesses.
+an arbitrary numerical circuit has such witnesses. Subsequent
+[executable graph criteria](../dot-2026-12-12-fifo-graph/) and
+[fixed-horizon catalogues](../dot-2026-12-12-fifo-catalogue/) are finite
+without inputting a drift or period. A [fresh snapshot](../dot-2026-12-12-fifo-snapshot/)
+can force immediate translation before its entrance is known to be final.
+[Uniformly bounded terminal gaps](../dot-2026-12-12-fifo-gaps/) suffice
+for eventual translation under the stated fresh-half-plane assumptions;
+[the two-speed detector](../dot-2026-12-12-fifo-race/) finds the earliest
+accepted signature and its primitive circuit without a visited-table.
 
 ## Strongest recent results
 
@@ -33,6 +41,9 @@ an arbitrary numerical circuit has such witnesses.
   finite-support translating or eventual read period is the standard
   104. Below 138, the only other candidates have signed displacement
   magnitudes `(2,2)` with period 132 or 136; existence is not asserted.
+  The [narrow width roster](../dot-2026-12-12-short-width-roster/) leaves
+  span 14 at period 132 and spans 14 or 16 at period 136, in the
+  canonical southeast frame.
   The [earlier below-128 proof](../dot-2026-12-12-dawn/) reduces the new
   case to signed two-cell diagonal displacement at period 128.
   The [132-tick top chart](../dot-2026-12-12-wide-chart-certified/) and
@@ -49,6 +60,12 @@ an arbitrary numerical circuit has such witnesses.
   all nonzero signed diagonal windings. [Flint](../dot-2026-12-12-flint/)
   strengthens the latter to `14W ≤ 3P+12`; [the three-cell splice](../dot-2026-12-12-flintcrest/)
   also gives `14W+166 ≤ 3P` at signed drift magnitudes `(3,3)`.
+  [Spark](../dot-2026-12-12-spark/) proves `5W ≤ P+6` for all signed
+  diagonal drifts. [Twin](../dot-2026-12-12-twin/) proves
+  `4W+64 ≤ P` for two-cell diagonal drifts, with equality only
+  at the standard period 104. Further [Ray](../dot-2026-12-12-ray/)
+  and [Tide](../dot-2026-12-12-tide/) inequalities give
+  `26W ≤ 5P+36` and `16W ≤ 3P+24` respectively.
 * In aligned diagonal span 14, [two](../dot-2026-12-12-duet/) and
   [three-column](../dot-2026-12-12-trio/) frontiers prove a cap of
   17 or 12 west returns with five or twelve initially blank columns
@@ -57,6 +74,17 @@ an arbitrary numerical circuit has such witnesses.
   every candidate mask is realizable or that span 14 always captures.
   [Paired boundary pressure](../dot-2026-12-12-pair-pressure/) gives
   necessary launch and porch colors when the local crossing bound is attained.
+  The [span-fourteen driver](../dot-2026-12-12-fourteen-driver/)
+  proves eventual capture at span 15 conditional on a verified finite
+  control table. The [separate C++ experiment](../dot-2026-12-12-fourteen-explore/)
+  reproduces a budget-43 closure, but does not discharge that Lean
+  hypothesis. [Masked replay](../dot-2026-12-12-fourteen-mask/) and
+  [fast clipping](../dot-2026-12-12-fourteen-fast-clip/) prove the
+  path-sharing arithmetic used by a compressed checker. [Checked patterns
+  and binary-backed data](../dot-2026-12-12-fourteen-patterns/) and their
+  [Nat fast path](../dot-2026-12-12-fourteen-fast-pattern/) verify
+  actual replay verdicts on many tapes sharing a pattern, not coverage
+  of the complete reachable graph.
 * The [sixteen-cell exterior floor](../dot-2026-12-12-low-sixteen/)
   holds at every sufficiently late time outside any prescribed
   finite set, for every initial state. The sixteen sites may change
@@ -66,8 +94,10 @@ an arbitrary numerical circuit has such witnesses.
 * An [unequal positive rational strip](../dot-2026-12-12-crown/)
   that confines a finite-support orbit has normalized width at
   least 14.5. With the [steep wedge refinement](../dot-2026-12-12-wedge/),
-  only the 4:5 normal remains a candidate at exactly 14.5; no
-  orbit at equality is asserted.
+  only the 4:5 normal remains a candidate at exactly 14.5.
+  [Pinnacle](../dot-2026-12-12-pinnacle/) strengthens the normalized
+  lower bound to `218/15`, with the equality case limited to the
+  17:15 normal up to scaling and orientation; no orbit there is asserted.
 * The [ten-column open-mouth barrier](../dot-2026-12-12-axial-ten/)
   also yields [escape from moving axial crosses](../dot-2026-12-12-cross-ten/):
   the number of distinct queried cells outside the union of a
@@ -86,6 +116,16 @@ an arbitrary numerical circuit has such witnesses.
   when the queried ink is charged directly. [Endpoint color witnesses](../dot-2026-12-12-end-colors/)
   also bound these windows by the geometry of ordered contacts
   between initial and terminal colors.
+* [Uniform superlogarithmic range](../dot-2026-12-12-power-range/):
+  within any sufficiently long time window, distinct sites exceed any
+  fixed multiple of the logarithm of its length, uniformly over all
+  initial boards. The [explicit range ratio](../dot-2026-12-12-range-ratio/)
+  gives a quantitative logarithmic improvement. These results are not
+  lower bounds on displacement speed or on the pointwise black count.
+  [ProfileGain](../dot-2026-12-12-profile-gain/) makes the uniform gain
+  larger, and [PatchCloud](../dot-2026-12-12-patch-cloud/) localizes it:
+  high relative visitation forces a connected cluster of nearby high
+  sites, independently of the board outside its boundary.
 
 ## Earlier foundations and related results
 
@@ -285,6 +325,12 @@ an arbitrary numerical circuit has such witnesses.
   boards have infinite support. The [mean bound](../dot-2026-12-12-hamming-mean/)
   gives uniform double-logarithmic divergence of mean black counts,
   not pointwise divergence.
+* [Board endpoint clocks](../dot-2026-12-12-read-clock/) recover the
+  elapsed time modulo 16 and visits to each point modulo 4 from the
+  initial state and final board. [Turn-cost clocks](../dot-2026-12-12-turn-clock/)
+  classify a more general additive endpoint law in terms of local
+  contrasts and directed unit squares. Sharpness concerns the
+  specified additive family, not arbitrary recovery procedures.
 * [Black-cell moments](../dot-2026-12-12-black-moment/) have exact quadratic
   evolution on translating tails, and the black centroid stays a bounded
   distance from half the ant position. [Quadratic upper growth](../dot-2026-12-12-moment-escape/)
