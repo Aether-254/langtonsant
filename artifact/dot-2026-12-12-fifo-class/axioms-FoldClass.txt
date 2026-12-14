@@ -1,0 +1,3 @@
+'LangtonsAnt.FreshPieces.Fold.Reference.represents' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.AtResidue.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.class_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'LangtonsAnt.FreshPieces.Fold.synced_block' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.same_cycle_represents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.cycle_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

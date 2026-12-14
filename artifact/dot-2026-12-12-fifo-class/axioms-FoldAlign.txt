@@ -1,0 +1,3 @@
+'LangtonsAnt.FreshPieces.Fold.Synced.arrivals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.test_arrivals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.Synced.rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
