@@ -21,17 +21,23 @@ the read sequence and the appropriate shared eastern region.
 chronological normalized list, including repetitions, across
 sufficiently far drift-spaced cuts. [Class bounds](../dot-2026-12-12-fifo-class/)
 show that a read block determines the input at a fixed phase and
-bound how many distinct lists can share a cyclic read block.
+bound how many distinct lists can share a cyclic read block. The
+[intrinsic route criterion](../dot-2026-12-12-fifo-intrinsic/)
+characterizes a successful fixed-period test by a positive circuit of
+physically witnessed adjacent-cut transitions; it does not assume that
+an arbitrary numerical circuit has such witnesses.
 
 ## Strongest recent results
 
-* [Below 128 steps](../dot-2026-12-12-dawn/), the only positive
+* [Below 132 steps](../dot-2026-12-12-period-131/), the only positive
   finite-support translating or eventual read period is the standard
   104. Below 138, the only other candidates have signed displacement
-  magnitudes `(2,2)` with period 128, 132 or 136. This does not
-  assert those candidates exist. The [checked 132-tick top chart](../dot-2026-12-12-wide-chart-certified/)
-  is one consequence for the two-cell diagonal case, not the
-  separate whole-span certificate.
+  magnitudes `(2,2)` with period 132 or 136; existence is not asserted.
+  The [earlier below-128 proof](../dot-2026-12-12-dawn/) reduces the new
+  case to signed two-cell diagonal displacement at period 128.
+  The [132-tick top chart](../dot-2026-12-12-wide-chart-certified/) and
+  [upper-side and shallow checks](../dot-2026-12-12-wide-top-certified/)
+  close parts of the broader search, not the full case at period 132.
 * [Three-cell diagonal drifts](../dot-2026-12-12-crest/) obey
   `4W+70 ≤ P`, with no restriction on period. The
   [short three-cell roster](../dot-2026-12-12-crest-roster/) leaves
@@ -40,17 +46,23 @@ bound how many distinct lists can share a cyclic read block.
   describe any signed equal-component drift and its actual attained
   width, not just a containing strip. The [thin-row](../dot-2026-12-12-light-rows/)
   and [nine-halves](../dot-2026-12-12-ember/) inequalities apply to
-  all nonzero signed diagonal windings; the latter gives `9W ≤ 2P+8`.
+  all nonzero signed diagonal windings. [Flint](../dot-2026-12-12-flint/)
+  strengthens the latter to `14W ≤ 3P+12`; [the three-cell splice](../dot-2026-12-12-flintcrest/)
+  also gives `14W+166 ≤ 3P` at signed drift magnitudes `(3,3)`.
 * In aligned diagonal span 14, [two](../dot-2026-12-12-duet/) and
   [three-column](../dot-2026-12-12-trio/) frontiers prove a cap of
   17 or 12 west returns with five or twelve initially blank columns
   of margin, respectively. At the first next-column record, the
   bounds are 18 or 13 entries. Neither certificate asserts that
   every candidate mask is realizable or that span 14 always captures.
+  [Paired boundary pressure](../dot-2026-12-12-pair-pressure/) gives
+  necessary launch and porch colors when the local crossing bound is attained.
 * The [sixteen-cell exterior floor](../dot-2026-12-12-low-sixteen/)
   holds at every sufficiently late time outside any prescribed
   finite set, for every initial state. The sixteen sites may change
-  with time; this is not a claim of unbounded pointwise growth.
+  with time; this is not a claim of unbounded pointwise growth. The
+  separate [seventeen-cell floor](../dot-2026-12-12-low-seventeen/)
+  holds on the whole board, without an exterior claim.
 * An [unequal positive rational strip](../dot-2026-12-12-crown/)
   that confines a finite-support orbit has normalized width at
   least 14.5. With the [steep wedge refinement](../dot-2026-12-12-wedge/),
@@ -68,7 +80,12 @@ bound how many distinct lists can share a cyclic read block.
   fraction of distinct sites in each coordinate residue mod 11
   separately, and a [polynomial deadline](../dot-2026-12-12-mod-time/)
   gives a visit-count lower bound with multiplicity, not positive
-  temporal density.
+  temporal density. [Bounded-gap wall visits](../dot-2026-12-12-mesh-time/)
+  extend these to whole chosen row or column families and moving time
+  windows, with explicit powers and without assuming finite support
+  when the queried ink is charged directly. [Endpoint color witnesses](../dot-2026-12-12-end-colors/)
+  also bound these windows by the geometry of ordered contacts
+  between initial and terminal colors.
 
 ## Earlier foundations and related results
 

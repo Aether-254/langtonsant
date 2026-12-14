@@ -1,0 +1,3 @@
+'LangtonsAnt.RankPorts.WideWord.odd_window_reserve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RankPorts.WideWord.seven_below_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RankPorts.WideWord.seven132' depends on axioms: [propext, Classical.choice, Quot.sound]

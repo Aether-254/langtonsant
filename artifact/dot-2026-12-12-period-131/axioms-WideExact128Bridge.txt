@@ -1,0 +1,3 @@
+'LangtonsAnt.RankPorts.short_side128' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RankPorts.width128_of_checks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.MidPeriod.physical_period_below_132_of_exact128' depends on axioms: [propext, Classical.choice, Quot.sound]

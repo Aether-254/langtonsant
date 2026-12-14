@@ -1,0 +1,1 @@
+'LangtonsAnt.RankPorts.WideWord.placed_visitOK' depends on axioms: [propext, Classical.choice, Quot.sound]
