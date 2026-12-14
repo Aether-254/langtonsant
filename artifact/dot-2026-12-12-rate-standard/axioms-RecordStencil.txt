@@ -1,0 +1,3 @@
+'LangtonsAnt.FinitePassage.Span.Stencil.bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Stencil.checked' depends on axioms: [propext]
+'LangtonsAnt.FinitePassage.Span.Stencil.late_possible' depends on axioms: [propext, Classical.choice, Quot.sound]

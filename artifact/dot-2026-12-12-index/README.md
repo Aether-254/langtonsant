@@ -55,8 +55,11 @@ accepted signature and its primitive circuit without a visited-table.
   widths 14/16 at period 138 and 14/16/18 at periods 142 and 146.
   [Exact 138-step reduction](../dot-2026-12-12-crest-138-reduction/)
   proves the soundness of two finite tests for the two period-138
-  widths. Both interpreter preflights close, but this does not replace
-  complete numerical kernel verification. [Gulf](../dot-2026-12-12-gulf/)
+  widths. [The width-16 exclusion](../dot-2026-12-12-crest-138-width16/)
+  is fully kernel-checked and also rules out width 18 through period
+  146 using the same certificate. Width 14 at period 138 is still
+  open here: its interpreter preflight is not numerical kernel proof.
+  [Gulf](../dot-2026-12-12-gulf/)
   strengthens the large-width three-lane slope to `11W+76 ≤ 2P`.
   [Pelagic](../dot-2026-12-12-pelagic/) recovers the coefficient 11
   for every nonzero diagonal winding, giving `11W ≤ 2P+14`
@@ -239,7 +242,10 @@ accepted signature and its primitive circuit without a visited-table.
   [The binary record signal](../dot-2026-12-12-rate-signal/) is eventually
   periodic exactly when the ant has a translating tail; without axis
   tags it still determines the primitive period for unequal coprime
-  drift magnitudes. [Record-factor complexity](../dot-2026-12-12-rate-factors/)
+  drift magnitudes. The [standard record word](../dot-2026-12-12-rate-standard/)
+  has least positive eventual bit period exactly 104, with four
+  record phases and four distinct cyclic gaps in the verified stencil.
+  [Record-factor complexity](../dot-2026-12-12-rate-factors/)
   grows more than n plus any fixed offset on every nontranslating suffix.
   This is a count of different binary length-n factors, not of visits.
   [A sparse record code](../dot-2026-12-12-rate-entropy/) nevertheless

@@ -1,0 +1,5 @@
+'LangtonsAnt.RankPorts.Vault.Short138.width16_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RankPorts.Vault.Short138.width18_excluded_of_le146' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.RankPorts.Vault.Short138.width_le16_of_le146' depends on axioms: [propext, Classical.choice, Quot.sound]
