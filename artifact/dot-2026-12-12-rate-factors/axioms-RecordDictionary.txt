@@ -1,0 +1,5 @@
+'LangtonsAnt.FinitePassage.Span.SignalCycle.cover_all' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.small_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.bounded_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.bounded_excess_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.excess_iff' depends on axioms: [propext, Classical.choice, Quot.sound]

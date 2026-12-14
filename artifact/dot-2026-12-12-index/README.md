@@ -191,6 +191,9 @@ accepted signature and its primitive circuit without a visited-table.
   [Parity-class occupancy](../dot-2026-12-12-root-phase/) converts this
   to an explicit lower bound on queries outside any eleven chosen
   sites, even when the sites are chosen after the window.
+  [Opposite-corner deletion](../dot-2026-12-12-root-peel/) uses disjoint
+  exterior half-planes to delete two cells for a single factor-three
+  charge. It gives explicit temporal leakage even for larger lists.
 * [Stronger record envelopes](../dot-2026-12-12-rate-envelope/)
   quantitatively bound every finite-support trajectory without a
   translating tail. [The frontier-event dichotomy](../dot-2026-12-12-rate-span/)
@@ -211,7 +214,9 @@ accepted signature and its primitive circuit without a visited-table.
   [The binary record signal](../dot-2026-12-12-rate-signal/) is eventually
   periodic exactly when the ant has a translating tail; without axis
   tags it still determines the primitive period for unequal coprime
-  drift magnitudes.
+  drift magnitudes. [Record-factor complexity](../dot-2026-12-12-rate-factors/)
+  grows more than n plus any fixed offset on every nontranslating suffix.
+  This is a count of different binary length-n factors, not of visits.
 
 ## Earlier foundations and related results
 

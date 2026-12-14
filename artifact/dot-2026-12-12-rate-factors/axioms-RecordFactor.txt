@@ -1,0 +1,5 @@
+'LangtonsAnt.FinitePassage.Span.HasFactors.le_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.SignalCycle.cover' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.zero_special' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.ExactGap.special' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.double_special' depends on axioms: [propext, Classical.choice, Quot.sound]
