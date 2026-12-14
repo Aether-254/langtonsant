@@ -58,6 +58,9 @@ accepted signature and its primitive circuit without a visited-table.
   widths. Both interpreter preflights close, but this does not replace
   complete numerical kernel verification. [Gulf](../dot-2026-12-12-gulf/)
   strengthens the large-width three-lane slope to `11W+76 ≤ 2P`.
+  [Pelagic](../dot-2026-12-12-pelagic/) recovers the coefficient 11
+  for every nonzero diagonal winding, giving `11W ≤ 2P+14`
+  without fixing a lane count.
   The [general exact diagonal frame and parity ledger](../dot-2026-12-12-diagonal-ledger/)
   describe any signed equal-component drift and its actual attained
   width, not just a containing strip. The [thin-row](../dot-2026-12-12-light-rows/)
@@ -184,6 +187,9 @@ accepted signature and its primitive circuit without a visited-table.
   larger, and [PatchCloud](../dot-2026-12-12-patch-cloud/) localizes it:
   high relative visitation forces a connected cluster of nearby high
   sites, independently of the board outside its boundary.
+  [Cone propagation](../dot-2026-12-12-root-cone/) gives a smaller
+  explicit cost for modest patches: a site with more than `40K+21`
+  queries forces 13 edge-connected sites each with more than K.
   [Connected blocks](../dot-2026-12-12-cloud-blocks/) retain one fixed
   connected cloud across an infinite sequence of windows and, under
   recurrence or prefix upper frequency, across consecutive blocks with
