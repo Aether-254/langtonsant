@@ -162,6 +162,11 @@ accepted signature and its primitive circuit without a visited-table.
   makes uniform strict local-time bounds equivalent to finite prefix
   obstructions, or else gives a limiting board with a matching lower
   rate at every prefix. The limiting board need not have finite support.
+  [A sharp local-time ceiling](../dot-2026-12-12-root-eight/) gives
+  `42V ≤ 5n+111` at every site in every n-step window, for arbitrary
+  boards, with an optimal intercept at that coefficient. A rate of
+  one visit per eight steps cannot hold at every prefix up to 81;
+  a finite witness achieves it at every prefix through 80.
 * [Stronger record envelopes](../dot-2026-12-12-rate-envelope/)
   quantitatively bound every finite-support trajectory without a
   translating tail. [The frontier-event dichotomy](../dot-2026-12-12-rate-span/)
