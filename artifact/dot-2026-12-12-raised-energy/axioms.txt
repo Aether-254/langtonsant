@@ -1,0 +1,2 @@
+'LangtonsAnt.Twelve.Energy.Raised.Certified.padded17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Twelve.Energy.Raised.Certified.embedded_before' depends on axioms: [propext, Classical.choice, Quot.sound]

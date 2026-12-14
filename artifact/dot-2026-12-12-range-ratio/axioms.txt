@@ -1,0 +1,6 @@
+'LangtonsAnt.RangePower.path_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.coarse_peak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.coarse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.log_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.window_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
