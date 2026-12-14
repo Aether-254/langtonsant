@@ -1,0 +1,3 @@
+'LangtonsAnt.FreshPieces.Fold.test_pull_last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.delay_eq' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.test_delay' depends on axioms: [propext, Classical.choice, Quot.sound]

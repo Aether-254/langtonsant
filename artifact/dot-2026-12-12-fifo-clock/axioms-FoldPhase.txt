@@ -1,0 +1,4 @@
+'LangtonsAnt.FreshPieces.Fold.test_elapsed_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.test_winding_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.test_delay_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.test_rise_odd' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'LangtonsAnt.FreshPieces.Fold.test_elapsed_reference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.test_elapsed_last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.test_elapsed_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.test_elapsed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.test_partial_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
