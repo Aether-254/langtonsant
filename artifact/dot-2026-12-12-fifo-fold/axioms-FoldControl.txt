@@ -1,0 +1,3 @@
+'LangtonsAnt.FreshPieces.Fold.Gap.board' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.Cursor.next' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.Panel.load' depends on axioms: [propext, Classical.choice, Quot.sound]

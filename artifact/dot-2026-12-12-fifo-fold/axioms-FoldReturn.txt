@@ -1,0 +1,4 @@
+'LangtonsAnt.FreshPieces.Fold.Flight.unique' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.Panel.lift_flight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.Panel.resolve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.Panel.nested' depends on axioms: [propext, Classical.choice, Quot.sound]

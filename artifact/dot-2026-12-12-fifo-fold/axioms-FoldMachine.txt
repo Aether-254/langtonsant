@@ -1,0 +1,2 @@
+'LangtonsAnt.FreshPieces.Fold.agrees.pair' depends on axioms: [propext]
+'LangtonsAnt.FreshPieces.Fold.tick_both' depends on axioms: [propext]

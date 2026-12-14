@@ -1,0 +1,3 @@
+'LangtonsAnt.FreshPieces.Fold.Panel.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.HighwayFrom.fold_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.HighwayFrom.fold_possible' depends on axioms: [propext, Classical.choice, Quot.sound]

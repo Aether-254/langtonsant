@@ -1,0 +1,3 @@
+'LangtonsAnt.FreshPieces.Fold.Panel.count_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.Panel.choose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.far_panel' depends on axioms: [propext, Classical.choice, Quot.sound]
