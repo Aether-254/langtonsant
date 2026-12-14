@@ -1,0 +1,4 @@
+'LangtonsAnt.FinitePassage.Span.width_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.one_axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.extent_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.event_change' depends on axioms: [propext, Classical.choice, Quot.sound]

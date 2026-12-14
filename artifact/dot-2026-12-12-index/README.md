@@ -66,6 +66,9 @@ accepted signature and its primitive circuit without a visited-table.
   at the standard period 104. Further [Ray](../dot-2026-12-12-ray/)
   and [Tide](../dot-2026-12-12-tide/) inequalities give
   `26W ≤ 5P+36` and `16W ≤ 3P+24` respectively.
+  [Two-lane directional pressure](../dot-2026-12-12-paired-face-pressure/)
+  forces substantial outward traffic around any two adjacent interior
+  odd rows with just four visits each, without a period bound.
 * In aligned diagonal span 14, [two](../dot-2026-12-12-duet/) and
   [three-column](../dot-2026-12-12-trio/) frontiers prove a cap of
   17 or 12 west returns with five or twelve initially blank columns
@@ -126,6 +129,17 @@ accepted signature and its primitive circuit without a visited-table.
   larger, and [PatchCloud](../dot-2026-12-12-patch-cloud/) localizes it:
   high relative visitation forces a connected cluster of nearby high
   sites, independently of the board outside its boundary.
+  [Connected blocks](../dot-2026-12-12-cloud-blocks/) retain one fixed
+  connected cloud across an infinite sequence of windows and, under
+  recurrence or prefix upper frequency, across consecutive blocks with
+  no gaps.
+* [Stronger record envelopes](../dot-2026-12-12-rate-envelope/)
+  quantitatively bound every finite-support trajectory without a
+  translating tail. [The frontier-event dichotomy](../dot-2026-12-12-rate-span/)
+  makes growth of the historical bounding rectangle uniformly sparse
+  in every long window unless a translating tail exists. For a
+  translating tail, the record indicator is eventually periodic and
+  each late period has exactly the drift's Manhattan length of events.
 
 ## Earlier foundations and related results
 
@@ -327,7 +341,10 @@ accepted signature and its primitive circuit without a visited-table.
   not pointwise divergence.
 * [Board endpoint clocks](../dot-2026-12-12-read-clock/) recover the
   elapsed time modulo 16 and visits to each point modulo 4 from the
-  initial state and final board. [Turn-cost clocks](../dot-2026-12-12-turn-clock/)
+  initial state and final board. [Quadrant visit charges](../dot-2026-12-12-quadrant-clock/)
+  read port residues from snapshots and force an area-cost lower bound
+  whenever an odd number of changes is separated from the quadrant's
+  two walls. [Turn-cost clocks](../dot-2026-12-12-turn-clock/)
   classify a more general additive endpoint law in terms of local
   contrasts and directed unit squares. Sharpness concerns the
   specified additive family, not arbitrary recovery procedures.

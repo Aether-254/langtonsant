@@ -1,0 +1,5 @@
+'LangtonsAnt.FinitePassage.Witnessed.later' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.edge_window' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.width_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.width_growth' depends on axioms: [propext, Classical.choice, Quot.sound]

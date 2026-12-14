@@ -1,0 +1,4 @@
+'LangtonsAnt.FinitePassage.Witnessed.pullback' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.FreshSide.distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.opposite_records' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.interval_records' depends on axioms: [propext, Classical.choice, Quot.sound]

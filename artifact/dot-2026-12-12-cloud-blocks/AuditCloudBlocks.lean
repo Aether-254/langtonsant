@@ -1,0 +1,31 @@
+import CloudBlocks
+
+#print axioms LangtonsAnt.RangePower.Patch.least_index
+#print axioms LangtonsAnt.RangePower.Patch.toll_pos
+#print axioms LangtonsAnt.RangePower.Patch.toll_le
+#print axioms LangtonsAnt.RangePower.Patch.toll_price
+#print axioms LangtonsAnt.RangePower.Patch.toll_mono
+#print axioms LangtonsAnt.RangePower.Patch.toll_rate
+#print axioms LangtonsAnt.RangePower.Patch.rim_toll
+#print axioms LangtonsAnt.RangePower.Patch.Unbounded.weaken
+#print axioms LangtonsAnt.RangePower.Patch.visits_le_length
+#print axioms LangtonsAnt.RangePower.Patch.Unbounded.extend
+#print axioms LangtonsAnt.RangePower.Patch.Unbounded.order
+#print axioms LangtonsAnt.RangePower.Patch.Samples.rapid
+#print axioms LangtonsAnt.RangePower.Patch.Samples.longer
+#print axioms LangtonsAnt.RangePower.Patch.Samples.increase
+#print axioms LangtonsAnt.RangePower.Patch.Samples.unbounded
+#print axioms LangtonsAnt.RangePower.Patch.Unbounded.sample_above
+#print axioms LangtonsAnt.RangePower.Patch.Unbounded.sample
+#print axioms LangtonsAnt.RangePower.Patch.Unbounded.recurrent
+#print axioms LangtonsAnt.RangePower.Patch.prefix_iff
+#print axioms LangtonsAnt.RangePower.Patch.recurrent_order
+#print axioms LangtonsAnt.Occupation.Frequent.unbounded
+#print axioms LangtonsAnt.Occupation.Frequent.connected
+#print axioms LangtonsAnt.Occupation.Frequent.connected_lines
+#print axioms LangtonsAnt.RangePower.Patch.diagonal
+#print axioms LangtonsAnt.RangePower.Patch.Additive.mul
+#print axioms LangtonsAnt.RangePower.Patch.partition
+#print axioms LangtonsAnt.RangePower.Patch.count_add
+#print axioms LangtonsAnt.RangePower.Patch.recurrent_blocks
+#print axioms LangtonsAnt.RangePower.Patch.frequent_blocks

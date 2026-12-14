@@ -1,0 +1,4 @@
+'LangtonsAnt.FinitePassage.Span.event_schedule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.not_sparse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.sparse_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.witness_or_sparse' depends on axioms: [propext, Classical.choice, Quot.sound]

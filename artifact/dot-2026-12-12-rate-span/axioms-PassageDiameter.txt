@@ -1,0 +1,5 @@
+'LangtonsAnt.FinitePassage.SeedBox.rectangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.rectangle_records' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.rectangle_diameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.diameter_alternative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.finite_support_diameter' depends on axioms: [propext, Classical.choice, Quot.sound]
