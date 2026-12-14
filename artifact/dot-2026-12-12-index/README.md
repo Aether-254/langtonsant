@@ -53,6 +53,10 @@ accepted signature and its primitive circuit without a visited-table.
   `4W+70 ≤ P`, with no restriction on period. The
   [short three-cell roster](../dot-2026-12-12-crest-roster/) leaves
   widths 14/16 at period 138 and 14/16/18 at periods 142 and 146.
+  [Exact 138-step reduction](../dot-2026-12-12-crest-138-reduction/)
+  proves the soundness of two finite tests for the two period-138
+  widths. Both interpreter preflights close, but this does not replace
+  complete numerical kernel verification.
   The [general exact diagonal frame and parity ledger](../dot-2026-12-12-diagonal-ledger/)
   describe any signed equal-component drift and its actual attained
   width, not just a containing strip. The [thin-row](../dot-2026-12-12-light-rows/)

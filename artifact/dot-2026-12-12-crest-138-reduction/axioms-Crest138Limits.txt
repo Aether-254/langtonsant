@@ -1,0 +1,3 @@
+'LangtonsAnt.RankPorts.Vault.Short138.upper_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RankPorts.Vault.Short138.lower_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RankPorts.Vault.Short138.lower_trimmed' depends on axioms: [propext, Classical.choice, Quot.sound]

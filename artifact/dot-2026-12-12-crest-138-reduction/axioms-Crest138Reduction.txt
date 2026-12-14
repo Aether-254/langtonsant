@@ -1,0 +1,3 @@
+'LangtonsAnt.MidPeriod.Crest138.narrow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.MidPeriod.Crest138.no_physical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.MidPeriod.Crest138.no_word' depends on axioms: [propext, Classical.choice, Quot.sound]
