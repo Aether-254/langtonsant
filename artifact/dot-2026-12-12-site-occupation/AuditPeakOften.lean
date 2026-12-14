@@ -1,0 +1,41 @@
+import PeakTogether
+import PeakStair
+
+#print axioms LangtonsAnt.Occupation.slope
+#print axioms LangtonsAnt.Occupation.eastMass_le
+#print axioms LangtonsAnt.Occupation.mass_step
+#print axioms LangtonsAnt.Occupation.telescope
+#print axioms LangtonsAnt.Occupation.row_square
+#print axioms LangtonsAnt.Occupation.hits_le
+#print axioms LangtonsAnt.Occupation.scaled_line
+#print axioms LangtonsAnt.Occupation.line_power
+#print axioms LangtonsAnt.Occupation.scaled
+#print axioms LangtonsAnt.Occupation.depth_power
+#print axioms LangtonsAnt.Occupation.rate
+#print axioms LangtonsAnt.Occupation.rotated
+#print axioms LangtonsAnt.Occupation.parallel_power
+#print axioms LangtonsAnt.Occupation.wall_power
+#print axioms LangtonsAnt.Occupation.wall_rate
+#print axioms LangtonsAnt.Occupation.hot_side
+#print axioms LangtonsAnt.Occupation.four_sides
+#print axioms LangtonsAnt.Occupation.fixed_depth
+#print axioms LangtonsAnt.Occupation.hot_step
+#print axioms LangtonsAnt.Occupation.Frequent.not_vanish
+#print axioms LangtonsAnt.Occupation.of_not_vanish
+#print axioms LangtonsAnt.Occupation.Frequent.north
+#print axioms LangtonsAnt.Occupation.Frequent.rotate
+#print axioms LangtonsAnt.Occupation.Frequent.side
+#print axioms LangtonsAnt.Occupation.Frequent.line_witness
+#print axioms LangtonsAnt.Occupation.vanish_of_line
+#print axioms LangtonsAnt.Occupation.vanish_of_last
+#print axioms LangtonsAnt.Occupation.transient_line
+#print axioms LangtonsAnt.Occupation.segment_decomp
+#print axioms LangtonsAnt.Occupation.segment_le
+#print axioms LangtonsAnt.Occupation.segment_square
+#print axioms LangtonsAnt.Occupation.segment_peak
+#print axioms LangtonsAnt.Occupation.corner_square
+#print axioms LangtonsAnt.Occupation.staircase
+#print axioms LangtonsAnt.Occupation.weight_bound
+#print axioms LangtonsAnt.Occupation.corner_budget
+#print axioms LangtonsAnt.Occupation.rim_power
+#print axioms LangtonsAnt.Occupation.Frequent.together
