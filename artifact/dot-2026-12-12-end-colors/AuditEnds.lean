@@ -1,0 +1,29 @@
+import EndsMany
+
+#print axioms LangtonsAnt.AxialTen.Clip.mono_prior
+#print axioms LangtonsAnt.AxialTen.Clip.two_prior
+#print axioms LangtonsAnt.AxialTen.Clip.backward_board
+#print axioms LangtonsAnt.AxialTen.Clip.reversed
+#print axioms LangtonsAnt.AxialTen.Clip.two_later
+#print axioms LangtonsAnt.AxialTen.Clip.four_colors
+#print axioms LangtonsAnt.Picket.Mesh.blind
+#print axioms LangtonsAnt.Picket.Mesh.guarded_cover
+#print axioms LangtonsAnt.Picket.Mesh.guarded_range
+#print axioms LangtonsAnt.Picket.Mesh.across
+#print axioms LangtonsAnt.Picket.Mesh.Meets.guards
+#print axioms LangtonsAnt.Picket.Mesh.sources_meet
+#print axioms LangtonsAnt.Picket.Mesh.sinks_meet
+#print axioms LangtonsAnt.Picket.Mesh.budget_guard
+#print axioms LangtonsAnt.Picket.Mesh.contact_range
+#print axioms LangtonsAnt.Picket.Mesh.Packed.disjoint
+#print axioms LangtonsAnt.Picket.Mesh.Packed.nodup
+#print axioms LangtonsAnt.Picket.Mesh.packing
+#print axioms LangtonsAnt.Picket.Mesh.guarded_time
+#print axioms LangtonsAnt.Picket.Mesh.contact_time
+#print axioms LangtonsAnt.Picket.Mesh.needs_contact
+#print axioms LangtonsAnt.Picket.Mesh.resilient
+#print axioms LangtonsAnt.Picket.Mesh.survives
+#print axioms LangtonsAnt.Picket.Mesh.density_of_separation
+#print axioms LangtonsAnt.Picket.Mesh.independent
+#print axioms LangtonsAnt.Picket.Mesh.packed_rows
+#print axioms LangtonsAnt.Picket.Mesh.many_boxes
