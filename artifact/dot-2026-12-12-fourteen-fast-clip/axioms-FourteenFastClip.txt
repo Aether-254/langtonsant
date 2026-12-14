@@ -1,0 +1,4 @@
+'LangtonsAnt.Fourteen.Corner.project_split' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Fourteen.Corner.project_retained' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Fourteen.Corner.fastClip_eq_project' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Fourteen.Corner.fast_project' depends on axioms: [propext, Classical.choice, Quot.sound]

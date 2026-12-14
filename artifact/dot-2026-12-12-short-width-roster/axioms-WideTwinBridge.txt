@@ -1,0 +1,4 @@
+'LangtonsAnt.RankPorts.WideWord.mass_twin_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RankPorts.WideWord.lower_nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RankPorts.WideWord.top_seven_of_lower_nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RankPorts.width132_w16_of_twin' depends on axioms: [propext, Classical.choice, Quot.sound]
