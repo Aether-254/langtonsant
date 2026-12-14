@@ -1,0 +1,36 @@
+import PocketUniform
+
+#print axioms LangtonsAnt.Mouth.Pocket.current_le
+#print axioms LangtonsAnt.Mouth.Pocket.incidence
+#print axioms LangtonsAnt.Mouth.Pocket.one
+#print axioms LangtonsAnt.Mouth.Pocket.integrated
+#print axioms LangtonsAnt.Mouth.Pocket.side_edge
+#print axioms LangtonsAnt.Mouth.Pocket.point
+#print axioms LangtonsAnt.Mouth.Pocket.line
+#print axioms LangtonsAnt.Mouth.Pocket.series
+#print axioms LangtonsAnt.Mouth.Pocket.five_core
+#print axioms LangtonsAnt.Mouth.Pocket.crossings_bound
+#print axioms LangtonsAnt.Mouth.Pocket.row
+#print axioms LangtonsAnt.Mouth.Pocket.band
+#print axioms LangtonsAnt.Mouth.Pocket.total
+#print axioms LangtonsAnt.Mouth.Pocket.east
+#print axioms LangtonsAnt.Mouth.Pocket.north
+#print axioms LangtonsAnt.Mouth.Pocket.south
+#print axioms LangtonsAnt.Mouth.Pocket.height
+#print axioms LangtonsAnt.Mouth.Pocket.spread
+#print axioms LangtonsAnt.Mouth.Pocket.on_queries
+#print axioms LangtonsAnt.Mouth.Pocket.charge_mono
+#print axioms LangtonsAnt.Mouth.Pocket.enclosed
+#print axioms LangtonsAnt.Mouth.Pocket.covered
+#print axioms LangtonsAnt.Mouth.Pocket.covered_from_below
+#print axioms LangtonsAnt.Mouth.Pocket.combined
+#print axioms LangtonsAnt.Mouth.Pocket.combined_length
+#print axioms LangtonsAnt.Mouth.Pocket.occupation
+#print axioms LangtonsAnt.Mouth.Pocket.from_below
+#print axioms LangtonsAnt.Mouth.Pocket.measured
+#print axioms LangtonsAnt.Mouth.Pocket.measured_bound
+#print axioms LangtonsAnt.Mouth.Pocket.quartic
+#print axioms LangtonsAnt.Mouth.Pocket.initial_cover
+#print axioms LangtonsAnt.Mouth.Pocket.uniform
+#print axioms LangtonsAnt.Mouth.Pocket.divergence
+#print axioms LangtonsAnt.Mouth.Pocket.whole
