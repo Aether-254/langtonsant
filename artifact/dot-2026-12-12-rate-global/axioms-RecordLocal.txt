@@ -1,0 +1,4 @@
+'LangtonsAnt.FinitePassage.Span.local_event_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.local_event_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.dense_inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.period_inside' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,2 @@
+'LangtonsAnt.FinitePassage.Span.Signal.loss_balance' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Signal.change_le' depends on axioms: [propext, Quot.sound]

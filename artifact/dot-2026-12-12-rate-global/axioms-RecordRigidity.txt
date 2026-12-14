@@ -1,0 +1,3 @@
+'LangtonsAnt.FinitePassage.Span.shared_dvd' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.common_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.mean_rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]

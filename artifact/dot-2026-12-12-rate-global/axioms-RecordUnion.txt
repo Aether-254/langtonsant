@@ -1,0 +1,3 @@
+'LangtonsAnt.FinitePassage.Span.all_words' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.union_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.union_size' depends on axioms: [propext, Quot.sound]

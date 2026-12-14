@@ -106,6 +106,9 @@ accepted signature and its primitive circuit without a visited-table.
   includes kernel-checked verifier soundness and a deterministic generator
   with independent untrusted validation. This is not a claim that its
   complete numerical obligations have been checked by Lean.
+  [The compact checker](../dot-2026-12-12-fourteen-compact/COMPACT.md)
+  preserves the certified row predicates and shares the original
+  data; the full numerical replay is still a separate obligation.
   [The frontier palette](../dot-2026-12-12-frontier-palette/) gives
   fresh-passage constraints and counts outer-height singleton black
   marks at later observations; it does not assume that controller.
@@ -131,6 +134,10 @@ accepted signature and its primitive circuit without a visited-table.
   They also lower-bound the mean number of black cells for finite
   seeds by `max(0,2 floor(log₂ floor(log₂ n))−12)`. This is a
   time-average guarantee, not pointwise divergence.
+  [Radius four](../dot-2026-12-12-hamming-r4/) further has a uniform
+  bound of 1,237,248 hits, independent of the window length. Eventually
+  there are at least five differences from any fixed reference outside
+  any prescribed finite set, without a support assumption.
   [Thin same-pose returns](../dot-2026-12-12-ridge/) prove that any
   nonempty segment returning to its initial position and heading
   with at most five changed sites changes precisely the four
@@ -232,7 +239,10 @@ accepted signature and its primitive circuit without a visited-table.
   [A sparse record code](../dot-2026-12-12-rate-entropy/) nevertheless
   puts those dictionaries below every fixed positive exponential rate
   for each individual signal, with a uniform dictionary for windows
-  without a witnessed translation.
+  without a witnessed translation. [Global record entropy](../dot-2026-12-12-rate-global/)
+  removes the pre-witness condition: one subexponential dictionary
+  covers the union of all finite-ink record languages, with one common
+  sparse-error lag for every sufficiently long window.
 
 ## Earlier foundations and related results
 

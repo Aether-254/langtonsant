@@ -1,0 +1,4 @@
+'LangtonsAnt.FinitePassage.Span.edge_persist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.column_persist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.record_persist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.record_persist_multiple' depends on axioms: [propext, Classical.choice, Quot.sound]

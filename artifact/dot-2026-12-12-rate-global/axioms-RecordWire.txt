@@ -1,0 +1,3 @@
+'LangtonsAnt.FinitePassage.Span.Signal.restore_wire' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Signal.dictionary_length' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Signal.dictionary_has' depends on axioms: [propext, Classical.choice, Quot.sound]

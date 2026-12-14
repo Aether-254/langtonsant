@@ -1,0 +1,4 @@
+'LangtonsAnt.FinitePassage.Span.scale_lag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.ScaleLag.no_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.ScaleLag.loss_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.ScaleLag.change_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
