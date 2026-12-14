@@ -26,21 +26,21 @@ private def patch (q : Point) (Y : Int) (H : Nat) : List Point :=
   (List.range 43).flatMap fun x : Nat =>
     (List.range H).map fun y : Nat => (q.1-21+x,Y+y)
 
-private def wall (q : Point) := q :: (patch q (q.2-10) 10 ++ patch q (q.2+1) 10)
-private def seed (q : Point) := patch q (q.2-9) 19
+def wall (q : Point) := q :: (patch q (q.2-10) 10 ++ patch q (q.2+1) 10)
+def seed (q : Point) := patch q (q.2-9) 19
 
 private theorem patch_len (q : Point) (Y : Int) (H : Nat) :
     (patch q Y H).length=43*H := by
   simp only [patch,List.length_flatMap,List.length_map,List.length_range,
     List.map_const',List.sum_replicate_nat]
 
-private theorem wall_len (qs : List Point) : (qs.flatMap wall).length=861*qs.length := by
+theorem wall_len (qs : List Point) : (qs.flatMap wall).length=861*qs.length := by
   have hh : ∀ q, (wall q).length=861 := by
     intro q
     rw [wall,List.length_cons,List.length_append,patch_len,patch_len]
   simp only [List.length_flatMap,hh,List.map_const',List.sum_replicate_nat,Nat.mul_comm qs.length]
 
-private theorem seed_len (qs : List Point) : (qs.flatMap seed).length=817*qs.length := by
+theorem seed_len (qs : List Point) : (qs.flatMap seed).length=817*qs.length := by
   have hh : ∀ q, (seed q).length=817 := by
     intro q
     rw [seed,patch_len]
@@ -54,7 +54,7 @@ private theorem patch_mem {p q : Point} {Y : Int} {H : Nat}
   exact List.mem_map.mpr ⟨(p.2-Y).toNat,List.mem_range.mpr (by omega),
     by apply Prod.ext <;> dsimp only <;> omega⟩
 
-private theorem wall_mem {p q : Point} (hn : Near p q) (he : q.2≠p.2) :
+theorem wall_mem {p q : Point} (hn : Near p q) (he : q.2≠p.2) :
     p∈wall q := by
   unfold Near at hn
   apply List.mem_cons.mpr
@@ -64,7 +64,7 @@ private theorem wall_mem {p q : Point} (hn : Near p q) (he : q.2≠p.2) :
   · exact Or.inl (patch_mem (by omega) (by omega) (by omega) (by omega))
   · exact Or.inr (patch_mem (by omega) (by omega) (by omega) (by omega))
 
-private theorem seed_mem {p q : Point} (h : Close p q) : p∈seed q := by
+theorem seed_mem {p q : Point} (h : Close p q) : p∈seed q := by
   unfold Close at h
   exact patch_mem (by omega) (by omega) (by omega) (by omega)
 

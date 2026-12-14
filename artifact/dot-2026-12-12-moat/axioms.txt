@@ -20,3 +20,10 @@
 'LangtonsAnt.Picket.residue_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
 'LangtonsAnt.Picket.residue_density' depends on axioms: [propext, Classical.choice, Quot.sound]
 'LangtonsAnt.Picket.residue_divergence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Picket.wall' does not depend on any axioms
+'LangtonsAnt.Picket.seed' does not depend on any axioms
+'LangtonsAnt.Picket.wall_len' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Picket.seed_len' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Picket.wall_mem' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Picket.seed_mem' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Picket.absorb' depends on axioms: [propext, Quot.sound]

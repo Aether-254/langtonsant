@@ -30,7 +30,7 @@ theorem local_bound (s : State) (n : Nat) (h : Admissible S) :
   · intro i hit hb
     exact List.mem_filter.mpr ⟨seen_mem.mpr ⟨i,hit,rfl⟩,hb⟩
 
-private theorem absorb {T K C : Nat} (hr : 861*r<d)
+theorem absorb {T K C : Nat} (hr : 861*r<d)
     (ht : 861*(r*C)+C≤T) (hb : T≤861*K+C) : r*T≤d*K := by
   have h₀ : r*C≤K := by omega
   calc

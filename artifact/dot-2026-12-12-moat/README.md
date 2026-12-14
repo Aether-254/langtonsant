@@ -76,4 +76,4 @@ certified ten-row table.
     bash check.sh "$PREREQUISITE_PATH"
 
 The script checks seven modules in a fresh directory with warnings fatal
-and compares 22 public theorem reports with `axioms.txt`.
+and compares 29 declaration reports with `axioms.txt`.

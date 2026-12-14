@@ -22,3 +22,10 @@ import MoatResidues
 #print axioms LangtonsAnt.Picket.residue_bound
 #print axioms LangtonsAnt.Picket.residue_density
 #print axioms LangtonsAnt.Picket.residue_divergence
+#print axioms LangtonsAnt.Picket.wall
+#print axioms LangtonsAnt.Picket.seed
+#print axioms LangtonsAnt.Picket.wall_len
+#print axioms LangtonsAnt.Picket.seed_len
+#print axioms LangtonsAnt.Picket.wall_mem
+#print axioms LangtonsAnt.Picket.seed_mem
+#print axioms LangtonsAnt.Picket.absorb
