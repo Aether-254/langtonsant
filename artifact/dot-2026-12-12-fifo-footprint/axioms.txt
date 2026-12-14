@@ -1,0 +1,5 @@
+'LangtonsAnt.FreshPieces.Fold.query_cover_run' depends on axioms: [propext]
+'LangtonsAnt.FreshPieces.Fold.planned_length' depends on axioms: [propext]
+'LangtonsAnt.FreshPieces.Fold.planned_covers' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.seed_cover' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.possible_seed_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
