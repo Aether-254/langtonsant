@@ -1,0 +1,3 @@
+'LangtonsAnt.FinitePassage.Span.Sync.full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Sync.saturation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Sync.all_phases_iff' depends on axioms: [propext, Classical.choice, Quot.sound]

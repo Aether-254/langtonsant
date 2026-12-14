@@ -1,0 +1,4 @@
+'LangtonsAnt.FinitePassage.Span.Sync.pack_key' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Sync.reconstruct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Sync.ambiguous_late' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Sync.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]

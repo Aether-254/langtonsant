@@ -245,6 +245,9 @@ accepted signature and its primitive circuit without a visited-table.
   drift magnitudes. The [standard record word](../dot-2026-12-12-rate-standard/)
   has least positive eventual bit period exactly 104, with four
   record phases and four distinct cyclic gaps in the verified stencil.
+  [Phase synchronization](../dot-2026-12-12-rate-sync/) proves that 46
+  consecutive bits are exactly what is needed to recover the phase
+  on the sufficiently late standard signal.
   [Record-factor complexity](../dot-2026-12-12-rate-factors/)
   grows more than n plus any fixed offset on every nontranslating suffix.
   This is a count of different binary length-n factors, not of visits.

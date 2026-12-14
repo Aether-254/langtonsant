@@ -1,0 +1,4 @@
+'LangtonsAnt.FinitePassage.Span.Sync.key_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Sync.phase_key' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Sync.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Sync.ambiguous' depends on axioms: [propext, Classical.choice, Quot.sound]
