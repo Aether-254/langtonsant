@@ -1,0 +1,2 @@
+'LangtonsAnt.FinitePassage.Span.Code.read_bits' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Code.encode_length' depends on axioms: [propext, Quot.sound]

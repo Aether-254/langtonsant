@@ -1,0 +1,4 @@
+'LangtonsAnt.Pigment.Frame.tile_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Pigment.Frame.sample_length' depends on axioms: [propext]
+'LangtonsAnt.Pigment.Frame.Gallery.corner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Pigment.Frame.patch_iff' depends on axioms: [propext, Classical.choice, Quot.sound]

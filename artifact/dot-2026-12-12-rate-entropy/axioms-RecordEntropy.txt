@@ -1,0 +1,6 @@
+'LangtonsAnt.FinitePassage.Span.bit_budget' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.uniform_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.universal_dictionary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.sparse_dictionary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.subexponential' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.zero_entropy' depends on axioms: [propext, Classical.choice, Quot.sound]

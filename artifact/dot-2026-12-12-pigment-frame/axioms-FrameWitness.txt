@@ -1,0 +1,4 @@
+'LangtonsAnt.Pigment.Frame.patch_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Pigment.Frame.late_tiles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Pigment.Frame.tile_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Pigment.Frame.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]

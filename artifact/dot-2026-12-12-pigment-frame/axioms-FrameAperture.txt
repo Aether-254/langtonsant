@@ -1,0 +1,2 @@
+'LangtonsAnt.Pigment.Frame.Gallery.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Pigment.Frame.Gallery.axes' depends on axioms: [propext, Classical.choice, Quot.sound]

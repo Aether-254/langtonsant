@@ -116,6 +116,10 @@ accepted signature and its primitive circuit without a visited-table.
   removes even the head position. In particular, two orbits with
   coincident full boards at arbitrarily late times share eventual
   standardness, without requiring matching poses.
+  [The eighteen-cell frame](../dot-2026-12-12-pigment-frame/) removes
+  the interior board too. Its separate oriented positive witness
+  needs at most 275 listed sites with an explicit completeness
+  premise on the active slabs.
 * The [sixteen-cell exterior floor](../dot-2026-12-12-low-sixteen/)
   holds at every sufficiently late time outside any prescribed
   finite set, for every initial state. The sixteen sites may change
@@ -225,6 +229,10 @@ accepted signature and its primitive circuit without a visited-table.
   drift magnitudes. [Record-factor complexity](../dot-2026-12-12-rate-factors/)
   grows more than n plus any fixed offset on every nontranslating suffix.
   This is a count of different binary length-n factors, not of visits.
+  [A sparse record code](../dot-2026-12-12-rate-entropy/) nevertheless
+  puts those dictionaries below every fixed positive exponential rate
+  for each individual signal, with a uniform dictionary for windows
+  without a witnessed translation.
 
 ## Earlier foundations and related results
 

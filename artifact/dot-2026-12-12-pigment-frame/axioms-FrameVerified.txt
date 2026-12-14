@@ -1,0 +1,8 @@
+'LangtonsAnt.Pigment.Frame.Verified.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Pigment.Frame.Verified.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Pigment.Frame.Verified.stabilizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Pigment.Frame.Verified.trimmed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Pigment.Frame.Verified.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Pigment.Frame.Verified.common' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Pigment.Frame.Verified.tile_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Pigment.Frame.Verified.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]

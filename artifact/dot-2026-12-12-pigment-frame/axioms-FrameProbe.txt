@@ -1,0 +1,3 @@
+'LangtonsAnt.Pigment.Frame.probe_partial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Pigment.Frame.Corner.east_probe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Pigment.Frame.Corner.south_probe' depends on axioms: [propext, Classical.choice, Quot.sound]

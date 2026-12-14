@@ -1,0 +1,3 @@
+'LangtonsAnt.Pigment.Frame.Gallery.grade' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Pigment.Frame.Gallery.sight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Pigment.Frame.all_frames' depends on axioms: [propext, Classical.choice, Quot.sound]

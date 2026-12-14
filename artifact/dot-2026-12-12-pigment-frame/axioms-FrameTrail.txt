@@ -1,0 +1,3 @@
+'LangtonsAnt.Pigment.Frame.align' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Pigment.Frame.Trail.box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Pigment.Frame.Trail.previous' depends on axioms: [propext, Classical.choice, Quot.sound]
