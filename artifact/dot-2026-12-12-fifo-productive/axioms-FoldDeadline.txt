@@ -1,0 +1,2 @@
+'LangtonsAnt.FreshPieces.Fold.Prefix.open_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.Prefix.collision' depends on axioms: [propext, Classical.choice, Quot.sound]

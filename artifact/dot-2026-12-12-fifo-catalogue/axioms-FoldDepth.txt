@@ -1,0 +1,4 @@
+'LangtonsAnt.FreshPieces.Fold.Settled.forget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.Patch.heights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.Patch.expense' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.live_segment_cost' depends on axioms: [propext, Classical.choice, Quot.sound]

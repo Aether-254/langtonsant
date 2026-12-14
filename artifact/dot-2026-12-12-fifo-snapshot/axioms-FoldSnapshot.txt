@@ -1,0 +1,3 @@
+'LangtonsAnt.FreshPieces.Fold.Complete.snapshot' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.Snapshot.arrived' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.Snapshot.restore' depends on axioms: [propext, Classical.choice, Quot.sound]

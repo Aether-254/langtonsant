@@ -1,0 +1,4 @@
+'LangtonsAnt.FreshPieces.Fold.east_count_tick' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.east_count_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.ledger_tick' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.ledger_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

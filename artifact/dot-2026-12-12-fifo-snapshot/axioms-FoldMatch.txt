@@ -1,0 +1,5 @@
+'LangtonsAnt.FreshPieces.Fold.Sample.forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.Sample.all_shifts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.Sample.all_hits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.Sample.early_schedule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.Sample.late_schedule' depends on axioms: [propext, Classical.choice, Quot.sound]

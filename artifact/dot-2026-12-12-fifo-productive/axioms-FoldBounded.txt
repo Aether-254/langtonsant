@@ -1,0 +1,6 @@
+'LangtonsAnt.FreshPieces.Fold.Snapshot.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.Bounded.track' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.Complete.productive_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.Snapshot.productive_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.Bounded.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.Bounded.breakout' depends on axioms: [propext, Classical.choice, Quot.sound]

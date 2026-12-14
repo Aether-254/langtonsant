@@ -1,0 +1,5 @@
+'LangtonsAnt.FreshPieces.Fold.arrivals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.sweep_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.observed_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.Snapshot.observed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.Snapshot.of_crossing' depends on axioms: [propext, Classical.choice, Quot.sound]

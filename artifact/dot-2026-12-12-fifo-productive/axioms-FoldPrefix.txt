@@ -1,0 +1,5 @@
+'LangtonsAnt.FreshPieces.Fold.live_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.Prefix.pool' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.Prefix.entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.Prefix.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.Prefix.traffic' depends on axioms: [propext, Classical.choice, Quot.sound]

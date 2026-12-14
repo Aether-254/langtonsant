@@ -1,0 +1,3 @@
+'LangtonsAnt.FreshPieces.Fold.arrival_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.gap_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.peak_cost' depends on axioms: [propext, Classical.choice, Quot.sound]

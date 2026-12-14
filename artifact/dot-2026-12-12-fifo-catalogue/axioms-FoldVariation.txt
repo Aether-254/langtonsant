@@ -1,0 +1,3 @@
+'LangtonsAnt.FreshPieces.Fold.expense_shift' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.length_le_expense' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.ledger_cost' depends on axioms: [propext, Classical.choice, Quot.sound]

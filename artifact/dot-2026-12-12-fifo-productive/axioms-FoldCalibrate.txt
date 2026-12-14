@@ -1,0 +1,3 @@
+'LangtonsAnt.FreshPieces.Fold.Complete.local_last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.Complete.calibrate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.Productive.mono' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'LangtonsAnt.FreshPieces.Fold.Patch.ledger_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.Snapshot.patch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.Snapshot.project' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.Snapshot.future' depends on axioms: [propext, Classical.choice, Quot.sound]

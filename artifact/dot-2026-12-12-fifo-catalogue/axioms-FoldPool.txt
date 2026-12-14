@@ -1,0 +1,5 @@
+'LangtonsAnt.FreshPieces.Fold.circuit_pool' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.horizon_pool' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.horizon_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.horizon_quota' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.horizon_start' depends on axioms: [propext, Classical.choice, Quot.sound]
