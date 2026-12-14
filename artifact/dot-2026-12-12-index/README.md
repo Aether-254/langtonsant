@@ -69,6 +69,8 @@ accepted signature and its primitive circuit without a visited-table.
   [Two-lane directional pressure](../dot-2026-12-12-paired-face-pressure/)
   forces substantial outward traffic around any two adjacent interior
   odd rows with just four visits each, without a period bound.
+  [Shore](../dot-2026-12-12-shore/) refines the asymptotic constraint
+  for two-cell diagonal drift to `11W+64 ≤ 2P`.
 * In aligned diagonal span 14, [two](../dot-2026-12-12-duet/) and
   [three-column](../dot-2026-12-12-trio/) frontiers prove a cap of
   17 or 12 west returns with five or twelve initially blank columns
@@ -157,6 +159,9 @@ accepted signature and its primitive circuit without a visited-table.
   sharper finite-horizon bounds, including an excess of at most 81,017
   beyond the initial radius by one million steps without an earlier
   translation witness. This is a scalar bound, not a simulation.
+  [Explicit inversion](../dot-2026-12-12-rate-invert/) gives closed
+  finite thresholds and guaranteed quiet intervals when no translation
+  has yet been witnessed.
 
 ## Earlier foundations and related results
 

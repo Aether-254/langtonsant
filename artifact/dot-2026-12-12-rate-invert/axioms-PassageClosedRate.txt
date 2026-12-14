@@ -1,0 +1,3 @@
+'LangtonsAnt.FinitePassage.tree_fits' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.tree_closed_reach' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.tree_closed_pair' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,7 @@
+'LangtonsAnt.FinitePassage.Span.adaptive_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.adaptive_quiet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.blocks_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.treeBlocks_gate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.tree_quiet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.block_examples' does not depend on any axioms
+'LangtonsAnt.FinitePassage.Span.quiet_four' depends on axioms: [propext, Classical.choice, Quot.sound]

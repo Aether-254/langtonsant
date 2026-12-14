@@ -1,0 +1,3 @@
+'LangtonsAnt.FinitePassage.Catalogue.cap_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Catalogue.few_le_deficit' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Catalogue.deficit_scale' depends on axioms: [propext, Classical.choice, Quot.sound]

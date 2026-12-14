@@ -1,0 +1,3 @@
+'LangtonsAnt.Fourteen.Window.mark' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Fourteen.Window.lit_rims' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Fourteen.Window.lit_rims32' depends on axioms: [propext, Classical.choice, Quot.sound]
