@@ -90,7 +90,10 @@ accepted signature and its primitive circuit without a visited-table.
   of the complete reachable graph. The [localized detector](../dot-2026-12-12-fourteen-window/)
   restricts the band hypothesis to selected odd levels near the cut.
   It permits arbitrary farther-west excursions and still assumes the
-  controller is certified.
+  controller is certified. The [reproducible budget-32 candidate](../dot-2026-12-12-fourteen-q32-candidate/TABLE.md)
+  includes kernel-checked verifier soundness and a deterministic generator
+  with independent untrusted validation. This is not a claim that its
+  complete numerical obligations have been checked by Lean.
 * The [sixteen-cell exterior floor](../dot-2026-12-12-low-sixteen/)
   holds at every sufficiently late time outside any prescribed
   finite set, for every initial state. The sixteen sites may change
