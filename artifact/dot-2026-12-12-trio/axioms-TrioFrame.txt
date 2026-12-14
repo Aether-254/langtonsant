@@ -1,0 +1,1 @@
+'LangtonsAnt.ExposedColumn.Trio.Certified.capacity12_frame' depends on axioms: [propext, Classical.choice, Quot.sound]

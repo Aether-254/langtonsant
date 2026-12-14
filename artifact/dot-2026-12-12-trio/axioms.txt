@@ -1,0 +1,10 @@
+'LangtonsAnt.ExposedColumn.Trio.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.ExposedColumn.Trio.Certified.closed' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.ExposedColumn.Trio.Certified.size' does not depend on any axioms
+'LangtonsAnt.ExposedColumn.Trio.Certified.nodup' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.ExposedColumn.Trio.Certified.trimmed_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.ExposedColumn.Trio.Certified.trimmed_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.ExposedColumn.Trio.Certified.stats_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.ExposedColumn.Trio.Certified.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.ExposedColumn.Trio.Certified.capacity12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.ExposedColumn.Trio.Certified.record13' depends on axioms: [propext, Classical.choice, Quot.sound]

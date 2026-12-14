@@ -1,0 +1,2 @@
+'LangtonsAnt.ExposedColumn.Duet.Certified.frameReturns_eq' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.ExposedColumn.Duet.Certified.capacity17_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
