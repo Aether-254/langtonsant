@@ -1,0 +1,2 @@
+'LangtonsAnt.FinitePassage.twin_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.twin_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]

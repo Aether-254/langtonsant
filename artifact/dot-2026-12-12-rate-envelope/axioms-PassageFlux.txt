@@ -1,0 +1,2 @@
+'LangtonsAnt.FinitePassage.clipped_flux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.clipped_depth' depends on axioms: [propext, Classical.choice, Quot.sound]

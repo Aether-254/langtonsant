@@ -1,0 +1,2 @@
+'LangtonsAnt.FinitePassage.small_depth_reach' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.adjusted_reach' depends on axioms: [propext, Classical.choice, Quot.sound]
