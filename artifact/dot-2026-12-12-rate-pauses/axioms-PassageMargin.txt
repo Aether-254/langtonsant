@@ -1,0 +1,4 @@
+'LangtonsAnt.FinitePassage.Span.forty_two_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.forty_two_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.twenty_one_events' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.wide_events' depends on axioms: [propext, Classical.choice, Quot.sound]

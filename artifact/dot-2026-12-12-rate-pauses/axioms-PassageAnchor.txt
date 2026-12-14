@@ -1,0 +1,2 @@
+'LangtonsAnt.FinitePassage.Span.bill_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.anchored' depends on axioms: [propext, Classical.choice, Quot.sound]

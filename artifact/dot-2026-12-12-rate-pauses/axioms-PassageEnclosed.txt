@@ -1,0 +1,5 @@
+'LangtonsAnt.FinitePassage.Span.edges_mono' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.width_mono' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.fixed_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.quiet_iff_enclosed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.finite_enclosed_twenty' depends on axioms: [propext, Classical.choice, Quot.sound]

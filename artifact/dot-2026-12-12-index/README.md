@@ -169,7 +169,10 @@ accepted signature and its primitive circuit without a visited-table.
   translation witness. This is a scalar bound, not a simulation.
   [Explicit inversion](../dot-2026-12-12-rate-invert/) gives closed
   finite thresholds and guaranteed quiet intervals when no translation
-  has yet been witnessed.
+  has yet been witnessed. [Unconditional record pauses](../dot-2026-12-12-rate-pauses/)
+  guarantee a 20-step block without expansion in every 12,320-step
+  window for finite-support ants, whether or not a translation occurs.
+  The head may continue moving inside the accumulated rectangle.
 
 ## Earlier foundations and related results
 
