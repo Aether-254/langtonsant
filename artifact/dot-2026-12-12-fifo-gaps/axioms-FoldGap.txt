@@ -1,0 +1,4 @@
+'LangtonsAnt.FreshPieces.Fold.Final.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.Flight.omits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.Gaps.enclosed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.Gaps.slack' depends on axioms: [propext, Classical.choice, Quot.sound]

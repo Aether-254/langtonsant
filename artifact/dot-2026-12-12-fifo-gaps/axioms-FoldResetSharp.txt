@@ -1,0 +1,5 @@
+'LangtonsAnt.FreshPieces.Fold.Sample.reset_early' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.Sample.reset_late' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.Sample.early_return' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.Sample.late_return' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.Sample.sharp_slack' depends on axioms: [propext, Classical.choice, Quot.sound]

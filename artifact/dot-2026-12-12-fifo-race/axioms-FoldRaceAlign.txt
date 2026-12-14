@@ -1,0 +1,3 @@
+'LangtonsAnt.FreshPieces.Fold.Code.march_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.Code.lead_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.Code.lap_spec' depends on axioms: [propext, Classical.choice, Quot.sound]

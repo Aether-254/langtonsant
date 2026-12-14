@@ -1,0 +1,2 @@
+'LangtonsAnt.FreshPieces.Fold.Code.race_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.Code.chase_correct' depends on axioms: [propext, Classical.choice, Quot.sound]

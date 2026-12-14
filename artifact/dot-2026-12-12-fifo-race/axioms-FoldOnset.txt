@@ -1,0 +1,5 @@
+'LangtonsAnt.FreshPieces.Fold.Productive.return_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.repeat_back' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.Productive.first_lap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.Code.lead_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.Code.lap_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+'LangtonsAnt.FreshPieces.Fold.Snapshot.forecast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.Snapshot.predict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.Snapshot.classify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.Snapshot.onset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.Code.Verified.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.Snapshot.eventual_forecast' depends on axioms: [propext, Classical.choice, Quot.sound]

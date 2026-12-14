@@ -1,0 +1,3 @@
+'LangtonsAnt.FreshPieces.Fold.Sample.altered_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.Sample.altered_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.Sample.transient_witness' depends on axioms: [propext, Classical.choice, Quot.sound]

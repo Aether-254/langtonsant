@@ -1,0 +1,6 @@
+'LangtonsAnt.FreshPieces.Fold.Snapshot.gaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.test_four_slack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.horizon_delay_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.horizon_preterminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.horizon_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.horizon_mod' depends on axioms: [propext, Classical.choice, Quot.sound]

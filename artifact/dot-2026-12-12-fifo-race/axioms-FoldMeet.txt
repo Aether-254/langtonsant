@@ -1,0 +1,4 @@
+'LangtonsAnt.FreshPieces.Fold.Passing.meet' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.repeat_meet' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.Passing.rendezvous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.meet_circuit' depends on axioms: [propext, Quot.sound]
