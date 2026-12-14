@@ -1,0 +1,2 @@
+'LangtonsAnt.FreshPieces.Fold.Ready.stable' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.Settled.unique' depends on axioms: [propext, Quot.sound]

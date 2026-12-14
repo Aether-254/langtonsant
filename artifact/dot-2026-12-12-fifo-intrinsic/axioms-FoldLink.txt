@@ -1,0 +1,4 @@
+'LangtonsAnt.FreshPieces.Fold.Complete.column_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.Complete.delay_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.Link.stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.Link.unique' depends on axioms: [propext, Classical.choice, Quot.sound]

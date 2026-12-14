@@ -1,0 +1,5 @@
+'LangtonsAnt.FreshPieces.Fold.Complete.repeat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.Complete.circuit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.Route.to_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.test_iff_route' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.Complete.test_highway' depends on axioms: [propext, Classical.choice, Quot.sound]

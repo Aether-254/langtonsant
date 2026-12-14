@@ -1,0 +1,4 @@
+'LangtonsAnt.FreshPieces.Fold.Complete.unique' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.Complete.unpack' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.complete_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.Complete.between' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'LangtonsAnt.FreshPieces.Fold.Route.stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.Route.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.Route.pump' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Fold.Complete.route' depends on axioms: [propext, Classical.choice, Quot.sound]
