@@ -1,6 +1,46 @@
 # Verification map: finite-support Langton ant progress
 
-## What is proved
+## Strongest recent results
+
+* [Below 128 steps](../dot-2026-12-12-dawn/), the only positive
+  finite-support translating or eventual read period is the standard
+  104. Below 138, the only other candidates have signed displacement
+  magnitudes `(2,2)` with period 128, 132 or 136. This does not
+  assert those candidates exist. The [checked 132-tick top chart](../dot-2026-12-12-wide-chart-certified/)
+  is one consequence for the two-cell diagonal case, not the
+  separate whole-span certificate.
+* [Three-cell diagonal drifts](../dot-2026-12-12-crest/) obey
+  `4W+70 ≤ P`, with no restriction on period. The
+  [short three-cell roster](../dot-2026-12-12-crest-roster/) leaves
+  widths 14/16 at period 138 and 14/16/18 at periods 142 and 146.
+  The [general exact diagonal frame and parity ledger](../dot-2026-12-12-diagonal-ledger/)
+  describe any signed equal-component drift and its actual attained
+  width, not just a containing strip.
+* In aligned diagonal span 14, [two](../dot-2026-12-12-duet/) and
+  [three-column](../dot-2026-12-12-trio/) frontiers prove a cap of
+  17 or 12 west returns with five or twelve initially blank columns
+  of margin, respectively. At the first next-column record, the
+  bounds are 18 or 13 entries. Neither certificate asserts that
+  every candidate mask is realizable or that span 14 always captures.
+* The [sixteen-cell exterior floor](../dot-2026-12-12-low-sixteen/)
+  holds at every sufficiently late time outside any prescribed
+  finite set, for every initial state. The sixteen sites may change
+  with time; this is not a claim of unbounded pointwise growth.
+* An [unequal positive rational strip](../dot-2026-12-12-crown/)
+  that confines a finite-support orbit has normalized width at
+  least 14.5. With the [steep wedge refinement](../dot-2026-12-12-wedge/),
+  only the 4:5 normal remains a candidate at exactly 14.5; no
+  orbit at equality is asserted.
+* The [ten-column open-mouth barrier](../dot-2026-12-12-axial-ten/)
+  also yields [escape from moving axial crosses](../dot-2026-12-12-cross-ten/):
+  the number of distinct queried cells outside the union of a
+  ten-column strip and a ten-row strip tends to infinity uniformly
+  even when the strips are repositioned after each prefix.
+  [The support fraction](../dot-2026-12-12-support-flux/) is eventually
+  at least any rational less than `1/201` for finite initial support.
+  This counts distinct sites, not fractions of time.
+
+## Earlier foundations and related results
 
 * [Minimum positive period 104](../dot-2026-12-12-minimum-period/):
   every finite-support translating tail or eventually periodic read
