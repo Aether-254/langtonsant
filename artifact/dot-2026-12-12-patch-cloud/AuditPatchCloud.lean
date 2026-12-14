@@ -1,0 +1,34 @@
+import PatchCloud
+
+#print axioms LangtonsAnt.RangePower.Patch.Guard.next
+#print axioms LangtonsAnt.RangePower.Patch.Guard.reflect
+#print axioms LangtonsAnt.RangePower.Patch.Guard.transpose
+#print axioms LangtonsAnt.RangePower.Patch.Guard.right
+#print axioms LangtonsAnt.RangePower.Patch.Guard.left
+#print axioms LangtonsAnt.RangePower.Patch.Guard.beside
+#print axioms LangtonsAnt.RangePower.Patch.Guard.west
+#print axioms LangtonsAnt.RangePower.Patch.limit_ge
+#print axioms LangtonsAnt.RangePower.Patch.height_le
+#print axioms LangtonsAnt.RangePower.Patch.start
+#print axioms LangtonsAnt.RangePower.Patch.source
+#print axioms LangtonsAnt.RangePower.Patch.change_mem
+#print axioms LangtonsAnt.RangePower.Patch.cold
+#print axioms LangtonsAnt.RangePower.Patch.Guard.slope
+#print axioms LangtonsAnt.RangePower.Patch.Guard.fall
+#print axioms LangtonsAnt.RangePower.Patch.Guard.many
+#print axioms LangtonsAnt.RangePower.Patch.fee_pos
+#print axioms LangtonsAnt.RangePower.Patch.fee_mono
+#print axioms LangtonsAnt.RangePower.Patch.Guard.pressure
+#print axioms LangtonsAnt.RangePower.Patch.spill
+#print axioms LangtonsAnt.RangePower.Patch.price_pos
+#print axioms LangtonsAnt.RangePower.Patch.scale_max
+#print axioms LangtonsAnt.RangePower.Patch.scale_spec
+#print axioms LangtonsAnt.RangePower.Patch.price_rate
+#print axioms LangtonsAnt.RangePower.Patch.subexponential
+#print axioms LangtonsAnt.RangePower.Patch.Cluster.mem
+#print axioms LangtonsAnt.RangePower.Patch.Cluster.nodup
+#print axioms LangtonsAnt.RangePower.Patch.Cluster.radius
+#print axioms LangtonsAnt.RangePower.Patch.boundary
+#print axioms LangtonsAnt.RangePower.Patch.cloud
+#print axioms LangtonsAnt.RangePower.Patch.hot
+#print axioms LangtonsAnt.RangePower.Patch.patch_bound

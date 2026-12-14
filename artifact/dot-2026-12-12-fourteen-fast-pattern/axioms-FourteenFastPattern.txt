@@ -1,0 +1,5 @@
+'LangtonsAnt.Fourteen.Table.Fast.next_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Fourteen.Table.Fast.record_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Fourteen.Table.Fast.flight_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Fourteen.Table.Pattern.fastValid_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Fourteen.Table.all_valid_of_fast' depends on axioms: [propext, Classical.choice, Quot.sound]

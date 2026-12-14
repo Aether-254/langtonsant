@@ -1,0 +1,4 @@
+'LangtonsAnt.Fourteen.Table.SparseBits.all_of_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Fourteen.Table.SparseBits.all_of_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Fourteen.Table.SparseBits.least_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Fourteen.Table.SparseBits.greatest_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
