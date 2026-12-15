@@ -14,6 +14,10 @@ def Band (y : Int) (s : State) := y ≤ s.pos.2 ∧ s.pos.2 ≤ y+1
 
 def Stay (s : State) (n : Nat) (y : Int) := ∀ i ≤ n, Band y (run s i)
 
+/-- Only constrain the queried column, not the neighboring ones. -/
+def StayOn (s : State) (n : Nat) (x y : Int) :=
+  ∀ i ≤ n, (run s i).pos.1=x → Band y (run s i)
+
 def entry (s : State) : Int :=
   match s.dir with
   | .east => s.pos.1-1
@@ -58,8 +62,8 @@ private theorem room (s : State) :
   unfold step
   cases turn (s.board s.pos) s.dir <;> simp [move] <;> omega
 
-private theorem onward {s : State} {n k : Nat} {y : Int} (h : Stay s (k+n) y) :
-    Stay (run s k) n y := by
+private theorem onward {s : State} {n k : Nat} {x y : Int} (h : StayOn s (k+n) x y) :
+    StayOn (run s k) n x y := by
   intro i hi
   rw [← run_add]
   exact h _ (by omega)
@@ -68,7 +72,7 @@ private theorem toggle {a b : Bool} {u v : Int} {x : Int}
     (h : a = !b ↔ (u<x ↔ ¬ v<x)) : a=b ↔ (u<x ↔ v<x) := by
   cases a <;> cases b <;> simp at h ⊢ <;> omega
 
-theorem gate (s : State) (n : Nat) (x y : Int) (hs : Stay s n y)
+theorem column_gate (s : State) (n : Nat) (x y : Int) (hs : StayOn s n x y)
     (ha : s.pos.1≠x) (hb : (run s n).pos.1≠x) :
     (s.board (x,y)=s.board (x,y+1) → s.pos.1<x → ∀ i ≤ n, (run s i).pos.1≤x) ∧
     (s.board (x,y)≠s.board (x,y+1) →
@@ -90,7 +94,7 @@ theorem gate (s : State) (n : Nat) (x y : Int) (hs : Stay s n y)
         have h₂ : n≠2 := by intro h;subst n;exact hb hv
         omega
       obtain ⟨m,rfl⟩ : ∃ m, n=3+m := ⟨n-3,by omega⟩
-      obtain ⟨ha₁,ha₂,hp⟩ := paired (step s) x y he hh (hs 1 (by omega)) (hs 2 (by omega))
+      obtain ⟨ha₁,ha₂,hp⟩ := paired (step s) x y he hh (hs 1 (by omega) he) (hs 2 (by omega) hv)
       rw [hl] at ha₁
       rw [hu] at ha₂
       rw [hl,hu,hent] at hp
@@ -134,12 +138,24 @@ theorem gate (s : State) (n : Nat) (x y : Int) (hs : Stay s n y)
         rw [run_add]
         rwa [hl,ho] at hx
 
-theorem interior_clear {s : State} {n : Nat} {x y : Int} (hs : Stay s n y)
+theorem gate (s : State) (n : Nat) (x y : Int) (hs : Stay s n y)
+    (ha : s.pos.1≠x) (hb : (run s n).pos.1≠x) :
+    (s.board (x,y)=s.board (x,y+1) → s.pos.1<x → ∀ i ≤ n, (run s i).pos.1≤x) ∧
+    (s.board (x,y)≠s.board (x,y+1) →
+      ((run s n).board (x,y)=s.board (x,y) ↔ ((run s n).pos.1<x ↔ s.pos.1<x))) :=
+  column_gate s n x y (fun i hi _ => hs i hi) ha hb
+
+theorem column_clear {s : State} {n : Nat} {x y : Int} (hs : StayOn s n x y)
     (ha : s.pos.1<x) (hb : (run s n).pos.1<x) {i : Nat} (hi : i≤n) (he : x < (run s i).pos.1) :
     s.board (x,y)=(run s n).board (x,y) := by
-  have ht := gate s n x y hs (Int.ne_of_lt ha) (Int.ne_of_lt hb)
+  have ht := column_gate s n x y hs (Int.ne_of_lt ha) (Int.ne_of_lt hb)
   have hn : s.board (x,y) ≠ s.board (x,y+1) :=
     fun h => Int.not_le_of_gt he (ht.1 h ha i hi)
   exact ((ht.2 hn).mpr ⟨fun _ => ha,fun _ => hb⟩).symm
+
+theorem interior_clear {s : State} {n : Nat} {x y : Int} (hs : Stay s n y)
+    (ha : s.pos.1<x) (hb : (run s n).pos.1<x) {i : Nat} (hi : i≤n) (he : x < (run s i).pos.1) :
+    s.board (x,y)=(run s n).board (x,y) :=
+  column_clear (fun j hj _ => hs j hj) ha hb hi he
 
 end LangtonsAnt.Hamming.Rails

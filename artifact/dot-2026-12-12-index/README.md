@@ -148,6 +148,9 @@ accepted signature and its primitive circuit without a visited-table.
   bound of 1,237,248 hits, independent of the window length. Eventually
   there are at least five differences from any fixed reference outside
   any prescribed finite set, without a support assumption.
+  [Through radius seven](../dot-2026-12-12-hamming-r7/) extends the uniform
+  bounds to radii five, six and seven. Eventually there are at least eight
+  differences outside any fixed finite region even for infinite-support boards.
   [Thin same-pose returns](../dot-2026-12-12-ridge/) prove that any
   nonempty segment returning to its initial position and heading
   with at most five changed sites changes precisely the four
