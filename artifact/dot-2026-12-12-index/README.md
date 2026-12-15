@@ -168,6 +168,10 @@ accepted signature and its primitive circuit without a visited-table.
   [An all-phase decoder](../dot-2026-12-12-pigment-dial/) recovers
   a unique phase and placement from the initial state and exact current
   black list, and predicts every future pose and read once it accepts.
+  [Two minimal immediate seeds](../dot-2026-12-12-pigment-fuse/)
+  prove that translating every 104 steps from time zero takes at least
+  11 initial black sites. Exactly two distinct rotation/translation classes
+  attain the bound. Starts allowed a transient are not constrained by it.
 * The [sixteen-cell exterior floor](../dot-2026-12-12-low-sixteen/)
   holds at every sufficiently late time outside any prescribed
   finite set, for every initial state. The sixteen sites may change
