@@ -1,0 +1,2 @@
+'LangtonsAnt.FinitePassage.Pulse.View.train_of_singletons' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.View.Train.corner' depends on axioms: [propext, Classical.choice, Quot.sound]

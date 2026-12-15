@@ -1,0 +1,3 @@
+'LangtonsAnt.FinitePassage.Pulse.View.yaw_legit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.View.yaw_front' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.View.yaw_wide' depends on axioms: [propext, Quot.sound]

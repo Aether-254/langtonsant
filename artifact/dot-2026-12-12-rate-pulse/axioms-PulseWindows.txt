@@ -1,0 +1,4 @@
+'LangtonsAnt.FinitePassage.Span.score_add' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.score_min' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.load_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.score_cap' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'LangtonsAnt.FinitePassage.Pulse.paired_travel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.travel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.View.same_facing' depends on axioms: [propext, Classical.choice, Quot.sound]

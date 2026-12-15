@@ -313,6 +313,9 @@ accepted signature and its primitive circuit without a visited-table.
   guarantee a 20-step block without expansion in every 12,320-step
   window for finite-support ants, whether or not a translation occurs.
   The head may continue moving inside the accumulated rectangle.
+  [A longer 21-step pause](../dot-2026-12-12-rate-pulse/) is guaranteed
+  in every 50,216-step window; the earlier 20-step result has a tighter
+  frequency bound. Neither result says the head is stationary.
   [The binary record signal](../dot-2026-12-12-rate-signal/) is eventually
   periodic exactly when the ant has a translating tail; without axis
   tags it still determines the primitive period for unequal coprime

@@ -1,0 +1,3 @@
+'LangtonsAnt.FinitePassage.Pulse.Sketch.inBounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Certified.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Certified.forbidden' depends on axioms: [propext, Classical.choice, Quot.sound]

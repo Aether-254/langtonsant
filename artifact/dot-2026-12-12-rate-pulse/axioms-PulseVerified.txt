@@ -1,0 +1,4 @@
+'LangtonsAnt.FinitePassage.Pulse.no_corner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.quiet_twenty_one_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.quiet_twenty_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.finite_enclosed_twenty_one' depends on axioms: [propext, Classical.choice, Quot.sound]
