@@ -42,6 +42,9 @@ accepted signature and its primitive circuit without a visited-table.
   confined to four columns, even on an infinite background. The bound
   is sharp with finite ink; a walk confined forever escapes vertically
   in one direction, without necessarily following a highway.
+  [The exact extremal duration](../dot-2026-12-12-loom-time/) shows
+  that realizing all 21 crossings takes at least 161 moves, attained
+  by the same finite board.
 * [Below 136 steps](../dot-2026-12-12-period-135/), the only positive
   finite-support translating or eventual read period is the standard
   104. The exact 132-step case is closed: the two-wall bound excludes
