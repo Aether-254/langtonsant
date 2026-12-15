@@ -37,6 +37,11 @@ accepted signature and its primitive circuit without a visited-table.
 
 ## Strongest recent results
 
+* [Four-column crossing capacity](../dot-2026-12-12-loom/) proves that
+  at most 21 crossings of any fixed horizontal cut occur in a window
+  confined to four columns, even on an infinite background. The bound
+  is sharp with finite ink; a walk confined forever escapes vertically
+  in one direction, without necessarily following a highway.
 * [Below 136 steps](../dot-2026-12-12-period-135/), the only positive
   finite-support translating or eventual read period is the standard
   104. The exact 132-step case is closed: the two-wall bound excludes
