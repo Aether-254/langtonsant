@@ -64,11 +64,12 @@ accepted signature and its primitive circuit without a visited-table.
   proves the soundness of two finite tests for the two period-138
   widths. [The width-16 exclusion](../dot-2026-12-12-crest-138-width16/)
   is fully kernel-checked and also rules out width 18 through period
-  146 using the same certificate. Width 14 at period 138 is still
-  open here: its interpreter preflight is not numerical kernel proof.
+  146 using the same certificate. The separate width-14 scan at 138
+  was not needed after the global three-axis exclusion above.
   [Width-16 tests for periods 142 and 146](../dot-2026-12-12-crest-later-reduction/)
-  are Lean-checked reductions with closed interpreter preflights;
-  their standalone numerical kernel replays are still outstanding.
+  are Lean-checked alternative reductions with closed interpreter
+  preflights. The global exclusion above does not require their
+  standalone numerical replays.
   [Gulf](../dot-2026-12-12-gulf/)
   strengthens the large-width three-lane slope to `11W+76 ≤ 2P`.
   [Pelagic](../dot-2026-12-12-pelagic/) recovers the coefficient 11

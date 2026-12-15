@@ -19,3 +19,9 @@ Use Lean 4.36.0 with prebuilt HaloCertified, Exact132Verified,
 NextBand, TwinCertified, TwinCuts, WideTwinBridge, RankedShape and
 transitive prerequisites on LEAN_PATH. Check each local module and
 compare its recorded axiom report.
+
+`HaloComplete` assembles a conditional final extension: verifying
+that the canonical two-cell words at 136, 140 and 144 each have
+width at most 13 suffices to classify **every** positive period below
+148 as standard 104. This also gives the eventual read-period and
+consistent-word forms. The three width premises are not claimed here.
