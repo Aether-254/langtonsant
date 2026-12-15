@@ -1,0 +1,4 @@
+'LangtonsAnt.HighwayFrom.axial_period_ge_168_of_top26' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.ConsistentWord.twoCellAxial_period_ge_172_of_top26' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
