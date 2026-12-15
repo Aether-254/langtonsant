@@ -1,0 +1,4 @@
+'LangtonsAnt.FinitePassage.Span.Ribbon.Paint.Refines.forked' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Paint.Saved.good' depends on axioms: [propext]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Paint.combine' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Paint.begin' depends on axioms: [propext, Classical.choice, Quot.sound]
