@@ -1,0 +1,4 @@
+'LangtonsAnt.FinitePassage.Span.Ribbon.Window.unrotate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Doublet.pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Doublet.pattern' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Doublet.window' depends on axioms: [propext, Classical.choice, Quot.sound]

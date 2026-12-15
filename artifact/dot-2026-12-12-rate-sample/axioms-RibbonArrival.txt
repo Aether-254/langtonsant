@@ -1,0 +1,3 @@
+'LangtonsAnt.FinitePassage.Span.Ribbon.Paint.departure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Paint.corner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Paint.last_portal' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,7 @@
+'LangtonsAnt.FinitePassage.Span.Ribbon.paired_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.LongSample.short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.LongSample.ready' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.LongSample.standard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.long_of_pulse' depends on axioms: [propext]
+'LangtonsAnt.FinitePassage.Span.Ribbon.long_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.standard27' depends on axioms: [propext, Classical.choice, Quot.sound]
