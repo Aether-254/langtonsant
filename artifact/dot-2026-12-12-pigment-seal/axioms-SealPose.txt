@@ -1,0 +1,3 @@
+'LangtonsAnt.Pigment.Seal.no_reverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Pigment.Seal.pose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Pigment.Seal.capture' depends on axioms: [propext, Classical.choice, Quot.sound]

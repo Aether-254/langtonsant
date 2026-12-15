@@ -1,0 +1,5 @@
+'LangtonsAnt.Pigment.Seal.align' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Pigment.Seal.track_of_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Pigment.Seal.Hits.standard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Pigment.Seal.Hits.reads' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Pigment.Seal.Hits.phase' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'LangtonsAnt.Pigment.Seal.sparse_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Pigment.Seal.Fresh.sealed' depends on axioms: [propext, Classical.choice, Quot.sound]

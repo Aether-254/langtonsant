@@ -1,0 +1,5 @@
+'LangtonsAnt.Pigment.Seal.Track.blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Pigment.Seal.Fresh.of_fits' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Pigment.Seal.entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Pigment.Seal.standard_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Pigment.Seal.slots' depends on axioms: [propext, Classical.choice, Quot.sound]

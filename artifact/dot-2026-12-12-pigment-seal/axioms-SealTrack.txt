@@ -1,0 +1,4 @@
+'LangtonsAnt.Pigment.Seal.Track.follows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Pigment.Seal.Track.next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Pigment.Seal.Track.seen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Pigment.Seal.Track.matches' depends on axioms: [propext, Classical.choice, Quot.sound]

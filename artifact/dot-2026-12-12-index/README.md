@@ -128,7 +128,11 @@ accepted signature and its primitive circuit without a visited-table.
   [The eighteen-cell frame](../dot-2026-12-12-pigment-frame/) removes
   the interior board too. Its separate oriented positive witness
   needs at most 275 listed sites with an explicit completeness
-  premise on the active slabs.
+  premise on the active slabs. [A fourteen-dot seal](../dot-2026-12-12-pigment-seal/)
+  uses three stripe residues and a complete live-footprint report
+  under explicit freshness premises. Valid hits align to one phase
+  modulo 104 and eventually occur at exactly that phase on a standard
+  tail.
 * The [sixteen-cell exterior floor](../dot-2026-12-12-low-sixteen/)
   holds at every sufficiently late time outside any prescribed
   finite set, for every initial state. The sixteen sites may change

@@ -1,0 +1,3 @@
+'LangtonsAnt.Pigment.Seal.puppet_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Pigment.Seal.dots_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Pigment.Seal.row_table' depends on axioms: [propext, Classical.choice, Quot.sound]
