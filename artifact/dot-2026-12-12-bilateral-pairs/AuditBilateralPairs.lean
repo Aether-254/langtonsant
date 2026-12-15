@@ -1,0 +1,33 @@
+import BilateralPairs
+
+#print axioms LangtonsAnt.Bilateral.facing_check
+#print axioms LangtonsAnt.Bilateral.project_original
+#print axioms LangtonsAnt.Bilateral.original_project
+#print axioms LangtonsAnt.Bilateral.orient_correct
+#print axioms LangtonsAnt.Bilateral.project_origin
+#print axioms LangtonsAnt.Bilateral.film_mem
+#print axioms LangtonsAnt.Bilateral.film_nodup
+#print axioms LangtonsAnt.Bilateral.film_active
+#print axioms LangtonsAnt.Bilateral.center_live
+#print axioms LangtonsAnt.Bilateral.at_guide
+#print axioms LangtonsAnt.Bilateral.centered
+#print axioms LangtonsAnt.Bilateral.join_mem
+#print axioms LangtonsAnt.Bilateral.joined_clean
+#print axioms LangtonsAnt.Bilateral.joint_nodup
+#print axioms LangtonsAnt.Bilateral.swap_bit
+#print axioms LangtonsAnt.Bilateral.aft_active
+#print axioms LangtonsAnt.Bilateral.twin_iff
+#print axioms LangtonsAnt.Bilateral.no_conflict
+#print axioms LangtonsAnt.Bilateral.no_extra
+#print axioms LangtonsAnt.Bilateral.world_iso
+#print axioms LangtonsAnt.Bilateral.world_board
+#print axioms LangtonsAnt.Bilateral.reverse_pose
+#print axioms LangtonsAnt.Bilateral.canonical_frame
+#print axioms LangtonsAnt.Bilateral.posed_cycle
+#print axioms LangtonsAnt.Bilateral.posed_twin
+#print axioms LangtonsAnt.Bilateral.allowed
+#print axioms LangtonsAnt.Bilateral.lower
+#print axioms LangtonsAnt.Bilateral.compatibility
+#print axioms LangtonsAnt.Bilateral.budgets
+#print axioms LangtonsAnt.Bilateral.law
+#print axioms LangtonsAnt.Bilateral.pair_law
