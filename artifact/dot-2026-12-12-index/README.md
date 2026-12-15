@@ -233,6 +233,16 @@ accepted signature and its primitive circuit without a visited-table.
   outside an adaptive cross are sparse. For cross width at most ten an
   explicit degree-five bound works from the initial ink count plus the
   number of exterior query times, even if the cross is chosen afterward.
+* [Exact non-axial strip decision](../dot-2026-12-12-chord-decision/)
+  supplies a terminating Lean procedure given a finite initial board,
+  the start time and a fixed normalized width threshold. It returns a
+  translating witness with the necessary finite sweep, or three sampled
+  positions which refute every permitted strip. The three-point theorem
+  allows normal and intercept to vary by triple. This does not decide
+  confinement at an unspecified future start.
+* [Bastion's unequal-width bound](../dot-2026-12-12-bastion/) gives
+  `8W ≥ 117 min(a,b)`, with the primitive ordered span-117 (9,8) case
+  the only remaining possibility strictly below 44/3 normalized width.
 * An [unequal positive rational strip](../dot-2026-12-12-crown/)
   that confines a finite-support orbit has normalized width at
   least 14.5. With the [steep wedge refinement](../dot-2026-12-12-wedge/),

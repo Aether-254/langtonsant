@@ -1,0 +1,6 @@
+LangtonsAnt.Oblique.Chord.Answer.rejects 0 0 1
+LangtonsAnt.Oblique.Chord.Answer.rejects 0 1 5
+true
+false
+true
+false
