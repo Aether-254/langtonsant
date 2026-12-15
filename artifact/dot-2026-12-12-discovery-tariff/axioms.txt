@@ -1,0 +1,7 @@
+'LangtonsAnt.Oblique.Clock.Snow.ceiling_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.odd_price' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.attains' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.hail_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.hail_maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
