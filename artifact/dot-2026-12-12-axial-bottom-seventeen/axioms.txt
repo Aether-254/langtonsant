@@ -1,0 +1,7 @@
+'LangtonsAnt.AxialRails.Search.Stream.bottomSeventeenPart000' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.AxialRails.Search.Stream.bottomSeventeenPart001' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.AxialRails.Search.Stream.bottomSeventeenPart002' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.AxialRails.Search.Stream.bottomSeventeenPart003' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.AxialRails.Search.Stream.bottomSeventeenPart004' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.AxialRails.Search.Stream.bottomSeventeenPart005' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.AxialRails.Search.Stream.bottomSeventeen' depends on axioms: [propext, Classical.choice, Quot.sound]
