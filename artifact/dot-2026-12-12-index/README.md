@@ -52,6 +52,10 @@ accepted signature and its primitive circuit without a visited-table.
   component. Every positive period below 150 therefore has both
   absolute components at most two. This independent certificate
   supersedes the open three-cell numerical strip cases below.
+  [The updated roster below 148](../dot-2026-12-12-halo-roster/) leaves
+  only the standard period 104 and possible periods 136, 140 or 144 with
+  signed two-cell diagonal drift. It also fixes the paired nine-cut charges
+  to six explicit combinations when a remaining 140/144 word has width 18.
 * [Three-cell diagonal drifts](../dot-2026-12-12-crest/) obey
   `4W+70 ≤ P`, with no restriction on period. The
   [short three-cell roster](../dot-2026-12-12-crest-roster/) leaves
@@ -78,6 +82,9 @@ accepted signature and its primitive circuit without a visited-table.
   for widths above six without any bound on the winding.
   [Atoll's three-cell specialization](../dot-2026-12-12-atoll-crest/)
   adds the period-free condition `17W+104 ≤ 3P` for winding three.
+  [Coral](../dot-2026-12-12-coral/) gives `6W+2(k mod 2) ≤ P+8`
+  at diagonal winding magnitude at least three, and `6W+30 ≤ P`
+  specifically at winding three.
   The [general exact diagonal frame and parity ledger](../dot-2026-12-12-diagonal-ledger/)
   describe any signed equal-component drift and its actual attained
   width, not just a containing strip. The [thin-row](../dot-2026-12-12-light-rows/)

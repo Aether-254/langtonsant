@@ -1,0 +1,5 @@
+'LangtonsAnt.RankPorts.Wide144Roster.complementary_charges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RankPorts.Wide144Roster.exact_roster' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RankPorts.Wide144Roster.charges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RankPorts.Wide144Roster.at_middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RankPorts.Wide144Roster.account_middle' depends on axioms: [propext, Classical.choice, Quot.sound]
