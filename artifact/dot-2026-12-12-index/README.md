@@ -37,18 +37,15 @@ accepted signature and its primitive circuit without a visited-table.
 
 ## Strongest recent results
 
-* [Below 132 steps](../dot-2026-12-12-period-131/), the only positive
+* [Below 136 steps](../dot-2026-12-12-period-135/), the only positive
   finite-support translating or eventual read period is the standard
-  104. Below 138, the only other candidates have signed displacement
-  magnitudes `(2,2)` with period 132 or 136; existence is not asserted.
-  The [narrow width roster](../dot-2026-12-12-short-width-roster/) leaves
-  span 14 at period 132 and spans 14 or 16 at period 136, in the
-  canonical southeast frame.
-  The [earlier below-128 proof](../dot-2026-12-12-dawn/) reduces the new
-  case to signed two-cell diagonal displacement at period 128.
-  The [132-tick top chart](../dot-2026-12-12-wide-chart-certified/) and
-  [upper-side and shallow checks](../dot-2026-12-12-wide-top-certified/)
-  close parts of the broader search, not the full case at period 132.
+  104. The exact 132-step case is closed: the two-wall bound excludes
+  widths at least 16 and 220 checked kernel partitions close the width
+  14 case. The [short width roster](../dot-2026-12-12-short-width-roster/)
+  leaves signed two-cell diagonal displacements at widths 14 or 16 as
+  the only open 136-step candidates; the 136-step case is not decided here.
+  Earlier checked cutoffs are [below 132](../dot-2026-12-12-period-131/)
+  and [below 128](../dot-2026-12-12-dawn/).
 * [Three-cell diagonal drifts](../dot-2026-12-12-crest/) obey
   `4W+70 ≤ P`, with no restriction on period. The
   [short three-cell roster](../dot-2026-12-12-crest-roster/) leaves
