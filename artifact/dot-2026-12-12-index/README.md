@@ -179,6 +179,9 @@ accepted signature and its primitive circuit without a visited-table.
   [The sharp prefix classifier](../dot-2026-12-12-pigment-meter/) needs
   exactly 96 colors at initial ink cap 11 to decide immediate 104-step
   translation. At cap 12 or higher there is no finite uniform bound.
+  [A head-centered box](../dot-2026-12-12-pigment-spanray/) restores
+  a finite sharp boundary: at radius R≥7 the needed number is 52R+81
+  when R is even and 52R+71 when it is odd, for immediate translation only.
 * The [sixteen-cell exterior floor](../dot-2026-12-12-low-sixteen/)
   holds at every sufficiently late time outside any prescribed
   finite set, for every initial state. The sixteen sites may change
