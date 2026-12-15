@@ -1,0 +1,28 @@
+'LangtonsAnt.RangePower.Root.Shift.headroom' does not depend on any axioms
+'LangtonsAnt.RangePower.Root.Shift.headroom.advance' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.RangePower.Root.Shift.port_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Root.Shift.price' does not depend on any axioms
+'LangtonsAnt.RangePower.Root.Shift.diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Root.Shift.Meets.cut' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.RangePower.Root.Shift.Meets.prefix' does not depend on any axioms
+'LangtonsAnt.RangePower.Root.Shift.lipschitz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Root.Shift.Meets.limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Root.Shift.one_miss' depends on axioms: [propext]
+'LangtonsAnt.RangePower.Root.Shift.occupied' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Root.Shift.empty_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Root.Shift.universal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Root.Shift.horizon' does not depend on any axioms
+'LangtonsAnt.RangePower.Root.Shift.Swing' does not depend on any axioms
+'LangtonsAnt.RangePower.Root.Shift.crowded' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.RangePower.Root.Shift.swing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Root.Shift.late' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Root.Shift.canonical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Root.Shift.relaxed' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.RangePower.Root.Shift.exponent' does not depend on any axioms
+'LangtonsAnt.RangePower.Root.Shift.threshold' does not depend on any axioms
+'LangtonsAnt.RangePower.Root.Shift.exponent_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Root.Shift.Swing.excess' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Root.Shift.orbit_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Root.Shift.orbit_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Root.Shift.global_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Root.Shift.global_affine' depends on axioms: [propext, Classical.choice, Quot.sound]

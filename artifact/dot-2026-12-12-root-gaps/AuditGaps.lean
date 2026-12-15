@@ -1,0 +1,30 @@
+import GapAffine
+
+#print axioms LangtonsAnt.RangePower.Root.Shift.headroom
+#print axioms LangtonsAnt.RangePower.Root.Shift.headroom.advance
+#print axioms LangtonsAnt.RangePower.Root.Shift.port_price
+#print axioms LangtonsAnt.RangePower.Root.Shift.price
+#print axioms LangtonsAnt.RangePower.Root.Shift.diagonal
+#print axioms LangtonsAnt.RangePower.Root.Shift.Meets.cut
+#print axioms LangtonsAnt.RangePower.Root.Shift.Meets.prefix
+#print axioms LangtonsAnt.RangePower.Root.Shift.lipschitz
+#print axioms LangtonsAnt.RangePower.Root.Shift.Meets.limit
+#print axioms LangtonsAnt.RangePower.Root.Shift.one_miss
+#print axioms LangtonsAnt.RangePower.Root.Shift.occupied
+#print axioms LangtonsAnt.RangePower.Root.Shift.empty_interval
+#print axioms LangtonsAnt.RangePower.Root.Shift.universal
+#print axioms LangtonsAnt.RangePower.Root.Shift.horizon
+#print axioms LangtonsAnt.RangePower.Root.Shift.Swing
+#print axioms LangtonsAnt.RangePower.Root.Shift.crowded
+#print axioms LangtonsAnt.RangePower.Root.Shift.swing
+#print axioms LangtonsAnt.RangePower.Root.Shift.late
+#print axioms LangtonsAnt.RangePower.Root.Shift.canonical
+#print axioms LangtonsAnt.RangePower.Root.Shift.relaxed
+#print axioms LangtonsAnt.RangePower.Root.Shift.exponent
+#print axioms LangtonsAnt.RangePower.Root.Shift.threshold
+#print axioms LangtonsAnt.RangePower.Root.Shift.exponent_iff
+#print axioms LangtonsAnt.RangePower.Root.Shift.Swing.excess
+#print axioms LangtonsAnt.RangePower.Root.Shift.orbit_short
+#print axioms LangtonsAnt.RangePower.Root.Shift.orbit_affine
+#print axioms LangtonsAnt.RangePower.Root.Shift.global_short
+#print axioms LangtonsAnt.RangePower.Root.Shift.global_affine

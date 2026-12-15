@@ -200,6 +200,9 @@ accepted signature and its primitive circuit without a visited-table.
   [A head-centered box](../dot-2026-12-12-pigment-spanray/) restores
   a finite sharp boundary: at radius R≥7 the needed number is 52R+81
   when R is even and 52R+71 when it is odd, for immediate translation only.
+  [The smaller-radius cases](../dot-2026-12-12-pigment-pocket/) complete
+  the threshold for every radius: zero reads suffice for R≤2, and the
+  exact counts at R=3,4,5,6 are 131, 214, 307, 393.
 * The [sixteen-cell exterior floor](../dot-2026-12-12-low-sixteen/)
   holds at every sufficiently late time outside any prescribed
   finite set, for every initial state. The sixteen sites may change
@@ -336,6 +339,9 @@ accepted signature and its primitive circuit without a visited-table.
   selected sites and at least 1% for thirteen.
   [A strict occupation slope](../dot-2026-12-12-root-shift/) improves
   the uniform long-window rate below 11/100, even on arbitrary boards.
+  [Affine gap surgery](../dot-2026-12-12-root-gaps/) extends this: any
+  bounded additive error at a positive uniform slope implies a strict
+  improvement of that slope.
   [Band escape](../dot-2026-12-12-root-bands/) gives a direct
   finite-horizon bound for any number of chosen sites and an
   explicit logarithmic lower bound on the number of distinct
