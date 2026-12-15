@@ -223,6 +223,9 @@ accepted signature and its primitive circuit without a visited-table.
   [SurgeGain](../dot-2026-12-12-surge-gain/) halves the leading quadratic
   cost of obtaining a factor of 2^k over log₂ n in the distinct query count.
   It holds in any window and on all boards, with no finite-support premise.
+  [A smaller-radix bound](../dot-2026-12-12-surge-rate/) sharpens this
+  further, retaining order 2^sqrt(2q)/q over log₂ n, where
+  q = floor(log₂ floor(log₂ n)).
   [ProfileGain](../dot-2026-12-12-profile-gain/) makes the uniform gain
   larger, and [PatchCloud](../dot-2026-12-12-patch-cloud/) localizes it:
   high relative visitation forces a connected cluster of nearby high
@@ -299,6 +302,9 @@ accepted signature and its primitive circuit without a visited-table.
   [Inverse reconstruction](../dot-2026-12-12-rate-reverse/) forces
   agreement on 31 phases and makes two windows totalling 36 reads
   depend on only one bit; the full converse remains open.
+  [Read-window gluing](../dot-2026-12-12-read-windows/) converts exact
+  agreement in all sufficiently late aligned 104-read windows into
+  a standard highway, without assuming finite support.
   [Record-factor complexity](../dot-2026-12-12-rate-factors/)
   grows more than n plus any fixed offset on every nontranslating suffix.
   This is a count of different binary length-n factors, not of visits.

@@ -1,0 +1,3 @@
+'LangtonsAnt.ReadWindows.aligned' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.ReadWindows.from_aligned' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.ReadWindows.from_windows' depends on axioms: [propext, Classical.choice, Quot.sound]

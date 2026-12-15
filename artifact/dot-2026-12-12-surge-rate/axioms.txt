@@ -1,0 +1,68 @@
+'LangtonsAnt.RangePower.Surge.Rate.straight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Surge.Rate.upright' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Surge.Rate.base' does not depend on any axioms
+'LangtonsAnt.RangePower.Surge.Rate.slack' does not depend on any axioms
+'LangtonsAnt.RangePower.Surge.Rate.rank' does not depend on any axioms
+'LangtonsAnt.RangePower.Surge.Rate.cost' does not depend on any axioms
+'LangtonsAnt.RangePower.Surge.Rate.exact_base' depends on axioms: [propext]
+'LangtonsAnt.RangePower.Surge.Rate.base_pos' does not depend on any axioms
+'LangtonsAnt.RangePower.Surge.Rate.stretch' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.RangePower.Surge.Rate.rank_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Surge.Rate.rank_upper' depends on axioms: [propext]
+'LangtonsAnt.RangePower.Surge.Rate.rank_flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Surge.Rate.consume' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Surge.Rate.cost_ge' does not depend on any axioms
+'LangtonsAnt.RangePower.Surge.Rate.cost_level' does not depend on any axioms
+'LangtonsAnt.RangePower.Surge.Rate.cost_down' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Surge.Rate.cost_flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Surge.Rate.cost_add' depends on axioms: [propext]
+'LangtonsAnt.RangePower.Surge.Rate.cost_next' depends on axioms: [propext]
+'LangtonsAnt.RangePower.Surge.Rate.cost_climb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Surge.Rate.skyline' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Surge.Rate.sky_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Surge.Rate.start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Surge.Rate.source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Surge.Rate.down' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Surge.Rate.erased' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Surge.Rate.sky_flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Surge.Rate.east' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Surge.Rate.west' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Surge.Rate.slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Surge.Rate.RunRight' does not depend on any axioms
+'LangtonsAnt.RangePower.Surge.Rate.reserve' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.RangePower.Surge.Rate.run_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Surge.Rate.run_flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Surge.Rate.tax' does not depend on any axioms
+'LangtonsAnt.RangePower.Surge.Rate.price' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.RangePower.Surge.Rate.pay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Surge.Rate.rich' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Surge.Rate.split_pay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Surge.Rate.permit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Surge.Rate.tower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Surge.Rate.weight' does not depend on any axioms
+'LangtonsAnt.RangePower.Surge.Rate.weight_le' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.RangePower.Surge.Rate.heavy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Surge.Rate.exponent' does not depend on any axioms
+'LangtonsAnt.RangePower.Surge.Rate.factor' does not depend on any axioms
+'LangtonsAnt.RangePower.Surge.Rate.half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Surge.Rate.pressure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Surge.Rate.zero_or_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Surge.Rate.occupation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Surge.Rate.duration' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Surge.Rate.linear' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.RangePower.Surge.Rate.fee' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.RangePower.Surge.Rate.bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Surge.Rate.budget' does not depend on any axioms
+'LangtonsAnt.RangePower.Surge.Rate.absorb' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.RangePower.Surge.Rate.unscaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Surge.Rate.quadratic' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.RangePower.Surge.Rate.scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Surge.Rate.budget_square' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.RangePower.Surge.Rate.scaled_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Surge.Rate.shift' does not depend on any axioms
+'LangtonsAnt.RangePower.Surge.Rate.cutoff' does not depend on any axioms
+'LangtonsAnt.RangePower.Surge.Rate.same_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Surge.Rate.gap' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.RangePower.Surge.Rate.gain_tri' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Surge.Rate.gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Surge.Rate.gain_window' depends on axioms: [propext, Classical.choice, Quot.sound]
