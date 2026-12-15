@@ -1,0 +1,9 @@
+CyanBatch000 61342 0
+CyanBatch007 69180 0
+CyanBatch015 71466 0
+CyanBatch022 19987 0
+CyanBatch030 38216 0
+CyanBatch038 58883 0
+CyanBatch044 25182 0
+CyanJob048 9210 1
+CyanBatch049 23841 2
