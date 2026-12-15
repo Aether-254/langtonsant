@@ -1,0 +1,7 @@
+'LangtonsAnt.FinitePassage.Span.Ribbon.Paint.Raw.hits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Paint.Raw.east_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Paint.Raw.north_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Paint.Raw.east' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Paint.Raw.north' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Paint.Raw.view_step' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Paint.Raw.Hits.physical' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,5 @@
+'LangtonsAnt.FinitePassage.Span.Ribbon.BasePanel.opening' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.BasePanel.window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Crossing.second_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.BasePanel.bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.BasePanel.thin' depends on axioms: [propext, Classical.choice, Quot.sound]

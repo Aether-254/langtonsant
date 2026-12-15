@@ -1,0 +1,7 @@
+'LangtonsAnt.FinitePassage.Span.Ribbon.Paint.Raw.landing_axes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Paint.Raw.inspect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Paint.Raw.pins5' depends on axioms: [propext]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Paint.Raw.pins9' depends on axioms: [propext]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Paint.Raw.pins11' depends on axioms: [propext]

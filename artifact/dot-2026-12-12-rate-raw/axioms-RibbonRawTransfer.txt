@@ -1,0 +1,8 @@
+'LangtonsAnt.FinitePassage.Span.Ribbon.Paint.Raw.Tip.flight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Paint.Raw.Tip.replay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Paint.Raw.Tip.transfer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Paint.Raw.Audited.advance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
