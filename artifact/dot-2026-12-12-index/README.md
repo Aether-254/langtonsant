@@ -137,6 +137,10 @@ accepted signature and its primitive circuit without a visited-table.
   the outer seven rows or columns of the genuine black bounding frame.
   It fires at one late phase per 104 steps on a standard tail and at
   no sufficiently late time otherwise.
+  [An exact 24-point silhouette](../dot-2026-12-12-pigment-crown/)
+  provides a separate finite placement search on a full exact black list.
+  Under the freshness premises it pins the rotation and the elapsed
+  time between any two matches on the same orbit.
 * The [sixteen-cell exterior floor](../dot-2026-12-12-low-sixteen/)
   holds at every sufficiently late time outside any prescribed
   finite set, for every initial state. The sixteen sites may change
