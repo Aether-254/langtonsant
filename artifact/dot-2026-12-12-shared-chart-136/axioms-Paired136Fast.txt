@@ -1,0 +1,2 @@
+'LangtonsAnt.RankPorts.Paired136Fast.partner_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RankPorts.Paired136Fast.dead' depends on axioms: [propext, Classical.choice, Quot.sound]

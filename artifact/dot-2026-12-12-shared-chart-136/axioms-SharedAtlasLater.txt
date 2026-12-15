@@ -1,0 +1,2 @@
+'LangtonsAnt.RankPorts.SharedChart.from136_to140' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RankPorts.SharedChart.from136_to144' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -68,6 +68,11 @@ accepted signature and its primitive circuit without a visited-table.
   handle the exact widths 14, 16 and 18. Their semantic reductions are
   verified; the interpreter closed all roots, but the numeric kernel
   replays are not yet complete.
+  [One compressed shape atlas](../dot-2026-12-12-shared-chart-136/)
+  now suffices for all three horizons: a verified 136-tick chart transfers
+  to 140 and 144, leaving only their distinct deeper scans. The separate
+  [Dusk reduction](../dot-2026-12-12-dusk/) isolates the lower-nine charge
+  check and does not assume its numerical success.
 * [Three-cell diagonal drifts](../dot-2026-12-12-crest/) obey
   `4W+70 ≤ P`, with no restriction on period. The
   [short three-cell roster](../dot-2026-12-12-crest-roster/) leaves

@@ -1,0 +1,4 @@
+'LangtonsAnt.RankPorts.Paired136CutBudget.nineFloor_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RankPorts.Paired136CutBudget.cap_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RankPorts.Paired136CutBudget.partner_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RankPorts.Paired136CutBudget.dead' depends on axioms: [propext, Classical.choice, Quot.sound]

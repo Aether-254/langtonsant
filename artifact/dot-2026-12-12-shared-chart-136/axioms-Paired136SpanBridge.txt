@@ -1,0 +1,3 @@
+'LangtonsAnt.RankPorts.Paired136Spec.chart_eq' depends on axioms: [propext]
+'LangtonsAnt.RankPorts.Paired136Spec.scan_eq' depends on axioms: [propext]
+'LangtonsAnt.RankPorts.paired136_span_of_checks' depends on axioms: [propext, Classical.choice, Quot.sound]

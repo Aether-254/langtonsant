@@ -1,0 +1,9 @@
+'LangtonsAnt.RankPorts.Paired136CutBudget.period136_width14_dead' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.RankPorts.Paired136CutBudget.period136_width16_dead' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.RankPorts.Paired136CutBudget.width136_of_14_and_16' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
