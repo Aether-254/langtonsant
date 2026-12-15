@@ -169,6 +169,9 @@ accepted signature and its primitive circuit without a visited-table.
   improve the radius-eight hit exponent to 1/2 and prove mean Hamming
   distance at least 3 floor(log₂ floor(log₂ n))−24 against any fixed
   reference in a window, with no finite-support premise.
+  [A finite codebook](../dot-2026-12-12-hamming-gallery/) extends this
+  to comparison against a different entry at each tick, even if the
+  common library is chosen after seeing the entire window.
   [Thin same-pose returns](../dot-2026-12-12-ridge/) prove that any
   nonempty segment returning to its initial position and heading
   with at most five changed sites changes precisely the four
