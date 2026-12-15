@@ -1,0 +1,3 @@
+'LangtonsAnt.FinitePassage.Span.Ribbon.pair_arcs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.track' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Track.later' depends on axioms: [propext, Classical.choice, Quot.sound]

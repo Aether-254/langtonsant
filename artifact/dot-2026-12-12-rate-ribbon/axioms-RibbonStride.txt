@@ -1,0 +1,3 @@
+'LangtonsAnt.FinitePassage.Span.Ribbon.axis' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.travel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.transverse_unit' depends on axioms: [propext, Quot.sound]

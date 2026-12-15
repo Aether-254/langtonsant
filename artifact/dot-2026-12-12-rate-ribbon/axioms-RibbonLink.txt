@@ -1,0 +1,2 @@
+'LangtonsAnt.FinitePassage.Span.Ribbon.Link.unrotate' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.link' depends on axioms: [propext, Classical.choice, Quot.sound]

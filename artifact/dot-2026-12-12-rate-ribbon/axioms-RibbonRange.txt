@@ -1,0 +1,4 @@
+'LangtonsAnt.FinitePassage.Span.Ribbon.Bridge.first_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Bridge.second_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Bridge.small_u' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.small_v' depends on axioms: [propext, Classical.choice, Quot.sound]

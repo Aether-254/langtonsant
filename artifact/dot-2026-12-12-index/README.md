@@ -311,6 +311,10 @@ accepted signature and its primitive circuit without a visited-table.
   [Read-window gluing](../dot-2026-12-12-read-windows/) converts exact
   agreement in all sufficiently late aligned 104-read windows into
   a standard highway, without assuming finite support.
+  [The eight-arc reduction](../dot-2026-12-12-rate-ribbon/) proves
+  that the standard record rhythm plus initial ink enclosure supplies
+  the normalized physical arc stream. The remaining eight-arc
+  numerical assertion is a hypothesis, not a certified result.
   [Record-factor complexity](../dot-2026-12-12-rate-factors/)
   grows more than n plus any fixed offset on every nontranslating suffix.
   This is a count of different binary length-n factors, not of visits.
