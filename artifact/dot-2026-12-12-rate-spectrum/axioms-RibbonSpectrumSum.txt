@@ -1,0 +1,5 @@
+'LangtonsAnt.FinitePassage.Span.Ribbon.Gain.Spectrum.total_upper' does not depend on any axioms
+'LangtonsAnt.FinitePassage.Span.Ribbon.Gain.Spectrum.total_comm' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Gain.Spectrum.total_bits' depends on axioms: [propext]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Gain.Spectrum.lag_mul' depends on axioms: [propext]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Gain.Spectrum.lag_gcd' depends on axioms: [propext, Quot.sound]

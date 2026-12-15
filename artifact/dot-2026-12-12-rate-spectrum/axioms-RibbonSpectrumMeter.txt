@@ -1,0 +1,3 @@
+'LangtonsAnt.FinitePassage.Span.Ribbon.Gain.Spectrum.Meter.add' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Gain.Spectrum.Meter.bound' depends on axioms: [propext]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Gain.Spectrum.extend' depends on axioms: [propext, Quot.sound]
