@@ -1,0 +1,10 @@
+'LangtonsAnt.AxialRails.cap_pair_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.AxialRails.east_period_of_cap_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.ConsistentWord.twoCellAxial_period_of_cap_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.AxialRails.periodic_tail_twoCellAxial_period_of_cap_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.AxialRails.axial_period_ge_164_of_cap_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.AxialRails.axial_period_ge_168_of_stronger_cap_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

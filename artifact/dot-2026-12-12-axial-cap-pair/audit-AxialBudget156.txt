@@ -1,0 +1,3 @@
+'LangtonsAnt.AxialRails.traffic_eq_total_in_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.AxialRails.frame_width_cost_sharp_of_caps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.AxialRails.wall_saturation_156_of_caps' depends on axioms: [propext, Classical.choice, Quot.sound]
