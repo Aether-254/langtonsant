@@ -1,0 +1,154 @@
+import Fixed136Job000
+import Fixed136Job001
+import Fixed136Job002
+import Fixed136Job003
+import Fixed136Job004
+import Fixed136Job005
+import Fixed136Job006
+import Fixed136Job007
+import Fixed136Job008
+import Fixed136Job009
+import Fixed136Job010
+import Fixed136Job012
+import Fixed136Job013
+import Fixed136Job014
+import Fixed136Job015
+import Fixed136Job016
+import Fixed136Job017
+import Fixed136Job018
+import Fixed136Job019
+import Fixed136Job020
+import Fixed136Job021
+import Fixed136Job022
+import Fixed136Job024
+import Fixed136Job025
+import Fixed136Job026
+import Fixed136Job027
+import Fixed136Job028
+import Fixed136Job030
+import Fixed136Job031
+import Fixed136Job032
+import Fixed136Job033
+import Fixed136Job034
+import Fixed136Job035
+import Fixed136Job036
+import Fixed136Job037
+import Fixed136Job038
+import Fixed136Job039
+import Fixed136Job040
+import Fixed136Job041
+import Fixed136Job042
+import Fixed136Job043
+import Fixed136Job044
+import Fixed136Job045
+import Fixed136Job046
+import Fixed136Job047
+import Fixed136Job048
+import Fixed136Job049
+import Fixed136Job050
+import Fixed136Job051
+import Fixed136Job052
+import Fixed136Job053
+import Fixed136Job054
+import Fixed136Job056
+import Fixed136Job057
+import Fixed136Job058
+import Fixed136Job059
+import Fixed136Job060
+import Fixed136Job061
+import Fixed136Job062
+import Fixed136Job063
+import Fixed136Job064
+import Fixed136Job065
+import Fixed136Job066
+import Fixed136Job067
+import Fixed136Job068
+import Fixed136Job069
+import Fixed136Job070
+import Fixed136Job071
+import Fixed136Job072
+import Fixed136Job073
+import Fixed136Job074
+import Fixed136Job075
+import Fixed136Job076
+import Fixed136Job077
+import Fixed136Job078
+import Fixed136Job080
+import Fixed136Job081
+import Fixed136Job082
+import Fixed136Job083
+import Fixed136Job084
+import Fixed136Job085
+import Fixed136Job087
+import Fixed136Job088
+import Fixed136Job089
+import Fixed136Job090
+import Fixed136Job091
+import Fixed136Job093
+import Fixed136Job094
+import Fixed136Job095
+import Fixed136Job097
+import Fixed136Job098
+import Fixed136Job099
+import Fixed136Job101
+import Fixed136Job102
+import Fixed136Job103
+import Fixed136Job104
+import Fixed136Job105
+import Fixed136Job106
+import Fixed136Job107
+import Fixed136Job108
+import Fixed136Job109
+import Fixed136Job110
+import Fixed136Job111
+import Fixed136Job112
+import Fixed136Job113
+import Fixed136Job114
+import Fixed136Job115
+import Fixed136Job116
+import Fixed136Job117
+import Fixed136Job118
+import Fixed136Job119
+import Fixed136Job120
+import Fixed136Job121
+import Fixed136Job123
+import Fixed136Job124
+import Fixed136Job125
+import Fixed136Job126
+import Fixed136Job127
+import Fixed136Job128
+import Fixed136Job129
+import Fixed136Job130
+import Fixed136Job131
+import Fixed136Job132
+import Fixed136Job134
+import Fixed136Job135
+import Fixed136Job136
+import Fixed136Job137
+import Fixed136Job138
+import Fixed136Job139
+import Fixed136Job140
+import Fixed136Job141
+import Chart136Pilot
+import Chart136Combo00
+import Chart136Combo01
+import Chart136Combo02
+import Chart136Combo03
+import Chart136Combo04
+
+namespace LangtonsAnt.RankPorts.ChartWork
+open Packed
+set_option maxHeartbeats 2000000000
+set_option maxRecDepth 8192
+set_option quotPrecheck false
+local notation "l" => (by decide +kernel)
+local notation "b " k:arg x:arg y:arg => Work.join k x y
+local notation "d " t:arg => Work.dive (by decide +kernel) (by decide +kernel) t
+
+theorem paired_good0 : p0.good :=
+  (b 1 (d (b 8 (b 4 (b 2 (b 1 Fixed136Job000 (d (b 38 Fixed136Job001 (b 19 Fixed136Job002 Fixed136Job003)))) (b 1 (d (b 38 Fixed136Job004 (b 19 Fixed136Job005 Fixed136Job006))) Fixed136Job007)) (b 2 (b 1 Fixed136Job008 (d (b 5 Fixed136Job009 (b 2 Fixed136Job010 Fixed136Job011)))) (b 1 (d (b 4 (b 2 Fixed136Job012 Fixed136Job013) Fixed136Job014)) Fixed136Job015))) (b 4 (b 2 (b 1 Fixed136Job016 (d (b 4 (b 2 Fixed136Job017 Fixed136Job018) Fixed136Job019))) (b 1 (d (b 5 Fixed136Job020 (b 2 Fixed136Job021 (b 1 Fixed136Job022 Fixed136Job023)))) Fixed136Job024)) Fixed136Job025))) (b 1 (d (b 2 (b 1 (d (b 5 (b 2 (b 1 Fixed136Job026 (d (b 108 Fixed136Job027 Fixed136Job028))) Fixed136Job029) (b 2 Fixed136Job030 (b 1 Fixed136Job031 (b 1 (d (b 2 (b 1 (d (b 119 Fixed136Job032 Fixed136Job033)) Fixed136Job034) (b 1 Fixed136Job035 Fixed136Job036))) (d (b 2 (b 1 (d (b 162 (b 81 Fixed136Job037 Fixed136Job038) (b 81 Fixed136Job039 Fixed136Job040))) (d (b 49 Fixed136Job041 Fixed136Job042))) Fixed136Job043))))))) Fixed136Job044) (b 1 (d (b 1 Fixed136Job045 (d (b 12 Fixed136Job046 Fixed136Job047)))) Fixed136Job048))) (d (b 2 (b 1 (d (b 5 (b 2 (b 1 Fixed136Job049 (d (b 108 Fixed136Job050 Fixed136Job051))) (b 1 Fixed136Job052 (b 1 Fixed136Job053 (d (b 2 (b 1 (d (b 119 Fixed136Job054 Fixed136Job055)) Fixed136Job056) (b 1 Fixed136Job057 Fixed136Job058)))))) (b 2 Fixed136Job059 (b 1 Fixed136Job060 (b 1 Fixed136Job061 (d (b 2 (b 1 (d (b 162 (b 81 Fixed136Job062 Fixed136Job063) (b 81 Fixed136Job064 Fixed136Job065))) Fixed136Job066) (b 1 (d (b 49 Fixed136Job067 Fixed136Job068)) Fixed136Job069)))))))) (d (b 1 Fixed136Job070 (d (b 12 Fixed136Job071 Fixed136Job072))))) Fixed136Job073))))
+
+theorem paired_good1 : p1.good :=
+  (b 1 (d (b 8 (b 4 (b 2 Fixed136Job074 (b 1 Fixed136Job075 (d (b 84 Fixed136Job076 (b 42 Fixed136Job077 (b 21 Fixed136Job078 Fixed136Job079)))))) (b 2 Fixed136Job080 (b 1 Fixed136Job081 (d (b 14 (b 7 (b 3 Fixed136Job082 Fixed136Job083) Fixed136Job084) (b 7 Fixed136Job085 Fixed136Job086)))))) (b 4 (b 2 Fixed136Job087 (b 1 Fixed136Job088 (d (b 14 (b 7 (b 3 Fixed136Job089 Fixed136Job090) Fixed136Job091) (b 7 Fixed136Job092 Fixed136Job093))))) (b 2 Fixed136Job094 (b 1 Fixed136Job095 (d (b 4 (b 2 Fixed136Job096 Fixed136Job097) Fixed136Job098))))))) (b 1 (d (b 2 (b 1 (d (b 5 (b 2 (b 1 (d (b 99 Fixed136Job099 Fixed136Job100)) Fixed136Job101) Fixed136Job102) Fixed136Job103)) Fixed136Job104) (b 1 (d (b 1 (d (b 21 Fixed136Job105 (b 10 (b 5 Fixed136Job106 (b 2 Fixed136Job107 (b 1 Fixed136Job108 (b 1 (d (b 94 Fixed136Job109 Fixed136Job110)) Fixed136Job111)))) (b 5 Fixed136Job112 Fixed136Job113)))) (d (b 12 (b 6 (b 3 Fixed136Job114 Fixed136Job115) Fixed136Job116) (b 6 Fixed136Job117 (b 3 Fixed136Job118 Fixed136Job119)))))) Fixed136Job120))) (d (b 2 (b 1 (d (b 5 (b 2 (b 1 (d (b 99 Fixed136Job121 Fixed136Job122)) Fixed136Job123) Fixed136Job124) Fixed136Job125)) (d (b 1 (d (b 21 (b 10 Fixed136Job126 (b 5 (b 2 Fixed136Job127 (b 1 Fixed136Job128 (b 1 (d (b 94 Fixed136Job129 Fixed136Job130)) Fixed136Job131))) Fixed136Job132)) Fixed136Job133)) (d (b 12 (b 6 (b 3 Fixed136Job134 (b 1 Fixed136Job135 Fixed136Job136)) (b 3 Fixed136Job137 (b 1 Fixed136Job138 Fixed136Job139))) Fixed136Job140))))) Fixed136Job141))))
+
+end LangtonsAnt.RankPorts.ChartWork
