@@ -250,6 +250,9 @@ accepted signature and its primitive circuit without a visited-table.
   [A smaller-radix bound](../dot-2026-12-12-surge-rate/) sharpens this
   further, retaining order 2^sqrt(2q)/q over log₂ n, where
   q = floor(log₂ floor(log₂ n)).
+  [Pascal hot paths](../dot-2026-12-12-pascal-hyperbola/) force
+  simultaneous offsets along both axes at one query and quantitative
+  escape from any fixed hyperbolic region, even with both axes free.
   [ProfileGain](../dot-2026-12-12-profile-gain/) makes the uniform gain
   larger, and [PatchCloud](../dot-2026-12-12-patch-cloud/) localizes it:
   high relative visitation forces a connected cluster of nearby high

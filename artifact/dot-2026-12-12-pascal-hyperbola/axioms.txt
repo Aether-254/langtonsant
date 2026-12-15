@@ -1,0 +1,64 @@
+'LangtonsAnt.RangePower.Pascal.paths' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.RangePower.Pascal.zero_right' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.RangePower.Pascal.symmetry' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.RangePower.Pascal.advance' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.RangePower.Pascal.project' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.RangePower.Pascal.exp' does not depend on any axioms
+'LangtonsAnt.RangePower.Pascal.core' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.RangePower.Pascal.weight' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.RangePower.Pascal.stepX' does not depend on any axioms
+'LangtonsAnt.RangePower.Pascal.stepY' does not depend on any axioms
+'LangtonsAnt.RangePower.Pascal.east' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.RangePower.Pascal.north' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.RangePower.Pascal.weighted' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.RangePower.Pascal.cup' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.RangePower.Pascal.crude' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.RangePower.Pascal.one_bit' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.RangePower.Pascal.powered_fraction' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.RangePower.Pascal.dyadic' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.RangePower.Pascal.envelope' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.RangePower.Pascal.entropy_half' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.RangePower.Pascal.entropy' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.RangePower.Pascal.spot' does not depend on any axioms
+'LangtonsAnt.RangePower.Pascal.Trail' does not depend on any axioms
+'LangtonsAnt.RangePower.Pascal.Trail.mem' does not depend on any axioms
+'LangtonsAnt.RangePower.Pascal.push_e' depends on axioms: [propext]
+'LangtonsAnt.RangePower.Pascal.push_n' depends on axioms: [propext]
+'LangtonsAnt.RangePower.Pascal.last_e' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.RangePower.Pascal.last_n' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.RangePower.Pascal.value' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.RangePower.Pascal.live' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.RangePower.Pascal.continue_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Pascal.seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Pascal.follow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Pascal.route' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Pascal.orient' does not depend on any axioms
+'LangtonsAnt.RangePower.Pascal.arrive' does not depend on any axioms
+'LangtonsAnt.RangePower.Pascal.Walk' does not depend on any axioms
+'LangtonsAnt.RangePower.Pascal.Walk.arrival' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Pascal.signed' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.RangePower.Pascal.four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Pascal.hot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Pascal.mem_hot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Pascal.guard_hot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Pascal.force' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Pascal.dx' does not depend on any axioms
+'LangtonsAnt.RangePower.Pascal.dy' does not depend on any axioms
+'LangtonsAnt.RangePower.Pascal.spread' does not depend on any axioms
+'LangtonsAnt.RangePower.Pascal.away' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.RangePower.Pascal.anchor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Pascal.peak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Pascal.pivot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Pascal.box' does not depend on any axioms
+'LangtonsAnt.RangePower.Pascal.box_length' depends on axioms: [propext]
+'LangtonsAnt.RangePower.Pascal.box_mem' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.RangePower.Pascal.box_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Pascal.bits' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.RangePower.Pascal.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Pascal.attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Pascal.window_spread' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Pascal.product' does not depend on any axioms
+'LangtonsAnt.RangePower.Pascal.unshifted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Pascal.window_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Pascal.leave' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Pascal.outside' depends on axioms: [propext, Classical.choice, Quot.sound]
