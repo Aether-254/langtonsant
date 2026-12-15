@@ -67,6 +67,8 @@ accepted signature and its primitive circuit without a visited-table.
   [Atoll](../dot-2026-12-12-atoll/) strengthens the all-winding
   inequality to `17W ≤ 3P+24`, improving the previous slope
   for widths above six without any bound on the winding.
+  [Atoll's three-cell specialization](../dot-2026-12-12-atoll-crest/)
+  adds the period-free condition `17W+104 ≤ 3P` for winding three.
   The [general exact diagonal frame and parity ledger](../dot-2026-12-12-diagonal-ledger/)
   describe any signed equal-component drift and its actual attained
   width, not just a containing strip. The [thin-row](../dot-2026-12-12-light-rows/)
@@ -176,6 +178,10 @@ accepted signature and its primitive circuit without a visited-table.
   nonempty segment returning to its initial position and heading
   with at most five changed sites changes precisely the four
   corners of a rectangle of unit thickness on at least one axis.
+* [An oblique short-period span bound](../dot-2026-12-12-oblique-far-width/)
+  confines every period at most 146 with drift (3,±1) to at most 35
+  consecutive levels of the corresponding transverse coordinate.
+  This does not itself exclude those periods.
 * An [unequal positive rational strip](../dot-2026-12-12-crown/)
   that confines a finite-support orbit has normalized width at
   least 14.5. With the [steep wedge refinement](../dot-2026-12-12-wedge/),

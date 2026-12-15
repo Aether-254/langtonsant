@@ -1,0 +1,15 @@
+import FarWork
+
+namespace LangtonsAnt.RankPorts.Far
+open Packed
+set_option maxHeartbeats 2000000000
+set_option maxRecDepth 8192
+set_option quotPrecheck false
+local notation "l" => (by decide +kernel)
+local notation "b " k:arg x:arg y:arg => Work.join k x y
+local notation "d " t:arg => Work.dive (by decide +kernel) (by decide +kernel) t
+
+theorem FarJob012 : (((((((((((((((((((((((southTopWork).step).take 1).step).drop 1).step).drop 2).take 1).step).take 1).step).drop 1).step).take 1).step).drop 1).step).take 7).drop 3).take 2).drop 1).step).drop 2).good :=
+  (b 1 (d (b 51 (b 25 (b 12 (b 6 (b 3 l l) (b 3 l (b 1 l (b 1 l l)))) (b 6 (b 3 l l) (b 3 l l))) (b 13 (b 6 (b 3 l l) (b 3 l l)) (b 6 (b 3 l l) (b 3 l l)))) (b 26 (b 13 (b 6 (b 3 l l) (b 3 l l)) (b 6 (b 3 l l) (b 3 l l))) (b 13 (b 6 (b 3 l l) (b 3 l l)) (b 6 (b 3 l l) (b 3 l l)))))) (d (b 21 (b 10 (b 5 (b 2 l l) (b 2 l l)) (b 5 (b 2 l (b 1 (d l) l)) (b 3 l l))) (b 11 (b 5 (b 2 l l) (b 3 l l)) (b 5 (b 2 l l) (b 3 l l))))))
+
+end LangtonsAnt.RankPorts.Far
