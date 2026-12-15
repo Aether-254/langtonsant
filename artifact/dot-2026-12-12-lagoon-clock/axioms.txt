@@ -1,0 +1,3 @@
+'LangtonsAnt.RankPorts.WideWord.complementary_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RankPorts.WideWord.lower_sixfold_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RankPorts.WideWord.sixfold_gap' depends on axioms: [propext, Classical.choice, Quot.sound]

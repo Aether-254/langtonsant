@@ -97,7 +97,8 @@ accepted signature and its primitive circuit without a visited-table.
   specifically at winding three.
   [Lagoon](../dot-2026-12-12-lagoon/) extends the six-unit bound to
   every nonzero diagonal winding, and strengthens it to `6W+24 ≤ P`
-  for the two-cell diagonal displacement.
+  for the two-cell diagonal displacement. [A charge form](../dot-2026-12-12-lagoon-clock/)
+  gives at least 3(n−d)−4 additional charge between any two odd cuts.
   The [general exact diagonal frame and parity ledger](../dot-2026-12-12-diagonal-ledger/)
   describe any signed equal-component drift and its actual attained
   width, not just a containing strip. The [thin-row](../dot-2026-12-12-light-rows/)
@@ -315,6 +316,8 @@ accepted signature and its primitive circuit without a visited-table.
   [The 11/100 phase refinement](../dot-2026-12-12-root-nine-phase/)
   gives a long-window exterior fraction of at least 3% for eleven
   selected sites and at least 1% for thirteen.
+  [A strict occupation slope](../dot-2026-12-12-root-shift/) improves
+  the uniform long-window rate below 11/100, even on arbitrary boards.
   [Band escape](../dot-2026-12-12-root-bands/) gives a direct
   finite-horizon bound for any number of chosen sites and an
   explicit logarithmic lower bound on the number of distinct
