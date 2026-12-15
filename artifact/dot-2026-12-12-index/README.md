@@ -86,6 +86,9 @@ accepted signature and its primitive circuit without a visited-table.
   [Coral](../dot-2026-12-12-coral/) gives `6W+2(k mod 2) ≤ P+8`
   at diagonal winding magnitude at least three, and `6W+30 ≤ P`
   specifically at winding three.
+  [Lagoon](../dot-2026-12-12-lagoon/) extends the six-unit bound to
+  every nonzero diagonal winding, and strengthens it to `6W+24 ≤ P`
+  for the two-cell diagonal displacement.
   The [general exact diagonal frame and parity ledger](../dot-2026-12-12-diagonal-ledger/)
   describe any signed equal-component drift and its actual attained
   width, not just a containing strip. The [thin-row](../dot-2026-12-12-light-rows/)

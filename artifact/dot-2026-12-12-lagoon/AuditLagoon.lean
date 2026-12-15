@@ -1,0 +1,31 @@
+import LagoonCertified
+
+#print axioms LangtonsAnt.OddTransit.Lagoon.paid
+#print axioms LangtonsAnt.OddTransit.Lagoon.bounds
+#print axioms LangtonsAnt.OddTransit.Lagoon.c011200
+#print axioms LangtonsAnt.OddTransit.Lagoon.c011211
+#print axioms LangtonsAnt.OddTransit.Lagoon.deficit
+#print axioms LangtonsAnt.OddTransit.Lagoon.revenue
+#print axioms LangtonsAnt.OddTransit.Lagoon.low_tag
+#print axioms LangtonsAnt.OddTransit.Lagoon.equal
+#print axioms LangtonsAnt.OddTransit.Lagoon.opposite
+#print axioms LangtonsAnt.OddTransit.Lagoon.parity
+#print axioms LangtonsAnt.OddTransit.Lagoon.balanced
+#print axioms LangtonsAnt.OddTransit.Lagoon.low_ticket
+#print axioms LangtonsAnt.OddTransit.Lagoon.high_ticket
+#print axioms LangtonsAnt.OddTransit.Lagoon.range
+#print axioms LangtonsAnt.OddTransit.Lagoon.conserved
+#print axioms LangtonsAnt.OddTransit.Lagoon.seam
+#print axioms LangtonsAnt.OddTransit.Lagoon.wall_tag
+#print axioms LangtonsAnt.OddTransit.Lagoon.outer_tag
+#print axioms LangtonsAnt.OddTransit.Lagoon.retain
+#print axioms LangtonsAnt.OddTransit.Lagoon.ends
+#print axioms LangtonsAnt.OddTransit.Lagoon.two
+#print axioms LangtonsAnt.OddTransit.Lagoon.period_width
+#print axioms LangtonsAnt.OddTransit.Lagoon.physical_width
+#print axioms LangtonsAnt.OddTransit.Lagoon.difference
+#print axioms LangtonsAnt.OddTransit.Lagoon.splice
+#print axioms LangtonsAnt.RankPorts.TwinWall.lagoon_charge
+#print axioms LangtonsAnt.RankPorts.TwinWall.lagoon_width
+#print axioms LangtonsAnt.RankPorts.TwinWall.lagoon_physical
+#print axioms LangtonsAnt.RankPorts.TwinWall.lagoon_difference
