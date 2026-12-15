@@ -1,0 +1,4 @@
+'LangtonsAnt.FinitePassage.Span.Ribbon.Paint.Portal.highway' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Paint.drift_ok' depends on axioms: [propext]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Paint.Portal.physical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Paint.portal_physical' depends on axioms: [propext, Classical.choice, Quot.sound]
