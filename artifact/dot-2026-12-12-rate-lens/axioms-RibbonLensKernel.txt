@@ -1,0 +1,7 @@
+'LangtonsAnt.FinitePassage.Span.Ribbon.Gain.Spectrum.Lens.balanced' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Gain.Spectrum.Lens.Balanced.boxes' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Gain.Spectrum.Lens.Balanced.same' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Gain.Spectrum.Lens.Balanced.stencils' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Gain.Spectrum.Lens.stencil_iff' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Gain.Spectrum.Lens.Balanced.upper' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Gain.Spectrum.Lens.Balanced.unique' depends on axioms: [propext, Quot.sound]

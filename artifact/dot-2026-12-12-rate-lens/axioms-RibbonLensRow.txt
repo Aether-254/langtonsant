@@ -1,0 +1,6 @@
+'LangtonsAnt.FinitePassage.Span.Ribbon.Gain.Spectrum.Lens.split' does not depend on any axioms
+'LangtonsAnt.FinitePassage.Span.Ribbon.Gain.Spectrum.Lens.bounded' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Gain.Spectrum.Lens.Row.mod' depends on axioms: [propext]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Gain.Spectrum.Lens.Row.shift' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Gain.Spectrum.Lens.sum_stencil' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Gain.Spectrum.Lens.sum_stencil_eq' depends on axioms: [propext, Quot.sound]
