@@ -159,6 +159,10 @@ accepted signature and its primitive circuit without a visited-table.
   [Through radius seven](../dot-2026-12-12-hamming-r7/) extends the uniform
   bounds to radii five, six and seven. Eventually there are at least eight
   differences outside any fixed finite region even for infinite-support boards.
+  [Radius-seven discovery clocks](../dot-2026-12-12-hamming-latch/)
+  improve the radius-eight hit exponent to 1/2 and prove mean Hamming
+  distance at least 3 floor(log₂ floor(log₂ n))−24 against any fixed
+  reference in a window, with no finite-support premise.
   [Thin same-pose returns](../dot-2026-12-12-ridge/) prove that any
   nonempty segment returning to its initial position and heading
   with at most five changed sites changes precisely the four
