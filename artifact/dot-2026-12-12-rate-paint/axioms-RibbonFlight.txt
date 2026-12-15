@@ -1,0 +1,5 @@
+'LangtonsAnt.FinitePassage.Span.Ribbon.Paint.face_turn' depends on axioms: [propext]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Paint.move_axes' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Paint.Flight.reach' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Paint.Flight.even_axis' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Paint.Flight.budget' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'LangtonsAnt.FinitePassage.Span.Ribbon.Paint.least_lane' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Paint.cover_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
