@@ -1,0 +1,6 @@
+'LangtonsAnt.Pigment.Seal.pulse_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Pigment.Seal.pulse_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Pigment.Seal.regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Pigment.Seal.pulses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Pigment.Seal.trimmed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Pigment.Seal.witness' depends on axioms: [propext, Classical.choice, Quot.sound]

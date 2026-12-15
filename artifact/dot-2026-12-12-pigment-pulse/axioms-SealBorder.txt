@@ -1,0 +1,3 @@
+'LangtonsAnt.Pigment.Seal.bordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Pigment.Seal.Shell.extent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Pigment.Seal.Shell.side' depends on axioms: [propext, Classical.choice, Quot.sound]

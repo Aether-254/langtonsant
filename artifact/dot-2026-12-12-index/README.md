@@ -133,6 +133,10 @@ accepted signature and its primitive circuit without a visited-table.
   under explicit freshness premises. Valid hits align to one phase
   modulo 104 and eventually occur at exactly that phase on a standard
   tail.
+  [A seven-layer pulse](../dot-2026-12-12-pigment-pulse/) needs only
+  the outer seven rows or columns of the genuine black bounding frame.
+  It fires at one late phase per 104 steps on a standard tail and at
+  no sufficiently late time otherwise.
 * The [sixteen-cell exterior floor](../dot-2026-12-12-low-sixteen/)
   holds at every sufficiently late time outside any prescribed
   finite set, for every initial state. The sixteen sites may change

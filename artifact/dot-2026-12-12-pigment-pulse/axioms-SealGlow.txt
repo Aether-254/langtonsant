@@ -1,0 +1,5 @@
+'LangtonsAnt.Pigment.Seal.Side.reports' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Pigment.Seal.Outline.offsets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Pigment.Seal.Outline.long' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Pigment.Seal.glow_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Pigment.Seal.glow_of_outline' depends on axioms: [propext, Classical.choice, Quot.sound]
