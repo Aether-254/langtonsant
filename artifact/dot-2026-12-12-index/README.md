@@ -64,6 +64,9 @@ accepted signature and its primitive circuit without a visited-table.
   [Pelagic](../dot-2026-12-12-pelagic/) recovers the coefficient 11
   for every nonzero diagonal winding, giving `11W ≤ 2P+14`
   without fixing a lane count.
+  [Reef](../dot-2026-12-12-reef/) forces at least nine visits to the
+  facing odd row in the unaligned, saturated two-white roster case,
+  for any positive diagonal winding at least two.
   The [general exact diagonal frame and parity ledger](../dot-2026-12-12-diagonal-ledger/)
   describe any signed equal-component drift and its actual attained
   width, not just a containing strip. The [thin-row](../dot-2026-12-12-light-rows/)
