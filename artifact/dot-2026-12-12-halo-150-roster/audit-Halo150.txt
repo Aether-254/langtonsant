@@ -1,0 +1,6 @@
+'LangtonsAnt.MidPeriod.halo_roster_below_150' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.MidPeriod.period_below_150_of_four_spans' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.MidPeriod.read_period_below_150_of_four_spans' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.MidPeriod.consistent_period_below_150_of_four_spans' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
