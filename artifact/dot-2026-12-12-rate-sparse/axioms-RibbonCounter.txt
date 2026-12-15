@@ -1,0 +1,3 @@
+'LangtonsAnt.FinitePassage.Span.Ribbon.Probe.reads_compatible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

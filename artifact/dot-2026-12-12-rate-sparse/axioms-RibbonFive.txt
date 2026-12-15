@@ -1,0 +1,5 @@
+'LangtonsAnt.FinitePassage.Span.Ribbon.Probe.quick_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Probe.ten_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Probe.common_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Probe.low_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Probe.rival_ok' depends on axioms: [propext, Classical.choice, Quot.sound]

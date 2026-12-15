@@ -1,0 +1,6 @@
+'LangtonsAnt.FinitePassage.Span.Ribbon.Probe.index_eq' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Probe.bit_test' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Probe.bit_paint' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Probe.bit_init' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Probe.init_fits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Probe.Fits.step' depends on axioms: [propext, Quot.sound]
