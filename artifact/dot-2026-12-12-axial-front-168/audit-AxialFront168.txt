@@ -1,0 +1,2 @@
+'LangtonsAnt.HighwayFrom.axial_period_mod_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.HighwayFrom.axial_front_below_172' depends on axioms: [propext, Classical.choice, Quot.sound]
