@@ -1,0 +1,4 @@
+'LangtonsAnt.RangePower.BoxRate.diagonalBox_length' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.RangePower.BoxRate.mem_diagonalBox' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.RangePower.BoxRate.gain_diagonal_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.BoxRate.budget_diagonal_box' depends on axioms: [propext, Classical.choice, Quot.sound]

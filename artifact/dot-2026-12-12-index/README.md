@@ -176,6 +176,9 @@ accepted signature and its primitive circuit without a visited-table.
   prove that translating every 104 steps from time zero takes at least
   11 initial black sites. Exactly two distinct rotation/translation classes
   attain the bound. Starts allowed a transient are not constrained by it.
+  [The sharp prefix classifier](../dot-2026-12-12-pigment-meter/) needs
+  exactly 96 colors at initial ink cap 11 to decide immediate 104-step
+  translation. At cap 12 or higher there is no finite uniform bound.
 * The [sixteen-cell exterior floor](../dot-2026-12-12-low-sixteen/)
   holds at every sufficiently late time outside any prescribed
   finite set, for every initial state. The sixteen sites may change
@@ -256,6 +259,9 @@ accepted signature and its primitive circuit without a visited-table.
   [Pascal hot paths](../dot-2026-12-12-pascal-hyperbola/) force
   simultaneous offsets along both axes at one query and quantitative
   escape from any fixed hyperbolic region, even with both axes free.
+  [Diagonal box growth](../dot-2026-12-12-diagonal-box-rate/) charges
+  a containing box of a and b diagonal levels at most ceil(ab/2)
+  query sites, converting the range bound into a width-product bound.
   [ProfileGain](../dot-2026-12-12-profile-gain/) makes the uniform gain
   larger, and [PatchCloud](../dot-2026-12-12-patch-cloud/) localizes it:
   high relative visitation forces a connected cluster of nearby high
