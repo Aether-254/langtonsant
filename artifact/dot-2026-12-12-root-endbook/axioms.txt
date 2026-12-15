@@ -1,0 +1,45 @@
+'LangtonsAnt.RangePower.Root.TraceBook.Endpoints.board' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.RangePower.Root.TraceBook.Endpoints.unwind' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.RangePower.Root.TraceBook.Endpoints.point' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.RangePower.Root.TraceBook.Endpoints.reverse_cover' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.RangePower.Root.TraceBook.Endpoints.cover_iff' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.RangePower.Root.TraceBook.Endpoints.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Root.TraceBook.Endpoints.same_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Root.TraceBook.Endpoints.same_tally' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Root.TraceBook.Endpoints.panel_sparse' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.RangePower.Root.TraceBook.Endpoints.start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Root.TraceBook.Endpoints.finish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Root.TraceBook.Endpoints.ink_board' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.RangePower.Root.TraceBook.Endpoints.terminal_upper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.RangePower.Root.TraceBook.Endpoints.terminal_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.RangePower.Root.TraceBook.Endpoints.both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Root.TraceBook.Endpoints.head' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.RangePower.Root.TraceBook.Endpoints.absent' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.RangePower.Root.TraceBook.Endpoints.one' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.RangePower.Root.TraceBook.Endpoints.growth_step' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.RangePower.Root.TraceBook.Endpoints.growth' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.RangePower.Root.TraceBook.Endpoints.parity' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.RangePower.Root.TraceBook.Endpoints.partition' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.RangePower.Root.TraceBook.Endpoints.imbalance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Root.TraceBook.Endpoints.gain_clock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Root.TraceBook.Endpoints.balanced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Root.TraceBook.Endpoints.three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Root.TraceBook.Endpoints.compass_step' does not depend on any axioms
+'LangtonsAnt.RangePower.Root.TraceBook.Endpoints.compass' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.RangePower.Root.TraceBook.Endpoints.code_inj' does not depend on any axioms
+'LangtonsAnt.RangePower.Root.TraceBook.Endpoints.same' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Root.TraceBook.Endpoints.nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Root.TraceBook.Endpoints.terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Root.TraceBook.Endpoints.turn_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Root.TraceBook.Endpoints.maximal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Root.TraceBook.Endpoints.odd_turn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Root.TraceBook.Endpoints.maximal_eighteen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.RangePower.Root.TraceBook.Endpoints.nonzero_sixteen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
