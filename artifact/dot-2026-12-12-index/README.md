@@ -197,6 +197,9 @@ accepted signature and its primitive circuit without a visited-table.
   initial boards. The [explicit range ratio](../dot-2026-12-12-range-ratio/)
   gives a quantitative logarithmic improvement. These results are not
   lower bounds on displacement speed or on the pointwise black count.
+  [SurgeGain](../dot-2026-12-12-surge-gain/) halves the leading quadratic
+  cost of obtaining a factor of 2^k over log₂ n in the distinct query count.
+  It holds in any window and on all boards, with no finite-support premise.
   [ProfileGain](../dot-2026-12-12-profile-gain/) makes the uniform gain
   larger, and [PatchCloud](../dot-2026-12-12-patch-cloud/) localizes it:
   high relative visitation forces a connected cluster of nearby high
