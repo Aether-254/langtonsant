@@ -1,0 +1,36 @@
+#!/usr/bin/env bash
+set -euo pipefail
+here=$(cd "$(dirname "$0")" && pwd)
+repo=$(cd "$here/../.." && pwd)
+base="$repo/artifact/dot-2026-12-12"
+export LEAN_NUM_THREADS=1
+lean --version | grep -F 'version 4.36.0,'
+build=$(mktemp -d)
+trap 'rm -rf -- "$build"' EXIT
+(cd "$here"; sha256sum --check --quiet SHA256SUMS.txt)
+(cd "$repo"; lake build +PeriodicWord +EntranceChecker +StandardHighway +BoundedMemory +DelayedHighway +Symmetry)
+cp "$base-strip/"{EastExcursionReplay,EastExcursionTrace,DiagonalCutPumping,DiagonalStripVisits,DiagonalStripPeriodicity}.lean "$build/"
+cp "$base-effective/"{DiagonalCutDriftBound,DiagonalColumnPeriodBound,DiagonalTwoWallVisits,DiagonalStripEffectiveDrift,DiagonalStripFiniteCandidates}.lean "$build/"
+cp "$base-oblique/"Oblique*.lean "$build/"
+cp "$base-chord-decision/"*.lean "$build/"
+cp "$base-chord-tripod/"ChordTripod.lean "$build/"
+cp "$base-canonical-clock/"CanonicalClock.lean "$build/"
+cp "$here/"*.lean "$build/"
+cd "$build"
+export LEAN_PATH="$build:$repo/.lake/build/lib/lean"
+for f in EastExcursionReplay EastExcursionTrace DiagonalCutPumping DiagonalStripVisits \
+  DiagonalStripPeriodicity DiagonalCutDriftBound DiagonalColumnPeriodBound \
+  DiagonalTwoWallVisits DiagonalStripEffectiveDrift DiagonalStripFiniteCandidates \
+  ObliqueRank ObliqueVisits ObliqueColumns ObliqueEdges ObliqueAlphabet ObliquePadding \
+  ObliquePump ObliqueTail ObliqueTube ObliqueCriterion ObliqueGrid ObliqueOrientation \
+  ChordInspect ChordDecision ChordReady ChordTripod CanonicalClock ReadHorizon
+do
+  lean -j1 -M1536 -DwarningAsError=true -o "$f.olean" "$f.lean" | tee "$f.log"
+  if grep -Eq 'sorryAx|ofReduceBool' "$f.log"; then exit 1; fi
+done
+cat ReadHorizon.log >result.log
+grep -F 'depends on axioms:' result.log >checked.txt
+grep -vF 'depends on axioms:' result.log >runtime.txt
+diff -u "$here/axioms.txt" checked.txt
+diff -u "$here/runtime.txt" runtime.txt
+
