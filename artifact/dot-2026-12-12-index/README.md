@@ -152,6 +152,9 @@ accepted signature and its primitive circuit without a visited-table.
   provides a separate finite placement search on a full exact black list.
   Under the freshness premises it pins the rotation and the elapsed
   time between any two matches on the same orbit.
+  [An all-phase decoder](../dot-2026-12-12-pigment-dial/) recovers
+  a unique phase and placement from the initial state and exact current
+  black list, and predicts every future pose and read once it accepts.
 * The [sixteen-cell exterior floor](../dot-2026-12-12-low-sixteen/)
   holds at every sufficiently late time outside any prescribed
   finite set, for every initial state. The sixteen sites may change
