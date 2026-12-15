@@ -1,0 +1,34 @@
+import BasinBoxes
+
+#print axioms LangtonsAnt.Basin.Log.before
+#print axioms LangtonsAnt.Basin.Log.hit
+#print axioms LangtonsAnt.Basin.Log.next
+#print axioms LangtonsAnt.Basin.ink_witness
+#print axioms LangtonsAnt.Basin.blockade
+#print axioms LangtonsAnt.Basin.east_parity
+#print axioms LangtonsAnt.Basin.Shelf.congr
+#print axioms LangtonsAnt.Basin.Shelf.first
+#print axioms LangtonsAnt.Basin.Shelf.second
+#print axioms LangtonsAnt.Basin.Shelf.hole
+#print axioms LangtonsAnt.Basin.start
+#print axioms LangtonsAnt.Basin.Log.on
+#print axioms LangtonsAnt.Basin.Log.write
+#print axioms LangtonsAnt.Basin.Log.west
+#print axioms LangtonsAnt.Basin.dry_launch
+#print axioms LangtonsAnt.Basin.four
+#print axioms LangtonsAnt.Basin.frame_eq
+#print axioms LangtonsAnt.Basin.Field.update
+#print axioms LangtonsAnt.Basin.rollback
+#print axioms LangtonsAnt.Basin.narrow
+#print axioms LangtonsAnt.Basin.checked0
+#print axioms LangtonsAnt.Basin.checked1
+#print axioms LangtonsAnt.Basin.escapes_five
+#print axioms LangtonsAnt.Basin.partner
+#print axioms LangtonsAnt.Basin.outside
+#print axioms LangtonsAnt.Basin.six
+#print axioms LangtonsAnt.Basin.at_least
+#print axioms LangtonsAnt.Basin.partition
+#print axioms LangtonsAnt.Basin.accumulate
+#print axioms LangtonsAnt.Basin.column
+#print axioms LangtonsAnt.Basin.east
+#print axioms LangtonsAnt.Basin.footprint
