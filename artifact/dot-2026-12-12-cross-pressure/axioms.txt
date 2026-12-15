@@ -1,0 +1,61 @@
+'LangtonsAnt.RangePower.Junction.stripe' does not depend on any axioms
+'LangtonsAnt.RangePower.Junction.hub' does not depend on any axioms
+'LangtonsAnt.RangePower.Junction.out' does not depend on any axioms
+'LangtonsAnt.RangePower.Junction.leaks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Junction.base' does not depend on any axioms
+'LangtonsAnt.RangePower.Junction.cut' does not depend on any axioms
+'LangtonsAnt.RangePower.Junction.side' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Junction.spill' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Junction.rotate_visits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Junction.visit_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Junction.upper_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Junction.corner' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.RangePower.Junction.global' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Junction.arm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Junction.pressure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Junction.price' does not depend on any axioms
+'LangtonsAnt.RangePower.Junction.comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Junction.sparse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Junction.forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Junction.load' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Junction.add_up' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Junction.mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Junction.mass_forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Junction.dispersed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Junction.Spans' does not depend on any axioms
+'LangtonsAnt.RangePower.Junction.rowPrice' does not depend on any axioms
+'LangtonsAnt.RangePower.Junction.Spans.rotate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Junction.lowest' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.RangePower.Junction.armMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Junction.armCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Junction.sideCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Junction.siteCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Junction.panel' does not depend on any axioms
+'LangtonsAnt.RangePower.Junction.panel_length' depends on axioms: [propext]
+'LangtonsAnt.RangePower.Junction.in_panel' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.RangePower.Junction.reach' does not depend on any axioms
+'LangtonsAnt.RangePower.Junction.arm_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Junction.partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Junction.exactCost' does not depend on any axioms
+'LangtonsAnt.RangePower.Junction.integrated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Junction.priceSpan' does not depend on any axioms
+'LangtonsAnt.RangePower.Junction.simplify' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.RangePower.Junction.duration' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Junction.Ticket' does not depend on any axioms
+'LangtonsAnt.RangePower.Junction.Ink' does not depend on any axioms
+'LangtonsAnt.RangePower.Junction.debit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Junction.extentFee' does not depend on any axioms
+'LangtonsAnt.RangePower.Junction.ticket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Junction.Ticket.rotate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Junction.Ticket.axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Junction.Ticket.spans' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Junction.debit_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Junction.ink_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Junction.mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Junction.hubFee' does not depend on any axioms
+'LangtonsAnt.RangePower.Junction.constant' does not depend on any axioms
+'LangtonsAnt.RangePower.Junction.cap' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.RangePower.Junction.polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Junction.fifth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Junction.finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Junction.simultaneous' depends on axioms: [propext, Classical.choice, Quot.sound]

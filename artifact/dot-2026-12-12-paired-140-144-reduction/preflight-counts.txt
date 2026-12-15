@@ -1,0 +1,2 @@
+140: 3978 prefixes / 6067 matrices, 3478 prefixes / 5120 matrices, 8613 prefixes / 16662 matrices, 9457 prefixes / 15609 matrices, 4091 prefixes / 7245 matrices, 1216 prefixes / 1786 matrices
+144: 3978 prefixes / 6067 matrices, 3478 prefixes / 5120 matrices, 15347 prefixes / 32759 matrices, 22149 prefixes / 35958 matrices, 8080 prefixes / 14829 matrices, 2546 prefixes / 4090 matrices

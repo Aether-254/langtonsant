@@ -1,0 +1,2 @@
+'LangtonsAnt.RankPorts.Paired144CutBudget.upper_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RankPorts.Paired144CutBudget.checked_span' depends on axioms: [propext, Classical.choice, Quot.sound]

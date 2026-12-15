@@ -61,6 +61,10 @@ accepted signature and its primitive circuit without a visited-table.
   only the standard period 104 and possible periods 136, 140 or 144 with
   signed two-cell diagonal drift. It also fixes the paired nine-cut charges
   to six explicit combinations when a remaining 140/144 word has width 18.
+  [Finite checks for 140 and 144](../dot-2026-12-12-paired-140-144-reduction/)
+  handle the exact widths 14, 16 and 18. Their semantic reductions are
+  verified; the interpreter closed all roots, but the numeric kernel
+  replays are not yet complete.
 * [Three-cell diagonal drifts](../dot-2026-12-12-crest/) obey
   `4W+70 ≤ P`, with no restriction on period. The
   [short three-cell roster](../dot-2026-12-12-crest-roster/) leaves
@@ -220,6 +224,11 @@ accepted signature and its primitive circuit without a visited-table.
   confines every period at most 146 with drift (3,±1) to at most 35
   consecutive levels of the corresponding transverse coordinate.
   This does not itself exclude those periods.
+* [Axial cross pressure](../dot-2026-12-12-cross-pressure/) bounds the
+  amount of time any bounded-size patch can receive when exterior visits
+  outside an adaptive cross are sparse. For cross width at most ten an
+  explicit degree-five bound works from the initial ink count plus the
+  number of exterior query times, even if the cross is chosen afterward.
 * An [unequal positive rational strip](../dot-2026-12-12-crown/)
   that confines a finite-support orbit has normalized width at
   least 14.5. With the [steep wedge refinement](../dot-2026-12-12-wedge/),
