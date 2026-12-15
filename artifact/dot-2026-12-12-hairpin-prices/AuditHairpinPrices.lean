@@ -1,0 +1,35 @@
+import HairpinTiming
+
+#print axioms LangtonsAnt.Bilateral.Hairpin.prices
+#print axioms LangtonsAnt.Bilateral.Hairpin.reflections
+#print axioms LangtonsAnt.Bilateral.Hairpin.valid
+#print axioms LangtonsAnt.Bilateral.Hairpin.rate
+#print axioms LangtonsAnt.Bilateral.Hairpin.swapped
+#print axioms LangtonsAnt.Bilateral.Hairpin.low_bound
+#print axioms LangtonsAnt.Bilateral.Hairpin.active_bound
+#print axioms LangtonsAnt.Bilateral.Hairpin.reflected
+#print axioms LangtonsAnt.Bilateral.Hairpin.own
+#print axioms LangtonsAnt.Bilateral.Hairpin.reversed_seed
+#print axioms LangtonsAnt.Bilateral.Hairpin.tagged
+#print axioms LangtonsAnt.Bilateral.Hairpin.fits_pose
+#print axioms LangtonsAnt.Bilateral.Hairpin.fits_start
+#print axioms LangtonsAnt.Bilateral.Hairpin.fits_end
+#print axioms LangtonsAnt.Bilateral.Hairpin.middle_bits
+#print axioms LangtonsAnt.Bilateral.Hairpin.forced_low
+#print axioms LangtonsAnt.Bilateral.Hairpin.forced_stock
+#print axioms LangtonsAnt.Bilateral.Hairpin.obligatory
+#print axioms LangtonsAnt.Bilateral.Hairpin.acquire
+#print axioms LangtonsAnt.Bilateral.Hairpin.recover
+#print axioms LangtonsAnt.Bilateral.Hairpin.minimum
+#print axioms LangtonsAnt.Bilateral.Hairpin.mirror_tag
+#print axioms LangtonsAnt.Bilateral.Hairpin.known_iff
+#print axioms LangtonsAnt.Bilateral.Hairpin.quote_iff
+#print axioms LangtonsAnt.Bilateral.Hairpin.cheap
+#print axioms LangtonsAnt.Bilateral.Hairpin.double
+#print axioms LangtonsAnt.Bilateral.Hairpin.single
+#print axioms LangtonsAnt.Bilateral.Hairpin.strict_onset
+#print axioms LangtonsAnt.Bilateral.Hairpin.first_phase
+#print axioms LangtonsAnt.Bilateral.Hairpin.indices
+#print axioms LangtonsAnt.Bilateral.Hairpin.clocks
+#print axioms LangtonsAnt.Bilateral.Hairpin.canonical_eq
+#print axioms LangtonsAnt.Bilateral.Hairpin.negotiated
