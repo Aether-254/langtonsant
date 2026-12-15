@@ -1,0 +1,4 @@
+LangtonsAnt.Oblique.Chord.Stride.Finding.broken 1 0
+LangtonsAnt.Oblique.Chord.Stride.Finding.locked 128 104 (-2, -2)
+true
+false
