@@ -1,0 +1,3 @@
+'LangtonsAnt.FinitePassage.Span.Entry.valid_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Entry.Valid.advance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Entry.words_sound' depends on axioms: [propext, Classical.choice, Quot.sound]

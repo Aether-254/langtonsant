@@ -1,0 +1,3 @@
+'LangtonsAnt.FinitePassage.Span.PulseFrom.span_after' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.PulseFrom.sequences' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.PulseFrom.pairs' depends on axioms: [propext, Classical.choice, Quot.sound]

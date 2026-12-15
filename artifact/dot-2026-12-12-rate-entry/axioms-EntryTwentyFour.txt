@@ -1,0 +1,4 @@
+'LangtonsAnt.FinitePassage.Span.Entry.count' does not depend on any axioms
+'LangtonsAnt.FinitePassage.Span.PulseFrom.ten_match' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.PulseFrom.fourteen_match' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.PulseFrom.twenty_four' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'LangtonsAnt.FinitePassage.Span.Entry.arrival_rotate' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Entry.Pair.opposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Entry.Pair.accepted' depends on axioms: [propext, Classical.choice, Quot.sound]

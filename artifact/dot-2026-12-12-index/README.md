@@ -267,6 +267,9 @@ accepted signature and its primitive circuit without a visited-table.
   that seeing this pulse train forces physical translating periods
   `104m` and drift magnitudes `(2m,2m)`. It does not establish
   `m=1` from the signal alone.
+  [Local entry catalogues](../dot-2026-12-12-rate-entry/) force 24 of
+  the 104 standard reads per sufficiently late aligned block from
+  the untagged signal alone, given a valid initial ink enclosure.
   [Record-factor complexity](../dot-2026-12-12-rate-factors/)
   grows more than n plus any fixed offset on every nontranslating suffix.
   This is a count of different binary length-n factors, not of visits.

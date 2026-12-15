@@ -1,0 +1,4 @@
+'LangtonsAnt.FinitePassage.Span.Entry.Trace.Holds.fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Entry.Gap.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Entry.Gap.more_ten' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Entry.Gap.more_fourteen' depends on axioms: [propext, Classical.choice, Quot.sound]
