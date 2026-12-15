@@ -1,0 +1,7 @@
+'LangtonsAnt.FinitePassage.Span.Ribbon.Paint.of_thin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Paint.thin_beyond' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Paint.thin_blank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Paint.transfer_thin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Paint.Deck.Cleared.advance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

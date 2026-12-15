@@ -1,0 +1,4 @@
+'LangtonsAnt.FinitePassage.Span.Ribbon.jump' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.setback' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.leader_jump' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.edge_jump' depends on axioms: [propext, Classical.choice, Quot.sound]
