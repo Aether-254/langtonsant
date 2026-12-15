@@ -1,0 +1,5 @@
+'LangtonsAnt.FinitePassage.Span.Ribbon.Gain.Spectrum.Slider.Trail.value' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Gain.Spectrum.Slider.Trail.up' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Gain.Spectrum.Slider.Trail.walk_half' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Gain.Spectrum.Slider.Trail.half_bound' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Gain.Spectrum.Slider.Trail.anti' depends on axioms: [propext, Quot.sound]

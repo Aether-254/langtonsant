@@ -1,0 +1,13 @@
+'LangtonsAnt.FinitePassage.Span.Ribbon.Gain.Spectrum.Slider.hist_initial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Gain.Spectrum.Slider.first_row' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Gain.Spectrum.Slider.initial_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Gain.Spectrum.Slider.next_row' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Gain.Spectrum.Slider.shadow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

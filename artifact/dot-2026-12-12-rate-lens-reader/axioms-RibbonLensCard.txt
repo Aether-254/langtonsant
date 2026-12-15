@@ -1,0 +1,11 @@
+'LangtonsAnt.FinitePassage.Span.Ribbon.Gain.Spectrum.Lens.at_card' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Gain.Spectrum.Lens.sub_card' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Gain.Spectrum.Lens.mass_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Gain.Spectrum.Lens.fill_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Gain.Spectrum.Lens.tap_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

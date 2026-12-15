@@ -1,0 +1,4 @@
+'LangtonsAnt.FinitePassage.Span.Ribbon.Gain.Spectrum.Slider.key_row' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Gain.Spectrum.Slider.inverse' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Gain.Spectrum.Slider.spin' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Gain.Spectrum.Slider.apply_key' depends on axioms: [propext, Quot.sound]

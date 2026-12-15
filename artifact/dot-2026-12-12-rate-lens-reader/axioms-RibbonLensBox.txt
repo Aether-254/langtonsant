@@ -1,0 +1,14 @@
+'LangtonsAnt.FinitePassage.Span.Ribbon.Gain.Spectrum.Lens.table_row' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Gain.Spectrum.Lens.stencil_row' depends on axioms: [propext]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Gain.Spectrum.Lens.box_row' depends on axioms: [propext]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Gain.Spectrum.Lens.infer_table' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Gain.Spectrum.Lens.boxes_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Gain.Spectrum.Lens.telescope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

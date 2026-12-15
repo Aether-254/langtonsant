@@ -1,0 +1,11 @@
+'LangtonsAnt.FinitePassage.Span.Ribbon.Gain.Spectrum.Slider.delta_eq' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Gain.Spectrum.Slider.delta_bound' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Gain.Spectrum.Slider.delta_one' does not depend on any axioms
+'LangtonsAnt.FinitePassage.Span.Ribbon.Gain.Spectrum.Slider.delta_stencil' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Gain.Spectrum.Slider.loss_spec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Gain.Spectrum.Slider.count_step' depends on axioms: [propext]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Gain.Spectrum.Slider.step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
