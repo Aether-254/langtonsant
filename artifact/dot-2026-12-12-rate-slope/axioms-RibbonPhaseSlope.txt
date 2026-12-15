@@ -1,0 +1,2 @@
+'LangtonsAnt.FinitePassage.Span.Ribbon.Charges.protect_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Charges.protect_wide' depends on axioms: [propext, Classical.choice, Quot.sound]
