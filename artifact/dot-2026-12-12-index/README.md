@@ -64,6 +64,9 @@ accepted signature and its primitive circuit without a visited-table.
   [Reef](../dot-2026-12-12-reef/) forces at least nine visits to the
   facing odd row in the unaligned, saturated two-white roster case,
   for any positive diagonal winding at least two.
+  [Atoll](../dot-2026-12-12-atoll/) strengthens the all-winding
+  inequality to `17W ≤ 3P+24`, improving the previous slope
+  for widths above six without any bound on the winding.
   The [general exact diagonal frame and parity ledger](../dot-2026-12-12-diagonal-ledger/)
   describe any signed equal-component drift and its actual attained
   width, not just a containing strip. The [thin-row](../dot-2026-12-12-light-rows/)
