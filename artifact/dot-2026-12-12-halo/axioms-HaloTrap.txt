@@ -1,0 +1,4 @@
+'LangtonsAnt.FreshPieces.Halo.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Halo.three_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Halo.rotated_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Halo.short_linf' depends on axioms: [propext, Classical.choice, Quot.sound]

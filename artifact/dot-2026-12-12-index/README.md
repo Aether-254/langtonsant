@@ -46,6 +46,12 @@ accepted signature and its primitive circuit without a visited-table.
   the only open 136-step candidates; the 136-step case is not decided here.
   Earlier checked cutoffs are [below 132](../dot-2026-12-12-period-131/)
   and [below 128](../dot-2026-12-12-dawn/).
+* [The global three-axis exclusion](../dot-2026-12-12-halo/) proves
+  that either absolute drift component being three forces period at
+  least 150, without a strip bound or a condition on the other
+  component. Every positive period below 150 therefore has both
+  absolute components at most two. This independent certificate
+  supersedes the open three-cell numerical strip cases below.
 * [Three-cell diagonal drifts](../dot-2026-12-12-crest/) obey
   `4W+70 ≤ P`, with no restriction on period. The
   [short three-cell roster](../dot-2026-12-12-crest-roster/) leaves

@@ -1,0 +1,4 @@
+'LangtonsAnt.HighwayFrom.three_axis_lower_150' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.HighwayFrom.short_linf_two_150' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.ConsistentWord.three_axis_lower_150' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.ConsistentWord.short_linf_two_150' depends on axioms: [propext, Classical.choice, Quot.sound]

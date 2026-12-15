@@ -1,0 +1,2 @@
+'LangtonsAnt.FreshPieces.Halo.Credits.unpack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FreshPieces.Halo.Credits.clear' depends on axioms: [propext, Quot.sound]
