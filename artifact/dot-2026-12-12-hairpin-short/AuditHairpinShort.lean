@@ -1,0 +1,36 @@
+import HairpinScreen
+
+#print axioms LangtonsAnt.Bilateral.Hairpin.step_run
+#print axioms LangtonsAnt.Bilateral.Hairpin.prior
+#print axioms LangtonsAnt.Bilateral.Hairpin.inherited
+#print axioms LangtonsAnt.Bilateral.Hairpin.critical
+#print axioms LangtonsAnt.Bilateral.Hairpin.first_forward
+#print axioms LangtonsAnt.Bilateral.Hairpin.first_reverse
+#print axioms LangtonsAnt.Bilateral.Hairpin.endpoints
+#print axioms LangtonsAnt.Bilateral.Hairpin.slide_bit
+#print axioms LangtonsAnt.Bilateral.Hairpin.agree_of
+#print axioms LangtonsAnt.Bilateral.Hairpin.bit_film
+#print axioms LangtonsAnt.Bilateral.Hairpin.observed
+#print axioms LangtonsAnt.Bilateral.Hairpin.put_same
+#print axioms LangtonsAnt.Bilateral.Hairpin.put_away
+#print axioms LangtonsAnt.Bilateral.Hairpin.short
+#print axioms LangtonsAnt.Bilateral.Hairpin.positions
+#print axioms LangtonsAnt.Bilateral.Hairpin.initial
+#print axioms LangtonsAnt.Bilateral.Hairpin.apart
+#print axioms LangtonsAnt.Bilateral.Hairpin.Course.more
+#print axioms LangtonsAnt.Bilateral.Hairpin.follow
+#print axioms LangtonsAnt.Bilateral.Hairpin.transported
+#print axioms LangtonsAnt.Bilateral.Hairpin.comparison
+#print axioms LangtonsAnt.Bilateral.Hairpin.frame
+#print axioms LangtonsAnt.Bilateral.Hairpin.wind_pose
+#print axioms LangtonsAnt.Bilateral.Hairpin.form_chart
+#print axioms LangtonsAnt.Bilateral.Hairpin.test
+#print axioms LangtonsAnt.Bilateral.Hairpin.screen
+#print axioms LangtonsAnt.Bilateral.Hairpin.short_bridges
+#print axioms LangtonsAnt.Bilateral.Hairpin.zero
+#print axioms LangtonsAnt.Bilateral.Hairpin.one
+#print axioms LangtonsAnt.Bilateral.Hairpin.two
+#print axioms LangtonsAnt.Bilateral.Hairpin.at_least_three
+#print axioms LangtonsAnt.Bilateral.Hairpin.at_three
+#print axioms LangtonsAnt.Bilateral.Hairpin.prescribed
+#print axioms LangtonsAnt.Bilateral.Hairpin.attainable
