@@ -1,0 +1,3 @@
+'LangtonsAnt.FinitePassage.Span.Entry.initial_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Entry.Trace.Known.backtrack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Entry.Trace.known_start' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'LangtonsAnt.FinitePassage.Span.Entry.Gap.excluded_impossible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Entry.Gap.preceded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Entry.Preceded.rotate_iff' depends on axioms: [propext, Classical.choice, Quot.sound]

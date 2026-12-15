@@ -281,6 +281,9 @@ accepted signature and its primitive circuit without a visited-table.
   [Local entry catalogues](../dot-2026-12-12-rate-entry/) force 24 of
   the 104 standard reads per sufficiently late aligned block from
   the untagged signal alone, given a valid initial ink enclosure.
+  [Inverse reconstruction](../dot-2026-12-12-rate-reverse/) forces
+  agreement on 31 phases and makes two windows totalling 36 reads
+  depend on only one bit; the full converse remains open.
   [Record-factor complexity](../dot-2026-12-12-rate-factors/)
   grows more than n plus any fixed offset on every nontranslating suffix.
   This is a count of different binary length-n factors, not of visits.

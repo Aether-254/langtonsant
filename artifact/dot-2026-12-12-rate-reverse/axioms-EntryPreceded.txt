@@ -1,0 +1,2 @@
+'LangtonsAnt.FinitePassage.Span.Entry.Pair.backward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.PulseFrom.preceded' depends on axioms: [propext, Classical.choice, Quot.sound]
