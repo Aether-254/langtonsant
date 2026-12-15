@@ -1,0 +1,5 @@
+'LangtonsAnt.FinitePassage.Span.Ribbon.Probe.lastLong' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Probe.Patch.aGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Probe.Patch.bGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Probe.Patch.lastA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Probe.Patch.lastB' depends on axioms: [propext, Classical.choice, Quot.sound]

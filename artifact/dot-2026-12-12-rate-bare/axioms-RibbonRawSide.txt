@@ -1,0 +1,7 @@
+'LangtonsAnt.FinitePassage.Span.Ribbon.BasePanel.terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.EndPanel.side' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.fortySeven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Paint.Portal.first_north' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.EndPanel.landmark' depends on axioms: [propext, Classical.choice, Quot.sound]

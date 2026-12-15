@@ -1,0 +1,5 @@
+'LangtonsAnt.FinitePassage.Span.Ribbon.Probe.Narrow.pair' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Probe.next_of_narrow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Probe.small_or_long' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Probe.narrow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Probe.local_grammar' depends on axioms: [propext, Classical.choice, Quot.sound]

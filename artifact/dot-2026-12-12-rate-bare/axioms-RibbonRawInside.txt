@@ -1,0 +1,2 @@
+'LangtonsAnt.FinitePassage.Span.Ribbon.Probe.Hop.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Probe.Patch.interior' depends on axioms: [propext, Classical.choice, Quot.sound]

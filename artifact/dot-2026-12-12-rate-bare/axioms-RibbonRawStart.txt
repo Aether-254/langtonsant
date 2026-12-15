@@ -1,0 +1,4 @@
+'LangtonsAnt.FinitePassage.Span.Ribbon.Probe.Patch.first_tests' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Probe.Patch.opening' depends on axioms: [propext, Classical.choice, Quot.sound]
