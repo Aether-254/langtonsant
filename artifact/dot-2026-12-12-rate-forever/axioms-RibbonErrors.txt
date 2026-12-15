@@ -1,0 +1,4 @@
+'LangtonsAnt.FinitePassage.Span.Ribbon.zero_errors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.errors_add' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Perfect.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Perfect.growth' depends on axioms: [propext, Classical.choice, Quot.sound]

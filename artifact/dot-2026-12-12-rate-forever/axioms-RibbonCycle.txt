@@ -1,0 +1,4 @@
+'LangtonsAnt.FinitePassage.Span.Ribbon.edge_loop' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.east_loop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.column_loop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.record_loop' depends on axioms: [propext, Classical.choice, Quot.sound]
