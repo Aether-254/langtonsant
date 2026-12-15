@@ -1,0 +1,3 @@
+'LangtonsAnt.FinitePassage.Span.Ribbon.Gain.pull' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Gain.difference' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Gain.reduce' depends on axioms: [propext, Quot.sound]

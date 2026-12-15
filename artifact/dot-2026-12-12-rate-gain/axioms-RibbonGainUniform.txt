@@ -1,0 +1,5 @@
+'LangtonsAnt.FinitePassage.Span.Ribbon.Gain.finite_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Gain.Uniform.found' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Gain.Uniform.physical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Gain.cycle_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Gain.Uniform.signal' depends on axioms: [propext, Classical.choice, Quot.sound]

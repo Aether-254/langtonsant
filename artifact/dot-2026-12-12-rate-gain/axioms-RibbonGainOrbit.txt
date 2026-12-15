@@ -1,0 +1,3 @@
+'LangtonsAnt.FinitePassage.Span.Ribbon.Gain.hit' depends on axioms: [propext]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Gain.orbit_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Gain.orbit_gcd' depends on axioms: [propext, Classical.choice, Quot.sound]

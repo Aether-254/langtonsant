@@ -1,0 +1,6 @@
+'LangtonsAnt.FinitePassage.Span.Ribbon.Gain.count_cycle' depends on axioms: [propext]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Gain.full' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Gain.marks_add' depends on axioms: [propext]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Gain.marks_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Gain.apart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Gain.apart_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
