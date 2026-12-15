@@ -1,0 +1,4 @@
+'LangtonsAnt.FinitePassage.Span.AxisClock.shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.AxisClock.price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.AxisClock.event' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.new_on_side' depends on axioms: [propext, Quot.sound]

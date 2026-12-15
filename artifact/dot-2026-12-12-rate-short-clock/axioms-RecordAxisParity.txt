@@ -1,0 +1,4 @@
+'LangtonsAnt.FinitePassage.Span.short_reach' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.parity_reach' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.side_displacement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.AxisClock.mod_four' depends on axioms: [propext, Classical.choice, Quot.sound]

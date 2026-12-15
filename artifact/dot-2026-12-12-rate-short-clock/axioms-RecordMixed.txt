@@ -1,0 +1,2 @@
+'LangtonsAnt.FinitePassage.Span.SignalCycle.mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.mixed_record_period' depends on axioms: [propext, Classical.choice, Quot.sound]

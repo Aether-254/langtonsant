@@ -1,0 +1,6 @@
+'LangtonsAnt.FinitePassage.Span.SignalCycle.twenty_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.SignalCycle.even_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.SignalCycle.minimum23' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.SignalCycle.one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.SignalCycle.singleton' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.SignalCycle.train' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'LangtonsAnt.FinitePassage.Span.SignalCycle.odd_speed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.SignalCycle.oblique_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.SignalCycle.oblique' depends on axioms: [propext, Classical.choice, Quot.sound]
