@@ -1,0 +1,46 @@
+'LangtonsAnt.RangePower.Surge.Plateau.Along' does not depend on any axioms
+'LangtonsAnt.RangePower.Surge.Plateau.Face' does not depend on any axioms
+'LangtonsAnt.RangePower.Surge.Plateau.along' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Surge.Plateau.face' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Surge.Plateau.power' depends on axioms: [propext]
+'LangtonsAnt.RangePower.Surge.Plateau.Along.run' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.RangePower.Surge.Plateau.Face.shelf' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.RangePower.Surge.Plateau.Face.localPermit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Surge.Plateau.clip' does not depend on any axioms
+'LangtonsAnt.RangePower.Surge.Plateau.stake' does not depend on any axioms
+'LangtonsAnt.RangePower.Surge.Plateau.bank' does not depend on any axioms
+'LangtonsAnt.RangePower.Surge.Plateau.first_bank' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.RangePower.Surge.Plateau.recharge' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.RangePower.Surge.Plateau.fee' does not depend on any axioms
+'LangtonsAnt.RangePower.Surge.Plateau.debt' does not depend on any axioms
+'LangtonsAnt.RangePower.Surge.Plateau.Face.limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Surge.Plateau.Face.pass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Surge.Plateau.unpack' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.RangePower.Surge.Plateau.Face.run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Surge.Plateau.Face.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Surge.Plateau.Face.fee_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Surge.Plateau.Face.paid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Surge.Plateau.Face.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Surge.Plateau.rise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Surge.Plateau.depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Surge.Plateau.heavy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Surge.Plateau.exponent' does not depend on any axioms
+'LangtonsAnt.RangePower.Surge.Plateau.factor' does not depend on any axioms
+'LangtonsAnt.RangePower.Surge.Plateau.half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Surge.Plateau.pressure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Surge.Plateau.zero_or_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Surge.Plateau.occupation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Surge.Plateau.duration' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Surge.Plateau.binary_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Surge.Plateau.bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Surge.Plateau.unscaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Surge.Plateau.absorb' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.RangePower.Surge.Plateau.scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Surge.Plateau.scaled_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Surge.Plateau.shift' does not depend on any axioms
+'LangtonsAnt.RangePower.Surge.Plateau.cutoff' does not depend on any axioms
+'LangtonsAnt.RangePower.Surge.Plateau.same_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Surge.Plateau.pay' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.RangePower.Surge.Plateau.gain_tri' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Surge.Plateau.gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Surge.Plateau.gain_window' depends on axioms: [propext, Classical.choice, Quot.sound]
