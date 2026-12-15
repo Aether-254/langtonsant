@@ -1,0 +1,4 @@
+'LangtonsAnt.FinitePassage.Span.Ribbon.Probe.target_eq' does not depend on any axioms
+'LangtonsAnt.FinitePassage.Span.Ribbon.Probe.target_valid' does not depend on any axioms
+'LangtonsAnt.FinitePassage.Span.Ribbon.Probe.matched' does not depend on any axioms
+'LangtonsAnt.FinitePassage.Span.Ribbon.Probe.apart' depends on axioms: [propext, Quot.sound]

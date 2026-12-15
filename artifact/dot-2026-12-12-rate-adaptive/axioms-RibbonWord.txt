@@ -1,0 +1,2 @@
+'LangtonsAnt.FinitePassage.Span.Ribbon.Probe.Hop.edge_eq' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Probe.valid_sound' depends on axioms: [propext, Quot.sound]

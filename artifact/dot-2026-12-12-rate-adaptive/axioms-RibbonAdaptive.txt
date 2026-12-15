@@ -1,0 +1,8 @@
+'LangtonsAnt.FinitePassage.Span.Ribbon.Probe.Tree.same' depends on axioms: [propext]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Probe.Tree.adaptive_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Probe.Tree.adaptive_upper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Probe.Tree.optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
