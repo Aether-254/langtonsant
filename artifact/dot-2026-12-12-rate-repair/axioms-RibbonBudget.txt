@@ -1,0 +1,4 @@
+'LangtonsAnt.FinitePassage.Span.Ribbon.protect_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.protect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.budget_mono' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.protect_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
