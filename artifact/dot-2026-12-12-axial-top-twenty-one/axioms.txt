@@ -1,0 +1,3 @@
+'LangtonsAnt.AxialRails.Search.Stream.topTwentyOneFive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.AxialRails.Search.Stream.topTwentyOneFour' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.AxialRails.Search.Stream.topTwentyOne' depends on axioms: [propext, Classical.choice, Quot.sound]
