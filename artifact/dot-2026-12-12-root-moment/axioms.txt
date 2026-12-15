@@ -1,0 +1,38 @@
+'LangtonsAnt.RangePower.Root.Shift.Return.gaps' does not depend on any axioms
+'LangtonsAnt.RangePower.Root.Shift.Return.Hits' does not depend on any axioms
+'LangtonsAnt.RangePower.Root.Shift.Return.full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Root.Shift.Return.Hits.first' does not depend on any axioms
+'LangtonsAnt.RangePower.Root.Shift.Return.Hits.lt' does not depend on any axioms
+'LangtonsAnt.RangePower.Root.Shift.Return.Hits.rest' does not depend on any axioms
+'LangtonsAnt.RangePower.Root.Shift.Return.Hits.before' depends on axioms: [propext]
+'LangtonsAnt.RangePower.Root.Shift.Return.Hits.extend' depends on axioms: [propext]
+'LangtonsAnt.RangePower.Root.Shift.Return.gap_count' depends on axioms: [propext]
+'LangtonsAnt.RangePower.Root.Shift.Return.cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Root.Shift.Return.Hits.clock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Root.Shift.Return.Hits.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Root.Shift.Return.short' does not depend on any axioms
+'LangtonsAnt.RangePower.Root.Shift.Return.tails' does not depend on any axioms
+'LangtonsAnt.RangePower.Root.Shift.Return.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Root.Shift.Return.Hits.dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Root.Shift.Return.Hits.initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Root.Shift.Return.Hits.tail_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Root.Shift.Return.mark' does not depend on any axioms
+'LangtonsAnt.RangePower.Root.Shift.Return.moment' does not depend on any axioms
+'LangtonsAnt.RangePower.Root.Shift.Return.Clock' does not depend on any axioms
+'LangtonsAnt.RangePower.Root.Shift.Return.Clock.base' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.RangePower.Root.Shift.Return.Clock.increment' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.RangePower.Root.Shift.Return.Clock.total' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.RangePower.Root.Shift.Return.loss' does not depend on any axioms
+'LangtonsAnt.RangePower.Root.Shift.Return.price_tail' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.RangePower.Root.Shift.Return.loss_step' depends on axioms: [propext]
+'LangtonsAnt.RangePower.Root.Shift.Return.Hits.charged' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Root.Shift.Return.Hits.moment_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Root.Shift.Return.Hits.diverges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Root.Shift.Return.tail_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Root.Shift.Return.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Root.Shift.Return.unbounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Root.Shift.Return.cost' does not depend on any axioms
+'LangtonsAnt.RangePower.Root.Shift.Return.late_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Root.Shift.Return.recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Root.Shift.Return.frequency' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RangePower.Root.Shift.Return.vanishes' depends on axioms: [propext, Classical.choice, Quot.sound]
