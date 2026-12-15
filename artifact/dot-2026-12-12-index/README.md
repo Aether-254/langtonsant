@@ -137,6 +137,9 @@ accepted signature and its primitive circuit without a visited-table.
   the outer seven rows or columns of the genuine black bounding frame.
   It fires at one late phase per 104 steps on a standard tail and at
   no sufficiently late time otherwise.
+  [An eight-layer status test](../dot-2026-12-12-pigment-eight/) instead
+  gives the correct result at every sufficiently late frame, reducing
+  the earlier sufficient thickness from eighteen to eight.
   [An exact 24-point silhouette](../dot-2026-12-12-pigment-crown/)
   provides a separate finite placement search on a full exact black list.
   Under the freshness premises it pins the rotation and the elapsed
