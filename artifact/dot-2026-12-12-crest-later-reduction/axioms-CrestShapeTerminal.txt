@@ -1,0 +1,1 @@
+'LangtonsAnt.RankPorts.Triad.Terminal.may_continue' depends on axioms: [propext, Classical.choice, Quot.sound]

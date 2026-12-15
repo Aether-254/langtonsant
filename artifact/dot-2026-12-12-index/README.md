@@ -56,6 +56,9 @@ accepted signature and its primitive circuit without a visited-table.
   is fully kernel-checked and also rules out width 18 through period
   146 using the same certificate. Width 14 at period 138 is still
   open here: its interpreter preflight is not numerical kernel proof.
+  [Width-16 tests for periods 142 and 146](../dot-2026-12-12-crest-later-reduction/)
+  are Lean-checked reductions with closed interpreter preflights;
+  their standalone numerical kernel replays are still outstanding.
   [Gulf](../dot-2026-12-12-gulf/)
   strengthens the large-width three-lane slope to `11W+76 ≤ 2P`.
   [Pelagic](../dot-2026-12-12-pelagic/) recovers the coefficient 11

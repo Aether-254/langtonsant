@@ -1,0 +1,5 @@
+'LangtonsAnt.RankPorts.Vault.Crest142.lower_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.RankPorts.Vault.Crest142.not_rejected_at_terminal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.RankPorts.Vault.Crest142.width16' depends on axioms: [propext, Classical.choice, Quot.sound]
