@@ -1,0 +1,9 @@
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.Check.Audit.read_seed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.Check.Audit.witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.Check.Audit.minimal_seed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
