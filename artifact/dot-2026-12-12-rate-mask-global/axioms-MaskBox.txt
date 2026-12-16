@@ -1,0 +1,4 @@
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.top_le' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.boxed_legit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.ink_now' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Copy.box' depends on axioms: [propext, Classical.choice, Quot.sound]

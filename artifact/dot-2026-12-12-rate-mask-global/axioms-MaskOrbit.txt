@@ -1,0 +1,5 @@
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.east_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.canonical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.occurs_iff_seeded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

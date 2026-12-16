@@ -1,0 +1,4 @@
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.write_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.start_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.tape_index' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.trim_spec' depends on axioms: [propext, Classical.choice, Quot.sound]

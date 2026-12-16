@@ -1,0 +1,4 @@
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.contained' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.exhausted' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Copy.exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Copy.repeat' depends on axioms: [propext, Classical.choice, Quot.sound]

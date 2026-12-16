@@ -1,0 +1,5 @@
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.copy_trace' depends on axioms: [propext]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.trim_mirror' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.centered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.trim_copy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.posts_copy' depends on axioms: [propext, Classical.choice, Quot.sound]
