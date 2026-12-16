@@ -1,0 +1,12 @@
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.Check.matched' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.Check.alignment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.Check.least' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.Check.spectrum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

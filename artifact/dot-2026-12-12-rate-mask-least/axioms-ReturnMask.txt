@@ -1,0 +1,8 @@
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.Check.cyclic' depends on axioms: [propext]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.Check.word_of_late' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.Check.late_of_word' depends on axioms: [propext]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.Check.Primitive.period' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.Check.stride_dvd' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.Check.Primitive.aligned' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
