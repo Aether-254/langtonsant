@@ -1,0 +1,14 @@
+'LangtonsAnt.Oblique.Clock.Snow.Spiral.Twin.Fringe.lip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Spiral.Twin.Fringe.trim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Spiral.Twin.Fringe.splice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Spiral.Twin.Fringe.palindrome' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Spiral.Twin.Fringe.peak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Spiral.Twin.Fringe.sample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Spiral.Twin.Fringe.quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Spiral.Twin.Fringe.tangent' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Spiral.Twin.Fringe.optimize' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Spiral.Twin.Fringe.vertex' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Spiral.Twin.Fringe.all_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Spiral.Twin.Fringe.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
