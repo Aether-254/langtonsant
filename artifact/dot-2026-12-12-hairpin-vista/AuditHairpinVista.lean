@@ -1,0 +1,36 @@
+import HairpinVista
+
+#print axioms LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.lamp_zone
+#print axioms LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.lamp_not_origin
+#print axioms LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.lamp_off_stock
+#print axioms LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.lamp_ribbon
+#print axioms LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.lamp_total
+#print axioms LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.permitted
+#print axioms LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.initial_mem
+#print axioms LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.terminal_mem
+#print axioms LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.readout
+#print axioms LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.toe_limit
+#print axioms LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.base_limit
+#print axioms LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.aligned
+#print axioms LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.stock_absent
+#print axioms LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.low
+#print axioms LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.high
+#print axioms LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.low_access
+#print axioms LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.shell_access
+#print axioms LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.combined_access
+#print axioms LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.Reads.symm
+#print axioms LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.agree
+#print axioms LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.distinguish
+#print axioms LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.infer_hidden
+#print axioms LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.threshold
+#print axioms LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.shell_threshold
+#print axioms LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.scan_end
+#print axioms LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.scan_eq
+#print axioms LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.estimate_local
+#print axioms LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.estimate_error
+#print axioms LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.lower
+#print axioms LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.full_minimax
+#print axioms LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.visible_minimax
+#print axioms LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.shell_minimax
+#print axioms LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.combined_minimax
+#print axioms LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.exact_iff

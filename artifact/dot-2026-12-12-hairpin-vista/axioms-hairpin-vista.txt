@@ -1,0 +1,60 @@
+'LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.lamp_zone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.lamp_not_origin' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.lamp_off_stock' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.lamp_ribbon' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.lamp_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.permitted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.initial_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.terminal_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.readout' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.toe_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.base_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.aligned' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.stock_absent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.low_access' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.shell_access' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.combined_access' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.Reads.symm' does not depend on any axioms
+'LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.agree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.distinguish' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.infer_hidden' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.shell_threshold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.scan_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.scan_eq' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.estimate_local' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.estimate_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.full_minimax' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.visible_minimax' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.shell_minimax' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.combined_minimax' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.exact_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
