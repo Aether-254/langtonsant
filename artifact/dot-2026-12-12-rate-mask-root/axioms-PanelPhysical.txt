@@ -1,0 +1,11 @@
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.Check.panel_size' depends on axioms: [propext]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.Check.panel_exact' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.Check.panel_least' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.Check.physical_root' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.Check.returned_root' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

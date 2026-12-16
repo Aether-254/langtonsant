@@ -1,0 +1,30 @@
+import BasinLoopReport
+
+#print axioms LangtonsAnt.Basin.Loop.Pose.pos
+#print axioms LangtonsAnt.Basin.Loop.virgin
+#print axioms LangtonsAnt.Basin.Loop.pin
+#print axioms LangtonsAnt.Basin.Loop.Pin.surrounded
+#print axioms LangtonsAnt.Basin.Loop.low_hit
+#print axioms LangtonsAnt.Basin.Loop.below
+#print axioms LangtonsAnt.Basin.Loop.facing
+#print axioms LangtonsAnt.Basin.Loop.stride
+#print axioms LangtonsAnt.Basin.Loop.west
+#print axioms LangtonsAnt.Basin.Loop.south
+#print axioms LangtonsAnt.Basin.Loop.unchanged
+#print axioms LangtonsAnt.Basin.Loop.changed
+#print axioms LangtonsAnt.Basin.Loop.square
+#print axioms LangtonsAnt.Basin.Loop.lower_origin
+#print axioms LangtonsAnt.Basin.Loop.lower_trace
+#print axioms LangtonsAnt.Basin.Loop.lower
+#print axioms LangtonsAnt.Basin.Loop.head_from
+#print axioms LangtonsAnt.Basin.Loop.head_early
+#print axioms LangtonsAnt.Basin.Loop.head_white
+#print axioms LangtonsAnt.Basin.Loop.upper_origin
+#print axioms LangtonsAnt.Basin.Loop.upper_trace
+#print axioms LangtonsAnt.Basin.Loop.upper
+#print axioms LangtonsAnt.Basin.Loop.Upper.earlier
+#print axioms LangtonsAnt.Basin.Loop.lower_high
+#print axioms LangtonsAnt.Basin.Loop.upper_high
+#print axioms LangtonsAnt.Basin.Loop.outer
+#print axioms LangtonsAnt.Basin.Loop.high
+#print axioms LangtonsAnt.Basin.Loop.third
