@@ -1,0 +1,9 @@
+'LangtonsAnt.FinitePassage.Pulse.Corner.Tip.Fringe.Graph.label_add' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Corner.Tip.Fringe.Graph.loop_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Corner.Tip.Fringe.Graph.someBelow_iff' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Corner.Tip.Fringe.Graph.anyLetter_iff' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Corner.Tip.Fringe.Graph.possible_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

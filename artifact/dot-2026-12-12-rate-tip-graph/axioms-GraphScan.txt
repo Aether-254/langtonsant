@@ -1,0 +1,5 @@
+'LangtonsAnt.FinitePassage.Pulse.Corner.Tip.Fringe.Graph.box_iff' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Corner.Tip.Fringe.Graph.arrive_iff' depends on axioms: [propext]
+'LangtonsAnt.FinitePassage.Pulse.Corner.Tip.Fringe.Graph.next_walls' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Corner.Tip.Fringe.Graph.seal_wall' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Corner.Tip.Fringe.Graph.scan_iff' depends on axioms: [propext, Quot.sound]

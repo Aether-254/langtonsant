@@ -1,0 +1,11 @@
+'LangtonsAnt.FinitePassage.Pulse.Corner.Tip.Fringe.Graph.index_lt' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Corner.Tip.Fringe.Graph.index_inj' depends on axioms: [propext]
+'LangtonsAnt.FinitePassage.Pulse.Corner.Tip.Fringe.Graph.equal_key' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Corner.Tip.Fringe.Graph.loop_actual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Corner.Tip.Fringe.Graph.loop_model' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

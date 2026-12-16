@@ -1,0 +1,19 @@
+'LangtonsAnt.FinitePassage.Pulse.Corner.Tip.Fringe.Graph.depth_stop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Corner.Tip.Fringe.Graph.depth_drop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Corner.Tip.Fringe.Graph.Drops.price' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Corner.Tip.Fringe.Graph.Drops.no_loop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Corner.Tip.Fringe.Graph.barrier_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Corner.Tip.Fringe.Graph.rank_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Corner.Tip.Fringe.Graph.bounded_dual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

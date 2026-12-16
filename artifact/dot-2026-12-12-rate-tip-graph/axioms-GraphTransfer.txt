@@ -1,0 +1,8 @@
+'LangtonsAnt.FinitePassage.Pulse.Corner.Tip.Fringe.Graph.Shadows.tail' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Corner.Tip.Fringe.Graph.Shadows.same' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Corner.Tip.Fringe.Graph.Walls.of_eastern' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Corner.Tip.Fringe.Graph.copy_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
