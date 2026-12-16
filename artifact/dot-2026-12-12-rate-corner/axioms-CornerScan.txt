@@ -1,0 +1,2 @@
+'LangtonsAnt.FinitePassage.Pulse.Corner.scan_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Corner.inspect_sound' depends on axioms: [propext, Classical.choice, Quot.sound]

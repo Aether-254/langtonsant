@@ -1,0 +1,4 @@
+'LangtonsAnt.FinitePassage.Pulse.Corner.legal_of_allowed' depends on axioms: [propext]
+'LangtonsAnt.FinitePassage.Pulse.Corner.depart_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Corner.Interval.gate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Corner.jump_move' depends on axioms: [propext, Classical.choice, Quot.sound]

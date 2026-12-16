@@ -1,0 +1,3 @@
+'LangtonsAnt.FinitePassage.Pulse.Corner.launch_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Corner.Start.fresh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Corner.Fits.carry' depends on axioms: [propext, Classical.choice, Quot.sound]

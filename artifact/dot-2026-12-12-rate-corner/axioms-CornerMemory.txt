@@ -1,0 +1,5 @@
+'LangtonsAnt.FinitePassage.Pulse.Corner.Start.begin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Corner.Holds.possible' depends on axioms: [propext]
+'LangtonsAnt.FinitePassage.Pulse.Corner.Holds.touch' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Corner.Holds.retain' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Corner.Holds.cascade' depends on axioms: [propext, Classical.choice, Quot.sound]

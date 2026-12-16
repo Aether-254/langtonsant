@@ -1,0 +1,4 @@
+'LangtonsAnt.FinitePassage.Pulse.Corner.point_inj' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Corner.overlay_bit' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Corner.Fits.overlay' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Corner.Fits.compatible' depends on axioms: [propext, Classical.choice, Quot.sound]

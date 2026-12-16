@@ -1,0 +1,4 @@
+'LangtonsAnt.FinitePassage.Pulse.Corner.normalize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Corner.Barrier.finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Corner.Barrier.exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Corner.Barrier.minimum27' depends on axioms: [propext, Classical.choice, Quot.sound]

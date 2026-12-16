@@ -1,0 +1,3 @@
+'LangtonsAnt.FinitePassage.Pulse.Corner.Tip.snap_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Corner.Tip.snap_pump' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Corner.Tip.repetition' depends on axioms: [propext, Classical.choice, Quot.sound]

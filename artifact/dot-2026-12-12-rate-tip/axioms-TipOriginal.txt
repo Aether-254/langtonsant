@@ -1,0 +1,3 @@
+'LangtonsAnt.FinitePassage.Pulse.Corner.Tip.warm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Corner.Tip.forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Corner.Tip.translated' depends on axioms: [propext, Classical.choice, Quot.sound]

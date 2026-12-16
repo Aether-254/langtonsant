@@ -1,0 +1,2 @@
+'LangtonsAnt.FinitePassage.Pulse.Corner.Condensed.excludes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Corner.Condensed.minimum27' depends on axioms: [propext, Classical.choice, Quot.sound]

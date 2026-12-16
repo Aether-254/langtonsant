@@ -1,0 +1,5 @@
+'LangtonsAnt.FinitePassage.Pulse.Corner.Trail.path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Corner.Path.short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Corner.Path.stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Corner.Path.paired' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Corner.Atlas.Bounds.barrier' depends on axioms: [propext, Classical.choice, Quot.sound]
