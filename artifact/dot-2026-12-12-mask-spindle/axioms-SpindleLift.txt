@@ -1,0 +1,15 @@
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.Check.Track.Spindle.source_step' depends on axioms: [propext]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.Check.Track.Spindle.encode_eq' depends on axioms: [propext,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.Check.Track.Spindle.unroll' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.Check.Track.Spindle.canonical_at' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.Check.Track.Spindle.copy_at' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.Check.Track.Spindle.lift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

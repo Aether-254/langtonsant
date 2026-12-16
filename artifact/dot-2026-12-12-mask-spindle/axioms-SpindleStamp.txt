@@ -1,0 +1,10 @@
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.Check.Track.Spindle.propagate' does not depend on any axioms
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.Check.Track.Spindle.first_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.Check.Track.Spindle.graph_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.Check.Track.Spindle.Accept.pool' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
