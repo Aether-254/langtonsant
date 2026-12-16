@@ -1,0 +1,6 @@
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.Check.disjoint_charges' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.Check.dedup_distinct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
