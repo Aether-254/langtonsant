@@ -1,0 +1,5 @@
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.seed_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.Rail.copy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.Rail.source' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

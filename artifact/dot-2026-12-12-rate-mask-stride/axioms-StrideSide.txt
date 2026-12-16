@@ -1,0 +1,9 @@
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.trapped' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.fixed_rear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.locked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.exact_advance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.tag_side' depends on axioms: [propext, Classical.choice, Quot.sound]

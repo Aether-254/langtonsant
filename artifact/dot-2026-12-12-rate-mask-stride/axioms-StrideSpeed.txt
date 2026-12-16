@@ -1,0 +1,8 @@
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.Rail.after' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.Rail.at_post' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.Rail.inside' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.Rail.price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

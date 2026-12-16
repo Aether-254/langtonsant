@@ -1,0 +1,5 @@
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.half_pos' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.half_dvd' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.shortest' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.clock' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.charge' depends on axioms: [propext, Classical.choice, Quot.sound]

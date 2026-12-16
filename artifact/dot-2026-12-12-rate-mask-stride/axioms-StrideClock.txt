@@ -1,0 +1,3 @@
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.Rail.lock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.code_lt' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.Rail.pump' depends on axioms: [propext, Classical.choice, Quot.sound]
