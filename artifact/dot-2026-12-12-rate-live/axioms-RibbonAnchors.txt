@@ -1,0 +1,3 @@
+'LangtonsAnt.FinitePassage.Span.Ribbon.Survey.anchor_square' does not depend on any axioms
+'LangtonsAnt.FinitePassage.Span.Ribbon.WitnessAt.anchor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.common_span' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'LangtonsAnt.FinitePassage.Span.Ribbon.EndPanel.cache_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.EndPanel.rewind_eq' depends on axioms: [propext, Classical.choice, Quot.sound]

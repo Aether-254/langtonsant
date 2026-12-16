@@ -1,0 +1,4 @@
+'LangtonsAnt.FinitePassage.Span.Ribbon.EndPanel.repeat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.EndPanel.zero_mark' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.EndPanel.interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.EndPanel.incoming' depends on axioms: [propext, Classical.choice, Quot.sound]
