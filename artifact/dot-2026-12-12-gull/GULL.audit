@@ -1,0 +1,8 @@
+'LangtonsAnt.Pigment.Gull.terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Pigment.Gull.account' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Pigment.Gull.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Pigment.Gull.steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Pigment.Gull.aligned' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Pigment.Gull.window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Pigment.Gull.any' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Pigment.Gull.frontier' depends on axioms: [propext, Classical.choice, Quot.sound]
