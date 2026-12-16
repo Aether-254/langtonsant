@@ -1,0 +1,34 @@
+import ActiveLens
+
+#print axioms LangtonsAnt.Bilateral.Active.Supply.of_finite
+#print axioms LangtonsAnt.Bilateral.Active.Supply.of_cover
+#print axioms LangtonsAnt.Bilateral.Active.Supply.later
+#print axioms LangtonsAnt.Bilateral.Active.Supply.earlier
+#print axioms LangtonsAnt.Bilateral.Active.used_path
+#print axioms LangtonsAnt.Bilateral.Active.used_shift
+#print axioms LangtonsAnt.Bilateral.Active.translated
+#print axioms LangtonsAnt.Bilateral.Active.moves
+#print axioms LangtonsAnt.Bilateral.Active.suffix
+#print axioms LangtonsAnt.Bilateral.Active.Tight.next
+#print axioms LangtonsAnt.Bilateral.Active.ray_zero
+#print axioms LangtonsAnt.Bilateral.Active.ray_next
+#print axioms LangtonsAnt.Bilateral.Active.lower_ray
+#print axioms LangtonsAnt.Bilateral.Active.rising
+#print axioms LangtonsAnt.Bilateral.Active.escape
+#print axioms LangtonsAnt.Bilateral.Active.upper_ray
+#print axioms LangtonsAnt.Bilateral.Active.bracket
+#print axioms LangtonsAnt.Bilateral.Active.Shift.rays
+#print axioms LangtonsAnt.Bilateral.Active.Bracket.band
+#print axioms LangtonsAnt.Bilateral.Active.Bracket.ceiling
+#print axioms LangtonsAnt.Bilateral.Active.Bracket.half_plane
+#print axioms LangtonsAnt.Bilateral.Active.Gauge.run_bound
+#print axioms LangtonsAnt.Bilateral.Active.Gauge.arcs
+#print axioms LangtonsAnt.Bilateral.Active.Bracket.lens
+#print axioms LangtonsAnt.Bilateral.Active.clock
+#print axioms LangtonsAnt.Bilateral.Active.unity
+#print axioms LangtonsAnt.Bilateral.Active.Bracket.coordinate
+#print axioms LangtonsAnt.Bilateral.Active.Bracket.diagonal
+#print axioms LangtonsAnt.Bilateral.Active.Bracket.center
+#print axioms LangtonsAnt.Bilateral.Active.bounded
+#print axioms LangtonsAnt.Bilateral.Active.all_late
+#print axioms LangtonsAnt.Bilateral.Active.finite_late
