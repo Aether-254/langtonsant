@@ -1,0 +1,32 @@
+import ActiveAlign
+
+#print axioms LangtonsAnt.Bilateral.Active.Align.shrink
+#print axioms LangtonsAnt.Bilateral.Active.Align.outbound_weight
+#print axioms LangtonsAnt.Bilateral.Active.Align.gone
+#print axioms LangtonsAnt.Bilateral.Active.Align.off
+#print axioms LangtonsAnt.Bilateral.Active.Align.frozen
+#print axioms LangtonsAnt.Bilateral.Active.Align.avoid_wake
+#print axioms LangtonsAnt.Bilateral.Active.Align.shifted
+#print axioms LangtonsAnt.Bilateral.Active.Align.guide
+#print axioms LangtonsAnt.Bilateral.Active.Align.on_guide
+#print axioms LangtonsAnt.Bilateral.Active.Align.guide_at
+#print axioms LangtonsAnt.Bilateral.Active.Align.wake
+#print axioms LangtonsAnt.Bilateral.Active.Align.front
+#print axioms LangtonsAnt.Bilateral.Active.Align.phased
+#print axioms LangtonsAnt.Bilateral.Active.Align.sampled
+#print axioms LangtonsAnt.Bilateral.Active.Align.compare
+#print axioms LangtonsAnt.Bilateral.Active.Align.pose
+#print axioms LangtonsAnt.Bilateral.Active.Align.agrees
+#print axioms LangtonsAnt.Bilateral.Active.Align.windows
+#print axioms LangtonsAnt.Bilateral.Active.Align.walk
+#print axioms LangtonsAnt.Bilateral.Active.Align.within
+#print axioms LangtonsAnt.Bilateral.Active.Align.local_run
+#print axioms LangtonsAnt.Bilateral.Active.Align.local_read
+#print axioms LangtonsAnt.Bilateral.Active.Align.close
+#print axioms LangtonsAnt.Bilateral.Active.Align.confined
+#print axioms LangtonsAnt.Bilateral.Active.Align.transfer
+#print axioms LangtonsAnt.Bilateral.Active.Align.held_iff
+#print axioms LangtonsAnt.Bilateral.Active.Align.from_depths
+#print axioms LangtonsAnt.Bilateral.Active.Align.cofinal_iff
+#print axioms LangtonsAnt.Bilateral.Active.Align.to_flips
+#print axioms LangtonsAnt.Bilateral.Active.Align.must_return
