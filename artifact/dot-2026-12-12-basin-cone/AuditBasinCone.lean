@@ -1,0 +1,37 @@
+import BasinConeReport
+
+#print axioms LangtonsAnt.Basin.Cone.Thin.signed
+#print axioms LangtonsAnt.Basin.Cone.first
+#print axioms LangtonsAnt.Basin.Cone.marked
+#print axioms LangtonsAnt.Basin.Cone.Mark.before
+#print axioms LangtonsAnt.Basin.Cone.Reach.double
+#print axioms LangtonsAnt.Basin.Cone.Reach.slope
+#print axioms LangtonsAnt.Basin.Cone.Tight.rotate
+#print axioms LangtonsAnt.Basin.Cone.Tight.thin
+#print axioms LangtonsAnt.Basin.Cone.Tight.clear_rows
+#print axioms LangtonsAnt.Basin.Cone.Tight.far
+#print axioms LangtonsAnt.Basin.Cone.transverse
+#print axioms LangtonsAnt.Basin.Cone.Far.turn
+#print axioms LangtonsAnt.Basin.Cone.Law.slope
+#print axioms LangtonsAnt.Basin.Cone.Far.ceiling
+#print axioms LangtonsAnt.Basin.Cone.Far.ridge
+#print axioms LangtonsAnt.Basin.Cone.Law.band
+#print axioms LangtonsAnt.Basin.Cone.Law.reject
+#print axioms LangtonsAnt.Basin.Cone.Law.some_pair
+#print axioms LangtonsAnt.Basin.Cone.Law.after
+#print axioms LangtonsAnt.Basin.Cone.Law.outside
+#print axioms LangtonsAnt.Basin.Cone.combine
+#print axioms LangtonsAnt.Basin.Cone.verify.lookup
+#print axioms LangtonsAnt.Basin.Cone.launch
+#print axioms LangtonsAnt.Basin.Cone.test.reject
+#print axioms LangtonsAnt.Basin.Cone.walk.sound
+#print axioms LangtonsAnt.Basin.Cone.Edge.allowed
+#print axioms LangtonsAnt.Basin.Cone.Closed.reject
+#print axioms LangtonsAnt.Basin.Cone.Thin.low
+#print axioms LangtonsAnt.Basin.Cone.Thin.edge
+#print axioms LangtonsAnt.Basin.Cone.Closed.near
+#print axioms LangtonsAnt.Basin.Cone.Closed.reach
+#print axioms LangtonsAnt.Basin.Cone.signed
+#print axioms LangtonsAnt.Basin.Cone.Checked.law
+#print axioms LangtonsAnt.Basin.Cone.Checked.after
+#print axioms LangtonsAnt.Basin.Cone.Checked.outside
