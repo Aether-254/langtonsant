@@ -1,0 +1,11 @@
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.Check.Punch.Bright.Whites.unscrew' depends on axioms: [propext,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.Check.Punch.Bright.east_whites' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.Check.Punch.Bright.record_whites' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.Check.Punch.Bright.consecutive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
