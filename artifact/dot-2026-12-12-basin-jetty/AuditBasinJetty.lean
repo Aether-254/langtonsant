@@ -1,0 +1,30 @@
+import BasinJettyReport
+
+#print axioms LangtonsAnt.Basin.Jetty.Credit.join
+#print axioms LangtonsAnt.Basin.Jetty.Row.concat
+#print axioms LangtonsAnt.Basin.Jetty.Row.repeat
+#print axioms LangtonsAnt.Basin.Jetty.point
+#print axioms LangtonsAnt.Basin.Jetty.one
+#print axioms LangtonsAnt.Basin.Jetty.two
+#print axioms LangtonsAnt.Basin.Jetty.three
+#print axioms LangtonsAnt.Basin.Jetty.Chain.exposed
+#print axioms LangtonsAnt.Basin.Jetty.Chain.ends
+#print axioms LangtonsAnt.Basin.Jetty.Chain.pair
+#print axioms LangtonsAnt.Basin.Jetty.Chain.three
+#print axioms LangtonsAnt.Basin.Jetty.add
+#print axioms LangtonsAnt.Basin.Jetty.Chain.first
+#print axioms LangtonsAnt.Basin.Jetty.Chain.second
+#print axioms LangtonsAnt.Basin.Jetty.Chain.third
+#print axioms LangtonsAnt.Basin.Jetty.Chain.even
+#print axioms LangtonsAnt.Basin.Jetty.Chain.rows
+#print axioms LangtonsAnt.Basin.Jetty.next
+#print axioms LangtonsAnt.Basin.Jetty.Next.symm
+#print axioms LangtonsAnt.Basin.Jetty.Chain.adjacent
+#print axioms LangtonsAnt.Basin.Jetty.Credit.occupied
+#print axioms LangtonsAnt.Basin.Jetty.Credit.neighbors
+#print axioms LangtonsAnt.Basin.Jetty.Chain.odd
+#print axioms LangtonsAnt.Basin.Jetty.Chain.box
+#print axioms LangtonsAnt.Basin.Jetty.Credit.span
+#print axioms LangtonsAnt.Basin.Jetty.Chain.price
+#print axioms LangtonsAnt.Basin.Jetty.western
+#print axioms LangtonsAnt.Basin.Jetty.breach
