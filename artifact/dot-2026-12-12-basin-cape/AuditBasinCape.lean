@@ -1,0 +1,36 @@
+import BasinCapeReport
+
+#print axioms LangtonsAnt.Basin.Cape.color_low
+#print axioms LangtonsAnt.Basin.Cape.low_level
+#print axioms LangtonsAnt.Basin.Cape.low_read
+#print axioms LangtonsAnt.Basin.Cape.low_once
+#print axioms LangtonsAnt.Basin.Cape.repeated
+#print axioms LangtonsAnt.Basin.Cape.previous_two
+#print axioms LangtonsAnt.Basin.Cape.previous_three
+#print axioms LangtonsAnt.Basin.Cape.Lift.previous
+#print axioms LangtonsAnt.Basin.Cape.first_step
+#print axioms LangtonsAnt.Basin.Cape.Lift.slope
+#print axioms LangtonsAnt.Basin.Cape.Tight.rotate
+#print axioms LangtonsAnt.Basin.Cape.Tight.thin
+#print axioms LangtonsAnt.Basin.Cape.Tight.clear_rows
+#print axioms LangtonsAnt.Basin.Cape.Tight.far
+#print axioms LangtonsAnt.Basin.Cape.Law.slope
+#print axioms LangtonsAnt.Basin.Cape.ceiling
+#print axioms LangtonsAnt.Basin.Cape.ridge
+#print axioms LangtonsAnt.Basin.Cape.Law.band
+#print axioms LangtonsAnt.Basin.Cape.Apart.transport
+#print axioms LangtonsAnt.Basin.Cape.offsets
+#print axioms LangtonsAnt.Basin.Cape.standard_pair
+#print axioms LangtonsAnt.Basin.Cape.Tight.nonstandard
+#print axioms LangtonsAnt.Basin.Cape.upper
+#print axioms LangtonsAnt.Basin.Cape.flank
+#print axioms LangtonsAnt.Basin.Cape.Barrier.local
+#print axioms LangtonsAnt.Basin.Cape.Barrier.lift
+#print axioms LangtonsAnt.Basin.Cape.laws
+#print axioms LangtonsAnt.Basin.Cape.Law.reject
+#print axioms LangtonsAnt.Basin.Cape.Law.some_pair
+#print axioms LangtonsAnt.Basin.Cape.Law.after
+#print axioms LangtonsAnt.Basin.Cape.Law.outside
+#print axioms LangtonsAnt.Basin.Cape.upper_bound
+#print axioms LangtonsAnt.Basin.Cape.Law.threshold
+#print axioms LangtonsAnt.Basin.Cape.conditional
