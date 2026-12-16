@@ -1,0 +1,10 @@
+'LangtonsAnt.FinitePassage.Span.Ribbon.PeriodScore.fit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.PeriodScore.inspect_sound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.PeriodScore.inspect_phase' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.PeriodScore.inspect_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

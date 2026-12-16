@@ -1,0 +1,6 @@
+'LangtonsAnt.FinitePassage.Span.Ribbon.PeriodScore.inspect_late' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.PeriodScore.inspect_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

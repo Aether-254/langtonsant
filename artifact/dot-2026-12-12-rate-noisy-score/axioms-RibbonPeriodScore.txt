@@ -1,0 +1,4 @@
+'LangtonsAnt.FinitePassage.Span.Ribbon.PeriodScore.repeat_block' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.PeriodScore.even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.PeriodScore.zero_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.PeriodScore.zero_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
