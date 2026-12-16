@@ -1,0 +1,8 @@
+'LangtonsAnt.Oblique.Clock.Snow.Floe.slow' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Floe.first_five' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Floe.two_thirds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Floe.three_quarters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Floe.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Floe.samples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Floe.finite_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Floe.all_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
