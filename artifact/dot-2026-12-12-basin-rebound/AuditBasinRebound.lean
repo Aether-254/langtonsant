@@ -1,0 +1,37 @@
+import BasinCapeSplit
+
+#print axioms LangtonsAnt.Basin.Cape.reversed
+#print axioms LangtonsAnt.Basin.Cape.rise
+#print axioms LangtonsAnt.Basin.Cape.fall
+#print axioms LangtonsAnt.Basin.Cape.Single.interval
+#print axioms LangtonsAnt.Basin.Cape.Single.previous
+#print axioms LangtonsAnt.Basin.Cape.Single.origin
+#print axioms LangtonsAnt.Basin.Cape.Single.lower
+#print axioms LangtonsAnt.Basin.Cape.Single.mirror
+#print axioms LangtonsAnt.Basin.Cape.Single.upper
+#print axioms LangtonsAnt.Basin.Cape.breach
+#print axioms LangtonsAnt.Basin.Cape.Breach.origin
+#print axioms LangtonsAnt.Basin.Cape.Breach.charge
+#print axioms LangtonsAnt.Basin.Cape.Breach.extend
+#print axioms LangtonsAnt.Basin.Cape.Breach.west
+#print axioms LangtonsAnt.Basin.Cape.Breach.advance
+#print axioms LangtonsAnt.Basin.Cape.Breach.next
+#print axioms LangtonsAnt.Basin.Cape.Breach.one
+#print axioms LangtonsAnt.Basin.Cape.Breach.two
+#print axioms LangtonsAnt.Basin.Cape.Breach.single
+#print axioms LangtonsAnt.Basin.Cape.legs
+#print axioms LangtonsAnt.Basin.Cape.choice
+#print axioms LangtonsAnt.Basin.Cape.elbow
+#print axioms LangtonsAnt.Basin.Cape.Breach.bounce
+#print axioms LangtonsAnt.Basin.Cape.records
+#print axioms LangtonsAnt.Basin.Cape.Records.east
+#print axioms LangtonsAnt.Basin.Cape.Records.no_slope
+#print axioms LangtonsAnt.Basin.Cape.records_iff
+#print axioms LangtonsAnt.Basin.Cape.Tight.conflict
+#print axioms LangtonsAnt.Basin.Cape.Tight.record
+#print axioms LangtonsAnt.Basin.Cape.Tight.witness
+#print axioms LangtonsAnt.Basin.Cape.Barrier.rebound
+#print axioms LangtonsAnt.Basin.Cape.Records.crossed
+#print axioms LangtonsAnt.Basin.Cape.Rebound.no_records
+#print axioms LangtonsAnt.Basin.Cape.no_records_iff
+#print axioms LangtonsAnt.Basin.Cape.rebound_threshold
