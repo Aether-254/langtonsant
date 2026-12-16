@@ -1,0 +1,3 @@
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.Check.Punch.cutoff' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.Check.Punch.max_le' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.Check.Punch.before_eq' depends on axioms: [propext, Quot.sound]
