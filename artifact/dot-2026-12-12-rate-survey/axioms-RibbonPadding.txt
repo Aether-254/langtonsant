@@ -1,0 +1,2 @@
+'LangtonsAnt.FinitePassage.Span.Ribbon.pad_inactive' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.pad_square' depends on axioms: [propext, Quot.sound]

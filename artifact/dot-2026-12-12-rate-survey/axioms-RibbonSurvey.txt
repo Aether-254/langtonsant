@@ -1,0 +1,6 @@
+'LangtonsAnt.FinitePassage.Span.Ribbon.EndPanel.survey_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.EndPanel.survey_forecast' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Probe.compact_survey' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Probe.bare_survey' depends on axioms: [propext, Classical.choice, Quot.sound]

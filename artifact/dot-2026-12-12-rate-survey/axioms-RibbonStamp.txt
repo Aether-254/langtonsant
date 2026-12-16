@@ -1,0 +1,3 @@
+'LangtonsAnt.FinitePassage.Span.Ribbon.Survey.decode_code' does not depend on any axioms
+'LangtonsAnt.FinitePassage.Span.Ribbon.Survey.advance' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Survey.direction' depends on axioms: [propext, Quot.sound]
