@@ -1,0 +1,16 @@
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.Check.Punch.Causal.lengths' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.Check.Punch.Causal.visible_size' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.Check.Punch.Causal.factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.Check.Punch.Causal.exact_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.Check.Punch.Causal.smaller' does not depend on any axioms
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.Check.Punch.Causal.shrinks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
