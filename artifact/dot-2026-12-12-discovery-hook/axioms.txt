@@ -1,0 +1,23 @@
+'LangtonsAnt.Oblique.Clock.Snow.Spiral.Twin.Hook.path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Spiral.Twin.Hook.first_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Spiral.Twin.Hook.last_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Spiral.Twin.Hook.wound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Spiral.Twin.Hook.launch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Spiral.Twin.Hook.odd_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Spiral.Twin.Hook.even_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Spiral.Twin.Hook.Starts.rear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Spiral.Twin.Hook.Starts.count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Spiral.Twin.Hook.Starts.reenter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Spiral.Twin.Hook.Starts.volume' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Spiral.Twin.Hook.Starts.duplicate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Spiral.Twin.Hook.rewind' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Spiral.Twin.Hook.one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Spiral.Twin.Hook.short' depends on axioms: [propext, Classical.choice, Quot.sound]

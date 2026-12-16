@@ -1,0 +1,32 @@
+import BilateralSharp
+
+#print axioms LangtonsAnt.Bilateral.Trim.Sharp.phase_small
+#print axioms LangtonsAnt.Bilateral.Trim.Sharp.back
+#print axioms LangtonsAnt.Bilateral.Trim.Sharp.marks
+#print axioms LangtonsAnt.Bilateral.Trim.Sharp.late_masks
+#print axioms LangtonsAnt.Bilateral.Trim.Sharp.split_phase
+#print axioms LangtonsAnt.Bilateral.Trim.Sharp.arm_count
+#print axioms LangtonsAnt.Bilateral.Trim.Sharp.count
+#print axioms LangtonsAnt.Bilateral.Trim.Sharp.reach_mono
+#print axioms LangtonsAnt.Bilateral.Trim.Sharp.film_near
+#print axioms LangtonsAnt.Bilateral.Trim.Sharp.arm_reach
+#print axioms LangtonsAnt.Bilateral.Trim.Sharp.cover_reach
+#print axioms LangtonsAnt.Bilateral.Trim.Sharp.retained
+#print axioms LangtonsAnt.Bilateral.Trim.Sharp.reduced_near
+#print axioms LangtonsAnt.Bilateral.Trim.Sharp.rear_contains
+#print axioms LangtonsAnt.Bilateral.Trim.Sharp.reduced_length
+#print axioms LangtonsAnt.Bilateral.Trim.Sharp.long
+#print axioms LangtonsAnt.Bilateral.Trim.Sharp.lag_phase
+#print axioms LangtonsAnt.Bilateral.Trim.Sharp.corner
+#print axioms LangtonsAnt.Bilateral.Trim.Sharp.short
+#print axioms LangtonsAnt.Bilateral.Trim.Sharp.fit
+#print axioms LangtonsAnt.Bilateral.Trim.Sharp.row
+#print axioms LangtonsAnt.Bilateral.Trim.Sharp.twin
+#print axioms LangtonsAnt.Bilateral.Trim.Sharp.exact_caps
+#print axioms LangtonsAnt.Bilateral.Trim.Sharp.least_times
+#print axioms LangtonsAnt.Bilateral.Trim.Sharp.enlarge
+#print axioms LangtonsAnt.Bilateral.Trim.Sharp.sufficient
+#print axioms LangtonsAnt.Bilateral.Trim.Sharp.specialize
+#print axioms LangtonsAnt.Bilateral.Trim.Sharp.required
+#print axioms LangtonsAnt.Bilateral.Trim.Sharp.uniform
+#print axioms LangtonsAnt.Bilateral.Trim.Sharp.least_uniform
