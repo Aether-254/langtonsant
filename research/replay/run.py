@@ -13,7 +13,8 @@ REV = "1095ebaff1a5df743930280f94917dd046b7e4a0"
 HERE = Path(__file__).resolve().parent
 RESEARCH = HERE.parent
 ROOT = RESEARCH.parent
-PROFILES = ("theory", "roof", "edge", "vent", "uniform", "summit", "ridge", "crown", "all")
+PROFILES = ("theory", "roof", "sextant", "edge", "vent", "uniform", "summit", "ridge",
+            "crown", "all")
 
 
 def git(*args):
@@ -46,7 +47,7 @@ def snapshot(work):
     for pattern in ("CrownIsolation*.lean", "LinearWordTube.lean", "Ramp*.lean",
                     "Brink*.lean", "Ridge*.lean", "Fascia*.lean", "Ledge*.lean",
                     "Arc*.lean", "Cove*.lean", "Summit*.lean", "Vent*.lean",
-                    "Edge*.lean", "vent_rows.cpp", "make_arc.py",
+                    "Edge*.lean", "Sextant*.lean", "sextant_rows.cpp", "vent_rows.cpp", "make_arc.py",
                     "make_brink.py", "make_fascia.py", "make_ramp.py", "ramp_rows.cpp"):
         for p in RESEARCH.glob(pattern):
             if p.is_symlink() or not p.is_file():
@@ -54,7 +55,7 @@ def snapshot(work):
             shutil.copyfile(p, local / p.name)
     driver = work / "driver"
     driver.mkdir()
-    for name in ("generate.py", "sill.py", "roof.py", "prove.py", "generated.sha256"):
+    for name in ("generate.py", "sill.py", "roof.py", "sextant.py", "prove.py", "generated.sha256"):
         shutil.copyfile(HERE / name, driver / name)
 
 

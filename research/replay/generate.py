@@ -10,6 +10,7 @@ ENERGY = "a4d5aa06869d9712e82ca65f867038535afcbfbce350ba96472e8528b5919ed4"
 TWELVE = "3634e49c24b9979934a2197293f185afc42c5b0e2e16e9f00e5d5785b4c1292a"
 MIRROR = "661248f9bc354a80fe08bee9b89034ca5b28fe09a87bb9736758a4442caa4941"
 ROSTER = "c14908c377b72432d1fd6cb65e854fa5070186ad2d9f62c353ac2bdbc67e7415"
+SEXTANT = "60ac0e32db55ff99901501f09512532f8f7081b3e5164d1ea92133a4adb13478"
 RAMP = {
     "west": (0, 4, 10, 250000, "28ca9042e668e7c60f51cb771e7fc4339d321a6b4f0ea2535a0b4732d30d469c"),
     "south": (1, 4, 10, 150000, "0e7942de8453cd782523574be48812e195a11ae1f230aa657c7dbedcef4386ea"),
@@ -91,6 +92,12 @@ if __name__ == "__main__":
         python("/driver/sill.py")
     if profile in ("roof", "edge", "uniform", "all"):
         python("/driver/roof.py", "gen-roof")
+    if profile in ("sextant", "all"):
+        run("g++", "-O3", "-std=c++17", "-Wall", "-Wextra", "-Werror",
+            "/research/sextant_rows.cpp", "-o", "sextant_rows")
+        run("./sextant_rows", "sextant-table.bin")
+        check("sextant-table.bin", SEXTANT)
+        python("/driver/sextant.py", "sextant-table.bin", "gen-sextant")
     if profile in ("edge", "uniform", "vent", "summit", "all"):
         sides = ["Arc"]
         if profile in ("summit", "all"):

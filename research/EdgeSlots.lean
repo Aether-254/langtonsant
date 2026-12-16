@@ -94,8 +94,10 @@ theorem Sill.bound (w : Sill s A B Y) (hb : Budgets) (hl : A+7 ≤ X) (hr : X+7 
 def bucket (s : State) (X Y : Int) (n k : Nat) :=
   (eastEntries X s n).filter (fun i => decide (weight (run s i).pos=Y+2+2*k))
 
-theorem Sill.bucket_bound (w : Sill s A B Y) (hb : Budgets) (hl : A+7 ≤ X) (hr : X+7 ≤ B)
-    (n : Nat) (hk : k<7) : (bucket s X Y n k).length ≤ costAt k := by
+theorem bucket_le {K : Nat}
+    (hcap : ∀ i, Crossing X s i → weight (run s i).pos=Y+2+2*k →
+      count s (run s i).pos (run s (i+1)).pos n ≤ K) :
+    (bucket s X Y n k).length ≤ K := by
   have hd : (bucket s X Y n k).Nodup :=
     List.filter_sublist.nodup (List.filter_sublist.nodup List.nodup_range)
   have hm (t : Nat) (ht : t ∈ bucket s X Y n k) :
@@ -105,7 +107,7 @@ theorem Sill.bucket_bound (w : Sill s A B Y) (hb : Budgets) (hl : A+7 ≤ X) (hr
   by_cases hn : ∃ i, i ∈ bucket s X Y n k
   · obtain ⟨i,hi⟩ := hn
     obtain ⟨_,h,hk'⟩ := hm i hi
-    apply Nat.le_trans _ (w.bound hb hl hr h hk hk' n)
+    apply Nat.le_trans _ (hcap i h hk')
     unfold count
     apply hd.length_le_of_subset
     intro j hj
@@ -120,18 +122,31 @@ theorem Sill.bucket_bound (w : Sill s A B Y) (hb : Budgets) (hl : A+7 ≤ X) (hr
   · have h := List.eq_nil_iff_forall_not_mem.mpr (fun i hi => hn ⟨i,hi⟩)
     simp [h]
 
-theorem Sill.crossings (w : Sill s A B Y) (hb : Budgets)
-    (hl : A+7 ≤ X) (hr : X+7 ≤ B) (n : Nat) :
-    (eastEntries X s n).length ≤ 152 := by
+theorem Sill.bucket_bound (w : Sill s A B Y) (hb : Budgets) (hl : A+7 ≤ X) (hr : X+7 ≤ B)
+    (n : Nat) (hk : k<7) : (bucket s X Y n k).length ≤ costAt k :=
+  bucket_le (fun _ hi hh => w.bound hb hl hr hi hk hh n)
+
+def Quotas (s : State) (X Y : Int) (rate : Nat → Nat) : Prop :=
+  ∀ n k : Nat, k<7 → (bucket s X Y n k).length ≤ rate k
+
+theorem Sill.total {rate : Nat → Nat} (w : Sill s A B Y)
+    (hl : A+7 ≤ X) (hr : X+7 ≤ B) (h : Quotas s X Y rate) (n : Nat) :
+    (eastEntries X s n).length ≤ ((List.range 7).map rate).sum := by
   have hd : (eastEntries X s n).Nodup := List.filter_sublist.nodup List.nodup_range
   have hs : eastEntries X s n ⊆ (List.range 7).flatMap (bucket s X Y n) := by
     intro i hi
     obtain ⟨k,hk,h⟩ := w.slot hl hr (mem_eastEntries.mp hi).2
     exact List.mem_flatMap.mpr ⟨k,List.mem_range.mpr hk,List.mem_filter.mpr ⟨hi,decide_eq_true h⟩⟩
-  have hb := length_map_sum (List.range 7) (bucket s X Y n) costAt
-    (fun _ hk => w.bucket_bound hb hl hr n (List.mem_range.mp hk))
-  rw [costs] at hb
-  exact Nat.le_trans (hd.length_le_of_subset hs) hb
+  exact Nat.le_trans (hd.length_le_of_subset hs)
+    (length_map_sum (List.range 7) (bucket s X Y n) rate
+      (fun k hk => h n k (List.mem_range.mp hk)))
+
+theorem Sill.crossings (w : Sill s A B Y) (hb : Budgets)
+    (hl : A+7 ≤ X) (hr : X+7 ≤ B) (n : Nat) :
+    (eastEntries X s n).length ≤ 152 := by
+  have h := w.total (rate:=costAt) hl hr (fun t _ hk => w.bucket_bound hb hl hr t hk) n
+  rw [costs] at h
+  exact h
 
 #print axioms Sill.crossings
 end LangtonsAnt.Oblique.Flow

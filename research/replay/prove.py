@@ -11,8 +11,9 @@ import time
 
 TARGETS = {
     "theory": ("RidgeBounds", "LedgePrice", "SummitBounds", "VentBounds",
-               "VentScale", "EdgeSlots", "EdgeGap"),
+               "VentScale", "EdgeSlots", "EdgeGap", "SextantCentre", "SextantPackets"),
     "roof": ("EdgeChecked",),
+    "sextant": ("SextantCentre", "Hex15Final"),
     "edge": ("EdgeCertified",),
     "uniform": ("VentAudit", "EdgeChecked", "EdgeAudit"),
     "vent": ("VentAudit",),
@@ -21,7 +22,7 @@ TARGETS = {
     "crown": ("CrownAudit", "CrownIsolationTube"),
     "all": ("CrownAudit", "CrownIsolationTube", "FasciaAudit", "BrinkFascia",
             "RampEastFinal", "RidgeAudit", "LedgeCertified", "SummitAudit", "VentAudit",
-            "EdgeChecked", "EdgeAudit"),
+            "EdgeChecked", "EdgeAudit", "SextantCentre", "Hex15Final"),
 }
 ALLOWED = {"propext", "Classical.choice", "Quot.sound"}
 LOGS = Path("checks")
@@ -33,6 +34,8 @@ def generated(profile):
         dirs["gen-sill"] = Path("/inputs/gen-sill").glob("*.lean")
     if profile in ("roof", "edge", "uniform", "all"):
         dirs["gen-roof"] = Path("/inputs/gen-roof").glob("*.lean")
+    if profile in ("sextant", "all"):
+        dirs["Hex15"] = Path("/inputs/gen-sextant").glob("Hex15*.lean")
     if profile in ("edge", "uniform", "vent", "summit", "all"):
         dirs["Arc"] = Path("/inputs/gen-arc").glob("Arc*.lean")
     if profile in ("summit", "all"):

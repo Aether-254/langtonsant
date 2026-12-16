@@ -10,7 +10,7 @@ open DiagonalStrip
 
 variable {s : State} {o : Point} {i n K fuel b x y k : Nat} {C : Credit}
 
-private theorem port (ho : ¬inside n (rel o s.pos)) (hu : ¬above n (rel o s.pos))
+theorem entry_port (ho : ¬inside n (rel o s.pos)) (hu : ¬above n (rel o s.pos))
     (hi : inside n (rel o (step s).pos)) (ha : (weight o+n+1)%2 = axisParity s) :
     ∃ j < n+1,
       (j%2 = n%2 ∧ rel o (step s).pos = (0,(j:Int)) ∧ (step s).dir = .east) ∨
@@ -35,7 +35,7 @@ theorem Safe.enter (hs : Safe n K fuel C)
     intro h
     simp [balance,h] at hx
     omega
-  obtain ⟨j,hj,hp⟩ := port ho hu hi ha
+  obtain ⟨j,hj,hp⟩ := entry_port ho hu hi ha
   have hc := hs.closed b
   simp only [test,hn,↓reduceIte,Bool.and_eq_true,List.all_eq_true] at hc
   have hh := hc.2 j (List.mem_range.mpr hj)
