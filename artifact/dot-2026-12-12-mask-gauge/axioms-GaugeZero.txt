@@ -1,0 +1,12 @@
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.Check.Gauge.start' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.Check.Gauge.relative' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.Check.Gauge.keeps' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.Check.Gauge.inclusion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.Check.Gauge.translated' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.Check.Gauge.exact_after' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

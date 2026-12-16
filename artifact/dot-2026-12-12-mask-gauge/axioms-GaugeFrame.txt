@@ -1,0 +1,10 @@
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.Check.Gauge.size' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.Check.Gauge.marks_lt' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.Check.Gauge.at_mark' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.Check.Gauge.profile_at' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
