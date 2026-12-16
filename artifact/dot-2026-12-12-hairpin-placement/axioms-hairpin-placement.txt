@@ -1,0 +1,11 @@
+'LangtonsAnt.Bilateral.Hairpin.Placement.sends' does not depend on any axioms
+'LangtonsAnt.Bilateral.Hairpin.Placement.level' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Bilateral.Hairpin.Placement.physical' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Bilateral.Hairpin.Placement.framed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Bilateral.Hairpin.Placement.placed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Bilateral.Hairpin.Placement.shifted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Bilateral.Hairpin.Placement.backtracks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Bilateral.Hairpin.Placement.oriented' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Bilateral.Hairpin.Placement.finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Bilateral.Hairpin.Placement.arbitrary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Bilateral.Hairpin.Placement.replace_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
