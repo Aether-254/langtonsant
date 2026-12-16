@@ -1,0 +1,44 @@
+'LangtonsAnt.Oblique.Clock.Snow.Winding.Path.levy_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Winding.Path.Knot.debt_pay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Winding.Path.Knot.writ_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Winding.Path.Knot.levy_before' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Winding.Path.Knot.levy_at_white' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Winding.Path.Knot.levy_terminal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Winding.Path.Knot.levy_transition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Winding.Path.Knot.liability_old' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Winding.Path.energy7_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Winding.Path.Knot.equal_levy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Winding.Path.Knot.equal_writ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Winding.Path.Knot.seam7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Winding.Path.Knot.energy7_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Winding.Path.Pinned.no_liability' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Winding.Path.Knot.inside' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Winding.Path.Knot.pinned' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Winding.Path.Knot.pinned_levy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Winding.Path.reduce7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Winding.Path.Clean.absolute7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Winding.Seven.first_colors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Winding.Seven.square' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Winding.Seven.active' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Winding.Seven.absorb' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Winding.Seven.endpoint' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Winding.Seven.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Winding.Seven.active_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Winding.Seven.exists_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Winding.Seven.boundary_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
