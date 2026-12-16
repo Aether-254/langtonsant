@@ -1,0 +1,52 @@
+'LangtonsAnt.SignTrace.Grid.Local.Bridge.Ticket.Crossing.Adjacent.unique' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Bridge.Ticket.Crossing.increase' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Bridge.Ticket.Crossing.Adjacent.ends' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Bridge.Ticket.Crossing.adjacent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Bridge.Ticket.Crossing.successor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Bridge.Ticket.Crossing.overlap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Bridge.Ticket.Crossing.separate' does not depend on any axioms
+'LangtonsAnt.SignTrace.Grid.Local.Bridge.Ticket.Crossing.escape_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Bridge.Ticket.Crossing.reserve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Bridge.Ticket.Crossing.outside_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Bridge.Ticket.Crossing.Block.sites' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Bridge.Ticket.Crossing.Block.pair' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Bridge.Ticket.Crossing.Block.margins' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Bridge.Ticket.Crossing.fit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Bridge.Ticket.Crossing.late' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Bridge.Ticket.Crossing.cofinal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Bridge.Ticket.Crossing.Block.remote_pair' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Bridge.Ticket.Crossing.thick' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Bridge.Ticket.Crossing.incompatible' does not depend on any axioms
+'LangtonsAnt.SignTrace.Grid.Local.Bridge.Ticket.Crossing.frequent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Bridge.Ticket.Crossing.test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Bridge.Ticket.Crossing.obstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
