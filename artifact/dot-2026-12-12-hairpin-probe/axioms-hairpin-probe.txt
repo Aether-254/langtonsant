@@ -1,0 +1,64 @@
+'LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.Probe.locality' does not depend on any axioms
+'LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.Probe.visible_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.Probe.byRay_feasible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.Probe.slots_floor' does not depend on any axioms
+'LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.Probe.slots_step' depends on axioms: [propext]
+'LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.Probe.charge_length' depends on axioms: [propext]
+'LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.Probe.charge_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.Probe.packing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.Probe.family_range' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.Probe.leaf_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.Probe.one_block' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.Probe.binary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.Probe.construct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.Probe.feasible_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.Probe.ray_optimal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.Probe.visible_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.Probe.shell_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.Probe.shell_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.Probe.full_ray' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.Probe.unrestricted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.Probe.report_minimum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.Probe.minimax' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.Probe.shell_minimax' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.Probe.unrestricted_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
