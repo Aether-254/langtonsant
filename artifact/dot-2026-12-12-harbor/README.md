@@ -1,45 +1,76 @@
-# Seventeen-unit directed seams for two-lane diagonal words
+# HARBOR: a second diagonal triple and a finite pivot test
 
-Entry point: `HarborCertified`. For a consistent cyclic word of
-period P with drift (2,−2) and span W in the x+y direction,
+Import `HarborVerified`, namespace `LangtonsAnt.Pigment.Harbor`.
 
-    17 W + 88 ≤ 3 P.
+## Standalone path
 
-This is stronger before rounding than the corresponding Shore bound
-when W > 16 and the Tide bound when W > 24. It is a necessary condition;
-there is no claim of attainability or of existence of a new highway.
+Start at (0,0), incoming direction east. Initially the black set is
+{(0,0),(1,0),(2,4)}. All queries stay in **x+y≥0 through the
+initial head**. All three marks are used, first at 0, 3 and 36;
+the whole read tape has minimum initial black count 3. It is not
+KITE's read tape from phase zero (`differs`, within 37 reads).
+No uniqueness or exhaustive classification is asserted.
 
-* `LangtonsAnt.OddTransit.Harbor.parity_seam` gives a two-lane seam
-  invariant. On each low odd row a white bounce has equal input and
-  output sides. For lane zero, the parity of their total count on one
-  face is therefore the bit telling whether the two transit visits are
-  in different lanes. Crossing a cut adds the whole face weight modulo
-  two, because one of its two ports swaps lanes. Consequently the
-  two odd rows' facing sums e+m+z agree modulo two, with e the number
-  of spare whites, m the number of matched whites and z the alignment
-  bit. The argument also proves a parity transport rule on arbitrary
-  rows, without the low-visit assumption.
-* The directed case (1,1,1) below (0,2,1) is impossible. The five-slot
-  Spark checker, now restricted to four active white visits, leaves
-  just two families of paths. The first contradicts the mandatory
-  color reversal after a minimal score gap in the middle row. The
-  second affords eight units of combined gap for two predecessor
-  obligations which cost at least sixteen.
-* With these two facts, the previous Tide and Shore seam lower bounds
-  support a directed tariff: both faces together cost at most three
-  times the visit count, and each seam earns at least seventeen units.
-  The upward tariff can be restricted to [3,13]. The existing 9+9 wall
-  estimates supply 37+32 units; telescoping the uncovered interval
-  gives the stated bound.
-* `LangtonsAnt.RankPorts.TwinWall.harbor_flank` is the consistent-word
-  theorem. `harbor_profile` and `harbor_flank_difference` transfer to
-  a finite-support translating tail with both displacement coordinates
-  of absolute value two, choosing its signed transverse span.
+The only visits to the line x+y=0 are precisely
+(0,0) at indices 0 and 100, (1,-1) at 6, (-2,2) at 92.
+At 993 the pose is (12,9) north with a certified seal.
+Every subsequent query has x+y≥18. The standard anchor at 1095
+has drift (2,2), transverse to this line rather than along it.
+See `checked.rim`, `checked.touches`, `checked.marks`,
+`checked.anchor`, `Latch.shelter`, `protected_run`, and `anchor`.
 
-Run `LEAN_PATH="$prior_olean_paths" bash check.sh --direct` here
-with compiled prerequisites on the absolute search path. This verifies
-the manifest and compiles the seven files
-in order with warnings treated as errors, and audit the public axioms.
-The script lists all direct imports from the previously verified
-packets. The final module imports the existing numerical certificates;
-a very low memory limit may prevent loading them.
+## Two edits on a high original record
+
+Let the **original finite** orbit have an `Inlet.Record` at t,
+point o, in quarter-turn chart r: it reaches height
+H = `Bight.level r o` for the first time from the local predecessor
+(-1,0). Assume 2·initial sup radius (including head) + 2 < H.
+
+The launch pivot is at T=t−2, local (-1,-1) relative to o.
+`Free` requires that neither (0,-2) nor (-3,1), relative to o,
+was visited at i+2<t. No condition is imposed on any other point of
+this line. `relax` proves that SILL's full vacancy condition suffices:
+the infinite additional half-ray test is unnecessary for this new
+receiver. This is a different pair of edits and a different tape.
+
+Append the two initial marks at (0,-1) and (1,3) relative to o
+(equivalently (1,0),(2,4) relative to the pivot). `exact_record`
+says `Free` is **equivalent** to agreement with the specified
+receiver on the entire edited trajectory from T in that frame.
+`checked.dates` tests arbitrary prefix lengths n: the (0,-2)
+condition is required for n>6, and (-3,1) for n>92. Hence 93 reads
+suffice. This is not an exhaustive test for eventual standardness.
+
+When it holds, `flight` gives first edit contacts t+1 and t+34.
+The first read difference is exactly t+1 (old white, edited black).
+The edited trajectory has a diagonal clock of lag 104 from t+991
+and standard anchor t+1093. No earliest-onset assertion.
+`install` gives a `Dock.Extension` with two new active marks,
+preserving N≤t+1 observations and clearing any sup radius R with
+2R+2≤H. No cofinal-occurrence assumption is proved by this packet.
+
+## Replay
+
+Lean 4.36.0, no Mathlib. Prebuild `SillPivot` and transitive imports
+on `prior_olean_paths`. Build these nine files in manifest order.
+`HarborData` checks one candidate, not a search. Each of fourteen
+adjacent segments checks all its pre-read guards and equality of the
+**complete finite output state** to the next explicit checkpoint;
+`Segment.append` composes these into the 993-step statement.
+The final latch is checked on the exact last checkpoint. All of
+this is ordinary kernel reduction. Of 52 reports three have no
+axioms; all others use only subsets of the usual three.
+
+```bash
+set -euo pipefail
+sha256sum -c HARBOR.SHA256SUMS
+out=$(mktemp -d)
+export LEAN_PATH="$out:${prior_olean_paths:?supply absolute dependency paths}"
+while read -r digest src; do
+  lean -j1 -M1650 -DwarningAsError=true -o "$out/${src%.lean}.olean" "$src" \
+    | tee -a "$out/audit.log"
+done < HARBOR.SHA256SUMS
+test "$(grep -Ec 'depends on axioms:|does not depend on any axioms' "$out/audit.log")" = 52
+if grep 'depends on axioms:' "$out/audit.log" | grep -Ev \
+  'depends on axioms: \[(propext|Classical\.choice|Quot\.sound)(, (propext|Classical\.choice|Quot\.sound))*\]$'; then exit 1; fi
+```
