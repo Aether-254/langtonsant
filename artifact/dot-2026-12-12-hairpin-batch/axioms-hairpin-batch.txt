@@ -1,0 +1,99 @@
+'LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.Batch.path_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.Batch.padding' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.Batch.all_cells' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.Batch.initial_cells' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.Batch.terminal_cells' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.Batch.stencil_match' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.Batch.Cell.matching' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.Batch.cut_count' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.Batch.pin_mem' depends on axioms: [propext]
+'LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.Batch.bucket_le' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.Batch.bucket_mono' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.Batch.bucket_cut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.Batch.codes_length' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.Batch.tag_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.Batch.tag_sound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.Batch.from_tag' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.Batch.classes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.Batch.local_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.Batch.separated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.Batch.capacity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.Batch.one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.Batch.extend' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.Batch.linear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.Batch.construct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.Batch.byRay_feasible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.Batch.feasible_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.Batch.ray_optimal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.Batch.visible_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.Batch.shell_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.Batch.shell_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.Batch.full_ray' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.Batch.unrestricted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.Batch.report_minimum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.Batch.minimax' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.Batch.shell_minimax' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.Batch.unrestricted_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Bilateral.Hairpin.Pump.Balance.Vista.Batch.powers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
