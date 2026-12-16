@@ -1,0 +1,3 @@
+'LangtonsAnt.FinitePassage.Pulse.Beam.Fits.exposed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Fits.ready' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.moved_active' depends on axioms: [propext, Classical.choice, Quot.sound]

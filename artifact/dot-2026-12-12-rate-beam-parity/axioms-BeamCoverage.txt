@@ -1,0 +1,4 @@
+'LangtonsAnt.FinitePassage.Pulse.Beam.yaw_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Fits.coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Fits.support_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Fits.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
