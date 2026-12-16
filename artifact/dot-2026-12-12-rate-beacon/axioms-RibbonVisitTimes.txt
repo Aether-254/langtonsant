@@ -1,0 +1,7 @@
+'LangtonsAnt.FinitePassage.Span.Ribbon.Beacon.candidate_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Beacon.mem_times' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Beacon.nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Beacon.count_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.EndPanel.times' depends on axioms: [propext, Classical.choice, Quot.sound]

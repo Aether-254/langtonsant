@@ -1,0 +1,3 @@
+'LangtonsAnt.FinitePassage.Span.Ribbon.BasePanel.bearings' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.EndPanel.coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.EndPanel.pose' depends on axioms: [propext, Classical.choice, Quot.sound]

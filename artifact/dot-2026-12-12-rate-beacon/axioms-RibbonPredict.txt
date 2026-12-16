@@ -1,0 +1,3 @@
+'LangtonsAnt.FinitePassage.Span.Ribbon.EndPanel.predict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Probe.compact_predict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Probe.bare_predict' depends on axioms: [propext, Classical.choice, Quot.sound]
