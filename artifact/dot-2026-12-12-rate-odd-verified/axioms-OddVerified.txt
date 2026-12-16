@@ -1,0 +1,5 @@
+'LangtonsAnt.FinitePassage.Span.SignalCycle.minimum25' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.no_23_train' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.no_23_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.distance_23' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.distance_23_broad' depends on axioms: [propext, Classical.choice, Quot.sound]

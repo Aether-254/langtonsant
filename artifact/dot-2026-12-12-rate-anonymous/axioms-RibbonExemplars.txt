@@ -1,0 +1,3 @@
+'LangtonsAnt.FinitePassage.Span.Ribbon.Survey.cycle_at' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Survey.exemplars' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Survey.read_count' depends on axioms: [propext, Classical.choice, Quot.sound]

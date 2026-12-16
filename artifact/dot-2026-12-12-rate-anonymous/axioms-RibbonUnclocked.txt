@@ -1,0 +1,6 @@
+'LangtonsAnt.FinitePassage.Span.Ribbon.Survey.unpack' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Survey.repack' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Survey.feature_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Survey.anonymous_poses' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

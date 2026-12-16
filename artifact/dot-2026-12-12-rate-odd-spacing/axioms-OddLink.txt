@@ -1,0 +1,2 @@
+'LangtonsAnt.FinitePassage.Pulse.Odd.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Odd.both' depends on axioms: [propext, Classical.choice, Quot.sound]

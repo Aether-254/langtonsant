@@ -1,0 +1,2 @@
+'LangtonsAnt.FinitePassage.Pulse.Odd.color_step' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Odd.scan_sound' depends on axioms: [propext, Classical.choice, Quot.sound]

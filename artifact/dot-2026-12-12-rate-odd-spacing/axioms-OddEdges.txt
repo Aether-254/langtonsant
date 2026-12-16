@@ -1,0 +1,3 @@
+'LangtonsAnt.FinitePassage.Pulse.View.Gaps.directions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.View.Gaps.between' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.View.Gaps.corner_edges' depends on axioms: [propext, Classical.choice, Quot.sound]

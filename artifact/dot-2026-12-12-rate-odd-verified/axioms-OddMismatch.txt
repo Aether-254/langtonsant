@@ -1,0 +1,4 @@
+'LangtonsAnt.FinitePassage.Pulse.Odd.Six.panel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Odd.Six.distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Odd.Six.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Odd.Six.broad' depends on axioms: [propext, Classical.choice, Quot.sound]

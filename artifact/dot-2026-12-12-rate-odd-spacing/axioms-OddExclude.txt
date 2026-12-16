@@ -1,0 +1,8 @@
+'LangtonsAnt.FinitePassage.Pulse.Odd.Certified.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Odd.Certified.wide_exclusion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Odd.Certified.finite_exclusion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Odd.Certified.exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]

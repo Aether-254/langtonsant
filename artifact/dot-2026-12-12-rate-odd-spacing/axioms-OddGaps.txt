@@ -1,0 +1,2 @@
+'LangtonsAnt.FinitePassage.Pulse.View.same_east' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.View.Gaps.corner' depends on axioms: [propext, Classical.choice, Quot.sound]

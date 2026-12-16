@@ -1,0 +1,5 @@
+'LangtonsAnt.FinitePassage.Span.SignalCycle.gaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.SignalCycle.odd_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.SignalCycle.minimum25_of_corner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

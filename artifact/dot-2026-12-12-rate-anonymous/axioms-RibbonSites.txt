@@ -1,0 +1,4 @@
+'LangtonsAnt.FinitePassage.Span.Ribbon.Survey.enhance_sites' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.Ribbon.Survey.anonymous_sites' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
