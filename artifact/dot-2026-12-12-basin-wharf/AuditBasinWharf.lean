@@ -1,0 +1,35 @@
+import BasinWharfReport
+
+#print axioms LangtonsAnt.Basin.Wharf.Tile.x
+#print axioms LangtonsAnt.Basin.Wharf.Paint.keep
+#print axioms LangtonsAnt.Basin.Wharf.Paint.frame
+#print axioms LangtonsAnt.Basin.Wharf.initial
+#print axioms LangtonsAnt.Basin.Wharf.Frame.before
+#print axioms LangtonsAnt.Basin.Wharf.Frame.go
+#print axioms LangtonsAnt.Basin.Wharf.Frame.trip
+#print axioms LangtonsAnt.Basin.Wharf.first
+#print axioms LangtonsAnt.Basin.Wharf.second
+#print axioms LangtonsAnt.Basin.Wharf.third
+#print axioms LangtonsAnt.Basin.Wharf.east
+#print axioms LangtonsAnt.Basin.Wharf.west
+#print axioms LangtonsAnt.Basin.Wharf.Cross.occupied
+#print axioms LangtonsAnt.Basin.Wharf.separate
+#print axioms LangtonsAnt.Basin.Wharf.other
+#print axioms LangtonsAnt.Basin.Wharf.form
+#print axioms LangtonsAnt.Basin.Wharf.Clear.fresh
+#print axioms LangtonsAnt.Basin.Wharf.launch
+#print axioms LangtonsAnt.Basin.Wharf.Cross.edge
+#print axioms LangtonsAnt.Basin.Wharf.Edge.occupied
+#print axioms LangtonsAnt.Basin.Wharf.Form.four
+#print axioms LangtonsAnt.Basin.Wharf.Form.eastern
+#print axioms LangtonsAnt.Basin.Wharf.Form.one_east
+#print axioms LangtonsAnt.Basin.Wharf.Four.reach
+#print axioms LangtonsAnt.Basin.Wharf.four
+#print axioms LangtonsAnt.Basin.Wharf.first_four
+#print axioms LangtonsAnt.Basin.Wharf.Slim.signed
+#print axioms LangtonsAnt.Basin.Wharf.Reach.signed
+#print axioms LangtonsAnt.Basin.Wharf.Reach.previous
+#print axioms LangtonsAnt.Basin.Wharf.Reach.all_times
+#print axioms LangtonsAnt.Basin.Wharf.previous
+#print axioms LangtonsAnt.Basin.Wharf.tight
+#print axioms LangtonsAnt.Basin.Wharf.adjacent
