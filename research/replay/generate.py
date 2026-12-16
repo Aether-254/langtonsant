@@ -73,7 +73,7 @@ def ramps(profile):
     for name, (o, lip, reach, limit, digest) in RAMP.items():
         if name == "east" and profile != "all":
             continue
-        if name == "west" and profile == "vent":
+        if name == "west" and profile in ("uniform", "vent"):
             continue
         table = f"ramp-{name}.tsv"
         run("./ramp_rows", o, lip, reach, limit, table)
@@ -87,20 +87,20 @@ if __name__ == "__main__":
     resource.setrlimit(resource.RLIMIT_STACK, (64 << 20, resource.getrlimit(resource.RLIMIT_STACK)[1]))
     shutil.copyfile(upstream("tilt") / "tilt_mask.py", "tilt_mask.py")
     python("tilt_mask.py")
-    if profile in ("theory", "vent", "summit", "all"):
+    if profile in ("theory", "edge", "uniform", "vent", "summit", "all"):
         python("/driver/sill.py")
-    if profile in ("roof", "all"):
+    if profile in ("roof", "edge", "uniform", "all"):
         python("/driver/roof.py", "gen-roof")
-    if profile in ("vent", "summit", "all"):
+    if profile in ("edge", "uniform", "vent", "summit", "all"):
         sides = ["Arc"]
         if profile in ("summit", "all"):
             sides.append("Cove")
-        if profile in ("vent", "all"):
+        if profile in ("uniform", "vent", "all"):
             sides.append("Vent")
         python("/research/make_arc.py", upstream("energy-window"), "gen-arc", "--only", *sides)
     if profile in ("crown", "all"):
         original()
-    if profile in ("vent", "ridge", "all"):
+    if profile in ("uniform", "vent", "ridge", "all"):
         ramps(profile)
     if profile in ("ridge", "all"):
         python("/research/make_brink.py", upstream("energy-window"), "gen-brink")

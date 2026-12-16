@@ -13,7 +13,7 @@ REV = "1095ebaff1a5df743930280f94917dd046b7e4a0"
 HERE = Path(__file__).resolve().parent
 RESEARCH = HERE.parent
 ROOT = RESEARCH.parent
-PROFILES = ("theory", "roof", "vent", "summit", "ridge", "crown", "all")
+PROFILES = ("theory", "roof", "edge", "vent", "uniform", "summit", "ridge", "crown", "all")
 
 
 def git(*args):

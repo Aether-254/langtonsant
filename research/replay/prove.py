@@ -11,15 +11,17 @@ import time
 
 TARGETS = {
     "theory": ("RidgeBounds", "LedgePrice", "SummitBounds", "VentBounds",
-               "VentScale", "EdgeSlots"),
+               "VentScale", "EdgeSlots", "EdgeGap"),
     "roof": ("EdgeChecked",),
+    "edge": ("EdgeCertified",),
+    "uniform": ("VentAudit", "EdgeChecked", "EdgeAudit"),
     "vent": ("VentAudit",),
     "summit": ("SummitAudit",),
     "ridge": ("RidgeAudit",),
     "crown": ("CrownAudit", "CrownIsolationTube"),
     "all": ("CrownAudit", "CrownIsolationTube", "FasciaAudit", "BrinkFascia",
             "RampEastFinal", "RidgeAudit", "LedgeCertified", "SummitAudit", "VentAudit",
-            "EdgeChecked"),
+            "EdgeChecked", "EdgeAudit"),
 }
 ALLOWED = {"propext", "Classical.choice", "Quot.sound"}
 LOGS = Path("checks")
@@ -27,15 +29,15 @@ LOGS = Path("checks")
 
 def generated(profile):
     dirs = {"tilt": [Path("/inputs/TiltMask.lean")]}
-    if profile in ("theory", "vent", "summit", "all"):
+    if profile in ("theory", "edge", "uniform", "vent", "summit", "all"):
         dirs["gen-sill"] = Path("/inputs/gen-sill").glob("*.lean")
-    if profile in ("roof", "all"):
+    if profile in ("roof", "edge", "uniform", "all"):
         dirs["gen-roof"] = Path("/inputs/gen-roof").glob("*.lean")
-    if profile in ("vent", "summit", "all"):
+    if profile in ("edge", "uniform", "vent", "summit", "all"):
         dirs["Arc"] = Path("/inputs/gen-arc").glob("Arc*.lean")
     if profile in ("summit", "all"):
         dirs["Cove"] = Path("/inputs/gen-arc").glob("Cove*.lean")
-    if profile in ("vent", "all"):
+    if profile in ("uniform", "vent", "all"):
         dirs["Vent"] = Path("/inputs/gen-arc").glob("Vent*.lean")
     if profile in ("crown", "all"):
         for kind in ("caps", "record", "wall", "twelve", "energy", "roster", "mirror"):
@@ -43,8 +45,8 @@ def generated(profile):
             dirs[name] = Path("/inputs", name).glob("*.lean")
     if profile in ("ridge", "all"):
         dirs["gen-brink"] = Path("/inputs/gen-brink").glob("*.lean")
-    if profile in ("vent", "ridge", "all"):
-        sides = ["RampSouth"] if profile == "vent" else ["RampWest", "RampSouth"]
+    if profile in ("uniform", "vent", "ridge", "all"):
+        sides = ["RampSouth"] if profile in ("uniform", "vent") else ["RampWest", "RampSouth"]
         if profile == "all":
             sides.append("RampEast")
         for side in sides:
