@@ -1,57 +1,70 @@
-# Exposed rims and the shape of a sparse same-pose return
+# A six-column lower-corner exclusion
 
-Use Lean 4.36.0 and run `bash check.sh` here. No hypothesis of finite
-support, periodicity or virgin territory is used. A `Ridge.Return`
-records a nonempty segment of an actual ant trajectory ending at its
-starting position **and heading**. A changed site is one whose initial
-and final colors differ; intermediate visits alone do not count.
+Let a finite-support ant eventually stay in
 
-* `LangtonsAnt.Ridge.Return.exposed`: suppose all changes have height
-  at least y, those at heights y or y+1 lie in columns a through b,
-  (a,y) changed and b≥a+2. Then another change lies on the open bottom
-  edge (a,b) at height y, or on [a,b) at height y+1. There need not
-  be a change at (b,y). The test is on the two endpoint boards alone.
-* `LangtonsAnt.Ridge.Return.thin`: if at most five sites changed, the
-  differences are **exactly the four corners** of a rectangle of
-  positive integer spans, at least one span equal to one. In
-  particular, a return spanning an actual thick difference rectangle
-  needs more than five changed sites.
+    B ≤ ax + by ≤ B+W,   a,b > 0, a≠b.
 
-These are necessary conditions, not existence or recurrence theorems.
-In particular, `thin` does not by itself bound visits to a radius-four
-ball about a fixed reference: two such visits can disagree at eight
-sites.
+Then **3W ≥ 44 min(a,b)**. Moreover, if **7W < 103 min(a,b)**, the
+same trajectory is confined, after removing a common integer scale,
+to a tube with one of the triples
+
+    (a,b,W) = (6,7,88), (9,11,132), (17,15,220).
+
+These are necessary conditions. No existence or classification at
+any of the three triples is asserted. This does not settle the
+diagonal width-fourteen question.
+
+Import `RidgeCertified`. In `LangtonsAnt.Oblique` the main declarations
+are `Tube.ridge_gap`, `Tube.ridge_rays`, `consistent_ridge_gap` and
+`Test.ridge_threshold_iff`. The last identifies the conjunction of the
+three finite classifier tests with the proposed stronger uniform
+bound 7W ≥ 103 min(a,b). In contrast, `Test.primitive_nine_eight`
+**proves** the positive classifier result for the previous Bastion
+case (9,8,117) without running that large classifier.
 
 ## Argument
 
-1. `RidgeTrace` repeats the finite position-and-port sequence
-   periodically, with slots indexed modulo its length. Same-pose
-   closure ensures the seam has the right predecessor. Colors
-   alternate across that seam **only where the site was restored**.
-   At a site whose port pair always has the same turn color,
-   the original finite trajectory permits only one slot.
-2. West and south are the negative ports. A southwest corner starts
-   a four-step detour based at its diagonal neighbour. A restored
-   wall with its outer port forbidden propagates a single left touch
-   to a single right touch and two inward touches.
-3. At an inner site with two west and two south touches, a southwest
-   detour forces an actual southwest turn on one of the two incident
-   visits. The next visit has opposite color. Numbering negative
-   ports suitably, the two pairs of slots must have cyclic order
-   (1,1), (1,0), (0,0), (0,1). In particular the side of departure
-   matches the side of arrival on the next visit. This is a statement
-   about order, not just about flow parity.
-4. Only one of the two south touches can turn left along the lower
-   wall. Following the other, possibly after the existing detour,
-   transports the southwest detour one column to the right.
-   At the opposite wall the same four-step construction would give
-   a southeast detour, contradicting the required side match.
-   `RidgeShift` uses a signed time increment to handle both arrival
-   axes; the ordering and absence of intervening visits are checked.
-5. Trace-hull domination and the earlier quadrant-change lemma
-   transfer the endpoint assumptions to these local walls. Since
-   the pose closes, the signed stripe residue has no head terms,
-   even in the head's own row and column. Each occupied row and
-   column has a partner. Five sites allow at most two such lines
-   per axis, hence four corners. Applying the exposed-rim test
-   gives the one-unit span.
+* Stop at a putative first contact with the lower weight Y in the
+  rightmost six columns before a fresh record. Use coordinates
+  h=x+y−Y, k=x−A−h, with A seven columns left of the first forbidden
+  column. The triangle h≥1, k≥0, k+h≤12 starts white. Earlier entries
+  are vertical south arrivals at positive even h. The checker allows
+  every such height, with no prescribed western history.
+* A row records an inner board and an entry depth. At depth zero,
+  each port also has a set of possible outer boards, represented by
+  a bit vector indexed by its twelve edge bits. Each pair of turns
+  along that edge toggles two distinct bits. Pulling back the target
+  set and testing inclusion verifies all these transitions at once.
+  Inner walks may project to a deeper triangle and forget outer
+  cells, but only if the projected board exactly matches a checked
+  row. Fuel exhaustion in an inner walk is a failure.
+* Lean proves the closure of 18,809 rows, including 1,969 rows with
+  outer bit vectors. The untrusted Python generator writes eight
+  data modules, a lookup module, 55 check modules and one closing
+  proof. All blocks of at most sixteen rows use `decide +kernel`.
+  The soundness proof needs no completeness or simulation theorem
+  about the generator. A strictly decreasing remaining time rules
+  out a real first contact, including reentries.
+* The asymmetric capture detector now needs its raw lower guard
+  only through X+9, before reaching X+17. For a>b, c=a−b, this
+  yields 16b ≤ W+9c+gcd(2b,c). Combined with Bastion it gives the
+  bound 44b ≤ 3W; the opposite orientation uses Pinnacle. In the
+  strict range below 103/7, divisibility of the respective raw
+  prices forces the gcd to equal the full step |a−b|. This restricts
+  the possible slopes to the three shown above. Unscaling rounds
+  the upper endpoint down; it does not assume W itself is divisible
+  by the scale factor.
+
+## Replay
+
+Use Lean 4.36.0, Python 3 (standard library), bash and sha256sum.
+Provide an absolute colon-separated LEAN_PATH with `BastionCertified`
+and all transitive imports, including the generated Bastion and
+Pinnacle modules and `TripleWidth`. Use an empty output directory.
+
+```sh
+bash check.sh "$prior_lean_path" /path/to/empty-build
+```
+
+The script verifies source hashes, compiles serially with warnings
+as errors, and checks the printed axiom lists against `axioms.txt`.
