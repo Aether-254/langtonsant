@@ -1,0 +1,9 @@
+'LangtonsAnt.Bilateral.Active.Rescue.plain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Bilateral.Active.Rescue.rotated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Bilateral.Active.Rescue.quick' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Bilateral.Active.Rescue.Rapid.pattern' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Bilateral.Active.Rescue.Pattern.copy' does not depend on any axioms
+'LangtonsAnt.Bilateral.Active.Rescue.Pattern.pose' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Bilateral.Active.Rescue.reference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Bilateral.Active.Rescue.phase49' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Bilateral.Active.Rescue.pattern' depends on axioms: [propext, Classical.choice, Quot.sound]
