@@ -1,0 +1,5 @@
+'LangtonsAnt.FinitePassage.Pulse.Corner.Tip.Frame.seeded' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Corner.Tip.Frame.rest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Corner.Tip.Frame.advance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Corner.Tip.Copies.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Corner.Tip.Copies.tail' depends on axioms: [propext, Quot.sound]

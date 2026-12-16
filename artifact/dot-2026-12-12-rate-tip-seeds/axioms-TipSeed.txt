@@ -1,0 +1,4 @@
+'LangtonsAnt.FinitePassage.Pulse.Corner.Tip.legit_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Corner.Tip.read_pack' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Corner.Tip.pixel_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Corner.Tip.eastern_index' depends on axioms: [propext, Classical.choice, Quot.sound]

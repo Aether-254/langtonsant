@@ -1,0 +1,4 @@
+'LangtonsAnt.FinitePassage.Pulse.Corner.Tip.crop_gaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Corner.Tip.Occurs.trail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Corner.Tip.Occurs.normal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Corner.Tip.occurs_iff_trail' depends on axioms: [propext, Classical.choice, Quot.sound]
