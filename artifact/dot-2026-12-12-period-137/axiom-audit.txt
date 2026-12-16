@@ -1,0 +1,4 @@
+'LangtonsAnt.MidPeriod.exact136_checked_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.MidPeriod.physical_period_below_138' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.MidPeriod.read_period_below_138' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.MidPeriod.consistent_period_below_138' depends on axioms: [propext, Classical.choice, Quot.sound]
