@@ -1,0 +1,4 @@
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.Check.Track.Spindle.Weave.route' depends on axioms: [propext,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.Check.Track.Spindle.Weave.via_walk' depends on axioms: [propext,
+ Quot.sound]

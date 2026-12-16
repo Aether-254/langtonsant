@@ -1,0 +1,37 @@
+import BasinCoveReport
+
+#print axioms LangtonsAnt.Basin.Cove.select
+#print axioms LangtonsAnt.Basin.Cove.First.seen
+#print axioms LangtonsAnt.Basin.Cove.First.mark
+#print axioms LangtonsAnt.Basin.Cove.First.bound
+#print axioms LangtonsAnt.Basin.Cove.First.quiet
+#print axioms LangtonsAnt.Basin.Cove.First.before
+#print axioms LangtonsAnt.Basin.Cove.pose
+#print axioms LangtonsAnt.Basin.Cove.directed
+#print axioms LangtonsAnt.Basin.Cove.First.step
+#print axioms LangtonsAnt.Basin.Cove.First.exit
+#print axioms LangtonsAnt.Basin.Cove.First.lift
+#print axioms LangtonsAnt.Basin.Cove.First.twins
+#print axioms LangtonsAnt.Basin.Cove.First.gap
+#print axioms LangtonsAnt.Basin.Cove.both
+#print axioms LangtonsAnt.Basin.Cove.stretch
+#print axioms LangtonsAnt.Basin.Cove.single
+#print axioms LangtonsAnt.Basin.Cove.large
+#print axioms LangtonsAnt.Basin.Cove.cut
+#print axioms LangtonsAnt.Basin.Cove.run_price
+#print axioms LangtonsAnt.Basin.Cove.spare
+#print axioms LangtonsAnt.Basin.Cove.west
+#print axioms LangtonsAnt.Basin.Cove.east
+#print axioms LangtonsAnt.Basin.Cove.charged
+#print axioms LangtonsAnt.Basin.Cove.clipped
+#print axioms LangtonsAnt.Basin.Cove.price_run
+#print axioms LangtonsAnt.Basin.Cove.Full.run
+#print axioms LangtonsAnt.Basin.Cove.Full.none
+#print axioms LangtonsAnt.Basin.Cove.Full.skip
+#print axioms LangtonsAnt.Basin.Cove.Full.join
+#print axioms LangtonsAnt.Basin.Cove.account
+#print axioms LangtonsAnt.Basin.Cove.rate
+#print axioms LangtonsAnt.Basin.Cove.span
+#print axioms LangtonsAnt.Basin.Cove.window
+#print axioms LangtonsAnt.Basin.Cove.western
+#print axioms LangtonsAnt.Basin.Cove.breach
