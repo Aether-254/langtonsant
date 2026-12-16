@@ -1,0 +1,4 @@
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.Check.Timed.later' depends on axioms: [propext]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.Check.post_accept' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

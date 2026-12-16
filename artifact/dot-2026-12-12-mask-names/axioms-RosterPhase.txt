@@ -1,0 +1,11 @@
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.Check.residue' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.Check.phase_time' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.Check.word_length' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.Check.word_timed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.Check.word_short' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
