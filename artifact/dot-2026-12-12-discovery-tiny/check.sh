@@ -1,0 +1,62 @@
+#!/usr/bin/env bash
+set -euo pipefail
+here=$(cd "$(dirname "$0")" && pwd)
+repo=$(cd "$here/../.." && pwd)
+base="$repo/artifact/dot-2026-12-12"
+export LEAN_NUM_THREADS=1
+lean --version | grep -F 'version 4.36.0,'
+build=$(mktemp -d)
+trap 'rm -rf -- "$build"' EXIT
+(cd "$here"; sha256sum --check --quiet SHA256SUMS.txt)
+(cd "$repo"; lake build +PeriodicWord +EntranceChecker +StandardHighway +BoundedMemory +DelayedHighway +Symmetry)
+cp "$base-strip/"{EastExcursionReplay,EastExcursionTrace,DiagonalCutPumping,DiagonalStripVisits,DiagonalStripPeriodicity}.lean "$build/"
+cp "$base-effective/"{DiagonalCutDriftBound,DiagonalColumnPeriodBound,DiagonalTwoWallVisits,DiagonalStripEffectiveDrift,DiagonalStripFiniteCandidates}.lean "$build/"
+cp "$base-oblique/"Oblique*.lean "$build/"
+cp "$base-chord-decision/"*.lean "$build/"
+cp "$base-chord-tripod/"ChordTripod.lean "$build/"
+cp "$base-canonical-clock/"CanonicalClock.lean "$build/"
+cp "$base-generic-read-horizon/"ReadHorizon.lean "$build/"
+cp "$base-last-portal/"LastPortal.lean "$build/"
+cp "$base-ink-hull/"InkHull.lean "$build/"
+cp "$base-portal-growth/"PortalGrowth.lean "$build/"
+cp "$base-radius-choices/"RadiusChoices.lean "$build/"
+cp "$base-fresh-volume/"FreshVolume.lean "$build/"
+cp "$base-white-discovery/"SnowCheck.lean "$build/"
+cp "$base-late-discovery/"SnowGate.lean "$build/"
+cp "$base-discovery-reserve/"SnowHail.lean "$build/"
+cp "$base-discovery-rails/"SnowRail.lean "$build/"
+cp "$base-discovery-price/"SnowStrip.lean "$build/"
+cp "$base-discovery-tariff/"SnowTariff.lean "$build/"
+cp "$base-discovery-glaze/"SnowGlaze.lean "$build/"
+cp "$base-turning-rails/"SnowPlay.lean "$build/"
+cp "$base-turning-rails/"SnowRatchet.lean "$build/"
+cp "$base-discovery-center/"SnowCenter.lean "$build/"
+cp "$base-discovery-offsets/"SnowOffsets.lean "$build/"
+cp "$base-discovery-sixth/"SnowOne.lean "$build/"
+cp "$base-discovery-sixth/"SnowBend.lean "$build/"
+cp "$base-discovery-sixth/"SnowFourteen.lean "$build/"
+cp "$base-discovery-roster/"SnowThree.lean "$build/"
+cp "$base-discovery-roster/"SnowRoster.lean "$build/"
+cp "$base-discovery-rise/"SnowRise.lean "$build/"
+cp "$base-discovery-rise/"SnowRisePrice.lean "$build/"
+cp "$base-discovery-rise/"SnowRiseTie.lean "$build/"
+cp "$base-discovery-square/"SnowSquare.lean "$build/"
+cp "$base-discovery-square/"SnowSupport.lean "$build/"
+cp "$base-discovery-square/"SnowRisePlus.lean "$build/"
+cp "$here/"*.lean "$build/"
+cd "$build"
+export LEAN_PATH="$build:$repo/.lake/build/lib/lean"
+for f in EastExcursionReplay EastExcursionTrace DiagonalCutPumping DiagonalStripVisits \
+  DiagonalStripPeriodicity DiagonalCutDriftBound DiagonalColumnPeriodBound \
+  DiagonalTwoWallVisits DiagonalStripEffectiveDrift DiagonalStripFiniteCandidates \
+  ObliqueRank ObliqueVisits ObliqueColumns ObliqueEdges ObliqueAlphabet ObliquePadding \
+  ObliquePump ObliqueTail ObliqueTube ObliqueCriterion ObliqueGrid ObliqueOrientation \
+  ChordInspect ChordDecision ChordReady ChordTripod CanonicalClock ReadHorizon LastPortal InkHull PortalGrowth RadiusChoices FreshVolume SnowCheck SnowGate SnowHail SnowRail SnowStrip SnowTariff SnowGlaze SnowPlay SnowRatchet SnowCenter SnowOffsets SnowOne SnowBend SnowFourteen SnowThree SnowRoster SnowRise SnowRisePrice SnowRiseTie SnowSquare SnowSupport SnowRisePlus SnowTiny SnowTinySquare SnowTinyStems SnowTinyPrice SnowTinyChart SnowTinySplice
+do
+  lean -j1 -M1536 -DwarningAsError=true -o "$f.olean" "$f.lean" | tee "$f.log"
+  if grep -Eq 'sorryAx|ofReduceBool' "$f.log"; then exit 1; fi
+done
+cat SnowTiny.log SnowTinySquare.log SnowTinyStems.log SnowTinyPrice.log SnowTinyChart.log SnowTinySplice.log >result.log
+grep -E 'depends on axioms:|does not depend on any axioms' result.log >checked.txt
+diff -u "$here/axioms.txt" checked.txt
+diff -u "$here/axioms.txt" result.log
