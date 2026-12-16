@@ -1,0 +1,13 @@
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.Check.Punch.in_pairs' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.Check.Punch.pairs_next' depends on axioms: [propext]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.Check.Punch.pairs_length' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.Check.Punch.separated' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.Check.Punch.pairs_distinct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.Check.Punch.posts_fit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.Check.Punch.holes_spec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
