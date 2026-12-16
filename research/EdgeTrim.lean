@@ -43,14 +43,21 @@ theorem Window.trim (w : Window s A B Y 16) (ha : Y%2=axisParity s) :
       first | omega | (simp only [weight,move] at hup hnext;omega)
   omega
 
-def reachLength : Nat := limit + 16
+def reachFor (rate : Nat → Nat) : Nat := limitFor rate + 16
+def reachLength := reachFor costAt
+
+theorem Window.short_for {rate : Nat → Nat} (w : Window s A B Y 16)
+    (hc : Controls rate) (ha : Y%2=axisParity s)
+    (f : ∀ p : Point, A ≤ p.1 → s.board p=false) (he : EscapesEast s)
+    (h : Tube s T a b L W) (hn : a ≠ b) : B < A+(reachFor rate:Int) := by
+  have := (w.trim ha).short_for hc (fun p hp => f p (by omega)) he h hn
+  unfold reachFor
+  omega
 
 theorem Window.short (w : Window s A B Y 16) (hb : Budgets) (ha : Y%2=axisParity s)
     (f : ∀ p : Point, A ≤ p.1 → s.board p=false) (he : EscapesEast s)
-    (h : Tube s T a b L W) (hn : a ≠ b) : B < A+(reachLength:Int) := by
-  have := (w.trim ha).short hb (fun p hp => f p (by omega)) he h hn
-  unfold reachLength
-  omega
+    (h : Tube s T a b L W) (hn : a ≠ b) : B < A+(reachLength:Int) :=
+  w.short_for hb.controls ha f he h hn
 
 #print axioms Window.trim
 #print axioms Window.short

@@ -3,7 +3,8 @@ import BrinkPrice
 
 /-!
 If the aligned strip were too narrow, a fixed transverse window would
-persist across too many consecutive columns. The only local certificate inputs are the four triangle budgets.
+persist across too many consecutive columns. The combinatorics enter
+only through the seven verified entry bounds.
 -/
 namespace LangtonsAnt.Oblique
 open DiagonalStrip Tilt
@@ -12,15 +13,17 @@ namespace Flow
 
 variable {s : State} {a b W T : Nat} {L : Int}
 
-def Price (a b W : Nat) : Prop :=
-  18*b ≤ W + reachLength * delta a b + Nat.gcd (2*b) (delta a b)
+def PriceFor (rate : Nat → Nat) (a b W : Nat) : Prop :=
+  18*b ≤ W + (reachFor rate) * delta a b + Nat.gcd (2*b) (delta a b)
 
-private theorem east (bud : Budgets) (h : Tube s 0 a b L W) (hb : 0<b) (hn : a ≠ b)
-    (hf : FiniteSupport s.board) (he : EscapesEast s) : Price a b W := by
+variable {rate : Nat → Nat}
+
+private theorem east (bud : Controls rate) (h : Tube s 0 a b L W) (hb : 0<b) (hn : a ≠ b)
+    (hf : FiniteSupport s.board) (he : EscapesEast s) : PriceFor rate a b W := by
   let u := decide (a<b)
   let c := delta a b
   let d : Int := b
-  let R : Int := reachLength
+  let R : Int := (reachFor rate)
   have hd : 0 < d := by unfold d;omega
   have hc : 0 ≤ (c:Int) := Int.natCast_nonneg c
   have hR : 0 ≤ R := Int.natCast_nonneg _
@@ -38,7 +41,7 @@ private theorem east (bud : Budgets) (h : Tube s 0 a b L W) (hb : 0<b) (hn : a �
   suffices 18*d ≤ (W:Int) + R*c + (Int.gcd (2*d) c:Int) by
     unfold d R at this
     rw [show 2*(b:Int)=((2*b:Nat):Int) by omega,Int.gcd_natCast_natCast] at this
-    change 18*b ≤ W + reachLength*c + Nat.gcd (2*b) c
+    change 18*b ≤ W + (reachFor rate)*c + Nat.gcd (2*b) c
     rw [←Int.ofNat_le]
     simpa only [Int.natCast_add,Int.natCast_mul,Int.cast_ofNat_Int] using this
   apply Classical.byContradiction
@@ -83,10 +86,10 @@ private theorem east (bud : Budgets) (h : Tube s 0 a b L W) (hb : 0<b) (hn : a �
         rw [Int.mul_add,Int.mul_comm d 17] at hh
         omega
       omega
-  exact (Int.lt_irrefl _ (w.short bud ha wf he h hn))
+  exact (Int.lt_irrefl _ (w.short_for bud ha wf he h hn))
 
-theorem price (bud : Budgets) (h : Tube s T a b L W) (ha : 0 < a) (hb : 0 < b) (hn : a ≠ b)
-    (hf : FiniteSupport s.board) : Price a b W := by
+theorem price_for (bud : Controls rate) (h : Tube s T a b L W) (ha : 0 < a) (hb : 0 < b) (hn : a ≠ b)
+    (hf : FiniteSupport s.board) : PriceFor rate a b W := by
   have h₀ : Tube (run s T) 0 a b L W := by
     intro i _
     rw [←run_add]
@@ -102,6 +105,12 @@ theorem price (bud : Budgets) (h : Tube s T a b L W) (ha : 0 < a) (hb : 0 < b) (
     change x < -(run (run s T) i).pos.1
     have := hN i hi
     omega
+
+def Price := PriceFor costAt
+
+theorem price (bud : Budgets) (h : Tube s T a b L W) (ha : 0 < a) (hb : 0 < b) (hn : a ≠ b)
+    (hf : FiniteSupport s.board) : Price a b W :=
+  price_for bud.controls h ha hb hn hf
 
 end Flow
 

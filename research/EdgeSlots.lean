@@ -129,6 +129,13 @@ theorem Sill.bucket_bound (w : Sill s A B Y) (hb : Budgets) (hl : A+7 ≤ X) (hr
 def Quotas (s : State) (X Y : Int) (rate : Nat → Nat) : Prop :=
   ∀ n k : Nat, k<7 → (bucket s X Y n k).length ≤ rate k
 
+def Controls (rate : Nat → Nat) : Prop :=
+  ∀ {s : State} {A B X Y : Int}, Sill s A B Y → A+7 ≤ X → X+7 ≤ B → Quotas s X Y rate
+
+theorem Budgets.controls (hb : Budgets) : Controls costAt := by
+  intro s A B X Y w hl hr n k hk
+  exact w.bucket_bound hb hl hr n hk
+
 theorem Sill.total {rate : Nat → Nat} (w : Sill s A B Y)
     (hl : A+7 ≤ X) (hr : X+7 ≤ B) (h : Quotas s X Y rate) (n : Nat) :
     (eastEntries X s n).length ≤ ((List.range 7).map rate).sum := by

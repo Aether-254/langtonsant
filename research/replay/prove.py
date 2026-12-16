@@ -11,9 +11,9 @@ import time
 
 TARGETS = {
     "theory": ("RidgeBounds", "LedgePrice", "SummitBounds", "VentBounds",
-               "VentScale", "EdgeSlots", "EdgeGap", "SextantCentre", "SextantPackets"),
+               "VentScale", "EdgeSlots", "EdgeGap", "SextantGap", "SextantPackets"),
     "roof": ("EdgeChecked",),
-    "sextant": ("SextantCentre", "Hex15Final"),
+    "sextant": ("SextantGap", "Hex15Final"),
     "edge": ("EdgeCertified",),
     "uniform": ("VentAudit", "EdgeChecked", "EdgeAudit"),
     "vent": ("VentAudit",),
@@ -22,7 +22,7 @@ TARGETS = {
     "crown": ("CrownAudit", "CrownIsolationTube"),
     "all": ("CrownAudit", "CrownIsolationTube", "FasciaAudit", "BrinkFascia",
             "RampEastFinal", "RidgeAudit", "LedgeCertified", "SummitAudit", "VentAudit",
-            "EdgeChecked", "EdgeAudit", "SextantCentre", "Hex15Final"),
+            "EdgeChecked", "EdgeAudit", "SextantGap", "Hex15Final"),
 }
 ALLOWED = {"propext", "Classical.choice", "Quot.sound"}
 LOGS = Path("checks")

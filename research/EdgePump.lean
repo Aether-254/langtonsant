@@ -11,8 +11,8 @@ open DiagonalStrip EastExcursionReplay
 
 variable {s : State} {A B X Z Y : Int}
 
-theorem collision (hx : X < Z) (f : ∀ p : Point, X ≤ p.1 → s.board p=false)
-    (a : Signature s X Y) (b : Signature s Z Y) (hc : a.seq ++ a.tail = b.seq ++ b.tail) :
+theorem collision {rate : Nat → Nat} (hx : X < Z) (f : ∀ p : Point, X ≤ p.1 → s.board p=false)
+    (a : Signature s X Y rate) (b : Signature s Z Y rate) (hc : a.seq ++ a.tail = b.seq ++ b.tail) :
     ∃ t P : Nat, 0 < P ∧ HighwayFrom s t P (Z-X,-(Z-X)) := by
   have hb : Boards 0 (shift X (Y-X) s).board (shift Z (Y-Z) s).board := by
     intro p hp
@@ -40,34 +40,46 @@ theorem collision (hx : X < Z) (f : ∀ p : Point, X ≤ p.1 → s.board p=false
   simp only [translate,addPoint,Prod.mk.injEq] at hp hd
   exact ⟨Prod.ext (by omega) (by omega),hd.symm⟩
 
-theorem Sill.pump (w : Sill s A B Y) (hb : Budgets)
+theorem Sill.pump_for {rate : Nat → Nat} (w : Sill s A B Y) (hc : Controls rate)
     (f : ∀ p : Point, A ≤ p.1 → s.board p=false)
-    (he : EscapesEast s) (hsize : A+14+limit ≤ B) :
+    (he : EscapesEast s) (hsize : A+14+limitFor rate ≤ B) :
     ∃ (t P : Nat) (m : Int), 0 < P ∧ 0 < m ∧ HighwayFrom s t P (m,-m) := by
   classical
-  let cut (i : Nat) := A+7+(min i limit : Nat)
-  let tr (i : Nat) := Classical.choice (w.trace (X:=cut i) hb
+  let cut (i : Nat) := A+7+(min i (limitFor rate) : Nat)
+  let tr (i : Nat) := Classical.choice (w.trace_for (X:=cut i) hc
     (by unfold cut;omega) (by unfold cut;omega) he)
   let code (i : Nat) := (tr i).seq ++ (tr i).tail
-  have ok (i : Nat) : code i ∈ catalogue := (tr i).valid
-  obtain ⟨i,j,hij,hj,h⟩ := finite_range_collision_bounded catalogue code ok
-  rw [catalogue_length] at hj
+  have ok (i : Nat) : code i ∈ catalogueFor rate := (tr i).valid
+  obtain ⟨i,j,hij,hj,h⟩ := finite_range_collision_bounded (catalogueFor rate) code ok
+  rw [catalogueFor_length] at hj
   have hcut : cut i < cut j := by unfold cut;omega
   obtain ⟨t,P,hP,hh⟩ := collision hcut (fun p hp => f p (by unfold cut at hp;omega))
     (tr i) (tr j) h
   exact ⟨t,P,_,hP,by omega,hh⟩
 
-theorem Sill.short {a b T W : Nat} {L : Int} (w : Sill s A B Y) (hb : Budgets)
+theorem Sill.short_for {rate : Nat → Nat} {a b T W : Nat} {L : Int}
+    (w : Sill s A B Y) (hc : Controls rate)
     (f : ∀ p : Point, A ≤ p.1 → s.board p=false) (he : EscapesEast s)
-    (h : Tube s T a b L W) (hn : a ≠ b) : B < A+14+limit := by
-  by_cases hs : A+14+limit ≤ B
-  · obtain ⟨_,_,m,_,hm,hh⟩ := w.pump hb f he hs
+    (h : Tube s T a b L W) (hn : a ≠ b) : B < A+14+limitFor rate := by
+  by_cases hs : A+14+limitFor rate ≤ B
+  · obtain ⟨_,_,m,_,hm,hh⟩ := w.pump_for hc f he hs
     have hv := h.tangent hh
     simp only [linear,Int.mul_neg] at hv
     have ha : (a:Int)*m=(b:Int)*m := by omega
     have := Int.eq_of_mul_eq_mul_right (by omega : m ≠ 0) ha
     omega
   omega
+
+theorem Sill.pump (w : Sill s A B Y) (hb : Budgets)
+    (f : ∀ p : Point, A ≤ p.1 → s.board p=false)
+    (he : EscapesEast s) (hsize : A+14+limit ≤ B) :
+    ∃ (t P : Nat) (m : Int), 0 < P ∧ 0 < m ∧ HighwayFrom s t P (m,-m) :=
+  w.pump_for hb.controls f he hsize
+
+theorem Sill.short {a b T W : Nat} {L : Int} (w : Sill s A B Y) (hb : Budgets)
+    (f : ∀ p : Point, A ≤ p.1 → s.board p=false) (he : EscapesEast s)
+    (h : Tube s T a b L W) (hn : a ≠ b) : B < A+14+limit :=
+  w.short_for hb.controls f he h hn
 
 #print axioms Sill.pump
 #print axioms Sill.short
