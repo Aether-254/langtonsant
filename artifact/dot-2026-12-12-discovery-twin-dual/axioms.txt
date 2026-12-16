@@ -1,0 +1,24 @@
+'LangtonsAnt.Oblique.Clock.Snow.Spiral.Twin.Tariff.twice' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Spiral.Twin.Tariff.feasible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Spiral.Twin.Tariff.cusp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Spiral.Twin.Tariff.sample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Spiral.Twin.Tariff.copeak' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Spiral.Twin.Tariff.ordered' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Spiral.Twin.Tariff.same' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Spiral.Twin.Tariff.midway' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Spiral.Twin.Tariff.roster' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Spiral.Twin.Tariff.all_peaks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Spiral.Twin.Tariff.family_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Spiral.Twin.Tariff.exact_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Spiral.Twin.Tariff.strict_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Spiral.Twin.Tariff.all_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Spiral.Twin.Tariff.obstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Spiral.Twin.Tariff.needed' depends on axioms: [propext, Classical.choice, Quot.sound]
