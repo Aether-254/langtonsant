@@ -1,0 +1,5 @@
+'LangtonsAnt.FinitePassage.Pulse.Beam.capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.observed_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.cycle_of_ready' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.cycle_iff_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.cycle_iff_ready' depends on axioms: [propext, Classical.choice, Quot.sound]

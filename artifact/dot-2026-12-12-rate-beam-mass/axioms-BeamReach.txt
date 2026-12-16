@@ -1,0 +1,5 @@
+'LangtonsAnt.FinitePassage.Pulse.Beam.shifts' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.full_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.axis_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.reached_of_growth' depends on axioms: [propext, Classical.choice, Quot.sound]

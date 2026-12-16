@@ -1,0 +1,7 @@
+'LangtonsAnt.FinitePassage.Pulse.Beam.cycle_extend' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.cycle_by_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.tick_mono' does not depend on any axioms
+'LangtonsAnt.FinitePassage.Pulse.Beam.final_sample' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.two_blocks' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Fits.spokes' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.marked' depends on axioms: [propext, Classical.choice, Quot.sound]

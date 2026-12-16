@@ -1,0 +1,4 @@
+'LangtonsAnt.FinitePassage.Pulse.Beam.vector_eq' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Fits.measured' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Fits.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.exact_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
