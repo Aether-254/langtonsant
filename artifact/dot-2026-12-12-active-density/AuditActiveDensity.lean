@@ -1,0 +1,33 @@
+import ActiveDensity
+
+#print axioms LangtonsAnt.Bilateral.Active.Surplus.Good.starts
+#print axioms LangtonsAnt.Bilateral.Active.Surplus.Good.truncate
+#print axioms LangtonsAnt.Bilateral.Active.Surplus.Good.present
+#print axioms LangtonsAnt.Bilateral.Active.Surplus.split_sample
+#print axioms LangtonsAnt.Bilateral.Active.Surplus.remove
+#print axioms LangtonsAnt.Bilateral.Active.Surplus.rich
+#print axioms LangtonsAnt.Bilateral.Active.Surplus.excess
+#print axioms LangtonsAnt.Bilateral.Active.Surplus.ascending
+#print axioms LangtonsAnt.Bilateral.Active.Surplus.escape
+#print axioms LangtonsAnt.Bilateral.Active.Surplus.refine_patch
+#print axioms LangtonsAnt.Bilateral.Active.Surplus.select
+#print axioms LangtonsAnt.Bilateral.Active.Surplus.choose
+#print axioms LangtonsAnt.Bilateral.Active.Density.later_stock
+#print axioms LangtonsAnt.Bilateral.Active.Density.witness
+#print axioms LangtonsAnt.Bilateral.Active.Density.plus
+#print axioms LangtonsAnt.Bilateral.Active.Density.one_less
+#print axioms LangtonsAnt.Bilateral.Active.Density.uniform
+#print axioms LangtonsAnt.Bilateral.Active.Density.rebase
+#print axioms LangtonsAnt.Bilateral.Active.Density.projects
+#print axioms LangtonsAnt.Bilateral.Active.Density.drops
+#print axioms LangtonsAnt.Bilateral.Active.Density.Example.weaken
+#print axioms LangtonsAnt.Bilateral.Active.Density.realize
+#print axioms LangtonsAnt.Bilateral.Active.Density.descend
+#print axioms LangtonsAnt.Bilateral.Active.Density.strict
+#print axioms LangtonsAnt.Bilateral.Active.Density.obstruction
+#print axioms LangtonsAnt.Bilateral.Active.Density.all
+#print axioms LangtonsAnt.Bilateral.Active.Density.after
+#print axioms LangtonsAnt.Bilateral.Active.Density.repeats
+#print axioms LangtonsAnt.Bilateral.Active.Density.positive
+#print axioms LangtonsAnt.Bilateral.Active.Density.exact_criterion
+#print axioms LangtonsAnt.Bilateral.Active.Density.criterion

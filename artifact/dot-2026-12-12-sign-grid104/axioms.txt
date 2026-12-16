@@ -1,0 +1,7 @@
+'LangtonsAnt.SignTrace.Grid.Classified.width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Classified.period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Classified.forward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Classified.comparisons' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Classified.metric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Classified.not_standard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Classified.conjecture' depends on axioms: [propext, Classical.choice, Quot.sound]
