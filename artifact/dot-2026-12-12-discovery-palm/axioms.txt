@@ -1,0 +1,5 @@
+'LangtonsAnt.Oblique.Clock.Snow.Helix.palm_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Helix.palm_queries' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Helix.palm_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Helix.through_thirteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Helix.price_thirteen' depends on axioms: [propext, Classical.choice, Quot.sound]
