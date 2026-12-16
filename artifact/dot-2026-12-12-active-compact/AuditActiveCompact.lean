@@ -1,0 +1,32 @@
+import ActiveCompact
+
+#print axioms LangtonsAnt.Bilateral.Active.Compact.Cap.supply
+#print axioms LangtonsAnt.Bilateral.Active.Compact.Cap.rotate
+#print axioms LangtonsAnt.Bilateral.Active.Compact.Cap.unrotate
+#print axioms LangtonsAnt.Bilateral.Active.Compact.capped
+#print axioms LangtonsAnt.Bilateral.Active.Compact.extent
+#print axioms LangtonsAnt.Bilateral.Active.Compact.enlarge
+#print axioms LangtonsAnt.Bilateral.Active.Compact.patch
+#print axioms LangtonsAnt.Bilateral.Active.Compact.enclosed
+#print axioms LangtonsAnt.Bilateral.Active.Compact.far
+#print axioms LangtonsAnt.Bilateral.Active.Compact.Patch.ink
+#print axioms LangtonsAnt.Bilateral.Active.Compact.Patch.finite
+#print axioms LangtonsAnt.Bilateral.Active.Compact.Patch.drop
+#print axioms LangtonsAnt.Bilateral.Active.Compact.Patch.settles
+#print axioms LangtonsAnt.Bilateral.Active.Compact.Patch.escape
+#print axioms LangtonsAnt.Bilateral.Active.Compact.snap_read
+#print axioms LangtonsAnt.Bilateral.Active.Compact.Patch.extra_iff
+#print axioms LangtonsAnt.Bilateral.Active.Compact.Patch.erased
+#print axioms LangtonsAnt.Bilateral.Active.Compact.Patch.touch
+#print axioms LangtonsAnt.Bilateral.Active.Compact.Patch.split_at
+#print axioms LangtonsAnt.Bilateral.Active.Compact.Patch.avoids
+#print axioms LangtonsAnt.Bilateral.Active.Compact.Patch.continuity
+#print axioms LangtonsAnt.Bilateral.Active.Compact.Patch.present
+#print axioms LangtonsAnt.Bilateral.Active.Compact.Patch.breaks
+#print axioms LangtonsAnt.Bilateral.Active.Compact.Patch.smaller
+#print axioms LangtonsAnt.Bilateral.Active.Compact.Patch.fragments_from
+#print axioms LangtonsAnt.Bilateral.Active.Compact.Patch.fragments
+#print axioms LangtonsAnt.Bilateral.Active.Compact.compact
+#print axioms LangtonsAnt.Bilateral.Active.Compact.standard_fragments
+#print axioms LangtonsAnt.Bilateral.Active.Compact.fork
+#print axioms LangtonsAnt.Bilateral.Active.Compact.avoid
