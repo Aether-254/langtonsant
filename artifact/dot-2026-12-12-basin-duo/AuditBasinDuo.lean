@@ -1,0 +1,35 @@
+import BasinDuoReport
+
+#print axioms LangtonsAnt.Basin.Duo.mate_side
+#print axioms LangtonsAnt.Basin.Duo.involution
+#print axioms LangtonsAnt.Basin.Duo.Ends.unique
+#print axioms LangtonsAnt.Basin.Duo.Ends.partner_unique
+#print axioms LangtonsAnt.Basin.Duo.low
+#print axioms LangtonsAnt.Basin.Duo.high
+#print axioms LangtonsAnt.Basin.Duo.ends
+#print axioms LangtonsAnt.Basin.Duo.Ends.nine
+#print axioms LangtonsAnt.Basin.Duo.cut
+#print axioms LangtonsAnt.Basin.Duo.Ends.before
+#print axioms LangtonsAnt.Basin.Duo.Ends.pair
+#print axioms LangtonsAnt.Basin.Duo.Ends.anchor_left
+#print axioms LangtonsAnt.Basin.Duo.Ends.anchor_right
+#print axioms LangtonsAnt.Basin.Duo.Ends.aligned
+#print axioms LangtonsAnt.Basin.Duo.Ends.near
+#print axioms LangtonsAnt.Basin.Duo.Ends.billable
+#print axioms LangtonsAnt.Basin.Duo.Selected.symm
+#print axioms LangtonsAnt.Basin.Duo.Selected.unique
+#print axioms LangtonsAnt.Basin.Duo.Selected.near
+#print axioms LangtonsAnt.Basin.Duo.restore
+#print axioms LangtonsAnt.Basin.Duo.relation
+#print axioms LangtonsAnt.Basin.Duo.fund_mono
+#print axioms LangtonsAnt.Basin.Duo.fund_bounds
+#print axioms LangtonsAnt.Basin.Duo.pay
+#print axioms LangtonsAnt.Basin.Duo.bill
+#print axioms LangtonsAnt.Basin.Duo.bad
+#print axioms LangtonsAnt.Basin.Duo.debit
+#print axioms LangtonsAnt.Basin.Duo.slope
+#print axioms LangtonsAnt.Basin.Duo.signed
+#print axioms LangtonsAnt.Basin.Duo.full
+#print axioms LangtonsAnt.Basin.Duo.bound
+#print axioms LangtonsAnt.Basin.Duo.first_fan
+#print axioms LangtonsAnt.Basin.Duo.density

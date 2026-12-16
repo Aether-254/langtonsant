@@ -1,0 +1,6 @@
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.Check.east_clean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.Check.clean_index' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
