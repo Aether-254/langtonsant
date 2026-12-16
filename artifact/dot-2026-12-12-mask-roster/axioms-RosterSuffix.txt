@@ -1,0 +1,14 @@
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.Check.Minimal.unique' does not depend on any axioms
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.Check.minimal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.Check.Aligned.echo' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.Check.Aligned.travel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.Check.Aligned.minimal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.Check.Aligned.start' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

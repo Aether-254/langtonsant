@@ -1,0 +1,9 @@
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.Check.pool_sound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.Check.pool_least' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.Check.pool_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
