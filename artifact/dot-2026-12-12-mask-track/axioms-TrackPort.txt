@@ -1,0 +1,8 @@
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.Check.Track.of_rail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.Check.Track.of_copy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.Check.Track.Link.anchor' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.Check.Track.Link.starts' depends on axioms: [propext, Quot.sound]
