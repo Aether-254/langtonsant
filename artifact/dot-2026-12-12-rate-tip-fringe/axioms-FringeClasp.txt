@@ -1,0 +1,8 @@
+'LangtonsAnt.FinitePassage.Pulse.Corner.Tip.Fringe.key_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Corner.Tip.Fringe.same_image' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Corner.Tip.Fringe.Mirror.clasp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Corner.Tip.Fringe.clasp' depends on axioms: [propext, Classical.choice, Quot.sound]

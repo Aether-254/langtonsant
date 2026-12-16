@@ -1,0 +1,11 @@
+'LangtonsAnt.FinitePassage.Pulse.Corner.Tip.Fringe.expand_bound' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Corner.Tip.Fringe.code_bound' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Corner.Tip.Fringe.pixel_read' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Corner.Tip.Fringe.exact_inside' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Corner.Tip.Fringe.exact_query' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

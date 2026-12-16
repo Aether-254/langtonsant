@@ -1,0 +1,4 @@
+'LangtonsAnt.FinitePassage.Pulse.Corner.Tip.Fringe.east_south' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Corner.Tip.Fringe.broad' depends on axioms: [propext, Classical.choice, Quot.sound]

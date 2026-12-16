@@ -1,0 +1,2 @@
+'LangtonsAnt.FinitePassage.Pulse.Corner.Tip.Fringe.unchanged_queries' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Corner.Tip.Fringe.mirror' depends on axioms: [propext, Classical.choice, Quot.sound]

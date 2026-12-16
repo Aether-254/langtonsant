@@ -1,0 +1,6 @@
+'LangtonsAnt.FinitePassage.Pulse.Corner.Tip.Fringe.join' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Corner.Tip.Fringe.shifted' depends on axioms: [propext]
+'LangtonsAnt.FinitePassage.Pulse.Corner.Tip.Fringe.keep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Corner.Tip.Fringe.perpetual_trail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
