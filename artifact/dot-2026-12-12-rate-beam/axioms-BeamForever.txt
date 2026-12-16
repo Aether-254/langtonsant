@@ -1,0 +1,5 @@
+'LangtonsAnt.FinitePassage.Pulse.Beam.leading' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.next_mark' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Spokes.all_east' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Spokes.all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.spokes_iff' depends on axioms: [propext, Classical.choice, Quot.sound]

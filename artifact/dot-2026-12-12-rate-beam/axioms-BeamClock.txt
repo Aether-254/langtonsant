@@ -1,0 +1,4 @@
+'LangtonsAnt.FinitePassage.Pulse.Beam.word_lt' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.same_of_word' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.duplicate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Posts.pump' depends on axioms: [propext, Classical.choice, Quot.sound]

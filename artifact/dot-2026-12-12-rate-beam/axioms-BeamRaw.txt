@@ -1,0 +1,5 @@
+'LangtonsAnt.FinitePassage.Pulse.Beam.name_yaw' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Produced.unyaw' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Spokes.east' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Spokes.collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Spokes.force' depends on axioms: [propext, Classical.choice, Quot.sound]

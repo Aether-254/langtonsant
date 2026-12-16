@@ -1,0 +1,5 @@
+'LangtonsAnt.FinitePassage.Pulse.Beam.Guide.pose' depends on axioms: [propext]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Guide.color' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Guide.next' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Guide.lift' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Guide.pump' depends on axioms: [propext, Quot.sound]
