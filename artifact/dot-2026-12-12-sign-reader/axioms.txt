@@ -1,0 +1,70 @@
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Runway.Reader.every_iff' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Runway.Reader.forbidden_iff' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Runway.Reader.negated' depends on axioms: [propext]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Runway.Reader.test_iff' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Runway.Reader.transfer' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Runway.Reader.test_eq' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Runway.Reader.relay_trial' depends on axioms: [propext]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Runway.Reader.Relays.same' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Runway.Reader.seed_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Runway.Reader.row_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Runway.Reader.trial_eq' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Runway.Reader.row_eq' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Runway.Reader.equation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Runway.Reader.parity_change' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Runway.Reader.changes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Runway.Reader.launched' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Runway.Reader.bump_correct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Runway.Reader.same' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Runway.Reader.nextRow_correct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Runway.Reader.built' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Runway.Reader.answer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Runway.Reader.launch_eq' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Runway.Reader.next_eq' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Runway.Reader.locality' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Runway.Reader.known' does not depend on any axioms
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Runway.Reader.clipped' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Runway.Reader.shifted_points' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Runway.Reader.shifted_size' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Runway.Reader.reel_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Runway.Reader.localSize_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Runway.Reader.keeps_up' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Runway.Reader.standard' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
