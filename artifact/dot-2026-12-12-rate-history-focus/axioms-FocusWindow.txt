@@ -1,0 +1,9 @@
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Wheel.Focus.slide_mem' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Wheel.Focus.undo' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Wheel.Focus.slide_inj' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Wheel.Focus.window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Wheel.Focus.standard_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,9 @@
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Wheel.Focus.Two.ne' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Wheel.Focus.Two.parity' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Wheel.Focus.Twin.same_parity' depends on axioms: [propext,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Wheel.Focus.Twin.visible' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Wheel.Focus.Twin.partner' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Wheel.Focus.seen_partner' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Wheel.Focus.partner_unique' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Wheel.Focus.twin_unique' depends on axioms: [propext, Quot.sound]

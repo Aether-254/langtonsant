@@ -1,0 +1,8 @@
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Wheel.Focus.decode_none' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Wheel.Focus.wrong_length' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Wheel.Focus.decode_some' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Wheel.Focus.decode_standard' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
