@@ -1,0 +1,4 @@
+'LangtonsAnt.FinitePassage.Span.History.Fit.finite_pressure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.Fit.Spent.zeroes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.Fit.Spent.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.Fit.Spent.fixed' depends on axioms: [propext, Classical.choice, Quot.sound]

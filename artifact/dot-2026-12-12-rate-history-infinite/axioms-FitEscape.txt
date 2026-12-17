@@ -1,0 +1,4 @@
+'LangtonsAnt.FinitePassage.Span.History.Fit.restrict' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.Fit.runaway' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.Fit.zeroes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.Fit.zeroes_finite' depends on axioms: [propext, Classical.choice, Quot.sound]

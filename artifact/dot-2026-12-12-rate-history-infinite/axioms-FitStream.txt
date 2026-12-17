@@ -1,0 +1,4 @@
+'LangtonsAnt.FinitePassage.Span.History.Fit.ask_mem' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.Fit.AllAt.restrict' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.Fit.Global.local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.Fit.local_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
