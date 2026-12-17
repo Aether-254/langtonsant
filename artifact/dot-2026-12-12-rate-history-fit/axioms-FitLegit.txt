@@ -1,0 +1,6 @@
+'LangtonsAnt.FinitePassage.Span.History.Fit.head_clamp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.Fit.clamp_meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.Fit.legitimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.Fit.tightest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.Fit.check_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.Fit.check_false' depends on axioms: [propext, Classical.choice, Quot.sound]

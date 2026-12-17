@@ -1,0 +1,5 @@
+'LangtonsAnt.FinitePassage.Span.History.Fit.mark' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.Fit.keep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.Fit.erase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.Fit.untouched' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.Fit.ordered' depends on axioms: [propext, Classical.choice, Quot.sound]

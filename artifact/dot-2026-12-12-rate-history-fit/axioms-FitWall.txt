@@ -1,0 +1,4 @@
+'LangtonsAnt.FinitePassage.Span.History.Fit.covers_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.Fit.wall_hull' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.Fit.contains' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.Fit.paid' depends on axioms: [propext, Classical.choice, Quot.sound]

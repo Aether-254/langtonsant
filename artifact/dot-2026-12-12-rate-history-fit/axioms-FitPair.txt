@@ -1,0 +1,3 @@
+'LangtonsAnt.FinitePassage.Span.History.Fit.peak_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.Fit.pad_mark' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.Fit.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
