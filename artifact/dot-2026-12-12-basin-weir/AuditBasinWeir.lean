@@ -1,0 +1,34 @@
+import BasinWeirReport
+
+#print axioms LangtonsAnt.Basin.Weir.sort
+#print axioms LangtonsAnt.Basin.Weir.cover
+#print axioms LangtonsAnt.Basin.Weir.stripe
+#print axioms LangtonsAnt.Basin.Weir.route
+#print axioms LangtonsAnt.Basin.Weir.clear_turn
+#print axioms LangtonsAnt.Basin.Weir.force
+#print axioms LangtonsAnt.Basin.Weir.spill
+#print axioms LangtonsAnt.Basin.Weir.tie
+#print axioms LangtonsAnt.Basin.Weir.tie_left
+#print axioms LangtonsAnt.Basin.Weir.tie_right
+#print axioms LangtonsAnt.Basin.Weir.return_loop
+#print axioms LangtonsAnt.Basin.Weir.legs
+#print axioms LangtonsAnt.Basin.Weir.holds
+#print axioms LangtonsAnt.Basin.Weir.south_push
+#print axioms LangtonsAnt.Basin.Weir.west_push
+#print axioms LangtonsAnt.Basin.Weir.adjacent
+#print axioms LangtonsAnt.Basin.Weir.pressure
+#print axioms LangtonsAnt.Basin.Weir.spread
+#print axioms LangtonsAnt.Basin.Weir.add_three
+#print axioms LangtonsAnt.Basin.Weir.triple_cost
+#print axioms LangtonsAnt.Basin.Weir.two_cost
+#print axioms LangtonsAnt.Basin.Weir.baseline
+#print axioms LangtonsAnt.Basin.Weir.bonus
+#print axioms LangtonsAnt.Basin.Weir.block
+#print axioms LangtonsAnt.Basin.Weir.glue
+#print axioms LangtonsAnt.Basin.Weir.group
+#print axioms LangtonsAnt.Basin.Weir.group_all
+#print axioms LangtonsAnt.Basin.Weir.high
+#print axioms LangtonsAnt.Basin.Weir.halo
+#print axioms LangtonsAnt.Basin.Weir.price
+#print axioms LangtonsAnt.Basin.Weir.span
+#print axioms LangtonsAnt.Basin.Weir.window
