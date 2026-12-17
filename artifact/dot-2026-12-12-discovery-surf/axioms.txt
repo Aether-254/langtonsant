@@ -1,0 +1,8 @@
+'LangtonsAnt.Oblique.Clock.Snow.Ratchet.Surf.largest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Ratchet.Surf.room' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Ratchet.Surf.rise' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Ratchet.Surf.all_scales' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Ratchet.Surf.best' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Ratchet.Surf.Wins.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Ratchet.Surf.Wins.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Ratchet.Surf.square_root' depends on axioms: [propext, Classical.choice, Quot.sound]
