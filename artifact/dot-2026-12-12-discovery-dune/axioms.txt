@@ -1,0 +1,27 @@
+'LangtonsAnt.Oblique.Clock.Snow.Ratchet.Ladder.Price.Dune.half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Ratchet.Ladder.Price.Dune.bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Ratchet.Ladder.Price.Dune.violation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Ratchet.Ladder.Price.Dune.finite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Ratchet.Ladder.Price.Dune.peak_spec' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Ratchet.Ladder.Price.Dune.range' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Ratchet.Ladder.Price.Dune.greatest' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Ratchet.Ladder.Price.Dune.lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Ratchet.Ladder.Price.Dune.optimal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Ratchet.Ladder.Price.Dune.attainment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Ratchet.Ladder.Price.Dune.counterexample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
