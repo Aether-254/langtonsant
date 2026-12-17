@@ -1,0 +1,6 @@
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.even' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Cycle.slice_period' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Mixed.slice_nonempty' depends on axioms: [propext]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.slice_single' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Suffix.slice_project' depends on axioms: [propext]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.hidden' depends on axioms: [propext, Classical.choice, Quot.sound]
