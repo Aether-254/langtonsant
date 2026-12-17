@@ -9,6 +9,12 @@ at each budget and horizon. All coefficients and budgets below are natural.
 
 ## Start with the quantity you want
 
+**Exact pointwise algorithms.** [Quay](./dot-2026-12-12-discovery-quay/README.md)
+computes `V(B,N)` with `maxVolume B N` and `H(B,R)` with `maxTime B R`
+for all natural inputs. `result B N N` and `result B R (Beacon.upper B R)`
+give the respective attaining seeds. The finite search may be expensive;
+the formulas and brackets below do not require running it.
+
 1. **A uniform price** `qV ≤ pN + aB + C`. Assume `3q ≤ 5p`.
    [Weave](./dot-2026-12-12-discovery-weave/README.md) (`exists_iff`)
    decides whether *some* C works. For `q ≤ p`, zero works. For `q > p`:
