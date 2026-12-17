@@ -1,0 +1,27 @@
+'LangtonsAnt.Foreland.Mooring.convex_step' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Foreland.Mooring.rise' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Foreland.Mooring.strict_join' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Foreland.Mooring.bounded_join' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Foreland.Mooring.join_examples' does not depend on any axioms
+'LangtonsAnt.Foreland.Mooring.blend_one' does not depend on any axioms
+'LangtonsAnt.Foreland.Mooring.blend_step' does not depend on any axioms
+'LangtonsAnt.Foreland.Mooring.shift_clear' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Foreland.Mooring.inactive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Foreland.Mooring.leading' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Foreland.Mooring.Trade.ident' does not depend on any axioms
+'LangtonsAnt.Foreland.Mooring.Trade.compose' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Foreland.Mooring.Trade.cons' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Foreland.Mooring.Trade.fold' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Foreland.Mooring.Trade.best' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Foreland.Mooring.Chain.trade' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Foreland.Mooring.Chain.optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Foreland.Mooring.Chain.loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Foreland.Mooring.unique_best' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Foreland.Mooring.Chain.below' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Foreland.Mooring.Chain.passes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Foreland.Mooring.Chain.active_knots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Foreland.Mooring.extra_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Foreland.Mooring.Chain.extra_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Foreland.Mooring.Chain.penalty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Foreland.Mooring.Chain.best_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Foreland.Mooring.Chain.canonical_iff' depends on axioms: [propext, Classical.choice, Quot.sound]

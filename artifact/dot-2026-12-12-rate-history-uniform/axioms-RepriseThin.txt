@@ -1,0 +1,13 @@
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Reprise.thin_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Reprise.physical_of_thick' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Reprise.transient_or_thin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Reprise.recurrent_or_thin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Reprise.Dense.not_thin' depends on axioms: [propext, Quot.sound]
