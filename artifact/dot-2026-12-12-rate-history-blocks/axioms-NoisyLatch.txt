@@ -1,0 +1,6 @@
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Noisy.latched' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Noisy.stable_reads' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

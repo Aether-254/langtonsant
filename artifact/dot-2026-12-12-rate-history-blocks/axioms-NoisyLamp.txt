@@ -1,0 +1,6 @@
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Noisy.lit_iff' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Noisy.lit_mono' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Noisy.tick_mono' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Noisy.rank_mono' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Noisy.rank_bound' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Noisy.same_lamp' depends on axioms: [propext, Quot.sound]

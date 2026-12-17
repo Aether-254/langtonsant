@@ -1,0 +1,10 @@
+350 generated modules: 117 support + 233 graph; 9940 consumed literals
+201 row sections, 102223 consecutive blocks; rows [0, 6542233)
+338 standard-axiom reports; marker hashes and internal dependency hashes match
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+graph epoch af64ed8577400ab06d8bc48b03a4e8c7d2ebe19bd2bb1f4873c9f6243c259a22
+support epoch f077d0eb7a263c86bbde88610192620caf7d6c8b0fb0fb095ba441725abe81ed
+audit-list SHA-256: 85084505119d10a387f066f3f31565079a0b95476b8e04e1d3f6162ee883e068
+'LangtonsAnt.Fourteen.Table.Witness.all_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Fourteen.Table.Witness.control32' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Fourteen.Table.Witness.control43' depends on axioms: [propext, Classical.choice, Quot.sound]
