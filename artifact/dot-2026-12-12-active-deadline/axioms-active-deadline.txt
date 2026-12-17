@@ -1,0 +1,21 @@
+'LangtonsAnt.Bilateral.Active.Deadline.spent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Bilateral.Active.Deadline.earlier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Bilateral.Active.Deadline.later' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Bilateral.Active.Deadline.enlarge_cap' does not depend on any axioms
+'LangtonsAnt.Bilateral.Active.Deadline.Accord.extend' does not depend on any axioms
+'LangtonsAnt.Bilateral.Active.Deadline.Family.extend' does not depend on any axioms
+'LangtonsAnt.Bilateral.Active.Deadline.join' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Bilateral.Active.Deadline.tree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Bilateral.Active.Deadline.uniform_tree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Bilateral.Active.Deadline.match_crop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Bilateral.Active.Deadline.assemble' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Bilateral.Active.Deadline.many' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Bilateral.Active.Deadline.empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Bilateral.Active.Deadline.common' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Bilateral.Active.Deadline.Profile.prefix_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Bilateral.Active.Deadline.Profile.lag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Bilateral.Active.Deadline.Profile.exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Bilateral.Active.Deadline.Common.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Bilateral.Active.Deadline.finite_shadow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Bilateral.Active.Deadline.Profile.sample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Bilateral.Active.Deadline.Common.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
