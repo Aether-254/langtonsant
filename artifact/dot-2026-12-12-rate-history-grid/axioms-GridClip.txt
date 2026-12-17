@@ -1,0 +1,5 @@
+'LangtonsAnt.FinitePassage.Span.History.Grid.clipped' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.Grid.fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.Grid.split' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.Grid.lower' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.Grid.upper' depends on axioms: [propext, Quot.sound]

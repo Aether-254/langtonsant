@@ -1,0 +1,5 @@
+'LangtonsAnt.FinitePassage.Span.History.Grid.split_gap' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.Grid.effective_panel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.Grid.Panel.covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.Grid.Panel.canonical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.Grid.defects_eq' depends on axioms: [propext, Classical.choice, Quot.sound]

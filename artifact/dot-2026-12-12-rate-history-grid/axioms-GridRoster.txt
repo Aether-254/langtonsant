@@ -1,0 +1,4 @@
+'LangtonsAnt.FinitePassage.Span.History.Grid.roster_panel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.Grid.roster_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.Grid.roster_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.Grid.roster_length' depends on axioms: [propext, Quot.sound]

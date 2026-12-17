@@ -1,0 +1,6 @@
+'LangtonsAnt.FinitePassage.Span.History.Grid.interval_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.Grid.interval_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.Grid.interval_length' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.Grid.boxes_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.Grid.boxes_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.Grid.boxes_length' depends on axioms: [propext, Quot.sound]

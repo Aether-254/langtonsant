@@ -1,0 +1,4 @@
+'LangtonsAnt.FinitePassage.Span.History.Grid.image' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.Grid.cart_length' depends on axioms: [propext]
+'LangtonsAnt.FinitePassage.Span.History.Grid.cart_mem' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.Grid.cart_nodup' depends on axioms: [propext, Quot.sound]
