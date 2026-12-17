@@ -1,0 +1,80 @@
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Runway.Double.head' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Runway.Double.diverge' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Runway.Double.rejoin' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Runway.four' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Runway.move_step' depends on axioms: [propext]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Runway.unit' depends on axioms: [propext]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Runway.turns' does not depend on any axioms
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Runway.along' depends on axioms: [propext]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Runway.weight_proj' depends on axioms: [propext]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Runway.separate' depends on axioms: [propext]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Runway.UnitStep.changes' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Runway.UnitStep.parallel' does not depend on any axioms
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Runway.Five.recover' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Runway.UnitStep.line' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Runway.advance' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Runway.line' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Runway.impossible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Runway.permitted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Runway.Opposes.symm' does not depend on any axioms
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Runway.Opposes.other' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Runway.Opposes.turn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Runway.Opposes.move' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Runway.Opposes.no_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Runway.Opposes.no_initial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Runway.compatible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Runway.nearby' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Runway.Even.trim' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Runway.seed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Runway.plain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Runway.relay' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Runway.critical' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Runway.short' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Runway.length' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Runway.linear' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Runway.cap' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Runway.recover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Runway.observe' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Runway.finite_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Runway.finite_bits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Runway.full_box' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
