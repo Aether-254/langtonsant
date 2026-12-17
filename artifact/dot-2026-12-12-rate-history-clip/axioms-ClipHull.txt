@@ -1,0 +1,18 @@
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Clip.hull_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Clip.hull_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Clip.legal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Clip.intersection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Clip.removed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Clip.uniform' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

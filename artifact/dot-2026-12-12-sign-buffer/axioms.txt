@@ -1,0 +1,63 @@
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Runway.Reader.Buffer.size_tab' depends on axioms: [propext]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Runway.Reader.Buffer.get_tab' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Runway.Reader.Buffer.get_push' depends on axioms: [propext,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Runway.Reader.Buffer.get_last' depends on axioms: [propext]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Runway.Reader.Buffer.pass_size' depends on axioms: [propext]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Runway.Reader.Buffer.pass_get' depends on axioms: [propext,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Runway.Reader.Buffer.complement' does not depend on any axioms
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Runway.Reader.Buffer.pick_ok' depends on axioms: [propext,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Runway.Reader.Buffer.render_size' depends on axioms: [propext]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Runway.Reader.Buffer.render_ok' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Runway.Reader.Buffer.stage_size' depends on axioms: [propext]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Runway.Reader.Buffer.output_size' depends on axioms: [propext]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Runway.Reader.Buffer.same_input' does not depend on any axioms
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Runway.Reader.Buffer.stage_ok' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Runway.Reader.Buffer.output_ok' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Runway.Reader.Buffer.output_answer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Runway.Reader.Buffer.slots' depends on axioms: [propext]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Runway.Reader.Buffer.col_size' depends on axioms: [propext]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Runway.Reader.Buffer.row_at' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Runway.Reader.Buffer.covered' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Runway.Reader.Buffer.fields_push' depends on axioms: [propext]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Runway.Reader.Buffer.count_fields' depends on axioms: [propext,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Runway.Reader.Buffer.horizon_short' depends on axioms: [propext,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Runway.Reader.Buffer.horizon_first' depends on axioms: [propext,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Runway.Reader.Buffer.horizon_linear' depends on axioms: [propext,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Runway.Reader.Buffer.tape_count' depends on axioms: [propext,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Runway.Reader.Buffer.row_entries' depends on axioms: [propext,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Runway.Reader.Buffer.table_size' depends on axioms: [propext]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Runway.Reader.Buffer.table_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Runway.Reader.Buffer.table_sites' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Runway.Reader.Buffer.local_count' depends on axioms: [propext,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Runway.Reader.Buffer.reader_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Runway.Reader.Buffer.local_sites' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

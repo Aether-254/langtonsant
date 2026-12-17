@@ -1,0 +1,11 @@
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Clip.exchange' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Clip.loss_le' depends on axioms: [propext]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Clip.excess' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Clip.total' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Clip.late' depends on axioms: [propext, Classical.choice, Quot.sound]
