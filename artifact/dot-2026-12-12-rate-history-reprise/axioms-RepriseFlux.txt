@@ -1,0 +1,3 @@
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Reprise.panel_step' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Reprise.turns_step' depends on axioms: [propext]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Reprise.Delay.flux' depends on axioms: [propext, Quot.sound]

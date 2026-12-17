@@ -1,0 +1,14 @@
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Reprise.Delay.lane' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Reprise.Delay.settles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Reprise.drop_limit' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Reprise.tail_member' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Reprise.recurrent_restore' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Reprise.recurrent_cycle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,5 @@
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Reprise.delay' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Reprise.Delay.persist' does not depend on any axioms
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Reprise.Delay.persist_mul' depends on axioms: [propext, Quot.sound]
