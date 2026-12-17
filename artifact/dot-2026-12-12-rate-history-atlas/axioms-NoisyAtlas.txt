@@ -1,0 +1,9 @@
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Noisy.atlas_quote' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Noisy.winner_spec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Noisy.atlas_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

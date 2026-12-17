@@ -1,0 +1,7 @@
+'LangtonsAnt.Oblique.Clock.Snow.Wake.Breeze.loss' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Wake.Breeze.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Wake.Breeze.strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Wake.Breeze.contacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Wake.Breeze.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Wake.Breeze.diagram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Wake.Breeze.cofinal_touch' depends on axioms: [propext, Classical.choice, Quot.sound]

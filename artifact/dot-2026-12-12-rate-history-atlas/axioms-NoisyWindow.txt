@@ -1,0 +1,4 @@
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Noisy.mass_mul' depends on axioms: [propext]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Noisy.allowance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
