@@ -65,10 +65,18 @@ the formulas and brackets below do not require running it.
 
 ## One fixed orbit
 
-[Reserve](./dot-2026-12-12-discovery-reserve/README.md) (`Hail.eventual`)
-bounds later discoveries on every finite-support start:
-`5(V(T+n)−V(T)) ≤ 3n+11` for every sufficiently late T and all n.
-This counts sites new to the *full prefix*. It does not imply translation.
+Let `G = V(T+n)−V(T)` count sites new to the *full prefix*.
+[Breaker](./dot-2026-12-12-discovery-breaker/README.md) proves
+`2G ≤ n+4` for every finite-support start, every sufficiently late T,
+and all n. This improves the earlier [Reserve](./dot-2026-12-12-discovery-reserve/README.md)
+bound and does not imply translation. The offset 4 is optimal uniformly
+over clean windows of varying finite seeds; slope or per-seed sharpness
+is not asserted.
+
+For an arbitrary board and window, let `D` count newly discovered sites
+that were black initially. [Tiller](./dot-2026-12-12-discovery-tiller/README.md)
+proves `2G ≤ n+4D+7`, with sharp offsets 6 if T>0 and 4 if T≥3 and
+the window avoids the first positive-time return to the initial head.
 On arbitrary boards, [Diagram](./dot-2026-12-12-discovery-diagram/README.md)
 (`Floe.all_iff`) gives an exact test for `qW ≤ pN+C`:
 `5q ≤ 8p` and `C ≥ max(0, 4q−4p, 7q−8p, 9q−11p)`.
