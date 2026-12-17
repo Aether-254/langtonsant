@@ -1,0 +1,90 @@
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Price.tail' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Price.Valid.retained' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Price.Valid.lower' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Price.Valid.local' does not depend on any axioms
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Price.waits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Price.local_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Price.Ticket.kept_step' depends on axioms: [propext]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Price.Ticket.cost_step' depends on axioms: [propext]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Price.best_new' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Price.best_old' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Price.picked' depends on axioms: [propext]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Price.cheapest' does not depend on any axioms
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Price.update' depends on axioms: [propext]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Price.posted' depends on axioms: [propext]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Price.chosen' depends on axioms: [propext]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Price.boundary' depends on axioms: [propext]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Price.advance' depends on axioms: [propext]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Price.Reaches.later' does not depend on any axioms
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Price.save' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Price.proposed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Price.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Price.route' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Price.blank' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Price.unchanged' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Price.previous' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Price.untouched' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Price.revisited' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Price.first' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Price.best_cost' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Price.next_bill' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Price.new_bill' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Price.valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Price.least' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Price.greatest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Price.attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Price.zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Price.duality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Price.close_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Price.lower_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Price.wider' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Price.trivial_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Price.empty_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Price.Ticket.shift_kept' depends on axioms: [propext]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Price.Ticket.shift_cost' depends on axioms: [propext]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Price.Ticket.shift_step' does not depend on any axioms
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Price.Ticket.shift_best' depends on axioms: [propext]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Price.Ticket.shift_zero' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Price.Pattern.next' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Price.Pattern.ticket_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Price.Pattern.bill_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Price.causal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Price.reset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Price.ordered_pattern' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Price.ordered_books' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Price.Books.zeros' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Price.Zeros.ordered' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Price.horizon' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Price.stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Price.fixed_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Price.light_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Price.slow_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Price.burst_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Price.burst_dual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Price.low' depends on axioms: [propext, Classical.choice, Quot.sound]
