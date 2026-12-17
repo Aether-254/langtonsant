@@ -1,0 +1,13 @@
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Locked.project' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Limit.anchor_project' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.LateProjection.change' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.zero_project' does not depend on any axioms
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Limit.project' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

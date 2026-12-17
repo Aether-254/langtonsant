@@ -1,0 +1,6 @@
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Reads.advance' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Locked.pass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Cycle.reduce' depends on axioms: [propext]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Visible.reduce' depends on axioms: [propext, Quot.sound]

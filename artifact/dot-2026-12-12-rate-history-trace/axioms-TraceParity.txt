@@ -1,0 +1,4 @@
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.axis' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Visible.early' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.mixed_of_pair' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Cycle.odd' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,4 @@
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Suffix.limit' does not depend on any axioms
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Projection.full' depends on axioms: [propext]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.mixed_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.odd_iff' depends on axioms: [propext, Classical.choice, Quot.sound]

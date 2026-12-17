@@ -1,0 +1,10 @@
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Cycle.mul' depends on axioms: [propext]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Cycle.lift' depends on axioms: [propext]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Reads.clamp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Beyond.limit' does not depend on any axioms
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Beyond.legal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Legal.limit' does not depend on any axioms
