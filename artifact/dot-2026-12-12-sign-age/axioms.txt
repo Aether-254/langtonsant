@@ -1,0 +1,25 @@
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Age.join' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Age.push_back' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Age.usable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Age.blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Age.fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Age.ends_at' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Age.fresh' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Age.in_block' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Age.FrequentOld.dense' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Age.Dense.found' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Age.Dense.infinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Age.FrequentOld.infinite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Age.finite_probe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Age.rate_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Age.FrequentOld.rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Age.Rate.infinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Age.anchor_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Age.dense_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Age.linear_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Age.bundle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Age.finite_source' depends on axioms: [propext, Classical.choice, Quot.sound]
