@@ -1,0 +1,34 @@
+import BasinLeveeReport
+
+#print axioms LangtonsAnt.Basin.Levee.Order.first
+#print axioms LangtonsAnt.Basin.Levee.directed
+#print axioms LangtonsAnt.Basin.Levee.opposite
+#print axioms LangtonsAnt.Basin.Levee.East.four
+#print axioms LangtonsAnt.Basin.Levee.Westward.four
+#print axioms LangtonsAnt.Basin.Levee.East.claim
+#print axioms LangtonsAnt.Basin.Levee.Westward.claim
+#print axioms LangtonsAnt.Basin.Levee.lit
+#print axioms LangtonsAnt.Basin.Levee.both
+#print axioms LangtonsAnt.Basin.Levee.Claim.partner
+#print axioms LangtonsAnt.Basin.Levee.five
+#print axioms LangtonsAnt.Basin.Levee.Claim.post
+#print axioms LangtonsAnt.Basin.Levee.East.five
+#print axioms LangtonsAnt.Basin.Levee.Westward.five
+#print axioms LangtonsAnt.Basin.Levee.double
+#print axioms LangtonsAnt.Basin.Levee.Claim.outside
+#print axioms LangtonsAnt.Basin.Levee.Claim.listed
+#print axioms LangtonsAnt.Basin.Levee.Claim.before
+#print axioms LangtonsAnt.Basin.Levee.Claim.pass
+#print axioms LangtonsAnt.Basin.Levee.tie_left
+#print axioms LangtonsAnt.Basin.Levee.tie_right
+#print axioms LangtonsAnt.Basin.Levee.range
+#print axioms LangtonsAnt.Basin.Levee.status
+#print axioms LangtonsAnt.Basin.Levee.left_load
+#print axioms LangtonsAnt.Basin.Levee.right_load
+#print axioms LangtonsAnt.Basin.Levee.East.transfer
+#print axioms LangtonsAnt.Basin.Levee.Westward.transfer
+#print axioms LangtonsAnt.Basin.Levee.East.value_eq
+#print axioms LangtonsAnt.Basin.Levee.Westward.value_eq
+#print axioms LangtonsAnt.Basin.Levee.no_rise
+#print axioms LangtonsAnt.Basin.Levee.drop
+#print axioms LangtonsAnt.Basin.Levee.local_charge
