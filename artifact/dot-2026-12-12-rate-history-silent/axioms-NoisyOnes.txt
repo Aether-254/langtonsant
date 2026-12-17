@@ -1,0 +1,10 @@
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Noisy.full_candidate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Noisy.charge_ones' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Noisy.ones_optimizer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Noisy.ones_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

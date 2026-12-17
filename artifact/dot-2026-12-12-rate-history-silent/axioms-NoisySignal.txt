@@ -1,0 +1,16 @@
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Noisy.exact_ones' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Noisy.exact_gain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Noisy.gain_outer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Noisy.gain_budget' does not depend on any axioms
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Noisy.gain_physical' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Noisy.ones_criterion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

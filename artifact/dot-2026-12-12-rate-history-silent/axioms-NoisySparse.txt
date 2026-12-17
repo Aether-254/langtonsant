@@ -1,0 +1,9 @@
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Noisy.tally_anchor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Noisy.all_sparse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Noisy.all_contrast' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

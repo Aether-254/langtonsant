@@ -1,0 +1,10 @@
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Noisy.marks_step' depends on axioms: [propext]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Noisy.marks_ones' depends on axioms: [propext]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Noisy.mismatch_silent' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Noisy.mismatch_ones' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Noisy.contrast' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Noisy.sensitivity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

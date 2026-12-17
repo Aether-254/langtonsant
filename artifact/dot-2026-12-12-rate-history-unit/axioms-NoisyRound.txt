@@ -1,0 +1,7 @@
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Noisy.mismatch_mono' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Noisy.price_mono' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Noisy.round_up' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Noisy.trim' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Noisy.expand' depends on axioms: [propext]
