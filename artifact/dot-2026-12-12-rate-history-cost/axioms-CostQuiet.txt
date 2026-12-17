@@ -1,0 +1,15 @@
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Cost.Fixed.affordable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Cost.quiet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Cost.zero_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Cost.affordable_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Cost.fixed_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

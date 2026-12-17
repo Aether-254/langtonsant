@@ -1,0 +1,5 @@
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Cost.OuterRate.relax' does not depend on any axioms
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Cost.lag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Cost.lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

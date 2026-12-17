@@ -1,0 +1,12 @@
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Cost.necessary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Cost.sufficient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Cost.sharp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Cost.sharp_outer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

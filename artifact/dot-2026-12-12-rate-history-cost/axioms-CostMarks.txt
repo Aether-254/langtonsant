@@ -1,0 +1,9 @@
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Cost.marks_le' depends on axioms: [propext]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Cost.marks_add' depends on axioms: [propext]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Cost.marks_mul' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Cost.tally_events' does not depend on any axioms
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Cost.tally_add' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Cost.tally_reads' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Cost.matched' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
