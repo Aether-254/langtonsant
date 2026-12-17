@@ -1,0 +1,15 @@
+'LangtonsAnt.Oblique.Clock.Snow.Ratchet.Sounding.balance' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Ratchet.Sounding.bare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Ratchet.Sounding.rounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Ratchet.Sounding.short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Ratchet.Sounding.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Ratchet.Sounding.inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Ratchet.Sounding.absorb' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Ratchet.Sounding.paid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Ratchet.Sounding.obstruction_marks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Ratchet.Sounding.obstruction_gap' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Ratchet.Sounding.edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Ratchet.Sounding.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Ratchet.Sounding.threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
