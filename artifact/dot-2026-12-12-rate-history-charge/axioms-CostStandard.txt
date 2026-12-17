@@ -1,0 +1,9 @@
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Cost.standard_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Cost.standard_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Cost.standard_rate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

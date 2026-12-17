@@ -1,0 +1,12 @@
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Cost.standard_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Cost.full_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Cost.silent_fee' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Cost.fee_family' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
