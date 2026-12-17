@@ -1,0 +1,33 @@
+'LangtonsAnt.Oblique.Clock.Snow.Ratchet.Ladder.Price.Spill.reserve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Ratchet.Ladder.Price.Spill.edge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Ratchet.Ladder.Price.Spill.gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Ratchet.Ladder.Price.Spill.dominates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Ratchet.Ladder.Price.Spill.ties' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Ratchet.Ladder.Price.Spill.outside_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Ratchet.Ladder.Price.Spill.one_contact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Ratchet.Ladder.Price.Spill.no_extra' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Ratchet.Ladder.Price.Spill.zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Ratchet.Ladder.Price.Spill.intercept' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Ratchet.Ladder.Price.Spill.least' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
