@@ -1,0 +1,5 @@
+'LangtonsAnt.FinitePassage.Span.History.Covers.trans' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.Covers.legit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.expands' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.growing' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.rewatch' depends on axioms: [propext, Quot.sound]

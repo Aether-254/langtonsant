@@ -1,0 +1,2 @@
+'LangtonsAnt.FinitePassage.Span.History.remote' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.crossing' depends on axioms: [propext, Classical.choice, Quot.sound]

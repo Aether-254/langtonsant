@@ -1,0 +1,6 @@
+'LangtonsAnt.FinitePassage.Span.History.Covers.hulls' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.intact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.caught' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.Shift.covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.Shift.cost' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.choose_wall' depends on axioms: [propext, Classical.choice, Quot.sound]

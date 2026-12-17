@@ -1,0 +1,4 @@
+'LangtonsAnt.FinitePassage.Span.History.gap_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.coalesce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.through' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
