@@ -1,0 +1,5 @@
+'LangtonsAnt.Foreland.Verified.eastern' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Foreland.Verified.signed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Foreland.Verified.nearest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Foreland.Verified.active' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Foreland.Verified.lifted' depends on axioms: [propext, Classical.choice, Quot.sound]
