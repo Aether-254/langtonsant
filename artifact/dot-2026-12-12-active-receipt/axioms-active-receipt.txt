@@ -1,0 +1,15 @@
+'LangtonsAnt.Bilateral.Active.Receipt.paired' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Bilateral.Active.Receipt.transfer' depends on axioms: [propext]
+'LangtonsAnt.Bilateral.Active.Receipt.Paired.up' depends on axioms: [propext]
+'LangtonsAnt.Bilateral.Active.Receipt.mapped' does not depend on any axioms
+'LangtonsAnt.Bilateral.Active.Receipt.Paired.weaken' does not depend on any axioms
+'LangtonsAnt.Bilateral.Active.Receipt.Paired.true_hits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Bilateral.Active.Receipt.Keeps.trans' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Bilateral.Active.Receipt.split_at' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Bilateral.Active.Receipt.Paired.cut' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Bilateral.Active.Receipt.Paired.reduce' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Bilateral.Active.Receipt.Paired.local_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Bilateral.Active.Receipt.Paired.affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Bilateral.Active.Receipt.Paired.rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Bilateral.Active.Receipt.best_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Bilateral.Active.Receipt.probes' depends on axioms: [propext, Classical.choice, Quot.sound]

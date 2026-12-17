@@ -1,0 +1,12 @@
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Noisy.choose_spec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Noisy.best_spec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Noisy.best_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Noisy.best_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
