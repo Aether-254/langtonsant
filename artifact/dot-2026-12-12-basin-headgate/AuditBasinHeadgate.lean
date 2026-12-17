@@ -1,0 +1,30 @@
+import BasinHeadgateReport
+
+#print axioms LangtonsAnt.Basin.Headgate.internal
+#print axioms LangtonsAnt.Basin.Headgate.reach
+#print axioms LangtonsAnt.Basin.Headgate.feed
+#print axioms LangtonsAnt.Basin.Headgate.exit
+#print axioms LangtonsAnt.Basin.Headgate.demand
+#print axioms LangtonsAnt.Basin.Headgate.outer
+#print axioms LangtonsAnt.Basin.Headgate.middle
+#print axioms LangtonsAnt.Basin.Headgate.three
+#print axioms LangtonsAnt.Basin.Headgate.east
+#print axioms LangtonsAnt.Basin.Headgate.west
+#print axioms LangtonsAnt.Basin.Headgate.overload
+#print axioms LangtonsAnt.Basin.Headgate.free
+#print axioms LangtonsAnt.Basin.Headgate.one
+#print axioms LangtonsAnt.Basin.Headgate.every
+#print axioms LangtonsAnt.Basin.Headgate.white
+#print axioms LangtonsAnt.Basin.Headgate.packed
+#print axioms LangtonsAnt.Basin.Headgate.merge
+#print axioms LangtonsAnt.Basin.Headgate.two
+#print axioms LangtonsAnt.Basin.Headgate.quota
+#print axioms LangtonsAnt.Basin.Headgate.options
+#print axioms LangtonsAnt.Basin.Headgate.bill
+#print axioms LangtonsAnt.Basin.Headgate.restrictions
+#print axioms LangtonsAnt.Basin.Headgate.line
+#print axioms LangtonsAnt.Basin.Headgate.right
+#print axioms LangtonsAnt.Basin.Headgate.left
+#print axioms LangtonsAnt.Basin.Headgate.fourth
+#print axioms LangtonsAnt.Basin.Headgate.bounty
+#print axioms LangtonsAnt.Basin.Headgate.price
