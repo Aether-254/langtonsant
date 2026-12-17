@@ -1,0 +1,8 @@
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Reprise.Locality.meter_mono' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Reprise.Locality.meter_cap' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Reprise.Locality.exact_interval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Reprise.Locality.unchanged' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

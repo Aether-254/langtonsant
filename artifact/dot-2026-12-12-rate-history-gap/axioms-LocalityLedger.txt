@@ -1,0 +1,6 @@
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Reprise.Locality.stock_step' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Reprise.Locality.stock_cap' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Reprise.Locality.failures_step' depends on axioms: [propext]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Reprise.Locality.collect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

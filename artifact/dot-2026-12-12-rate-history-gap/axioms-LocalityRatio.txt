@@ -1,0 +1,11 @@
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Reprise.Locality.Fault.length' depends on axioms: [propext,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Reprise.Locality.charge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Reprise.Locality.bill' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Reprise.Locality.length_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
