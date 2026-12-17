@@ -77,6 +77,12 @@ For an arbitrary board and window, let `D` count newly discovered sites
 that were black initially. [Tiller](./dot-2026-12-12-discovery-tiller/README.md)
 proves `2G ≤ n+4D+7`, with sharp offsets 6 if T>0 and 4 if T≥3 and
 the window avoids the first positive-time return to the initial head.
+[Strait](./dot-2026-12-12-discovery-strait/README.md) gives the exact test
+for `qG ≤ pn+aD+C` when `5p ≤ 3q ≤ 6p`: require `6q ≤ 8p+a`
+and, respectively, `10q ≤ 13p+C` (all windows), `9q ≤ 12p+C`
+(positive starts), or `6q ≤ 8p+C` (regular windows, even with any
+fixed lower bound on the start). The prefix test is the same as the
+all-window test.
 On arbitrary boards, [Diagram](./dot-2026-12-12-discovery-diagram/README.md)
 (`Floe.all_iff`) gives an exact test for `qW ≤ pN+C`:
 `5q ≤ 8p` and `C ≥ max(0, 4q−4p, 7q−8p, 9q−11p)`.
