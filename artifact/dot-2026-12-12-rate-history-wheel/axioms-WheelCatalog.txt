@@ -1,0 +1,9 @@
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Wheel.in_names' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Wheel.names_nodup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Wheel.in_catalogue' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Wheel.catalogue_length' depends on axioms: [propext]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Wheel.distinct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,12 @@
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Wheel.actual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Wheel.standard' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Wheel.genuine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Wheel.common_periodic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

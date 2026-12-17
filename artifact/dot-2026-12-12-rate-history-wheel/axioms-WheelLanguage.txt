@@ -1,0 +1,12 @@
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Wheel.language' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Wheel.inherited' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Wheel.orbit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Wheel.physical_period' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
