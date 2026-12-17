@@ -1,0 +1,39 @@
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.square' does not depend on any axioms
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.middle' does not depend on any axioms
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.forced' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.no_adjacent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.no_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.Jump.apart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.pulse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.opposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.somewhere' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.RowsUp.seed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.RowsUp.walk' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.spread' does not depend on any axioms
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.RowsUp.recover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.RowsUp.extend' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.ArrayBits.up' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.RowsUp.array' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.up_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.array' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.reel_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.scan_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.common' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Quota.Slice.Echo.standard' depends on axioms: [propext, Classical.choice, Quot.sound]
