@@ -1,0 +1,4 @@
+'LangtonsAnt.FinitePassage.Span.History.fronts_zero' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.initial' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.charged' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.payment' depends on axioms: [propext, Classical.choice, Quot.sound]

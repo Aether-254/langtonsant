@@ -1,0 +1,5 @@
+'LangtonsAnt.FinitePassage.Span.History.low_step' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.high_step' does not depend on any axioms
+'LangtonsAnt.FinitePassage.Span.History.axis_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.still' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.resting' depends on axioms: [propext, Classical.choice, Quot.sound]

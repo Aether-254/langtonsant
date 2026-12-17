@@ -1,0 +1,7 @@
+'LangtonsAnt.FinitePassage.Span.History.step_count' depends on axioms: [propext]
+'LangtonsAnt.FinitePassage.Span.History.window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.injective' depends on axioms: [propext, Classical.choice, Quot.sound]

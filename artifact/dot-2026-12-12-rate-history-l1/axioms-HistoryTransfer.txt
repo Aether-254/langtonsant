@@ -1,0 +1,4 @@
+'LangtonsAnt.FinitePassage.Span.History.Late.change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.same_origin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.aligned' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.common' depends on axioms: [propext, Classical.choice, Quot.sound]

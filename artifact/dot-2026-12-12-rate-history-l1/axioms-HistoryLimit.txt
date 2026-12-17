@@ -1,0 +1,3 @@
+'LangtonsAnt.FinitePassage.Span.History.settles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.eventually' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.total' depends on axioms: [propext, Classical.choice, Quot.sound]
