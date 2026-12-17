@@ -1,0 +1,3 @@
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.Check.Classification.Rapid.roster' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
