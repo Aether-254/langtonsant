@@ -1,0 +1,12 @@
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.Check.Classification.marker_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.Check.Classification.found' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.Check.Classification.scan_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.Check.Classification.scans' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

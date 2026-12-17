@@ -1,0 +1,21 @@
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.Check.Classification.observed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.Check.Classification.all_words' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.Check.Classification.masks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.Check.Classification.shrink_bad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.Check.Classification.primitive_masks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.Check.Classification.regular' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Pulse.Beam.Masks.Stride.Check.Classification.conjecture' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

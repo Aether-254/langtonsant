@@ -1,0 +1,30 @@
+import ActivePulse
+
+#print axioms LangtonsAnt.Bilateral.Active.Pulse.progress
+#print axioms LangtonsAnt.Bilateral.Active.Pulse.horizon
+#print axioms LangtonsAnt.Bilateral.Active.Pulse.By.later
+#print axioms LangtonsAnt.Bilateral.Active.Pulse.ceiling
+#print axioms LangtonsAnt.Bilateral.Active.Pulse.empty_tape
+#print axioms LangtonsAnt.Bilateral.Active.Pulse.clear_iff
+#print axioms LangtonsAnt.Bilateral.Active.Pulse.concatenated
+#print axioms LangtonsAnt.Bilateral.Active.Pulse.gap
+#print axioms LangtonsAnt.Bilateral.Active.Pulse.apart
+#print axioms LangtonsAnt.Bilateral.Active.Pulse.silent
+#print axioms LangtonsAnt.Bilateral.Active.Pulse.move
+#print axioms LangtonsAnt.Bilateral.Active.Pulse.carry
+#print axioms LangtonsAnt.Bilateral.Active.Pulse.full
+#print axioms LangtonsAnt.Bilateral.Active.Pulse.single
+#print axioms LangtonsAnt.Bilateral.Active.Pulse.empty
+#print axioms LangtonsAnt.Bilateral.Active.Pulse.length
+#print axioms LangtonsAnt.Bilateral.Active.Pulse.branch
+#print axioms LangtonsAnt.Bilateral.Active.Pulse.choose
+#print axioms LangtonsAnt.Bilateral.Active.Pulse.separate
+#print axioms LangtonsAnt.Bilateral.Active.Pulse.span_le
+#print axioms LangtonsAnt.Bilateral.Active.Pulse.few
+#print axioms LangtonsAnt.Bilateral.Active.Pulse.burst
+#print axioms LangtonsAnt.Bilateral.Active.Pulse.paid
+#print axioms LangtonsAnt.Bilateral.Active.Pulse.payment
+#print axioms LangtonsAnt.Bilateral.Active.Pulse.endpoint
+#print axioms LangtonsAnt.Bilateral.Active.Pulse.endpoint_all
+#print axioms LangtonsAnt.Bilateral.Active.Pulse.explicit
+#print axioms LangtonsAnt.Bilateral.Active.Pulse.uniform
