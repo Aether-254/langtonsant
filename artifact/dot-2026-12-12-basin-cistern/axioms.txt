@@ -1,0 +1,11 @@
+'LangtonsAnt.Basin.Cistern.black' does not depend on any axioms
+'LangtonsAnt.Basin.Cistern.next' does not depend on any axioms
+'LangtonsAnt.Basin.Cistern.five' depends on axioms: [propext]
+'LangtonsAnt.Basin.Cistern.frame' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Basin.Cistern.bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Basin.Cistern.clash' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Basin.Cistern.six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Basin.Cistern.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Basin.Cistern.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Basin.Cistern.dimer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Basin.Cistern.physical' depends on axioms: [propext, Classical.choice, Quot.sound]
