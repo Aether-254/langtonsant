@@ -1,0 +1,13 @@
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Reprise.Everywhere.common' does not depend on any axioms
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Reprise.vanishing_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Reprise.marked_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Reprise.common_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Reprise.physical_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
