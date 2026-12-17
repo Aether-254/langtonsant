@@ -1,0 +1,8 @@
+'LangtonsAnt.FinitePassage.Span.History.Grid.has_head' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.Grid.started' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.Grid.same_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.Grid.same_clip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.Grid.started_isometry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.Grid.unrestricted' depends on axioms: [propext, Classical.choice, Quot.sound]

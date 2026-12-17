@@ -1,0 +1,53 @@
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Skip.skip_nil' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Skip.pay_cons' depends on axioms: [propext]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Skip.pay_append' depends on axioms: [propext]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Skip.Pack.widen' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Skip.Pack.relax' does not depend on any axioms
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Skip.Pack.prepend' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Skip.Pack.append' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Skip.Pack.tail' does not depend on any axioms
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Skip.Pack.capacity' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Skip.Pack.full' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Skip.Pack.count' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Skip.ready' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Skip.advance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Skip.Ready.first' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Skip.Ready.cover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Skip.start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Skip.waiting' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Skip.avoid_cons' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Skip.charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Skip.squeeze' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Skip.heavy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Skip.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Skip.all_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Skip.slot_length' depends on axioms: [propext]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Skip.slot_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Skip.Pack.indices' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Skip.Pack.sorted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Skip.Pack.nodup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Skip.Avoids.omitted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Skip.Flood.certified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Skip.optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Skip.Covers.ticketed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Skip.supplied' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Skip.divergent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Skip.standard_or' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

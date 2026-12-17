@@ -1,0 +1,5 @@
+'LangtonsAnt.FinitePassage.Span.History.Grid.Least.isometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.Grid.Least.roster' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.Grid.least_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.Grid.catalogue_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.Grid.catalogue_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'LangtonsAnt.FinitePassage.Span.History.Grid.covers_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.Grid.covers_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.Grid.covers_hull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.Grid.covers_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.Grid.covers_inkBase' depends on axioms: [propext, Classical.choice, Quot.sound]
