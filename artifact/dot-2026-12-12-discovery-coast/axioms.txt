@@ -1,0 +1,24 @@
+'LangtonsAnt.Oblique.Clock.Snow.Ratchet.Ladder.Price.short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Ratchet.Ladder.Price.long' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Ratchet.Ladder.Price.ray' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Ratchet.Ladder.Price.boundary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Ratchet.Ladder.Price.necessary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Ratchet.Ladder.Price.bill' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Ratchet.Ladder.Price.absorb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Ratchet.Ladder.Price.interior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Ratchet.Ladder.Price.transfer' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Ratchet.Ladder.Price.discount' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Ratchet.Ladder.Price.outer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Ratchet.Ladder.Price.sufficient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Ratchet.Ladder.Price.criterion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.Oblique.Clock.Snow.Ratchet.Ladder.Price.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]

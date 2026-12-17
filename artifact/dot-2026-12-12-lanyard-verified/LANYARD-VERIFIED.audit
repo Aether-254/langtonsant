@@ -1,0 +1,4 @@
+'LangtonsAnt.Pigment.Lanyard.paid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Pigment.Lanyard.ledger' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Pigment.Lanyard.tiles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Pigment.Lanyard.burst' depends on axioms: [propext, Classical.choice, Quot.sound]
