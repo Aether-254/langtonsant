@@ -1,0 +1,53 @@
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Stitched.append' does not depend on any axioms
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Trace.append' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.jump' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.size' depends on axioms: [propext]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.stamps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.straight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Trace.splice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Trace.splice_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Trace.skipped' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.between' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.back' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.rest' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.pack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.late' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Light.weaken' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Light.prepend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.slow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Stitched.control' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Trace.control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Trace.near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Slow.from' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Slow.fan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Slow.rise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.attained' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.current' depends on axioms: [propext]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Trace.distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Slow.calm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Escapes.peaks' depends on axioms: [propext]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Peaks.escapes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Peaks.not_slow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.translates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.motion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.burst_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Burst.supplied' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.Burst.translated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.standard_motion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.standard_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Route.peaks_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
