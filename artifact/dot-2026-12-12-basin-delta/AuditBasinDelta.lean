@@ -1,0 +1,32 @@
+import BasinDeltaReport
+
+#print axioms LangtonsAnt.Basin.Delta.mem
+#print axioms LangtonsAnt.Basin.Delta.low
+#print axioms LangtonsAnt.Basin.Delta.March.shift
+#print axioms LangtonsAnt.Basin.Delta.split
+#print axioms LangtonsAnt.Basin.Delta.March.floor
+#print axioms LangtonsAnt.Basin.Delta.March.copies
+#print axioms LangtonsAnt.Basin.Delta.distance
+#print axioms LangtonsAnt.Basin.Delta.March.limits
+#print axioms LangtonsAnt.Basin.Delta.width
+#print axioms LangtonsAnt.Basin.Delta.offset
+#print axioms LangtonsAnt.Basin.Delta.March.fit
+#print axioms LangtonsAnt.Basin.Delta.March.times
+#print axioms LangtonsAnt.Basin.Delta.March.fence
+#print axioms LangtonsAnt.Basin.Delta.March.card
+#print axioms LangtonsAnt.Basin.Delta.touch
+#print axioms LangtonsAnt.Basin.Delta.missing
+#print axioms LangtonsAnt.Basin.Delta.unique
+#print axioms LangtonsAnt.Basin.Delta.March.selected
+#print axioms LangtonsAnt.Basin.Delta.March.slab
+#print axioms LangtonsAnt.Basin.Delta.uniform
+#print axioms LangtonsAnt.Basin.Delta.remove
+#print axioms LangtonsAnt.Basin.Delta.March.rate
+#print axioms LangtonsAnt.Basin.Delta.onward
+#print axioms LangtonsAnt.Basin.Delta.March.turned
+#print axioms LangtonsAnt.Basin.Delta.turn_phases
+#print axioms LangtonsAnt.Basin.Delta.March.lower
+#print axioms LangtonsAnt.Basin.Delta.March.upper
+#print axioms LangtonsAnt.Basin.Delta.partition
+#print axioms LangtonsAnt.Basin.Delta.March.combined
+#print axioms LangtonsAnt.Basin.Delta.physical
