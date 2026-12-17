@@ -1,0 +1,33 @@
+import BasinEstuaryReport
+
+#print axioms LangtonsAnt.Basin.Estuary.adjust
+#print axioms LangtonsAnt.Basin.Estuary.align
+#print axioms LangtonsAnt.Basin.Estuary.distinct
+#print axioms LangtonsAnt.Basin.Estuary.start_mem
+#print axioms LangtonsAnt.Basin.Estuary.connected
+#print axioms LangtonsAnt.Basin.Estuary.lengths
+#print axioms LangtonsAnt.Basin.Estuary.prior_reduce
+#print axioms LangtonsAnt.Basin.Estuary.residues
+#print axioms LangtonsAnt.Basin.Estuary.Residues.prior_inj
+#print axioms LangtonsAnt.Basin.Estuary.Residues.sum
+#print axioms LangtonsAnt.Basin.Estuary.Residues.zero
+#print axioms LangtonsAnt.Basin.Estuary.contact
+#print axioms LangtonsAnt.Basin.Estuary.realizes
+#print axioms LangtonsAnt.Basin.Estuary.shift_linked
+#print axioms LangtonsAnt.Basin.Estuary.filtered
+#print axioms LangtonsAnt.Basin.Estuary.interior_card
+#print axioms LangtonsAnt.Basin.Estuary.disjoint
+#print axioms LangtonsAnt.Basin.Estuary.bound
+#print axioms LangtonsAnt.Basin.Estuary.finite
+#print axioms LangtonsAnt.Basin.Estuary.cyclic
+#print axioms LangtonsAnt.Basin.Estuary.reduced
+#print axioms LangtonsAnt.Basin.Estuary.normalized
+#print axioms LangtonsAnt.Basin.Estuary.turn_starts
+#print axioms LangtonsAnt.Basin.Estuary.turn_columns
+#print axioms LangtonsAnt.Basin.Estuary.original
+#print axioms LangtonsAnt.Basin.Estuary.Price.saturated
+#print axioms LangtonsAnt.Basin.Estuary.Price.solid
+#print axioms LangtonsAnt.Basin.Estuary.lower
+#print axioms LangtonsAnt.Basin.Estuary.upper
+#print axioms LangtonsAnt.Basin.Estuary.combine
+#print axioms LangtonsAnt.Basin.Estuary.physical
