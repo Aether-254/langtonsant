@@ -1,0 +1,16 @@
+'LangtonsAnt.Bilateral.Active.Plateau.sampled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Bilateral.Active.Plateau.full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Bilateral.Active.Plateau.holds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Bilateral.Active.Plateau.wins' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Bilateral.Active.Plateau.persist' does not depend on any axioms
+'LangtonsAnt.Bilateral.Active.Plateau.lock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Bilateral.Active.Plateau.direction' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Bilateral.Active.Plateau.located' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Bilateral.Active.Plateau.strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Bilateral.Active.Plateau.first_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Bilateral.Active.Plateau.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Bilateral.Active.Plateau.Menu.detect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Bilateral.Active.Plateau.Menu.equivalent' does not depend on any axioms
+'LangtonsAnt.Bilateral.Active.Plateau.Menu.appears' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Bilateral.Active.Plateau.below' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Bilateral.Active.Plateau.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]

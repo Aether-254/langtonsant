@@ -1,0 +1,47 @@
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Interlace.Labels.entry' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Interlace.Labels.cart_size' depends on axioms: [propext]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Interlace.Labels.common' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Interlace.Labels.lengths' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Interlace.Labels.abundant' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Interlace.Labels.thin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Interlace.Labels.Painted.reduce' depends on axioms: [propext]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Interlace.Labels.weaken_row' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Interlace.Labels.Painted.shrink' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Interlace.Labels.recur' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Interlace.Labels.lasting' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Interlace.Labels.Lasting.scales' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Interlace.Labels.Lasting.fixed' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Interlace.Labels.width_bound' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Interlace.Labels.tag_in' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Interlace.Labels.roster_size' depends on axioms: [propext]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Interlace.Labels.possible' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Interlace.Labels.admissible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Interlace.Labels.marked' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Interlace.Labels.undo' depends on axioms: [propext]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Interlace.Labels.behind' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Interlace.Labels.arrive' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Interlace.Labels.leave' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Interlace.Labels.neighbor' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Interlace.Labels.twins' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Interlace.Labels.uniform' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Interlace.Labels.phase_grid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Interlace.Labels.labeled' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.SignTrace.Grid.Local.Limit.Interlace.Labels.nonstandard' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

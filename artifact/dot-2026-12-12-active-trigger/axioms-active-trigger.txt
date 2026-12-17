@@ -1,0 +1,13 @@
+'LangtonsAnt.Bilateral.Active.Trigger.at_iff' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Bilateral.Active.Trigger.alarm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Bilateral.Active.Trigger.multiple' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Bilateral.Active.Trigger.reduced' does not depend on any axioms
+'LangtonsAnt.Bilateral.Active.Trigger.earlier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Bilateral.Active.Trigger.slack' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Bilateral.Active.Trigger.balance' depends on axioms: [propext, Quot.sound]
+'LangtonsAnt.Bilateral.Active.Trigger.paid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Bilateral.Active.Trigger.chase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Bilateral.Active.Trigger.Chases.onset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Bilateral.Active.Trigger.Chases.periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Bilateral.Active.Trigger.primitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LangtonsAnt.Bilateral.Active.Trigger.interior' depends on axioms: [propext, Classical.choice, Quot.sound]
