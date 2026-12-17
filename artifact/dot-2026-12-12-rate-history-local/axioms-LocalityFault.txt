@@ -1,0 +1,13 @@
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Reprise.Locality.Fault.reject' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Reprise.Locality.fault_of_return' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Reprise.Locality.periodic_word' depends on axioms: [propext,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Reprise.Locality.return_cycle' depends on axioms: [propext,
+ Quot.sound]
+'LangtonsAnt.FinitePassage.Span.History.TraceLimit.Reprise.Locality.cyclic_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
