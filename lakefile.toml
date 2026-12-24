@@ -17,6 +17,11 @@ roots = ["TwelveSquareSpiral", "HighwayCounterexample"]
 name = "ConcaveCorners"
 roots = ["ConcaveCorner", "ConcaveCornerOrbit"]
 
+# Joints in spiral walls store bits, on infinite walls and from finite starts; build explicitly.
+[[lean_lib]]
+name = "WallMemories"
+roots = ["WallMemory", "WallMemoryFinite"]
+
 # The recovery certificates perform long kernel computations; build explicitly.
 [[lean_lib]]
 name = "FreshRecovery"
