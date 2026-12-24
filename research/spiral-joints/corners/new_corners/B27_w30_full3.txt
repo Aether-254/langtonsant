@@ -1,0 +1,46 @@
+=== BOARD boards/B27_w30.txt (black=1951) conc_len=27 warm=200000 mode=full3 ===
+
+== PARITY 0 t0=200000 p=6 control=[30X303 92(+1)X303 127(+1)X333 123(+1)X303 92(+1)X303 30C27] elapsed=0.01s ==
+--- wall r=3 IN(X->C) V=30 (303->27) win_cells=50 combos(1..3)=20875 | hw=15057 healed=5781 chaos=29 (resolved hw=29 nonhw=0) raw_writers=8 distinct_mod_dv=3 distinct_seq=3 [7.86s]
+    writer[0] flips(rc)=[(105, 185), (107, 186), (108, 182)] len_seq(14 laps)=[148, 72, 600, 416, 300, 68, 316, 72, 88, 152, 88, 152]
+    writer[1] flips(rc)=[(106, 185), (107, 188), (108, 186)] len_seq(14 laps)=[64, 160, 140, 96, 88, 152, 88, 152, 88, 152, 88, 152]
+    writer[2] flips(rc)=[(106, 185), (107, 188), (109, 188)] len_seq(14 laps)=[64, 148, 140, 96, 88, 152, 88, 152, 88, 152, 88, 152]
+    SWEEP DONE jobs=855 [8.77s]
+      scars=1 highway                    total=69    reached_corner=66    not_reached=3    
+      scars=2 highway                    total=111   reached_corner=83    not_reached=28   
+      scars=3 highway                    total=675   reached_corner=140   not_reached=535  
+      distinct highway-at-corner signatures: 19 (top 6: [([88, 115, 152, 179, 88, 4000], 63), ([88, 203, 152, 331, 88, 4000], 16), ([88, 235, 152, 363, 88, 4000], 16), ([127, 375, 131, 115, 179, 4000], 1), ([152, 152, 179, 88, 88, 4000], 27), ([163, 147, 211, 115, 179, 4000], 1)])
+--- wall r=4 OUT(C->X) V=30 (27->303) win_cells=50 combos(1..3)=20875 | hw=15659 healed=5167 chaos=41 (resolved hw=41 nonhw=0) raw_writers=8 distinct_mod_dv=3 distinct_seq=3 [15.81s]
+    writer[0] flips(rc)=[(35, 128), (38, 131), (39, 129)] len_seq(14 laps)=[148, 72, 600, 416, 300, 68, 316, 72, 88, 152, 88, 152]
+    writer[1] flips(rc)=[(38, 130), (39, 128), (41, 129)] len_seq(14 laps)=[64, 160, 140, 96, 88, 152, 88, 152, 88, 152, 88, 152]
+    writer[2] flips(rc)=[(38, 130), (41, 127), (41, 129)] len_seq(14 laps)=[64, 148, 140, 96, 88, 152, 88, 152, 88, 152, 88, 152]
+    SWEEP DONE jobs=855 [16.63s]
+      scars=1 highway                    total=69    reached_corner=67    not_reached=2    
+      scars=2 highway                    total=111   reached_corner=83    not_reached=28   
+      scars=3 highway                    total=675   reached_corner=139   not_reached=536  
+      distinct highway-at-corner signatures: 17 (top 6: [([88, 147, 152, 83, 88, 6000], 63), ([88, 299, 152, 171, 88, 6000], 18), ([88, 331, 152, 203, 88, 6000], 14), ([147, 179, 115, 147, 83, 5000], 13), ([147, 179, 115, 147, 83, 6000], 48), ([147, 179, 115, 147, 83, 7000], 4)])
+
+== PARITY 1 t0=210148 p=6 control=[92(+1)X303 30C27 30X303 93(+1)X303 128(+1)X333 124(+1)X303] elapsed=16.64s ==
+--- wall r=3 IN(X->C) V=30 (303->27) win_cells=50 combos(1..3)=20875 | hw=15057 healed=5794 chaos=16 (resolved hw=16 nonhw=0) raw_writers=8 distinct_mod_dv=3 distinct_seq=3 [24.99s]
+    writer[0] flips(rc)=[(103, 187), (105, 188), (106, 184)] len_seq(14 laps)=[148, 72, 600, 416, 300, 68, 316, 72, 88, 152, 88, 152]
+    writer[1] flips(rc)=[(104, 187), (105, 190), (106, 188)] len_seq(14 laps)=[64, 160, 140, 96, 88, 152, 88, 152, 88, 152, 88, 152]
+    writer[2] flips(rc)=[(104, 187), (105, 190), (107, 190)] len_seq(14 laps)=[64, 148, 140, 96, 88, 152, 88, 152, 88, 152, 88, 152]
+    SWEEP DONE jobs=855 [26.29s]
+      scars=1 highway                    total=69    reached_corner=66    not_reached=3    
+      scars=2 highway                    total=111   reached_corner=83    not_reached=28   
+      scars=3 highway                    total=675   reached_corner=140   not_reached=535  
+      distinct highway-at-corner signatures: 19 (top 6: [([88, 115, 152, 179, 88, 4000], 63), ([88, 203, 152, 331, 88, 4000], 16), ([88, 235, 152, 363, 88, 4000], 16), ([127, 375, 131, 115, 179, 4000], 1), ([152, 152, 179, 88, 88, 4000], 27), ([163, 147, 211, 115, 179, 4000], 1)])
+--- wall r=4 OUT(C->X) V=30 (27->303) win_cells=50 combos(1..3)=20875 | hw=16708 healed=4132 chaos=27 (resolved hw=27 nonhw=0) raw_writers=8 distinct_mod_dv=3 distinct_seq=3 [33.12s]
+    writer[0] flips(rc)=[(33, 130), (36, 133), (37, 131)] len_seq(14 laps)=[148, 72, 600, 416, 300, 68, 316, 72, 88, 152, 88, 152]
+    writer[1] flips(rc)=[(36, 132), (37, 130), (39, 131)] len_seq(14 laps)=[64, 160, 140, 96, 88, 152, 88, 152, 88, 152, 88, 152]
+    writer[2] flips(rc)=[(36, 132), (39, 129), (39, 131)] len_seq(14 laps)=[64, 148, 140, 96, 88, 152, 88, 152, 88, 152, 88, 152]
+    SWEEP DONE jobs=855 [34.00s]
+      scars=1 highway                    total=69    reached_corner=67    not_reached=2    
+      scars=2 highway                    total=111   reached_corner=83    not_reached=28   
+      scars=3 highway                    total=675   reached_corner=139   not_reached=536  
+      distinct highway-at-corner signatures: 17 (top 6: [([88, 147, 152, 83, 88, 6000], 63), ([88, 299, 152, 171, 88, 6000], 18), ([88, 331, 152, 203, 88, 6000], 14), ([147, 179, 115, 147, 83, 5000], 13), ([147, 179, 115, 147, 83, 6000], 45), ([147, 179, 115, 147, 83, 7000], 7)])
+
+=== GRAND TOTALS (boards/B27_w30.txt) [34.01s] ===
+  scars=1 highway                    total=276   reached_corner=266   not_reached=10   
+  scars=2 highway                    total=444   reached_corner=332   not_reached=112  
+  scars=3 highway                    total=2700  reached_corner=558   not_reached=2142 

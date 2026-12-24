@@ -43,9 +43,10 @@ them for `k, m < 4`.
 
 `boards/` has L-shaped spirals built by `closed/`. `B27.txt` has 703 black squares and the 27-step
 corner; `B57.txt` has 757 and `Q C`; `B49.txt` is a control; `B27_long.txt` has longer notch walls.
-All four match their predicted laps (`*.words`) for 300 laps in a separate simulation, and
+These four match their predicted laps (`*.words`) for 300 laps in a separate simulation, and
 `verify_board.py` from <https://github.com/SyntaxDavi/langtons-ant-spirals> certifies them. That
-certificate is not formally verified.
+certificate is not formally verified. `B27_w30.txt` and `B57_w30.txt` match for 200 laps; the
+certificate was not run on them.
 
 ## Joints carried into a concave corner
 
@@ -71,8 +72,15 @@ certificate is not formally verified.
   notch moves along its wall in the same way.
   The wall it moves into is only 5 periods of `V` long. All 183,926 flips of 1 to 3 squares there
   gave no lasting joint, so its collision with a joint is untested.
-- Every lasting joint made here is the same 88/152-step kind. A collision with a single 44- or
-  76-step joint has not been tested.
+- The new 27- and 57-step corners were tested too (`new_corners/`, by Gemini), on `B27_w30.txt` and
+  `B57_w30.txt`, whose notch walls are 30 periods long, and on `B27_long.txt`. All 10,950 runs ended
+  in the highway; in 5,030 of them a joint was seen to reach the corner. They include two and three
+  joints, pairs half a period of `V` apart, and joints on both sides at once.
+  `check_new_corners.py` repeats four runs with separate code.
+- Every lasting joint made here is the same 88/152-step kind: the 44- and 76-step words, each taken
+  twice. One such word moves the wall by 6 squares, which is 2 modulo the wall period 4, so a single
+  one cannot be added by a local change to an existing clean wall. It would have to be built into the
+  whole spiral. Its collision with a concave corner has not been tested.
 
 ## Running
 
@@ -85,5 +93,6 @@ this directory for the Rust programs and `check_*.py`. Those boards are by Davi 
     (cd closed && python small.py && python write.py)
     ./closed/verify boards/B27.txt 300 boards/B27.words
     python check_rescue.py
+    python check_new_corners.py
 
 Large parts of this work were done by AI agents (Claude Code and Gemini).

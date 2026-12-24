@@ -1,0 +1,85 @@
+=== PART 1: Diagnose B27_w30 single-scar not_reached runs ===
+  NOT_REACHED IN(X->C) w0 d=+11 res=Highway steps=225000 scar_laps=0 init_v=999 min_v=999 first_nonbase(step,V_before,len)=[(4438, 26, 239), (14734, 27, 131), (25082, 27, 627), (36054, 27, 443), (46970, 28, 327), (57930, 28, 4094)]
+  NOT_REACHED IN(X->C) w1 d=+11 res=Highway steps=125000 scar_laps=0 init_v=999 min_v=999 first_nonbase(step,V_before,len)=[(4438, 26, 155), (14650, 26, 251), (25086, 26, 199), (35598, 27, 155), (46226, 27, 115), (56942, 27, 179)]
+  NOT_REACHED IN(X->C) w2 d=+11 res=Highway steps=350000 scar_laps=0 init_v=999 min_v=999 first_nonbase(step,V_before,len)=[(4438, 26, 155), (14650, 26, 239), (25074, 26, 199), (35586, 27, 155), (46214, 27, 115), (56930, 27, 179)]
+  NOT_REACHED OUT(C->X) w0 d=+10 res=Highway steps=65000 scar_laps=2 init_v=25 min_v=25 first_nonbase(step,V_before,len)=[(5425, 25, 148), (15721, 25, 72), (26069, 24, 4119), (40161, 23, 112), (41009, 3, 4410), (53297, 23, 280)]
+  NOT_REACHED OUT(C->X) w0 d=+11 res=Highway steps=65000 scar_laps=2 init_v=26 min_v=26 first_nonbase(step,V_before,len)=[(5425, 26, 515), (15721, 26, 439), (26069, 25, 3891), (39965, 24, 4586)]
+
+=== PART 2: Direct test on F/B27_long.txt (10 V constant walls) [14.86s] ===
+  B27_long (black=1311) parity=0 t0=200000 control=[105(+1)X303 120(+1)X333 116(+1)X303 105(+1)X303 10C27 10X303]
+    IN(X->C) V=10 writers@160k=0 writers@55k=10
+      w[0] flips=[(11, 155), (11, 160), (12, 156)] lens@55k=[132, 359, 235, 743, 451, 175]
+      w[1] flips=[(11, 155), (11, 163), (14, 152)] lens@55k=[219, 235, 211, 515, 459, 131, 199]
+      w[2] flips=[(11, 155), (11, 163), (15, 158)] lens@55k=[223, 235, 211, 499, 459, 131, 199]
+      w[3] flips=[(11, 159), (13, 160), (14, 156)] lens@55k=[148, 163, 659, 475, 359, 95]
+      w[4] flips=[(11, 160), (13, 161), (14, 156)] lens@55k=[300, 371, 271, 571, 355]
+      w[5] flips=[(12, 156), (13, 163), (14, 157)] lens@55k=[60, 68, 543, 243, 207]
+      w[6] flips=[(12, 159), (13, 162), (14, 160)] lens@55k=[155, 251, 199, 155, 115, 179]
+      w[7] flips=[(12, 159), (13, 162), (15, 162)] lens@55k=[155, 239, 199, 155, 115, 179]
+      w[8] flips=[(12, 163), (13, 153), (14, 152)] lens@55k=[168, 192, 176, 136, 40, 147]
+      w[9] flips=[(12, 163), (13, 154), (14, 154)] lens@55k=[124, 88, 176, 136, 40, 147]
+      B27_long sweep outcomes: {(1, "highway", false): 27, (1, "highway", true): 23, (2, "highway", false): 343, (2, "highway", true): 2}
+    OUT(C->X) V=10 writers@160k=0 writers@55k=8
+      w[0] flips=[(-23, 142), (-22, 143), (-12, 144)] lens@55k=[168, 192, 267, 195, 131, 115]
+      w[1] flips=[(-23, 142), (-20, 145), (-12, 145)] lens@55k=[495, 144, 211, 515, 459, 163, 199]
+      w[2] flips=[(-21, 142), (-21, 143), (-12, 144)] lens@55k=[124, 88, 267, 195, 131, 115]
+      w[3] flips=[(-20, 145), (-17, 141), (-12, 145)] lens@55k=[499, 144, 211, 499, 459, 163, 199]
+      w[4] flips=[(-19, 142), (-16, 145), (-15, 143)] lens@55k=[148, 72, 600, 507, 391, 127]
+      w[5] flips=[(-17, 144), (-13, 142), (-12, 142)] lens@55k=[88, 168, 228, 471, 315, 999]
+      w[6] flips=[(-16, 144), (-15, 142), (-13, 143)] lens@55k=[431, 160, 140, 96, 88, 243, 179]
+      w[7] flips=[(-16, 144), (-13, 141), (-13, 143)] lens@55k=[431, 148, 140, 96, 88, 243, 179]
+      B27_long sweep outcomes: {(1, "highway", false): 9, (1, "highway", true): 31, (2, "highway", false): 77, (2, "highway", true): 143}
+  B27_long (black=1311) parity=1 t0=208548 control=[10C27 10X303 106(+1)X303 121(+1)X333 117(+1)X303 106(+1)X303]
+    IN(X->C) V=10 writers@160k=0 writers@55k=10
+      w[0] flips=[(9, 157), (9, 162), (10, 158)] lens@55k=[132, 359, 235, 743, 451, 175]
+      w[1] flips=[(9, 157), (9, 165), (12, 154)] lens@55k=[219, 235, 211, 515, 459, 131]
+      w[2] flips=[(9, 157), (9, 165), (13, 160)] lens@55k=[223, 235, 211, 499, 459, 131]
+      w[3] flips=[(9, 161), (11, 162), (12, 158)] lens@55k=[148, 163, 659, 475, 359, 95]
+      w[4] flips=[(9, 162), (11, 163), (12, 158)] lens@55k=[300, 371, 271, 571, 355]
+      w[5] flips=[(10, 158), (11, 165), (12, 159)] lens@55k=[60, 68, 543, 243, 207]
+      w[6] flips=[(10, 161), (11, 164), (12, 162)] lens@55k=[155, 251, 199, 155, 115, 179]
+      w[7] flips=[(10, 161), (11, 164), (13, 164)] lens@55k=[155, 239, 199, 155, 115, 179]
+      w[8] flips=[(10, 165), (11, 155), (12, 154)] lens@55k=[168, 192, 176, 136, 40, 147]
+      w[9] flips=[(10, 165), (11, 156), (12, 156)] lens@55k=[124, 88, 176, 136, 40, 147]
+      B27_long sweep outcomes: {(1, "highway", false): 27, (1, "highway", true): 23, (2, "highway", false): 343, (2, "highway", true): 2}
+    OUT(C->X) V=10 writers@160k=0 writers@55k=9
+      w[0] flips=[(-25, 144), (-24, 145), (-14, 146)] lens@55k=[168, 192, 267, 195, 131, 115]
+      w[1] flips=[(-25, 144), (-22, 147), (-14, 147)] lens@55k=[495, 144, 211, 515, 459, 163]
+      w[2] flips=[(-23, 144), (-23, 145), (-14, 146)] lens@55k=[124, 88, 267, 195, 131, 115]
+      w[3] flips=[(-23, 144), (-21, 144), (-17, 145)] lens@55k=[172, 624, 535, 419, 343]
+      w[4] flips=[(-22, 147), (-19, 143), (-14, 147)] lens@55k=[499, 144, 211, 499, 459, 163]
+      w[5] flips=[(-21, 144), (-18, 147), (-17, 145)] lens@55k=[148, 72, 600, 507, 391, 127]
+      w[6] flips=[(-19, 146), (-15, 144), (-14, 144)] lens@55k=[88, 168, 228, 471, 315, 999]
+      w[7] flips=[(-18, 146), (-17, 144), (-15, 145)] lens@55k=[431, 160, 140, 96, 88, 243]
+      w[8] flips=[(-18, 146), (-15, 143), (-15, 145)] lens@55k=[431, 148, 140, 96, 88, 243]
+      B27_long sweep outcomes: {(1, "highway", false): 11, (1, "highway", true): 34, (2, "highway", false): 115, (2, "highway", true): 164}
+
+=== PART 3: Hunt for new scar types (2-lap 3-cell & 100k 4-cell) on B27_w30 [65.77s] ===
+  (3a) 2-lap 3-cell IN(X->C): cells=54 trials=24804 writers=6 distinct_tail4=1
+       tail=[88, 152, 88, 152] count=6 is_88_152=true ex_lens=[148, 72, 600, 416, 300, 68, 316, 72, 88, 152, 88, 152] flips=[(105, 185), (107, 186), (108, 182)]
+  (3b) 4-cell sampled IN(X->C): cells=50 trials=100000 writers=14 distinct_tail4=1 [136.53s]
+       tail=[88, 152, 88, 152] count=14 is_88_152=true ex_lens=[92, 164, 132, 96, 88, 152, 88, 152, 88, 152, 88, 152] flips=[(106, 181), (107, 184), (108, 182), (108, 187)]
+  (3a) 2-lap 3-cell OUT(C->X): cells=56 trials=27720 writers=5 distinct_tail4=1
+       tail=[88, 152, 88, 152] count=5 is_88_152=true ex_lens=[64, 160, 140, 96, 88, 152, 88, 152, 88, 152, 88, 152] flips=[(34, 130), (35, 128), (37, 129)]
+  (3b) 4-cell sampled OUT(C->X): cells=50 trials=100000 writers=10 distinct_tail4=1 [185.42s]
+       tail=[88, 152, 88, 152] count=10 is_88_152=true ex_lens=[92, 164, 132, 96, 88, 152, 88, 152, 88, 152, 88, 152] flips=[(34, 130), (35, 128), (37, 129), (40, 128)]
+
+=== PART 4 & 5: Staggered half-V pairs & Bilateral IN+OUT on B27_w30 (warm=200000) [185.43s] ===
+  [B27_w30 p=0 IN(X->C)] staggered pairs (225 jobs): {("highway", false): 55, ("highway", true): 170}
+  [B27_w30 p=0 OUT(C->X)] staggered pairs (225 jobs): {("highway", false): 55, ("highway", true): 170}
+  [B27_w30 p=0] bilateral IN+OUT (234 jobs): {("highway", true): 234}
+  [B27_w30 p=1 IN(X->C)] staggered pairs (225 jobs): {("highway", false): 55, ("highway", true): 170}
+  [B27_w30 p=1 OUT(C->X)] staggered pairs (225 jobs): {("highway", false): 55, ("highway", true): 170}
+  [B27_w30 p=1] bilateral IN+OUT (234 jobs): {("highway", true): 234}
+  TOTAL B27_w30 staggered: {("highway", false): 220, ("highway", true): 680} | bilateral: {("highway", true): 468}
+
+=== PART 4 & 5: Staggered half-V pairs & Bilateral IN+OUT on B57_w30 (warm=204000) [247.47s] ===
+  [B57_w30 p=0 IN(X->C)] staggered pairs (225 jobs): {("highway", false): 55, ("highway", true): 170}
+  [B57_w30 p=0 OUT(C->X)] staggered pairs (225 jobs): {("highway", false): 55, ("highway", true): 170}
+  [B57_w30 p=0] bilateral IN+OUT (234 jobs): {("highway", true): 234}
+  [B57_w30 p=1 IN(X->C)] staggered pairs (225 jobs): {("highway", false): 55, ("highway", true): 170}
+  [B57_w30 p=1 OUT(C->X)] staggered pairs (225 jobs): {("highway", false): 55, ("highway", true): 170}
+  [B57_w30 p=1] bilateral IN+OUT (234 jobs): {("highway", true): 234}
+  TOTAL B57_w30 staggered: {("highway", false): 220, ("highway", true): 680} | bilateral: {("highway", true): 468}
+
+ALL DEEP EXPERIMENTS DONE in 315.68s
