@@ -57,12 +57,22 @@ certificate is not formally verified.
 
 - In the first row 5,176 joints were seen to reach the 49-step corner. The others broke up earlier
   or were not recorded near it.
+- These runs are not independent. A single joint reaches the corner in the same relative position
+  whatever its starting distance, so many runs repeat the same collision.
+- The 137-step corner from the third row was then tested in the same way (`mutant137/`, by Gemini).
+  All 568 single joints that reached it, 648 pairs of joints and 30 joints made by four flips ended
+  in the highway. The 568 runs contain only two different collisions, one for each side of the
+  corner. `check_137.py` repeats one run per side with separate code.
 - The third row shows that a collision can be survived, but only with flips made from outside. The
   corner became a 137-step corner once, and a corner alternating between 141 and 221 steps twice.
 - In one mutant of the L shape the notch closes up into a step that alternates between 476 and 556
   turns and moves along the wall by 2 squares per lap (checked to 4.2 million steps). It is about 38
   squares high, so it is not the small moving joint that `../fold.rs` rules out in its windows. A
   notch moves along its wall in the same way.
+  The wall it moves into is only 5 periods of `V` long. All 183,926 flips of 1 to 3 squares there
+  gave no lasting joint, so its collision with a joint is untested.
+- Every lasting joint made here is the same 88/152-step kind. A collision with a single 44- or
+  76-step joint has not been tested.
 
 ## Running
 

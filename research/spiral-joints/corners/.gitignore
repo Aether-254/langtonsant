@@ -6,3 +6,4 @@ __pycache__/
 closed/*.txt
 closed/*.json
 closed/*.words
+mutant137/*.json

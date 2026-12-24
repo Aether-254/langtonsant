@@ -1,0 +1,26 @@
+[parity=0 side=in] relaxed 320k check: scar_candidates=8 (all lens: [[88, 152, 88, 152], [88, 152, 88, 152], [88, 152, 88, 152], [88, 152, 88, 152], [88, 152, 88, 152], [88, 152, 88, 152], [88, 152, 88, 152], [88, 152, 88, 152]]), chaos_at_320k=7
+[parity=0 side=out] relaxed 320k check: scar_candidates=8 (all lens: [[88, 152, 88, 152], [88, 152, 88, 152], [88, 152, 88, 152], [88, 152, 88, 152], [88, 152, 88, 152], [88, 152, 88, 152], [88, 152, 88, 152], [88, 152, 88, 152]]), chaos_at_320k=3
+[parity=1 side=in] relaxed 320k check: scar_candidates=8 (all lens: [[88, 152, 88, 152], [88, 152, 88, 152], [88, 152, 88, 152], [88, 152, 88, 152], [88, 152, 88, 152], [88, 152, 88, 152], [152, 88, 152, 88], [152, 88, 152, 88]]), chaos_at_320k=16
+[parity=1 side=out] relaxed 320k check: scar_candidates=8 (all lens: [[88, 152, 88, 152], [88, 152, 88, 152], [88, 152, 88, 152], [88, 152, 88, 152], [88, 152, 88, 152], [88, 152, 88, 152], [152, 88, 152, 88], [152, 88, 152, 88]]), chaos_at_320k=1
+
+=== ALL 8 WRITERS SINGLE-SCAR SUMMARY ===
+  ("in", 0, false, "highway") -> 36
+  ("in", 0, true, "highway") -> 140
+  ("in", 1, false, "highway") -> 36
+  ("in", 1, true, "highway") -> 140
+  ("out", 0, false, "highway") -> 40
+  ("out", 0, true, "highway") -> 144
+  ("out", 1, false, "highway") -> 40
+  ("out", 1, true, "highway") -> 144
+
+=== DISTINCT COLLISION SIGNATURES (first non-base word lengths right when scar hits 137-corner) ===
+  side=in  count=280 collision_words=[289, 353, 257, 321]
+  side=out count=288 collision_words=[353, 289, 321, 257]
+
+=== DOUBLE-SCAR SUMMARY ===
+  ("in", 0, false, "highway") -> 162
+  ("in", 1, false, "highway") -> 162
+  ("out", 0, false, "highway") -> 162
+  ("out", 1, false, "highway") -> 162
+
+=== NON-HIGHWAY EXAMPLES (0) ===

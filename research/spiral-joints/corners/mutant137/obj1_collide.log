@@ -1,0 +1,94 @@
+Object 1 baseline cycle (p=8): dV=+0:X:len=303 | dV=+1:X:len=303 | dV=+1:X:len=303 | dV=+1:X:len=303 | dV=+0:C:len=49 | dV=+0:X:len=363 | dV=+1:X:len=303 | dV=+0:C:len=137
+
+==================== LAP PARITY 0 (abs_step = 635826) ====================
+Found 137-corner at ref_seg 6: incoming wall vc=28 dir=(0, 1) start=12216, leaving wall vc=30 dir=(1, 0) start=13249, 1-lap steps=16816
+
+--- Side 'in' (vc=28, mid_v=14, dv=(0,4)) ---
+  Tested 20875 1/2/3-cell combos in 3-V window -> 8 valid periodic scar writers!
+  Distinct writer families (by transient+phase+pos_mod4): 3
+    Writer #0: count=3 pos_mod4=(1,0) flips=[(315, -321), (317, -321), (318, -318)] sig=[64, 148, 140, 96, 88, 152, 88, 152, 88, 152, 88, 152]
+    Writer #1: count=3 pos_mod4=(1,0) flips=[(316, -319), (317, -321), (318, -318)] sig=[64, 160, 140, 96, 88, 152, 88, 152, 88, 152, 88, 152]
+    Writer #2: count=2 pos_mod4=(1,0) flips=[(316, -315), (317, -319), (319, -318)] sig=[148, 72, 600, 416, 300, 68, 316, 72, 88, 152, 88, 152]
+  Running 66 collision jobs on side 'in' parity 0...
+
+--- Side 'out' (vc=30, mid_v=15, dv=(4,0)) ---
+  Tested 20875 1/2/3-cell combos in 3-V window -> 8 valid periodic scar writers!
+  Distinct writer families (by transient+phase+pos_mod4): 3
+    Writer #0: count=3 pos_mod4=(3,1) flips=[(378, -251), (378, -249), (381, -252)] sig=[64, 148, 140, 96, 88, 152, 88, 152, 88, 152, 88, 152]
+    Writer #1: count=3 pos_mod4=(3,1) flips=[(378, -251), (380, -250), (381, -252)] sig=[64, 160, 140, 96, 88, 152, 88, 152, 88, 152, 88, 152]
+    Writer #2: count=2 pos_mod4=(3,1) flips=[(380, -251), (381, -253), (384, -250)] sig=[148, 72, 600, 416, 300, 68, 316, 72, 88, 152, 88, 152]
+  Running 69 collision jobs on side 'out' parity 0...
+
+==================== LAP PARITY 1 (abs_step = 652642) ====================
+Found 137-corner at ref_seg 6: incoming wall vc=28 dir=(0, 1) start=12216, leaving wall vc=30 dir=(1, 0) start=13249, 1-lap steps=16944
+
+--- Side 'in' (vc=28, mid_v=14, dv=(0,4)) ---
+  Tested 20875 1/2/3-cell combos in 3-V window -> 8 valid periodic scar writers!
+  Distinct writer families (by transient+phase+pos_mod4): 3
+    Writer #0: count=3 pos_mod4=(3,2) flips=[(317, -323), (319, -323), (320, -320)] sig=[64, 148, 140, 96, 88, 152, 88, 152, 88, 152, 88, 152]
+    Writer #1: count=3 pos_mod4=(3,2) flips=[(318, -321), (319, -323), (320, -320)] sig=[64, 160, 140, 96, 88, 152, 88, 152, 88, 152, 88, 152]
+    Writer #2: count=2 pos_mod4=(1,0) flips=[(318, -317), (319, -321), (321, -320)] sig=[148, 72, 600, 416, 300, 68, 316, 72, 88, 152, 88, 152]
+  Running 66 collision jobs on side 'in' parity 1...
+
+--- Side 'out' (vc=30, mid_v=15, dv=(4,0)) ---
+  Tested 20875 1/2/3-cell combos in 3-V window -> 8 valid periodic scar writers!
+  Distinct writer families (by transient+phase+pos_mod4): 3
+    Writer #0: count=3 pos_mod4=(1,3) flips=[(380, -253), (380, -251), (383, -254)] sig=[64, 148, 140, 96, 88, 152, 88, 152, 88, 152, 88, 152]
+    Writer #1: count=3 pos_mod4=(1,3) flips=[(380, -253), (382, -252), (383, -254)] sig=[64, 160, 140, 96, 88, 152, 88, 152, 88, 152, 88, 152]
+    Writer #2: count=2 pos_mod4=(3,1) flips=[(382, -253), (383, -255), (386, -252)] sig=[148, 72, 600, 416, 300, 68, 316, 72, 88, 152, 88, 152]
+  Running 69 collision jobs on side 'out' parity 1...
+
+======================================================================
+OVERALL OBJECT 1 COLLISION EXPERIMENT SUMMARY (total runs = 270)
+======================================================================
+
+1) All runs by (side, parity, reached_object, class):
+  side=in  parity=0 reached_137=false class=highway                          count=12
+  side=in  parity=0 reached_137=true  class=highway                          count=54
+  side=in  parity=1 reached_137=false class=highway                          count=12
+  side=in  parity=1 reached_137=true  class=highway                          count=54
+  side=out parity=0 reached_137=false class=highway                          count=18
+  side=out parity=0 reached_137=true  class=highway                          count=51
+  side=out parity=1 reached_137=false class=highway                          count=18
+  side=out parity=1 reached_137=true  class=highway                          count=51
+
+2) Arrival scar phase right before hitting 137-corner (among reached_object=true):
+  side=in  parity=0 last_settled_scar_word_at_min_gap=152 -> 54 runs
+  side=in  parity=1 last_settled_scar_word_at_min_gap=152 -> 54 runs
+  side=out parity=0 last_settled_scar_word_at_min_gap=88 -> 51 runs
+  side=out parity=1 last_settled_scar_word_at_min_gap=88 -> 51 runs
+
+3) Totals across ALL 270 planted runs:
+  highway                           : 270
+
+4) Totals across the 210 runs where confirmed persistent scar REALLY REACHED Object 1:
+  highway                           : 210
+
+5) Details of ALL non-highway runs (whether reached_object=true or false):
+
+6) Details of runs where reached_object == false (to understand why):
+  NOT-REACHED: side=in par=0 writer#0 shift_v=+8 init_dist_v=6 persisted_laps=2 min_gap=3 trace=[(5, 64), (5, 148), (4, 140), (4, 96), (3, 88), (3, 152)] -> highway
+  NOT-REACHED: side=in par=0 writer#0 shift_v=+9 init_dist_v=5 persisted_laps=0 min_gap=3 trace=[(4, 64), (4, 148), (3, 140), (3, 96)] -> highway
+  NOT-REACHED: side=in par=0 writer#0 shift_v=+10 init_dist_v=4 persisted_laps=0 min_gap=3 trace=[(3, 64), (3, 148)] -> highway
+  NOT-REACHED: side=in par=0 writer#1 shift_v=+8 init_dist_v=6 persisted_laps=2 min_gap=3 trace=[(5, 64), (5, 160), (4, 140), (4, 96), (3, 88), (3, 152)] -> highway
+  NOT-REACHED: side=in par=0 writer#1 shift_v=+9 init_dist_v=5 persisted_laps=0 min_gap=3 trace=[(4, 64), (4, 160), (3, 140), (3, 96)] -> highway
+  NOT-REACHED: side=in par=0 writer#1 shift_v=+10 init_dist_v=4 persisted_laps=0 min_gap=3 trace=[(3, 64), (3, 160)] -> highway
+  NOT-REACHED: side=in par=0 writer#2 shift_v=-11 init_dist_v=25 persisted_laps=0 min_gap=22 trace=[(24, 515), (23, 72), (22, 600), (22, 416)] -> highway
+  NOT-REACHED: side=in par=0 writer#2 shift_v=+6 init_dist_v=8 persisted_laps=2 min_gap=3 trace=[(5, 300), (4, 68), (4, 316), (4, 72), (3, 88), (3, 152)] -> highway
+  NOT-REACHED: side=in par=0 writer#2 shift_v=+7 init_dist_v=7 persisted_laps=0 min_gap=3 trace=[(4, 600), (4, 416), (4, 300), (3, 68), (3, 316), (3, 72)] -> highway
+  NOT-REACHED: side=in par=0 writer#2 shift_v=+8 init_dist_v=6 persisted_laps=0 min_gap=3 trace=[(5, 148), (4, 72), (3, 600), (3, 416), (3, 300)] -> highway
+  NOT-REACHED: side=in par=0 writer#2 shift_v=+9 init_dist_v=5 persisted_laps=0 min_gap=3 trace=[(4, 148), (3, 72)] -> highway
+  NOT-REACHED: side=in par=0 writer#2 shift_v=+10 init_dist_v=4 persisted_laps=0 min_gap=3 trace=[(3, 148)] -> highway
+  NOT-REACHED: side=out par=0 writer#0 shift_v=-11 init_dist_v=4 persisted_laps=0 min_gap=3 trace=[(3, 64)] -> highway
+  NOT-REACHED: side=out par=0 writer#0 shift_v=-10 init_dist_v=5 persisted_laps=0 min_gap=3 trace=[(4, 64), (3, 148)] -> highway
+  NOT-REACHED: side=out par=0 writer#0 shift_v=-9 init_dist_v=6 persisted_laps=0 min_gap=3 trace=[(5, 64), (4, 148), (3, 140), (3, 96)] -> highway
+  NOT-REACHED: side=out par=0 writer#0 shift_v=-8 init_dist_v=7 persisted_laps=1 min_gap=3 trace=[(6, 64), (5, 148), (4, 140), (4, 96), (3, 88)] -> highway
+  NOT-REACHED: side=out par=0 writer#0 shift_v=-7 init_dist_v=8 persisted_laps=3 min_gap=3 trace=[(6, 148), (5, 140), (5, 96), (4, 88), (3, 152), (3, 88)] -> highway
+  NOT-REACHED: side=out par=0 writer#1 shift_v=-11 init_dist_v=4 persisted_laps=0 min_gap=3 trace=[(3, 64)] -> highway
+  NOT-REACHED: side=out par=0 writer#1 shift_v=-10 init_dist_v=5 persisted_laps=0 min_gap=3 trace=[(4, 64), (3, 160)] -> highway
+  NOT-REACHED: side=out par=0 writer#1 shift_v=-9 init_dist_v=6 persisted_laps=0 min_gap=3 trace=[(5, 64), (4, 160), (3, 140), (3, 96)] -> highway
+  NOT-REACHED: side=out par=0 writer#1 shift_v=-8 init_dist_v=7 persisted_laps=1 min_gap=3 trace=[(6, 64), (5, 160), (4, 140), (4, 96), (3, 88)] -> highway
+  NOT-REACHED: side=out par=0 writer#1 shift_v=-7 init_dist_v=8 persisted_laps=3 min_gap=3 trace=[(6, 160), (5, 140), (5, 96), (4, 88), (3, 152), (3, 88)] -> highway
+  NOT-REACHED: side=out par=0 writer#2 shift_v=-11 init_dist_v=4 persisted_laps=0 min_gap=3 trace=[(3, 148), (3, 72)] -> highway
+  NOT-REACHED: side=out par=0 writer#2 shift_v=-10 init_dist_v=5 persisted_laps=0 min_gap=3 trace=[(4, 148), (4, 72), (3, 600)] -> highway
+  NOT-REACHED: side=out par=0 writer#2 shift_v=-9 init_dist_v=6 persisted_laps=0 min_gap=3 trace=[(5, 148), (5, 72), (4, 600), (3, 416), (3, 300)] -> highway
