@@ -1,0 +1,89 @@
+== 15 base [(1, 69, None), (1, 76, Some(0)), (1, 181, None), (2, 69, None), (2, 69, None), (1, 76, Some(0)), (1, 181, None), (1, 44, Some(0)), (1, 69, None), (2, 181, None), (2, 181, None), (1, 44, Some(0))]
+[write wall 1] trials=19600 highway=19476 same=116 new=8 (1 kinds) other=0 edge=0 MOVING=0
+   new scars (len,drift):count {(88, 0): 8, (152, 0): 8}
+[A one scar, every position] trials=83 highway=19 same=0 new=64 (4 kinds) other=0 edge=0 MOVING=0
+   new scars (len,drift):count {(88, 0): 61, (132, 0): 1, (152, 0): 61, (164, 0): 1, (196, 0): 1, (228, 0): 1, (260, 0): 1, (292, 0): 1}
+[B two scars at once] trials=24 highway=4 same=0 new=20 (4 kinds) other=0 edge=0 MOVING=0
+   new scars (len,drift):count {(88, 0): 28, (152, 0): 28, (176, 0): 2, (208, 0): 2, (240, 0): 2, (304, 0): 2, (336, 0): 2, (368, 0): 2}
+[C scar 0 neighbourhood, 108 cells] trials=6000 highway=5975 same=25 new=0 (0 kinds) other=0 edge=0 MOVING=0
+   new scars (len,drift):count {}
+D z=-34 no spiral
+[D scar near corner z=-31 (139 cells)] trials=3000 highway=2990 same=9 new=1 (1 kinds) other=0 edge=0 MOVING=0
+   new scars (len,drift):count {(228, 0): 1, (260, 0): 1}
+D z=31 no spiral
+D z=34 no spiral
+[write wall 2] trials=19600 highway=19476 same=116 new=8 (1 kinds) other=0 edge=0 MOVING=0
+   new scars (len,drift):count {(88, 0): 8, (152, 0): 8}
+[A one scar, every position] trials=81 highway=22 same=0 new=59 (2 kinds) other=0 edge=0 MOVING=0
+   new scars (len,drift):count {(88, 0): 58, (152, 0): 59, (228, 0): 1}
+[B two scars at once] trials=24 highway=10 same=0 new=14 (1 kinds) other=0 edge=0 MOVING=0
+   new scars (len,drift):count {(88, 0): 28, (152, 0): 28}
+[C scar 0 neighbourhood, 132 cells] trials=6000 highway=5961 same=38 new=1 (1 kinds) other=0 edge=0 MOVING=0
+   new scars (len,drift):count {(120, 0): 1, (152, 0): 1}
+D z=-33 no spiral
+D z=-30 no spiral
+[D scar near corner z=30 (309 cells)] trials=3000 highway=2993 same=7 new=0 (0 kinds) other=0 edge=0 MOVING=0
+   new scars (len,drift):count {}
+D z=33 no spiral
+[write wall 3] trials=19600 highway=19476 same=116 new=8 (1 kinds) other=0 edge=0 MOVING=0
+   new scars (len,drift):count {(88, 0): 8, (152, 0): 8}
+[A one scar, every position] trials=83 highway=24 same=0 new=59 (4 kinds) other=0 edge=0 MOVING=0
+   new scars (len,drift):count {(88, 0): 57, (152, 0): 56, (196, 0): 2, (228, 0): 2, (260, 0): 1}
+[B two scars at once] trials=24 highway=10 same=0 new=14 (1 kinds) other=0 edge=0 MOVING=0
+   new scars (len,drift):count {(88, 0): 28, (152, 0): 28}
+[C scar 0 neighbourhood, 132 cells] trials=6000 highway=5961 same=38 new=1 (1 kinds) other=0 edge=0 MOVING=0
+   new scars (len,drift):count {(120, 0): 1, (152, 0): 1}
+D z=-34 no spiral
+D z=-31 no spiral
+D z=31 no spiral
+D z=34 no spiral
+[write wall 4] trials=19600 highway=19476 same=116 new=8 (1 kinds) other=0 edge=0 MOVING=0
+   new scars (len,drift):count {(88, 0): 8, (152, 0): 8}
+[A one scar, every position] trials=151 highway=20 same=0 new=131 (1 kinds) other=0 edge=0 MOVING=0
+   new scars (len,drift):count {(88, 0): 131, (152, 0): 131}
+[B two scars at once] trials=24 highway=4 same=0 new=20 (4 kinds) other=0 edge=0 MOVING=0
+   new scars (len,drift):count {(88, 0): 28, (152, 0): 28, (176, 0): 2, (208, 0): 2, (240, 0): 2, (304, 0): 2, (336, 0): 2, (368, 0): 2}
+[C scar 0 neighbourhood, 132 cells] trials=6000 highway=5962 same=36 new=2 (1 kinds) other=0 edge=0 MOVING=0
+   new scars (len,drift):count {(120, 0): 2, (152, 0): 2}
+D z=-68 no spiral
+[D scar near corner z=-65 (209 cells)] trials=3000 highway=2999 same=1 new=0 (0 kinds) other=0 edge=0 MOVING=0
+   new scars (len,drift):count {}
+[D scar near corner z=65 (241 cells)] trials=3000 highway=2996 same=4 new=0 (0 kinds) other=0 edge=0 MOVING=0
+   new scars (len,drift):count {}
+D z=68 no spiral
+[write wall 5] trials=19600 highway=19476 same=116 new=8 (1 kinds) other=0 edge=0 MOVING=0
+   new scars (len,drift):count {(88, 0): 8, (152, 0): 8}
+[A one scar, every position] trials=151 highway=20 same=0 new=131 (1 kinds) other=0 edge=0 MOVING=0
+   new scars (len,drift):count {(88, 0): 131, (152, 0): 131}
+[B two scars at once] trials=24 highway=4 same=0 new=20 (4 kinds) other=0 edge=0 MOVING=0
+   new scars (len,drift):count {(88, 0): 28, (152, 0): 28, (176, 0): 2, (208, 0): 2, (240, 0): 2, (304, 0): 2, (336, 0): 2, (368, 0): 2}
+[C scar 0 neighbourhood, 132 cells] trials=6000 highway=5958 same=40 new=2 (1 kinds) other=0 edge=0 MOVING=0
+   new scars (len,drift):count {(120, 0): 2, (152, 0): 2}
+D z=-68 no spiral
+[D scar near corner z=-65 (139 cells)] trials=3000 highway=2991 same=9 new=0 (0 kinds) other=0 edge=0 MOVING=0
+   new scars (len,drift):count {}
+D z=65 no spiral
+D z=68 no spiral
+[write wall 6] trials=19600 highway=19476 same=116 new=8 (1 kinds) other=0 edge=0 MOVING=0
+   new scars (len,drift):count {(88, 0): 8, (152, 0): 8}
+[A one scar, every position] trials=83 highway=24 same=0 new=59 (1 kinds) other=0 edge=0 MOVING=0
+   new scars (len,drift):count {(88, 0): 59, (152, 0): 59}
+[B two scars at once] trials=24 highway=4 same=0 new=20 (4 kinds) other=0 edge=0 MOVING=0
+   new scars (len,drift):count {(88, 0): 28, (152, 0): 28, (176, 0): 2, (208, 0): 2, (240, 0): 2, (304, 0): 2, (336, 0): 2, (368, 0): 2}
+[C scar 0 neighbourhood, 132 cells] trials=6000 highway=5965 same=34 new=1 (1 kinds) other=0 edge=0 MOVING=0
+   new scars (len,drift):count {(120, 0): 1, (152, 0): 1}
+D z=-34 no spiral
+[D scar near corner z=-31 (158 cells)] trials=3000 highway=2995 same=5 new=0 (0 kinds) other=0 edge=0 MOVING=0
+   new scars (len,drift):count {}
+D z=31 no spiral
+D z=34 no spiral
+[write wall 7] trials=19600 highway=19586 same=14 new=0 (0 kinds) other=0 edge=0 MOVING=0
+   new scars (len,drift):count {}
+[write wall 8] trials=19600 highway=19586 same=14 new=0 (0 kinds) other=0 edge=0 MOVING=0
+   new scars (len,drift):count {}
+[write wall 9] trials=19600 highway=19586 same=14 new=0 (0 kinds) other=0 edge=0 MOVING=0
+   new scars (len,drift):count {}
+[write wall 10] trials=19600 highway=19586 same=14 new=0 (0 kinds) other=0 edge=0 MOVING=0
+   new scars (len,drift):count {}
+[write wall 11] trials=19600 highway=19586 same=14 new=0 (0 kinds) other=0 edge=0 MOVING=0
+   new scars (len,drift):count {}

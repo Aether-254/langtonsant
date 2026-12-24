@@ -1,0 +1,118 @@
+m=1 s=2 B=4 rows -4..0: clean wall ok, 10 free reads per period
+  states=2270 queue_left=0 EXHAUSTED deepest_steps=64 cut: backtrack=81 height=984 inconsistent=1215
+  JOINTS=0
+m=1 s=2 B=4 rows -4..1: clean wall ok, 14 free reads per period
+  states=15084 queue_left=0 EXHAUSTED deepest_steps=89 cut: backtrack=1290 height=6033 inconsistent=7775
+  JOINTS=0
+m=1 s=2 B=5 rows -4..1: clean wall ok, 14 free reads per period
+  states=86856 queue_left=0 EXHAUSTED deepest_steps=134 cut: backtrack=7368 height=35467 inconsistent=44035
+  JOINTS=0
+m=1 s=2 B=4 rows -6..0: clean wall ok, 10 free reads per period
+  states=78965 queue_left=0 EXHAUSTED deepest_steps=124 cut: backtrack=6908 height=32051 inconsistent=40016
+  JOINTS=0
+m=1 s=2 B=4 rows -6..1: clean wall ok, 14 free reads per period
+  states=428822 queue_left=0 EXHAUSTED deepest_steps=184 cut: backtrack=44815 height=161484 inconsistent=222537
+  JOINTS=0
+m=1 s=-2 B=4 rows -4..0: clean wall ok, 10 free reads per period
+  states=2271 queue_left=0 EXHAUSTED deepest_steps=70 cut: backtrack=162 height=970 inconsistent=1149
+  JOINTS=0
+m=1 s=-2 B=4 rows -4..1: clean wall ok, 14 free reads per period
+  states=74260 queue_left=0 EXHAUSTED deepest_steps=126 cut: backtrack=13503 height=31483 inconsistent=29288
+  JOINTS=0
+m=1 s=-2 B=5 rows -4..1: clean wall ok, 14 free reads per period
+  states=384130 queue_left=0 EXHAUSTED deepest_steps=146 cut: backtrack=68387 height=151347 inconsistent=164410
+  JOINTS=0
+m=1 s=-2 B=4 rows -6..0: clean wall ok, 10 free reads per period
+  states=963197 queue_left=0 EXHAUSTED deepest_steps=201 cut: backtrack=169031 height=342456 inconsistent=451720
+  JOINTS=0
+m=1 s=-2 B=4 rows -6..1: clean wall ok, 14 free reads per period
+  states=30000001 queue_left=229940 cap hit deepest_steps=240 cut: backtrack=6719301 height=10636318 inconsistent=12184516
+  JOINTS=0
+m=1 s=-6 B=4 rows -4..0: clean wall ok, 10 free reads per period
+  states=4552 queue_left=0 EXHAUSTED deepest_steps=102 cut: backtrack=324 height=1940 inconsistent=2298
+  JOINTS=0
+m=1 s=-6 B=4 rows -4..1: clean wall ok, 14 free reads per period
+  states=2038017 queue_left=0 EXHAUSTED deepest_steps=198 cut: backtrack=369830 height=862400 inconsistent=805801
+  JOINTS=0
+m=1 s=-6 B=5 rows -4..1: clean wall ok, 14 free reads per period
+  states=10695612 queue_left=0 EXHAUSTED deepest_steps=218 cut: backtrack=1895899 height=4181362 inconsistent=4618365
+  JOINTS=0
+m=1 s=-6 B=4 rows -6..0: clean wall ok, 10 free reads per period
+  states=30000001 queue_left=5956801 cap hit deepest_steps=204 cut: backtrack=3131901 height=6098412 inconsistent=8856096
+  JOINTS=0
+m=1 s=-6 B=4 rows -6..1: clean wall ok, 14 free reads per period
+  states=30000002 queue_left=7538605 cap hit deepest_steps=174 cut: backtrack=3427393 height=4846379 inconsistent=6649034
+  JOINTS=0
+m=1 s=-10 B=4 rows -4..0: clean wall ok, 10 free reads per period
+  states=9114 queue_left=0 EXHAUSTED deepest_steps=134 cut: backtrack=648 height=3880 inconsistent=4596
+  JOINTS=0
+m=1 s=-10 B=4 rows -4..1: clean wall ok, 14 free reads per period
+  states=30000001 queue_left=2419581 cap hit deepest_steps=232 cut: backtrack=4274824 height=10377503 inconsistent=10508526
+  JOINTS=0
+m=1 s=-10 B=5 rows -4..1: clean wall ok, 14 free reads per period
+  states=30000001 queue_left=3082309 cap hit deepest_steps=211 cut: backtrack=3822928 height=9583826 inconsistent=10428643
+  JOINTS=0
+m=1 s=-10 B=4 rows -6..0: clean wall ok, 10 free reads per period
+  states=30000001 queue_left=7744556 cap hit deepest_steps=201 cut: backtrack=2547690 height=5177618 inconsistent=6785591
+  JOINTS=0
+m=1 s=-10 B=4 rows -6..1: clean wall ok, 14 free reads per period
+  states=30000001 queue_left=7662787 cap hit deepest_steps=174 cut: backtrack=3382308 height=4789362 inconsistent=6502771
+  JOINTS=0
+m=1 s=-14 B=4 rows -4..0: clean wall ok, 10 free reads per period
+  states=18238 queue_left=0 EXHAUSTED deepest_steps=166 cut: backtrack=1296 height=7760 inconsistent=9192
+  JOINTS=0
+m=1 s=-14 B=4 rows -4..1: clean wall ok, 14 free reads per period
+  states=30000001 queue_left=3100509 cap hit deepest_steps=212 cut: backtrack=3924140 height=9881819 inconsistent=9993038
+  JOINTS=0
+m=1 s=-14 B=5 rows -4..1: clean wall ok, 14 free reads per period
+  states=30000001 queue_left=4870427 cap hit deepest_steps=192 cut: backtrack=3009105 height=8208508 inconsistent=9041548
+  JOINTS=0
+m=1 s=-14 B=4 rows -6..0: clean wall ok, 10 free reads per period
+  states=30000001 queue_left=7790675 cap hit deepest_steps=201 cut: backtrack=2535881 height=5155767 inconsistent=6727013
+  JOINTS=0
+m=1 s=-14 B=4 rows -6..1: clean wall ok, 14 free reads per period
+  states=30000002 queue_left=7662802 cap hit deepest_steps=174 cut: backtrack=3382303 height=4789359 inconsistent=6502750
+  JOINTS=0
+m=1 s=6 B=6 rows -4..1: clean wall ok, 11 free reads per period
+  states=59676 queue_left=0 EXHAUSTED deepest_steps=120 cut: backtrack=688 height=16332 inconsistent=42667
+  JOINTS=0
+m=2 s=4 B=3 rows -4..2: clean wall ok, 10 free reads per period
+  states=148839 queue_left=0 EXHAUSTED deepest_steps=178 cut: backtrack=11398 height=29338 inconsistent=93468
+  JOINTS=0
+m=2 s=4 B=4 rows -4..2: clean wall ok, 10 free reads per period
+  states=2382048 queue_left=0 EXHAUSTED deepest_steps=246 cut: backtrack=140296 height=565700 inconsistent=1478504
+  JOINTS=0
+m=2 s=4 B=4 rows -4..3: clean wall ok, 14 free reads per period
+  states=30000002 queue_left=7288735 cap hit deepest_steps=294 cut: backtrack=2016281 height=5788703 inconsistent=5780134
+  JOINTS=0
+m=2 s=-4 B=3 rows -4..2: clean wall ok, 10 free reads per period
+  states=126551 queue_left=0 EXHAUSTED deepest_steps=262 cut: backtrack=9792 height=26313 inconsistent=81220
+  JOINTS=0
+m=2 s=-4 B=4 rows -4..2: clean wall ok, 10 free reads per period
+  states=1769630 queue_left=0 EXHAUSTED deepest_steps=346 cut: backtrack=103859 height=433548 inconsistent=1104454
+  JOINTS=0
+m=2 s=-4 B=4 rows -4..3: clean wall ok, 14 free reads per period
+  states=30000001 queue_left=7162669 cap hit deepest_steps=283 cut: backtrack=2115968 height=5788638 inconsistent=6055515
+  JOINTS=0
+m=2 s=-8 B=3 rows -4..2: clean wall ok, 10 free reads per period
+  states=253115 queue_left=0 EXHAUSTED deepest_steps=326 cut: backtrack=19584 height=52626 inconsistent=162440
+  JOINTS=0
+m=2 s=-8 B=4 rows -4..2: clean wall ok, 10 free reads per period
+  states=3539273 queue_left=0 EXHAUSTED deepest_steps=410 cut: backtrack=207718 height=867096 inconsistent=2208908
+  JOINTS=0
+m=2 s=-8 B=4 rows -4..3: clean wall ok, 14 free reads per period
+  states=30000002 queue_left=7162202 cap hit deepest_steps=283 cut: backtrack=2116031 height=5788676 inconsistent=6056429
+  JOINTS=0
+m=2 s=-12 B=3 rows -4..2: clean wall ok, 10 free reads per period
+  states=506243 queue_left=0 EXHAUSTED deepest_steps=390 cut: backtrack=39168 height=105252 inconsistent=324880
+  JOINTS=0
+m=2 s=-12 B=4 rows -4..2: clean wall ok, 10 free reads per period
+  states=7078559 queue_left=0 EXHAUSTED deepest_steps=474 cut: backtrack=415436 height=1734192 inconsistent=4417816
+  JOINTS=0
+m=2 s=-12 B=4 rows -4..3: clean wall ok, 14 free reads per period
+  states=30000002 queue_left=7162202 cap hit deepest_steps=283 cut: backtrack=2116031 height=5788676 inconsistent=6056429
+  JOINTS=0
+# larger cap (60000000)
+m=1 s=-2 B=4 rows -6..1: clean wall ok, 14 free reads per period
+  states=31515698 queue_left=0 EXHAUSTED deepest_steps=278 cut: backtrack=7107411 height=11392982 inconsistent=13015319
+  JOINTS=0

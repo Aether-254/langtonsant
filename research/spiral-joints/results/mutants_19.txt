@@ -1,0 +1,29 @@
+== 19 base [(1, 211, None), (2, 211, None), (2, 163, None), (1, 76, Some(0)), (1, 283, None), (1, 76, Some(0)), (1, 203, None), (2, 203, None), (2, 315, None), (1, 44, Some(0)), (1, 131, None), (1, 44, Some(0))]
+[E corners+joints, 1-2 flips] trials=60000 highway=59352 same=512 new=136 (13 kinds) other=0 edge=0 MOVING=0
+   new scars (len,drift):count {(88, 0): 1, (152, 0): 1}
+[F mutant 0] trials=7500 highway=7416 same=69 new=15 (8 kinds) other=0 edge=0 MOVING=0
+   new scars (len,drift):count {}
+[F mutant 1] trials=7500 highway=7425 same=63 new=12 (9 kinds) other=0 edge=0 MOVING=0
+   new scars (len,drift):count {}
+[F mutant 2] trials=7500 highway=7414 same=60 new=26 (12 kinds) other=0 edge=0 MOVING=0
+   new scars (len,drift):count {(88, 0): 1, (152, 0): 1}
+[F mutant 3] trials=7500 highway=7402 same=79 new=19 (10 kinds) other=0 edge=0 MOVING=0
+   new scars (len,drift):count {(88, 0): 1, (152, 0): 1}
+[F mutant 4] trials=7500 highway=7422 same=61 new=17 (8 kinds) other=0 edge=0 MOVING=0
+   new scars (len,drift):count {}
+[F mutant 5] trials=7500 highway=7439 same=48 new=13 (7 kinds) other=0 edge=0 MOVING=0
+   new scars (len,drift):count {}
+[F mutant 6] trials=7500 highway=7433 same=47 new=20 (9 kinds) other=0 edge=0 MOVING=0
+   new scars (len,drift):count {}
+[F mutant 7] trials=7500 highway=7427 same=54 new=19 (8 kinds) other=0 edge=0 MOVING=0
+   new scars (len,drift):count {}
+[F mutant 8] trials=7500 highway=7426 same=60 new=14 (6 kinds) other=0 edge=0 MOVING=0
+   new scars (len,drift):count {}
+[F mutant 9] trials=7500 highway=7435 same=55 new=10 (5 kinds) other=0 edge=0 MOVING=0
+   new scars (len,drift):count {}
+[F mutant 10] trials=7500 highway=7444 same=43 new=13 (5 kinds) other=0 edge=0 MOVING=0
+   new scars (len,drift):count {}
+[F mutant 11] trials=7500 highway=7418 same=65 new=17 (8 kinds) other=0 edge=0 MOVING=0
+   new scars (len,drift):count {}
+[F mutant 12] trials=7500 highway=7435 same=54 new=11 (5 kinds) other=0 edge=0 MOVING=0
+   new scars (len,drift):count {}
