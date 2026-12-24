@@ -20,9 +20,24 @@ the ant performs `...VVV corner VVV...`, and that the board it leaves is the sam
 (2, 2). Hence every later lap is the same lap, shifted. The walls in the theorem are infinite in both
 directions: it is not a statement about a finite start.
 
-`families/cfold.rs` searches exhaustively, in windows bounded by backtrack `B` and extent `H`, for
-corners that repeat every lap. It emptied its queue for (B, H) = (3, 13), (4, 8), (5, 6), (6, 4) and
-(7, 4) and found only these two families. That there are no others is not proved.
+`families/cfold.rs` searches in windows bounded by backtrack `B` and extent `H` for corners that
+repeat every lap. For (B, H) = (3, 13), (4, 8), (5, 6), (6, 4) and (7, 4) only these two families
+exist. This is a computed result, not a proof.
+
+An independent audit (Gemini, `families/audit/`) found that `cfold.rs` alone does not support that
+statement:
+
+- it stops when it reaches a clean wall, so it misses corners that leave the wall again;
+- it lists words only up to a depth limit, without saying so;
+- it compares states by 64-bit hashes.
+
+The audit repeated the five windows without these gaps and confirmed the result there. Two programs
+written before reading `cfold.rs` agree with it, one of them with exact state comparison.
+
+In larger windows there are more corners. Every `C V^k K V^m C`, where `K` is the 303-step convex
+corner, also repeats every lap. The shortest has 357 steps and needs (B, H) = (13, 17). These are
+small staircases, concave-convex-concave, built from known pieces. `families/check_word.py` checks
+them for `k, m < 4`.
 
 ## Finite starts with the new corners
 
@@ -56,9 +71,9 @@ and `staircase_3044.txt` from the `boards` directory of SyntaxDavi's repository 
 this directory for the Rust programs and `check_*.py`. Those boards are by Davi Arthur Muller
 (CC BY 4.0) and are not copied here. Then for example
 
-    (cd families && python v.py)
+    (cd families && python v.py && python check_word.py)
     (cd closed && python small.py && python write.py)
     ./closed/verify boards/B27.txt 300 boards/B27.words
     python check_rescue.py
 
-Large parts of this work were done by AI agents (Claude Code).
+Large parts of this work were done by AI agents (Claude Code and Gemini).
