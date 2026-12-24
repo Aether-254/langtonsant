@@ -15,6 +15,14 @@ Langton's ant, in particular the structure of periodic highways reached from fin
 - `research/` holds dated working notes. Statements there are paper proofs or experiments unless a
   Lean module is cited.
 
-The general highway conjecture for finite initial states remains open; nothing here claims it.
+The highway conjecture for finite initial states is false. Benjamin Gundersen published the first
+counterexample, with 741 black squares, on 2026-12-16
+([code and proof](https://github.com/404RubberDuck/langton-ant)). `HighwayCounterexample.lean`
+proves `not_highwayConjecture` for the model used here, from the 12-square start of
+[Peiyuan Cai](https://github.com/Peiyuan-Cai/langton-ant-spiral-12). That start and its proof are
+in `TwelveSquareSpiral.lean`, third-party code under the MIT license, adapted by its author from
+[offroad-ant](https://github.com/gtjmpaamgdgtpdj/langton-ant-97). Notes and docstrings written
+before this result call the conjecture open. Whether a periodic highway other than the standard
+one can arise from a finite start is still open here.
 
 Copyright (c) 2026 Aether-254. All rights reserved.

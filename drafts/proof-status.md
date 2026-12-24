@@ -1,6 +1,15 @@
 # Lean 形式化状态
 
-更新日期：2026-11-28。各轮旧验证记录按原范围保留，最新一轮的范围见文末“双前沿探索”。
+更新日期：2026-12-24（仅新增“主猜想已被否定”一节，其余内容截至 2026-11-28）。各轮旧验证记录按原范围保留，最新一轮的范围见文末“双前沿探索”。
+
+## 主猜想已被否定（2026-12-24）
+
+`HighwayCounterexample.lean` 证明 `not_highwayConjecture : ¬ HighwayConjecture` 与 `not_period104Conjecture : ¬ Period104Conjecture`。反例 `twelveSquares` 有 12 个初始黑格，蚂蚁位于原点朝北。`twelveSquares_no_highway` 给出更强的结论：从该初态出发，对任意起始时刻、任意正周期和任意漂移，`HighwayFrom` 都不成立。
+
+- 来源：12 格初态及其读色永不最终周期的证明来自 Peiyuan Cai，改编自 offroad-ant 的 97 格证明，原样收录于 `TwelveSquareSpiral.lean`（MIT 许可，来源提交与 SHA-256 见文件头）。首个有限反例（741 格）由 Benjamin Gundersen 于 2026-12-16 发表。
+- 本仓库新增的部分：两套模型之间的逐步对应（`SameState`），以及由此得到的上述否定。
+- 信任基础：纯内核证明，公理仅 `propext`、`Classical.choice`、`Quot.sound`，由 `scripts/HighwayCounterexampleChecks.lean` 审计。
+- 影响：下文凡称主猜想或 `Period104Conjecture`“未证明”“未解决”“开放”之处，均以本节为准。与主猜想等价的命题因此同样为假。不以主猜想为前提的定理不受影响。`ConsistentWordsAreStandard`（周期尾部是否必为标准公路）没有被该反例否定，仍未解决。
 
 ## 当前结论
 

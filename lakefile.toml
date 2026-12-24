@@ -1,10 +1,16 @@
 name = "langtonsant"
 version = "0.1.0"
-defaultTargets = ["LangtonsAnt", "PeriodicWords"]
+defaultTargets = ["LangtonsAnt", "PeriodicWords", "HighwayCounterexample"]
 
 [[lean_lib]]
 name = "LangtonsAnt"
 roots = ["LangtonsAnt", "FiniteAnt", "Highway", "HighwayChecker", "StandardHighway", "PackedAnt", "BlankHighway", "Symmetry", "TrajectoryCoupling", "HighwayEntrance", "EntranceChecker", "SeparatedInitialStates", "DelayedHighway", "FirstContact", "FirstContactDecision", "SingleFlipReduction", "CollisionRecovery", "HighwayRecovery", "FreshCollision", "DelayedRecovery", "PackedFinite", "RecoveryCertificate", "MaturePhaseRecovery", "MaskedAgreement", "ObstacleChain", "MultipleObstacles", "InfiniteObstacleHighway", "InfiniteHighwayPeriod", "InfiniteChainLimit", "SpacedObstacleHighway", "SpacedHighwayWord", "SpacedHighwayPeriod", "SpacedHighwayClassification", "VariableObstacleBlock", "VariableFiniteObstacles", "VariableInfiniteObstacles", "AperiodicObstacleChain", "VariableChainLimit", "VariableFirstVisits", "VariableRecoveryBounds", "ExactVariableRecovery", "FreshObstacleReduction", "BoundedMemory", "Ballistic", "FreshPhases", "RotatedRecovery", "WidePacked"]
+
+# The refutation of the highway conjecture. `TwelveSquareSpiral` is third-party code (MIT), kept
+# unchanged; it gives linter warnings, so `warningAsError` is not set here.
+[[lean_lib]]
+name = "HighwayCounterexample"
+roots = ["TwelveSquareSpiral", "HighwayCounterexample"]
 
 # The recovery certificates perform long kernel computations; build explicitly.
 [[lean_lib]]
