@@ -1,0 +1,4 @@
+control: {('none', 'ALIVE'): 28, ('pair-in', 'highway'): 6, ('pair-out', 'highway'): 6}
+single: {('in', 'highway'): 56, ('out', 'highway'): 56}
+combo: {('in+out', 'PHASE'): 34, ('in+out', 'highway'): 986}
+sep: {('in,in', 'highway'): 595, ('out,out', 'highway'): 595, ('in,in', 'PHASE'): 17, ('out,out', 'PHASE'): 17}

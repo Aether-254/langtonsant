@@ -1,0 +1,54 @@
+B=6 H=4 laps=1 sigma=(2,2): clean walls ok, goals=32 roots=32
+  states=928648 queue_left=0 EXHAUSTED cut: backtrack=131392 height=477463 inconsistent=310393
+  live states=86 edges into V: straight=0 right-turn=1
+  REACHED right residue 1
+  WORD residue 1 replay true from 0 to Some((1, 15)) LLLLRRRRLRLLLLRLRRRRLLLLRLRRRRLRLLLLRRRRLR
+B=3 H=13 laps=1 sigma=(2,2): clean walls ok, goals=32 roots=32
+  states=9583252 queue_left=0 EXHAUSTED cut: backtrack=3432136 height=2497698 inconsistent=3653024
+  live states=21 edges into V: straight=0 right-turn=1
+  REACHED right residue 1
+  WORD residue 1 replay true from 0 to Some((1, 16)) LLLLRRRRLRL
+B=4 H=8 laps=1 sigma=(2,2): clean walls ok, goals=32 roots=32
+  states=5041413 queue_left=0 EXHAUSTED cut: backtrack=1301200 height=1782329 inconsistent=1947856
+  live states=41 edges into V: straight=0 right-turn=1
+  REACHED right residue 1
+  WORD residue 1 replay true from 0 to Some((1, 5)) LLLLRRRRLRLLLLRLRRRRLLLLRLRRRRLR
+B=5 H=6 laps=1 sigma=(2,2): clean walls ok, goals=32 roots=32
+  states=10477011 queue_left=0 EXHAUSTED cut: backtrack=2422735 height=3811135 inconsistent=4215765
+  live states=64 edges into V: straight=0 right-turn=1
+  REACHED right residue 1
+  WORD residue 1 replay true from 0 to Some((1, 6)) LLLLRRRRLRLLLLRLRRRRLLLLRLRRRRLRL
+B=7 H=4 laps=1 sigma=(2,2): clean walls ok, goals=32 roots=32
+  states=6504028 queue_left=0 EXHAUSTED cut: backtrack=873845 height=3550087 inconsistent=2019805
+  live states=94 edges into V: straight=0 right-turn=1
+  REACHED right residue 1
+  WORD residue 1 replay true from 0 to Some((1, 16)) LLLLRRRRLRLLLLRLRRRRLLLLRLRRRRLRLLLLRRRRLRL
+B=8 H=4 laps=1 sigma=(2,2): clean walls ok, goals=32 roots=32
+  states=14000002 queue_left=3317633 CAP HIT cut: backtrack=748604 height=4063062 inconsistent=2418974
+  live states=0 edges into V: straight=0 right-turn=0
+B=3 H=17 laps=1 sigma=(2,2): clean walls ok, goals=32 roots=32
+  states=14000001 queue_left=3512361 CAP HIT cut: backtrack=3281963 height=274014 inconsistent=3418809
+  live states=21 edges into V: straight=0 right-turn=1
+  REACHED right residue 1
+  WORD residue 1 replay true from 0 to Some((1, 16)) LLLLRRRRLRL
+B=4 H=10 laps=1 sigma=(2,2): clean walls ok, goals=32 roots=32
+  states=14000001 queue_left=2967254 CAP HIT cut: backtrack=3006707 height=1666411 inconsistent=3370921
+  live states=41 edges into V: straight=0 right-turn=1
+  REACHED right residue 1
+  WORD residue 1 replay true from 0 to Some((1, 5)) LLLLRRRRLRLLLLRLRRRRLLLLRLRRRRLR
+B=5 H=7 laps=1 sigma=(2,2): clean walls ok, goals=32 roots=32
+  states=14000001 queue_left=3306189 CAP HIT cut: backtrack=2258117 height=2181606 inconsistent=2912764
+  live states=64 edges into V: straight=0 right-turn=1
+  REACHED right residue 1
+  WORD residue 1 replay true from 0 to Some((1, 6)) LLLLRRRRLRLLLLRLRRRRLLLLRLRRRRLRL
+B=6 H=5 laps=1 sigma=(2,2): clean walls ok, goals=32 roots=32
+  states=14000002 queue_left=662096 CAP HIT cut: backtrack=2382541 height=5568285 inconsistent=4671848
+  live states=86 edges into V: straight=0 right-turn=1
+  REACHED right residue 1
+  WORD residue 1 replay true from 0 to Some((1, 15)) LLLLRRRRLRLLLLRLRRRRLLLLRLRRRRLRLLLLRRRRLR
+B=9 H=4 laps=1 sigma=(2,2): clean walls ok, goals=32 roots=32
+  states=14000002 queue_left=4763512 CAP HIT cut: backtrack=210727 height=2479594 inconsistent=1641831
+  live states=0 edges into V: straight=0 right-turn=0
+B=8 H=5 laps=1 sigma=(2,2): clean walls ok, goals=32 roots=32
+  states=14000001 queue_left=5311275 CAP HIT cut: backtrack=436577 height=1495711 inconsistent=1355839
+  live states=0 edges into V: straight=0 right-turn=0

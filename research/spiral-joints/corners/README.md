@@ -48,6 +48,8 @@ These four match their predicted laps (`*.words`) for 300 laps in a separate sim
 certificate is not formally verified. `B27_w30.txt` and `B57_w30.txt` match for 200 laps; the
 certificate was not run on them.
 
+Spirals built around one single joint are in [`single_joint/`](single_joint/README.md).
+
 ## Joints carried into a concave corner
 
 | experiment | trials | highway | original spiral again | corner changed |

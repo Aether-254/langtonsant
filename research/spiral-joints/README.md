@@ -12,8 +12,13 @@ A clean wall is the 32-step turn word `V = RRRLRLLLLRRRRLRLLLLRLRRRRLLLLRLR`, wh
 ## Results (2026-12-24)
 
 **Memory works in simulation.** Flipping three squares of a clean wall can add a lasting pair of
-joints. In the 19-square spiral all 16 four-bit patterns, with slots 24 squares apart, were still
-readable after 1.2 million steps, in 6 of the 12 wall sections. With closer slots some patterns fail.
+joints. In the 19-square spiral all 16 four-bit patterns, with slots 24 squares apart, written after
+1.2 million steps, were still readable after 4 million more, in 6 of the 12 wall sections. With closer slots some patterns fail.
+
+A joint here is copied into the new wall on every lap, so it changes the ant's path for good. This
+differs from flipped squares that the ant passes once and never visits again, after which its path is
+the unmodified one. Maren Ellwood proved in Lean that a set of marks of the second kind stays forever:
+<https://github.com/hggy6frdch-hue/langton-wall-memory> (not rebuilt here).
 
 **Forward search: no moving joint.** 2,711,691 trials on nine spirals (`results/movers_*.txt`) and
 157,500 on corner mutants of the 19-square spiral (`results/mutants_19.txt`). Every trial ended in

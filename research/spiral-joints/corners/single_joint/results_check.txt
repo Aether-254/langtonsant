@@ -1,0 +1,16 @@
+J_117_in_p0.txt 2077 highway True from step 396306 shift (-2, -2) last long wall run at 356529
+J_117_in_p1.txt 2076 highway True from step 463901 shift (2, 2) last long wall run at 459836
+J_117_out_p0.txt 2101 highway True from step 365979 shift (2, 2) last long wall run at 312418
+J_117_out_p1.txt 2100 highway True from step 378291 shift (2, 2) last long wall run at 324366
+J_27_in_p0.txt 2057 highway True from step 496760 shift (2, -2) last long wall run at 326899
+J_27_in_p1.txt 2056 highway True from step 426088 shift (2, -2) last long wall run at 315287
+J_27_out_p0.txt 2041 highway True from step 507382 shift (-2, 2) last long wall run at 472258
+J_27_out_p1.txt 2040 highway True from step 389778 shift (2, -2) last long wall run at 329139
+J_49_in_p0.txt 2043 highway True from step 396598 shift (2, -2) last long wall run at 393145
+J_49_in_p1.txt 2042 highway True from step 388866 shift (2, -2) last long wall run at 385413
+J_49_out_p0.txt 2067 highway True from step 378173 shift (-2, -2) last long wall run at 335207
+J_49_out_p1.txt 2066 highway True from step 563134 shift (-2, 2) last long wall run at 535876
+J_57_in_p0.txt 2071 highway True from step 441004 shift (-2, 2) last long wall run at 313258
+J_57_in_p1.txt 2070 highway True from step 530826 shift (-2, 2) last long wall run at 451014
+J_57_out_p0.txt 2047 highway True from step 582676 shift (2, 2) last long wall run at 563569
+J_57_out_p1.txt 2046 highway True from step 400465 shift (2, 2) last long wall run at 323679
