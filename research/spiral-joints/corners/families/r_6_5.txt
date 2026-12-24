@@ -1,0 +1,5 @@
+B=6 H=5 laps=1 sigma=(2,2): clean walls ok, goals=32 roots=16
+  states=14000001 queue_left=469629 CAP HIT cut: backtrack=2442008 height=5735737 inconsistent=4843241
+  live states=86 edges into V: straight=0 right-turn=1
+WORD right 0 15 LLLLRRRRLRLLLLRLRRRRLLLLRLRRRRLRLLLLRRRRLR
+WORD right 22 15 LLLLRRRRLRLLLLRLRRRRLLLLRLRRRRLRLLLLRRRRLR

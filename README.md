@@ -25,4 +25,8 @@ in `TwelveSquareSpiral.lean`, third-party code under the MIT license, adapted by
 before this result call the conjecture open. Whether a periodic highway other than the standard
 one can arise from a finite start is still open here.
 
+`ConcaveCornerOrbit.lean` (`lake build ConcaveCorners`) proves that two infinite families of concave
+corners reproduce themselves lap after lap between infinite spiral walls. Related experiments are in
+`research/spiral-joints/`.
+
 Copyright (c) 2026 Aether-254. All rights reserved.

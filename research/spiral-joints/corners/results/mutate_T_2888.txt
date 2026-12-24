@@ -1,0 +1,75 @@
+== T_2888 warm=200000 p=8 30C49 23X363 70(+1)X303 30C49 30X303 86(+1)X303 139(+1)X303 86(+1)X303
+[corner len=49 (1-lap cells 75) V before=30 after=30 const true/true] cells=119 trials=89665 (74665 exhaustive, 15000 sampled 3): highway=87543 edge=0 base=2122 NEW=0 transient=0 other=0
+[corner len=303 (1-lap cells 210) V before=30 after=48 const true/false] cells=317 trials=65403 (50403 exhaustive, 15000 sampled 3): highway=64899 edge=0 base=504 NEW=0 transient=0 other=0
+[corner len=303 (1-lap cells 210) V before=48 after=30 const false/true] cells=317 trials=65403 (50403 exhaustive, 15000 sampled 3): highway=64891 edge=0 base=510 NEW=2 transient=0 other=0
+[corner len=363 (1-lap cells 240) V before=23 after=33 const true/false] cells=367 trials=82528 (67528 exhaustive, 15000 sampled 3): highway=81721 edge=0 base=807 NEW=0 transient=0 other=0
+new spirals (kinds=1):
+  2x 30C49 23X363 69(+2)X303 30C49 30X303 85(+2)X303 138(+2)X303 65(+1)J76 16(+1)X383 30C49 23X363 70(+2)X303 30C49 30X303 86(+2)X303 139(+2)X303 66(+1)J44 17(+1)X311
+new corner words:
+  X len=311 n=2 p=18 flips=[(-29, -169), (-26, -168)] spiral=[30C49 23X363 69(+2)X303 30C49 30X303 85(+2)X303 138(+2)X303 65(+1)J76 16(+1)X383 30C49 23X363 70(+2)X303 30C49 30X303 86(+2)X303 139(+2)X303 66(+1)J44 17(+1)X311] word=RRRLRLRRLRRRRLLLLRLRRRRLRRRRLLLLRLRLRLRLRLRLRLRRLRRLLLLRRLLLLRRLRRRRLRRRRLLLLRLRRLLRLRRLLLLRRLLLLRRLRRRRLRLRRLLRLRLLRRRRLLRLLRRRRLLRRRRLLRLRRRRLRLLLLRRRRLRRLRRRRLLLLRLRRRRLRRRRLLLLRLRLRRLRRRRLLLLRLRRRRLRRRRLLLLRLRLRRLRRRRLLLLRLRRRRLRRRRLLLLRLRRRRLRLLRRLRLLRRLLLLRRLLRLRRRRLRLLRRLLRRLRLLRRRRLLRLRRLLRLRRRRLLLLRLR
+  X len=383 n=2 p=18 flips=[(-29, -169), (-26, -168)] spiral=[30C49 23X363 69(+2)X303 30C49 30X303 85(+2)X303 138(+2)X303 65(+1)J76 16(+1)X383 30C49 23X363 70(+2)X303 30C49 30X303 86(+2)X303 139(+2)X303 66(+1)J44 17(+1)X311] word=RRRLRLLLLRRRRLRRLRRRRLRLRRRRLRLLLLRRRRLRRRRLRLLLLRRRRLRRRRLRLRLRRRRLRLLLLRRRRLRRLRRRRLLLLRLRRRRLRRRRLLLLRLRLRLRLRLRLRLRRLRRLLLLRRLLLLRRLRRRRLRRRRLLLLRLRRLLRLRRLLLLRRLLLLRRLRRRRLRLRRLLRLRLLRRRRLLRLLRRRRLLRRRRLLRLRRRRLRLLLLRRRRLRRLRRRRLLLLRLRRRRLRRRRLLLLRLRLRRLRRRRLLLLRLRRRRLRRRRLLLLRLRLRRLRRRRLLLLRLRRRRLRRRRLLLLRLRRRRLRLLRRLRLLRRLLLLRRLLRLRRRRLRLLRRLLRRLRLLRRRRLLRLRRLLRLRRRRLLLLRLR
+EAT T_2888 concave len 49 in 30C49 23X363 70(+1)X303 30C49 30X303 86(+1)X303 139(+1)X303 86(+1)X303
+  side in V=30 writer trials=9944 writers=5
+    scar [88, 152] shift -2V flips [(257, -261), (256, -259), (258, -258)]: HIGHWAY after 570k
+    scar [88, 152] shift 0V flips [(257, -253), (256, -251), (258, -250)]: HIGHWAY after 580k
+    scar [88, 152] shift 1V flips [(257, -249), (256, -247), (258, -246)]: HIGHWAY after 625k
+    scar [348, 584] shift -2V flips [(258, -267), (256, -265), (256, -257)]: HIGHWAY after 90k
+    scar [348, 584] shift 0V flips [(258, -259), (256, -257), (256, -249)]: HIGHWAY after 150k
+    scar [348, 584] shift 1V flips [(258, -255), (256, -253), (256, -245)]: HIGHWAY after 145k
+    scar [88, 152] shift -2V flips [(255, -257), (257, -257), (258, -254)]: HIGHWAY after 530k
+    scar [88, 152] shift 0V flips [(255, -249), (257, -249), (258, -246)]: HIGHWAY after 465k
+    scar [88, 152] shift 1V flips [(255, -245), (257, -245), (258, -242)]: HIGHWAY after 430k
+    scar [88, 152] shift -2V flips [(255, -265), (257, -265), (258, -262)]: HIGHWAY after 600k
+    scar [88, 152] shift 0V flips [(255, -257), (257, -257), (258, -254)]: HIGHWAY after 530k
+    scar [88, 152] shift 1V flips [(255, -253), (257, -253), (258, -250)]: HIGHWAY after 500k
+    scar [316, 72] shift -2V flips [(257, -263), (259, -262), (256, -259)]: HIGHWAY after 585k
+    scar [316, 72] shift 0V flips [(257, -255), (259, -254), (256, -251)]: HIGHWAY after 530k
+    scar [316, 72] shift 1V flips [(257, -251), (259, -250), (256, -247)]: HIGHWAY after 565k
+  side out V=30 writer trials=6753 writers=5
+    scar [172, 376] shift -2V flips [(309, -193), (317, -193), (314, -189)]: HIGHWAY after 165k
+    scar [172, 376] shift 0V flips [(317, -193), (325, -193), (322, -189)]: HIGHWAY after 175k
+    scar [172, 376] shift 1V flips [(321, -193), (329, -193), (326, -189)]: HIGHWAY after 140k
+    scar [88, 152] shift -2V flips [(317, -192), (314, -191), (316, -190)]: HIGHWAY after 435k
+    scar [88, 152] shift 0V flips [(325, -192), (322, -191), (324, -190)]: HIGHWAY after 550k
+    scar [88, 152] shift 1V flips [(329, -192), (326, -191), (328, -190)]: HIGHWAY after 585k
+    scar [88, 152] shift -2V flips [(321, -192), (318, -191), (320, -190)]: HIGHWAY after 515k
+    scar [88, 152] shift 0V flips [(329, -192), (326, -191), (328, -190)]: HIGHWAY after 585k
+    scar [88, 152] shift 1V flips [(333, -192), (330, -191), (332, -190)]: HIGHWAY after 620k
+    scar [88, 152] shift -2V flips [(313, -192), (310, -191), (310, -189)]: HIGHWAY after 450k
+    scar [88, 152] shift 0V flips [(321, -192), (318, -191), (318, -189)]: HIGHWAY after 515k
+    scar [88, 152] shift 1V flips [(325, -192), (322, -191), (322, -189)]: HIGHWAY after 550k
+    scar [88, 152] shift -2V flips [(321, -192), (318, -191), (318, -189)]: HIGHWAY after 515k
+    scar [88, 152] shift 0V flips [(329, -192), (326, -191), (326, -189)]: HIGHWAY after 585k
+    scar [88, 152] shift 1V flips [(333, -192), (330, -191), (330, -189)]: HIGHWAY after 620k
+  side in V=30 writer trials=6752 writers=5
+    scar [104, 172] shift -2V flips [(25, -193), (33, -193), (30, -189)]: HIGHWAY after 140k
+    scar [104, 172] shift 0V flips [(33, -193), (41, -193), (38, -189)]: HIGHWAY after 140k
+    scar [104, 172] shift 1V flips [(37, -193), (45, -193), (42, -189)]: HIGHWAY after 140k
+    scar [152, 88] shift -2V flips [(33, -192), (30, -191), (32, -190)]: HIGHWAY after 580k
+    scar [152, 88] shift 0V flips [(41, -192), (38, -191), (40, -190)]: HIGHWAY after 510k
+    scar [152, 88] shift 1V flips [(45, -192), (42, -191), (44, -190)]: HIGHWAY after 525k
+    scar [152, 88] shift -2V flips [(37, -192), (34, -191), (36, -190)]: HIGHWAY after 530k
+    scar [152, 88] shift 0V flips [(45, -192), (42, -191), (44, -190)]: HIGHWAY after 525k
+    scar [152, 88] shift 1V flips [(49, -192), (46, -191), (48, -190)]: HIGHWAY after 440k
+    scar [152, 88] shift -2V flips [(29, -192), (26, -191), (26, -189)]: HIGHWAY after 610k
+    scar [152, 88] shift 0V flips [(37, -192), (34, -191), (34, -189)]: HIGHWAY after 540k
+    scar [152, 88] shift 1V flips [(41, -192), (38, -191), (38, -189)]: HIGHWAY after 505k
+    scar [152, 88] shift -2V flips [(37, -192), (34, -191), (34, -189)]: HIGHWAY after 540k
+    scar [152, 88] shift 0V flips [(45, -192), (42, -191), (42, -189)]: HIGHWAY after 470k
+    scar [152, 88] shift 1V flips [(49, -192), (46, -191), (46, -189)]: HIGHWAY after 440k
+  side out V=23 writer trials=12067 writers=5
+    scar [68, 316] shift -2V flips [(101, -238), (98, -235), (100, -234)]: HIGHWAY after 320k
+    scar [68, 316] shift 0V flips [(101, -246), (98, -243), (100, -242)]: HIGHWAY after 385k
+    scar [68, 316] shift 1V flips [(101, -250), (98, -247), (100, -246)]: HIGHWAY after 415k
+    scar [152, 88] shift -2V flips [(99, -235), (101, -234), (100, -232)]: HIGHWAY after 320k
+    scar [152, 88] shift 0V flips [(99, -243), (101, -242), (100, -240)]: HIGHWAY after 385k
+    scar [152, 88] shift 1V flips [(99, -247), (101, -246), (100, -244)]: HIGHWAY after 415k
+    scar [68, 316] shift -2V flips [(101, -234), (98, -231), (100, -230)]: HIGHWAY after 290k
+    scar [68, 316] shift 0V flips [(101, -242), (98, -239), (100, -238)]: HIGHWAY after 350k
+    scar [68, 316] shift 1V flips [(101, -246), (98, -243), (100, -242)]: HIGHWAY after 385k
+    scar [152, 88] shift -2V flips [(99, -235), (100, -232), (102, -232)]: HIGHWAY after 320k
+    scar [152, 88] shift 0V flips [(99, -243), (100, -240), (102, -240)]: HIGHWAY after 385k
+    scar [152, 88] shift 1V flips [(99, -247), (100, -244), (102, -244)]: HIGHWAY after 415k
+    scar [104, 172] shift -2V flips [(98, -235), (102, -232), (98, -227)]: HIGHWAY after 210k
+    scar [104, 172] shift 0V flips [(98, -243), (102, -240), (98, -235)]: HIGHWAY after 220k
+    scar [104, 172] shift 1V flips [(98, -247), (102, -244), (98, -239)]: HIGHWAY after 190k

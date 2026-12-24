@@ -62,6 +62,8 @@ Limits of these statements: the program is not verified; states are compared by 
 that need a larger window, repeat only after three or more laps, or join walls other than `V` are not
 covered.
 
+Concave corners, where joints do meet a corner, are treated in [`corners/`](corners/README.md).
+
 ## Files
 
 * `fold.rs`, `run_fold_sweep.sh`: backward search

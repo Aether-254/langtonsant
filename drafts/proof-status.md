@@ -11,6 +11,13 @@
 - 信任基础：纯内核证明，公理仅 `propext`、`Classical.choice`、`Quot.sound`，由 `scripts/HighwayCounterexampleChecks.lean` 审计。
 - 影响：下文凡称主猜想或 `Period104Conjecture`“未证明”“未解决”“开放”之处，均以本节为准。与主猜想等价的命题因此同样为假。不以主猜想为前提的定理不受影响。`ConsistentWordsAreStandard`（周期尾部是否必为标准公路）没有被该反例否定，仍未解决。
 
+## 扩张螺旋的内凹拐角（2026-12-24）
+
+`ConcaveCornerOrbit.lean` 证明 `ConcaveCorner.corner_laps`：对两个家族 `Q^j C` 与 `V[0:22] Q^j C` 及任意 `j`，存在一面外侧足够远处为白格的双向无限墙，蚂蚁沿墙走过该拐角，留下的棋盘恰为原墙平移 (2,2)，因此各圈动作相同，仅整体平移。
+
+- 信任基础：纯内核证明，公理仅 `propext`、`Classical.choice`、`Quot.sound`，由 `scripts/ConcaveCornerChecks.lean` 审计。基本定义与回放引理来自 `TwelveSquareSpiral.lean`。
+- 未覆盖：有限初态的闭合螺旋、“仅有这两个家族”、墙上接头与拐角的碰撞。相关计算实验见 `research/spiral-joints/corners/README.md`，不是证明。
+
 ## 当前结论
 
 已完成 Lean 证明：任意棋盘的轨迹无界、通用公路延续证书的可靠性、显式 23 黑格种子的无限标准公路、全白初态从第 12080 步起的无限标准公路，以及这两个具体轨迹的读色最小周期为 104。

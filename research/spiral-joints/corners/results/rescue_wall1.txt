@@ -1,0 +1,27 @@
+== T_2888 p=8 [(0, 303), (1, 303), (1, 303), (1, 303), (0, 49), (0, 363), (1, 303), (0, 49)]
+wall 1 V=30 writers 8
+SCAR flips [(255, -237), (257, -237), (258, -234)] at warm 200000: lens before fatal [265, 169, 233, 137, 201, 105], fatal len 2732 at step 301426
+   lap F-4 step 239986 V 26 word RRRLRLLLLRRRRLRRLRRRRLRLLRLRRRRLRLLLLRRRRLRRRRLRLRLRRRRLRRRRLLLLRLLRRRRLLRLRRRRLRLLLLRRRRLRRLRRRRLRLLRLRRRRLRLLLLRRRRLRRRRLRLRLRRRRLRRRRLLLLRLLRRRRLLRLRRRRLRLLLLRRRRLRLLLLRLRRRRLLLLRLRRRRLRLLLLRRRRLRLLLLRLRLLLLRRRRLRLLLLRLRRRRLLLLRLR
+   lap F-3 step 255202 V 27 word RRRLRLRRLLLLRRLLLLRRLRRRRLRLLLLRLRRRRLLLLRLRRRRLRLRRLLLLRRLLLLRRLRRRRLRLLLLRLRRRRLLLLRLRRRRLRLLLLRRRRLRLLLLRLRLLLLRRRRLRLLLLRLRRRRLLLLRLR
+   lap F-2 step 270450 V 27 word RRRLRLLLLRRRRLRRLRRRRLRLLRLRRRRLRLLLLRRRRLRRRRLRLRLRRRRLRRRRLLLLRLLRRRRLLRLRRRRLRLLLLRRRRLRRLRRRRLRLLRLRRRRLRLLLLRRRRLRRRRLRLRLRRRRLRRRRLLLLRLLRRRRLLRLRRRRLRLLLLRRRRLRLLLLRLRLLLLRRRRLRLLLLRLRRRRLLLLRLR
+   lap F-1 step 285922 V 28 word RRRLRLRRLLLLRRLLLLRRLRRRRLRLLLLRLRRRRLLLLRLRRRRLRLRRLLLLRRLLLLRRLRRRRLRLLLLRLRLLLLRRRRLRLLLLRLRRRRLLLLRLR
+   lap F-0 step 301426 V 28 word RRRLRLLLLRRRRLRRLRRRRLRLLRLRRRRLRLLLLRRRRLRRRRLRLRLRRRRLRRRRLLLLRLLRRRRLLRLRRRRLRLLLLRRRRLRRLRRRRLRLLRLRRRRLRLLLLRRRRLRRRRLRLRLRRRRLRRLLLLRRLLLLRRLRLLLLRLRRLLRRRRLLRRLLLLRRLLRLRRRRLRRRRLLLLRLRRRRLRRLLLLRRLLLLRRLRLLLLRLRRLLRRRRLLRRLLLLRRLLRLRRRRLRRRRLLLLRLRRRRL
+   fatal vs F-2 common prefix 134 of 201
+   fatal vs F-3 common prefix 6 of 137
+   fatal vs F-4 common prefix 134 of 233
+ STAGE F-5 warm_after_scar=224898 cells=149 trials=13175 (1-2 flips exhaustive 11175, 3 flips 2000) highway=13175 survivors by flips [0, 0, 0]
+ STAGE F-4 warm_after_scar=239890 cells=173 trials=17051 (1-2 flips exhaustive 15051, 3 flips 2000) highway=17050 survivors by flips [0, 1, 0]
+    BASE (scar gone) x1 example [(293, -240), (289, -239)]
+      odd words after (V before,len) x1: [(3, 221), (27, 145), (27, 165), (27, 1929), (29, 69), (29, 817), (29, 109)]
+ STAGE F-3 warm_after_scar=255106 cells=133 trials=10911 (1-2 flips exhaustive 8911, 3 flips 2000) highway=10911 survivors by flips [0, 0, 0]
+ STAGE F-2 warm_after_scar=270354 cells=157 trials=14403 (1-2 flips exhaustive 12403, 3 flips 2000) highway=14398 survivors by flips [0, 3, 2]
+    BASE (scar gone) x5 example [(293, -239), (296, -235)]
+      odd words after (V before,len) x2: [(3, 213), (28, 113), (28, 173), (30, 37), (30, 45)]
+      odd words after (V before,len) x1: [(3, 145), (28, 109), (28, 117), (29, 169), (29, 285), (30, 37), (30, 45)]
+      odd words after (V before,len) x1: [(3, 153), (28, 109), (28, 117), (29, 169), (29, 277), (30, 37), (30, 45)]
+      odd words after (V before,len) x1: [(28, 113), (28, 173), (30, 37), (30, 45)]
+ STAGE F-1 warm_after_scar=285826 cells=117 trials=8903 (1-2 flips exhaustive 6903, 3 flips 2000) highway=8902 survivors by flips [0, 0, 1]
+    NEW [(0, 303, None), (1, 303, None), (1, 303, None), (1, 303, None), (0, 49, None), (0, 363, None), (1, 303, None), (0, 137, None)] x1 example [(297, -240), (297, -236), (298, -236)]
+      odd words after (V before,len) x1: [(3, 2101), (28, 125), (28, 177), (28, 161), (28, 121), (28, 129), (28, 137), (28, 137), (28, 137), (28, 137)]
+ STAGE F-0 warm_after_scar=301330 cells=187 trials=19578 (1-2 flips exhaustive 17578, 3 flips 2000) highway=19578 survivors by flips [0, 0, 0]
+ STAGE F+500 warm_after_scar=301926 cells=153 trials=13781 (1-2 flips exhaustive 11781, 3 flips 2000) highway=13781 survivors by flips [0, 0, 0]

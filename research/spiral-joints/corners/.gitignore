@@ -1,0 +1,8 @@
+davi/
+*.exe
+*.pdb
+__pycache__/
+/*.txt
+closed/*.txt
+closed/*.json
+closed/*.words

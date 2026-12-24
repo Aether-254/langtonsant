@@ -1,0 +1,91 @@
+== staircase_3044 t0=200000 p=8
+--- wall 3 V=22 corners 363->49 writers=8 distinct=3 [33.8856321s]
+    type [64, 148, 140, 96, 88, 152, 88, 152, 88] flips [(239, -33), (240, -30), (242, -30)]
+    type [64, 160, 140, 96, 88, 152, 88, 152, 88] flips [(239, -33), (241, -32), (240, -30)]
+    type [148, 72, 600, 416, 300, 68, 316, 72, 88] flips [(241, -32), (238, -29), (240, -28)]
+    scars=1 highway after reaching corner    43
+    scars=1 highway before corner            8
+    scars=2 highway after reaching corner    73
+    scars=2 highway before corner            38
+    scars=3 highway after reaching corner    279
+    scars=3 highway before corner            396
+    distinct highway collision signatures 178: [([72, 208, 600, 1000], 1), ([88, 105, 152, 2000], 51), ([88, 193, 152, 2000], 18), ([88, 225, 152, 2000], 12), ([88, 257, 152, 2000], 8), ([96, 240, 88, 1000], 2), ([96, 853, 88, 1000], 2), ([105, 152, 152, 2000], 1)]
+--- wall 4 V=24 corners 49->363 writers=8 distinct=3 [63.8145486s]
+    type [64, 148, 140, 96, 88, 152, 88, 152, 88] flips [(183, -74), (183, -72), (180, -71)]
+    type [64, 160, 140, 96, 88, 152, 88, 152, 88] flips [(181, -73), (183, -72), (180, -71)]
+    type [148, 72, 600, 416, 300, 68, 316, 72, 88] flips [(181, -73), (185, -72), (184, -70)]
+    scars=1 highway after reaching corner    54
+    scars=1 highway before corner            3
+    scars=2 highway after reaching corner    83
+    scars=2 highway before corner            28
+    scars=3 highway after reaching corner    163
+    scars=3 highway before corner            512
+    distinct highway collision signatures 46: [([88, 117, 152, 152], 1), ([88, 117, 152, 23000], 13), ([88, 117, 152, 24000], 14), ([88, 269, 152, 24000], 10), ([96, 240, 88, 1000], 2), ([105, 88, 117, 152], 36), ([105, 176, 117, 304], 4), ([105, 240, 117, 368], 4)]
+--- wall 5 V=23 corners 363->49 writers=8 distinct=3 [103.0042999s]
+    type [64, 148, 140, 96, 88, 152, 88, 152, 88] flips [(107, -129), (108, -126), (110, -126)]
+    type [64, 160, 140, 96, 88, 152, 88, 152, 88] flips [(107, -129), (109, -128), (108, -126)]
+    type [148, 72, 600, 416, 300, 68, 316, 72, 88] flips [(109, -128), (106, -125), (108, -124)]
+    scars=1 highway after reaching corner    46
+    scars=1 highway before corner            5
+    scars=2 highway after reaching corner    83
+    scars=2 highway before corner            28
+    scars=3 highway after reaching corner    253
+    scars=3 highway before corner            422
+    distinct highway collision signatures 111: [([64, 176, 148, 2000], 1), ([64, 176, 160, 2000], 1), ([64, 208, 148, 1000], 1), ([64, 208, 160, 1000], 1), ([64, 228, 148, 1000], 1), ([64, 228, 160, 1000], 1), ([64, 240, 148, 1000], 1), ([64, 240, 160, 1000], 1)]
+--- wall 6 V=24 corners 49->363 writers=8 distinct=3 [129.9050847s]
+    type [64, 148, 140, 96, 88, 152, 88, 152, 88] flips [(51, -174), (51, -172), (48, -171)]
+    type [64, 160, 140, 96, 88, 152, 88, 152, 88] flips [(49, -173), (51, -172), (48, -171)]
+    type [148, 72, 600, 416, 300, 68, 316, 72, 88] flips [(49, -173), (53, -172), (52, -170)]
+    scars=1 highway after reaching corner    54
+    scars=1 highway before corner            3
+    scars=2 highway after reaching corner    83
+    scars=2 highway before corner            28
+    scars=3 highway after reaching corner    163
+    scars=3 highway before corner            512
+    distinct highway collision signatures 38: [([88, 117, 152, 152], 15), ([88, 117, 152, 18000], 10), ([88, 269, 152, 18000], 4), ([88, 301, 152, 18000], 8), ([96, 240, 88, 1000], 2), ([105, 88, 117, 152], 53), ([105, 176, 117, 304], 18), ([105, 208, 117, 336], 12)]
+== staircase_3044 t0=213608 p=8
+--- wall 3 V=22 corners 363->49 writers=8 distinct=3 [162.3782391s]
+    type [64, 148, 140, 96, 88, 152, 88, 152, 88] flips [(237, -31), (238, -28), (240, -28)]
+    type [64, 160, 140, 96, 88, 152, 88, 152, 88] flips [(237, -31), (239, -30), (238, -28)]
+    type [148, 72, 600, 416, 300, 68, 316, 72, 88] flips [(239, -30), (236, -27), (238, -26)]
+    scars=1 highway after reaching corner    43
+    scars=1 highway before corner            8
+    scars=2 highway after reaching corner    73
+    scars=2 highway before corner            38
+    scars=3 highway after reaching corner    279
+    scars=3 highway before corner            396
+    distinct highway collision signatures 177: [([72, 208, 600, 1000], 1), ([88, 105, 152, 2000], 51), ([88, 193, 152, 2000], 18), ([88, 225, 152, 2000], 12), ([88, 257, 152, 2000], 8), ([96, 240, 88, 1000], 2), ([96, 853, 88, 1000], 2), ([105, 152, 152, 2000], 1)]
+--- wall 4 V=24 corners 49->363 writers=8 distinct=3 [190.2726531s]
+    type [64, 148, 140, 96, 88, 152, 88, 152, 88] flips [(181, -72), (181, -70), (178, -69)]
+    type [64, 160, 140, 96, 88, 152, 88, 152, 88] flips [(179, -71), (181, -70), (178, -69)]
+    type [148, 72, 600, 416, 300, 68, 316, 72, 88] flips [(179, -71), (183, -70), (182, -68)]
+    scars=1 highway after reaching corner    54
+    scars=1 highway before corner            3
+    scars=2 highway after reaching corner    83
+    scars=2 highway before corner            28
+    scars=3 highway after reaching corner    163
+    scars=3 highway before corner            512
+    distinct highway collision signatures 45: [([88, 117, 152, 152], 15), ([88, 117, 152, 24000], 20), ([88, 117, 152, 25000], 8), ([88, 269, 152, 24000], 6), ([88, 269, 152, 25000], 8), ([88, 301, 152, 24000], 8), ([96, 240, 88, 1000], 2), ([105, 88, 117, 152], 35)]
+--- wall 5 V=23 corners 363->49 writers=8 distinct=3 [226.10832s]
+    type [64, 148, 140, 96, 88, 152, 88, 152, 88] flips [(105, -127), (106, -124), (108, -124)]
+    type [64, 160, 140, 96, 88, 152, 88, 152, 88] flips [(105, -127), (107, -126), (106, -124)]
+    type [148, 72, 600, 416, 300, 68, 316, 72, 88] flips [(107, -126), (104, -123), (106, -122)]
+    scars=1 highway after reaching corner    46
+    scars=1 highway before corner            5
+    scars=2 highway after reaching corner    83
+    scars=2 highway before corner            28
+    scars=3 highway after reaching corner    253
+    scars=3 highway before corner            422
+    distinct highway collision signatures 110: [([64, 176, 148, 2000], 1), ([64, 176, 160, 2000], 1), ([64, 208, 148, 1000], 1), ([64, 208, 160, 1000], 1), ([64, 228, 148, 1000], 1), ([64, 228, 160, 1000], 1), ([64, 240, 148, 1000], 1), ([64, 240, 160, 1000], 1)]
+--- wall 6 V=24 corners 49->363 writers=8 distinct=3 [249.2719519s]
+    type [64, 148, 140, 96, 88, 152, 88, 152, 88] flips [(49, -172), (49, -170), (46, -169)]
+    type [64, 160, 140, 96, 88, 152, 88, 152, 88] flips [(47, -171), (49, -170), (46, -169)]
+    type [148, 72, 600, 416, 300, 68, 316, 72, 88] flips [(47, -171), (51, -170), (50, -168)]
+    scars=1 highway after reaching corner    54
+    scars=1 highway before corner            3
+    scars=2 highway after reaching corner    83
+    scars=2 highway before corner            28
+    scars=3 highway after reaching corner    163
+    scars=3 highway before corner            512
+    distinct highway collision signatures 39: [([88, 117, 152, 152], 14), ([88, 117, 152, 17000], 2), ([88, 117, 152, 18000], 16), ([88, 333, 152, 17000], 2), ([88, 333, 152, 18000], 4), ([96, 240, 88, 1000], 2), ([105, 88, 117, 152], 45), ([105, 176, 117, 304], 18)]
+DONE 250.2873934s

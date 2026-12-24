@@ -1,0 +1,5 @@
+B=7 H=4 laps=1 sigma=(2,2): clean walls ok, goals=32 roots=16
+  states=6479133 queue_left=0 EXHAUSTED cut: backtrack=870866 height=3535954 inconsistent=2017822
+  live states=94 edges into V: straight=0 right-turn=1
+WORD right 0 16 LLLLRRRRLRLLLLRLRRRRLLLLRLRRRRLRLLLLRRRRLRL
+WORD right 22 16 LLLLRRRRLRLLLLRLRRRRLLLLRLRRRRLRLLLLRRRRLRL

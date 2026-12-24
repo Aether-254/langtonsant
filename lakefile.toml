@@ -12,6 +12,11 @@ roots = ["LangtonsAnt", "FiniteAnt", "Highway", "HighwayChecker", "StandardHighw
 name = "HighwayCounterexample"
 roots = ["TwelveSquareSpiral", "HighwayCounterexample"]
 
+# Self-reproducing concave corners of the expanding spirals (about two minutes); build explicitly.
+[[lean_lib]]
+name = "ConcaveCorners"
+roots = ["ConcaveCorner", "ConcaveCornerOrbit"]
+
 # The recovery certificates perform long kernel computations; build explicitly.
 [[lean_lib]]
 name = "FreshRecovery"

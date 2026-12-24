@@ -1,0 +1,42 @@
+== T_2888 p=8 [(0, 303), (1, 303), (1, 303), (1, 303), (0, 49), (0, 363), (1, 303), (0, 49)]
+wall 2 V=30 writers 8
+SCAR flips [(341, -193), (340, -191), (344, -190)] at warm 200000: lens before fatal [169, 201, 137, 169, 105, 117], fatal len 35368 at step 622102
+   lap F-4 step 551018 V 30 word RRRLRLLLLRRRRLRLLLLRLRLLLLRRRRLRLLLLRLRRRRLLLLRLRRRRLRLRRLLLLRRLLLLRRLRRRRLRLLLLRLRRRRLLLLRLRRRRLRLRRLLLLRRLLLLRRLRRRRLRLLLLRLRRRRLLLLRLR
+   lap F-3 step 568570 V 30 word RRRLRLLLLRRRRLRLLLLRLRLLLLRRRRLRRLRRRRLRLLRLRRRRLRLLLLRRRRLRRRRLRLRLRRRRLRRRRLLLLRLLRRRRLLRLRRRRLRLLLLRRRRLRRLRRRRLRLLRLRRRRLRLLLLRRRRLRRRRLRLRLRRRRLRRRRLLLLRLLRRRRLLRLR
+   lap F-2 step 586314 V 30 word RRRLRLLLLRRRRLRLLLLRLRLRRLLLLRRLLLLRRLRRRRLRLLLLRLRRRRLLLLRLRRRRLRLRRLLLLRRLLLLRRLRRRRLRLLLLRLRRRRLLLLRLR
+   lap F-1 step 604122 V 30 word RRRLRLLLLRRRRLRLLLLRLRRRRLLLLRLLLLRLRRLLLLRRLRLLLLRRRRLRRLRRRRLRLLRLRRRRLRLLLLRRRRLRRRRLRLRLRRRRLRRRRLLLLRLLRRRRLLRLR
+   lap F-0 step 622102 V 30 word RRRLRLLLLRRRRLRRRRLRRLRRLRLLRRLRLLRRRRLLRLRLLRRRRLLRLRRRRLRRLLLLRRLLLLRRLRRLRLRRLLRRRRLLRRLLLLRRLLRLRRRRLRRLRRLLLLRRLRRRRLLLLRLRRRRLRRRRLLLLRLRRRRLRRRRLLLLRLLRRRRLLRLLLLRRRRLRRRRLRRRRLLLLRLRRLRRLRRLRLRLRLRRLRRLLLLRRLRLLLLRRRRLRLLRRLRRLLLLRRLRRRRLLLLRLRRRRLRRRR
+   fatal vs F-2 common prefix 15 of 105
+   fatal vs F-3 common prefix 15 of 169
+   fatal vs F-4 common prefix 15 of 137
+ STAGE F-5 warm_after_scar=533434 cells=157 trials=13403 (1-2 flips exhaustive 12403, 3 flips 1000) highway=13403 survivors by flips [0, 0, 0]
+ STAGE F-4 warm_after_scar=550922 cells=133 trials=9911 (1-2 flips exhaustive 8911, 3 flips 1000) highway=9911 survivors by flips [0, 0, 0]
+ STAGE F-3 warm_after_scar=568474 cells=141 trials=11011 (1-2 flips exhaustive 10011, 3 flips 1000) highway=11009 survivors by flips [0, 2, 0]
+    BASE (scar gone) x2 example [(330, -270), (331, -265)]
+      odd words after (V before,len) x1: [(30, 105), (30, 117), (30, 525), (30, 273), (31, 5317), (31, 53)]
+      odd words after (V before,len) x1: [(30, 105), (30, 117), (30, 745), (30, 5709), (31, 169), (31, 53)]
+ STAGE F-2 warm_after_scar=586218 cells=117 trials=7903 (1-2 flips exhaustive 6903, 3 flips 1000) highway=7902 survivors by flips [0, 1, 0]
+    BASE (scar gone) x1 example [(336, -268), (338, -268)]
+      odd words after (V before,len) x1: [(3, 129), (30, 5129), (30, 37)]
+ STAGE F-1 warm_after_scar=604026 cells=116 trials=7786 (1-2 flips exhaustive 6786, 3 flips 1000) highway=7783 survivors by flips [0, 3, 0]
+    BASE (scar gone) x1 example [(334, -276), (334, -272)]
+    NEW [(0, 303, None), (2, 303, None), (2, 303, None), (2, 303, None), (0, 49, None), (0, 363, None), (2, 303, None), (0, 221, None), (0, 303, None), (2, 303, None), (2, 303, None), (2, 303, None), (0, 49, None), (0, 363, None), (2, 303, None), (0, 141, None)] x2 example [(338, -270), (340, -270)]
+      odd words after (V before,len) x1: [(3, 273), (29, 209), (29, 141), (29, 221), (29, 141), (29, 221), (29, 141), (29, 221), (29, 141), (29, 221)]
+      odd words after (V before,len) x1: [(3, 281), (29, 209), (29, 141), (29, 221), (29, 141), (29, 221), (29, 141), (29, 221), (29, 141), (29, 221)]
+      odd words after (V before,len) x1: [(29, 133), (30, 193), (30, 5257)]
+ STAGE F-0 warm_after_scar=622006 cells=153 trials=12781 (1-2 flips exhaustive 11781, 3 flips 1000) highway=12769 survivors by flips [0, 12, 0]
+    BASE (scar gone) x12 example [(338, -277), (335, -271)]
+      odd words after (V before,len) x1: [(3, 65), (30, 5085), (30, 37), (30, 45)]
+      odd words after (V before,len) x1: [(3, 73), (30, 5077), (30, 45)]
+      odd words after (V before,len) x1: [(3, 109), (30, 57), (30, 45)]
+      odd words after (V before,len) x1: [(3, 109), (30, 129), (30, 45)]
+      odd words after (V before,len) x1: [(3, 529), (30, 5877), (31, 97), (31, 53)]
+      odd words after (V before,len) x1: [(3, 5141), (30, 409), (31, 7725), (31, 53)]
+ STAGE F+500 warm_after_scar=622602 cells=150 trials=12325 (1-2 flips exhaustive 11325, 3 flips 1000) highway=12315 survivors by flips [0, 10, 0]
+    BASE (scar gone) x10 example [(326, -275), (338, -265)]
+      odd words after (V before,len) x1: [(30, 137), (30, 45)]
+      odd words after (V before,len) x1: [(30, 681), (30, 45)]
+      odd words after (V before,len) x1: [(30, 965), (31, 1417), (31, 53)]
+      odd words after (V before,len) x1: [(30, 1021), (31, 1305), (31, 53)]
+      odd words after (V before,len) x1: [(30, 1101), (31, 3409), (31, 53)]
+      odd words after (V before,len) x1: [(30, 1213), (31, 1457), (31, 53)]

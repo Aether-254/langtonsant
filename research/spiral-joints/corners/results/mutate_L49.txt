@@ -1,0 +1,3 @@
+== L_594 warm=200000 p=6 6C49 3X303 92(+1)X303 105(+1)X303 100(+1)X303 96(+1)X303
+   SPIRAL flips=[(-40, 40), (-41, 41), (-30, 42)] 103(+2)X303 98(+2)X303 94(+2)X303 5J476 91(+2)X303 104(+2)X303 99(+2)X303 95(+2)X303 5J556 92(+2)X303
+[corner len=49 (1-lap cells 75) V before=6 after=3 const true/true] cells=119 trials=89665 (74665 exhaustive, 15000 sampled 3): highway=87512 edge=0 base=2152 NEW=1 transient=0 other=0
