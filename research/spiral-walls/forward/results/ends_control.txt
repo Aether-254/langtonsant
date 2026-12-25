@@ -1,0 +1,25 @@
+# band 0 left end, words of up to 12 steps: 13266 nodes, 106128 times on the run out, 24 ends
+dx 2, leaves the run in at phase 0, 1 steps L
+dx 2, leaves the run in at phase 0, 2 steps LL
+dx 2, leaves the run in at phase 0, 3 steps LLL
+dx 2, leaves the run in at phase 0, 4 steps LLLL
+dx 2, leaves the run in at phase 0, 5 steps LLLLR
+dx 2, leaves the run in at phase 0, 6 steps LLLLRR
+dx 2, leaves the run in at phase 0, 7 steps LLLLRRR
+dx 2, leaves the run in at phase 0, 8 steps LLLLRRRR
+dx 2, leaves the run in at phase 0, 9 steps LLLLRRRRL
+dx 2, leaves the run in at phase 0, 10 steps LLLLRRRRLR
+dx 2, leaves the run in at phase 0, 11 steps LLLLRRRRLRL
+dx 2, leaves the run in at phase 0, 12 steps LLLLRRRRLRLL
+dx 2, leaves the run in at phase 22, 1 steps L
+dx 2, leaves the run in at phase 22, 2 steps LL
+dx 2, leaves the run in at phase 22, 3 steps LLL
+dx 2, leaves the run in at phase 22, 4 steps LLLL
+dx 2, leaves the run in at phase 22, 5 steps LLLLR
+dx 2, leaves the run in at phase 22, 6 steps LLLLRR
+dx 2, leaves the run in at phase 22, 7 steps LLLLRRR
+dx 2, leaves the run in at phase 22, 8 steps LLLLRRRR
+dx 2, leaves the run in at phase 22, 9 steps LLLLRRRRL
+dx 2, leaves the run in at phase 22, 10 steps LLLLRRRRLR
+dx 2, leaves the run in at phase 22, 11 steps LLLLRRRRLRL
+dx 2, leaves the run in at phase 22, 12 steps LLLLRRRRLRLL

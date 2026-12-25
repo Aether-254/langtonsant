@@ -1,0 +1,1 @@
+SUMMARY 48 24 concave trials=234600 after0/1/2/3laps=[140972, 63886, 22549, 7193] longer=[4493, 1719, 576, 313, 57, 21, 13, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] parity-skipped offsets=8 corners=0 unresolved=0 hits=[]

@@ -1,0 +1,14 @@
+# 3964517326 nodes, 423627903 returns to row 0, 13 candidate runs that passed the shift test
+# 12 walls with at most 48 steps per period
+4 steps, 2 squares east (wall right), shifts (along,rows) [(1, 1)], RRLL
+16 steps, 4 squares west (wall left), shifts (along,rows) [(3, 1)], RRRRLRLRLLLLRLRL
+20 steps, 2 squares west (wall left), shifts (along,rows) [(1, 3)], RRRRLRRRRLLLLRLLLLRL
+20 steps, 2 squares west (wall left), shifts (along,rows) [(1, 1)], RRRRLRRRRLRLLLLRLLLL
+24 steps, 4 squares west (wall left), shifts (along,rows) [(3, 1)], RRRRLRRRRLLLLRLLLLRLLRRL
+32 steps, 4 squares west (wall left), shifts (along,rows) [(2, 2)], RRRRLRLLLLRRRRLRLLLLRLRRRRLLLLRL
+40 steps, 6 squares east (wall right), shifts (along,rows) [(5, 1)], RRRRLRRRRLLLLRLLRRRRLLRLRRRRLLLLRLLRLRRL
+44 steps, 8 squares east (wall right), shifts (along,rows) [(7, 1)], RRRRLRRRRLLLLRLLRRRRLLRLRRRRLLLLRLLRLRRLLRRL
+48 steps, 4 squares east (wall right), shifts (along,rows) [(3, 1)], RRRRLLRLRRRRLLLLRLRRLLLLRRLRRRRLLLLRLRRRRLLLLRLL
+48 steps, 8 squares west (wall left), shifts (along,rows) [(5, 1)], RRRRLRRRRLLLLRLLLLRLRRRRLRRRRLLLLRLLLLRLLRRLLRRL
+48 steps, 10 squares east (wall right), shifts (along,rows) [(9, 1)], RRRRLRRRRLLLLRLLRRRRLLRLRRRRLLLLRLLRLRRLLRRLLRRL
+48 steps, 4 squares west (wall left), shifts (along,rows) [(2, 4)], RRRRLRRRRLLLLRLRRRRLRRLRRLRRLLRRRRLLRRLLLLRRLLRL

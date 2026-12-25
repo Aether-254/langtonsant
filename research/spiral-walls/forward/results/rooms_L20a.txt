@@ -1,0 +1,8 @@
+trial 1: highway after 7800 steps, corners in a row [0, 0, 0, 0, 2, 0], last run L20a, room 79 x 47, phases [1, 0, 0, 1]
+trial 2: highway after 26000 steps, corners in a row [0, 0, 0, 0, 5, 0], last run L20a, room 65 x 49, phases [1, 0, 0, 1]
+trial 138: highway after 13000 steps, corners in a row [0, 0, 0, 0, 6, 0], last run L20a, room 52 x 47, phases [0, 1, 1, 1]
+trial 154: highway after 31200 steps, corners in a row [0, 0, 0, 0, 7, 0], last run L20a, room 32 x 57, phases [0, 1, 1, 1]
+trial 1046: highway after 18200 steps, corners in a row [0, 0, 0, 0, 10, 0], last run L20a, room 72 x 49, phases [0, 1, 1, 1]
+# L20a: 94144 rooms in 60 s, cap 1000000: {"highway": 94144}
+# corners in a row along this wall (the first 4000 rooms, later only runs of 20000 steps or more): {0: 2834, 1: 8258, 2: 6630, 3: 2116, 4: 681, 5: 189, 6: 61, 7: 15, 8: 3, 10: 1}
+# four or more corners in a row along other walls: {}

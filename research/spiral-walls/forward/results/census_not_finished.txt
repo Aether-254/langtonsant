@@ -1,0 +1,8 @@
+# S=4 D=6 variants=1 minrise=1: 146314 nodes, 7 expanded (STOPPED BY A CAP, NOT EXHAUSTIVE), 179120 edges, 4686360 runs, 33469 turn words
+# starts that gave no lap: left upwards 254724, deeper than D 42046186, step cap 26861, period multiplied 990071, wall gone 0
+# S=6 D=4 variants=3 minrise=1: 59885 nodes, 21 expanded (STOPPED BY A CAP, NOT EXHAUSTIVE), 94186 edges, 3063597 runs, 29526 turn words
+# starts that gave no lap: left upwards 170810, deeper than D 33435859, step cap 2468, period multiplied 421381, wall gone 0
+# S=10 D=3 variants=1 minrise=1: 45974 nodes, 79 expanded (STOPPED BY A CAP, NOT EXHAUSTIVE), 116178 edges, 3228246 runs, 63291 turn words
+# starts that gave no lap: left upwards 173674, deeper than D 43285814, step cap 382, period multiplied 90506, wall gone 0
+# S=2 D=12 variants=1 minrise=1: 127509 nodes, 1 expanded (STOPPED BY A CAP, NOT EXHAUSTIVE), 130439 edges, 5861990 runs, 468 turn words
+# starts that gave no lap: left upwards 35328, deeper than D 20931852, step cap 62506, period multiplied 197487, wall gone 0

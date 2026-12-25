@@ -1,0 +1,9 @@
+trial 3: highway after 26000 steps, corners in a row [1, 0, 0], last run E4, room 66 x 78, phases [1, 0, 1, 0]
+trial 9: highway after 57200 steps, corners in a row [3, 0, 0], last run E4, room 39 x 43, phases [0, 1, 1, 0]
+trial 18: highway after 18200 steps, corners in a row [4, 0, 0], last run E4, room 65 x 53, phases [0, 1, 1, 0]
+trial 142: highway after 7800 steps, corners in a row [6, 0, 0], last run E4, room 39 x 36, phases [1, 0, 1, 1]
+trial 1079: highway after 33800 steps, corners in a row [7, 0, 0], last run E4, room 74 x 59, phases [1, 0, 0, 0]
+trial 56929: highway after 31200 steps, corners in a row [8, 0, 0], last run E4, room 75 x 57, phases [0, 1, 1, 0]
+# E4: 79552 rooms in 45 s, cap 1000000: {"highway": 79552}
+# corners in a row along this wall (the first 4000 rooms, later only runs of 20000 steps or more): {0: 800, 1: 9569, 2: 7399, 3: 2367, 4: 671, 5: 101, 6: 12, 7: 4, 8: 1}
+# four or more corners in a row along other walls: {}

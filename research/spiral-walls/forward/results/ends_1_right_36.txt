@@ -1,0 +1,17 @@
+# band 1 right end, words of up to 36 steps: 112221082 nodes, 29344982 times on the run out, 16 ends
+dx -11, leaves the run in at phase 2, 33 steps LLRLLRRLLRRLRLLRRLLRRLLRLRRLRLRLL
+dx -11, leaves the run in at phase 2, 35 steps LLRLLRRLLRRLRLLRRLLRRLLRLRRLRLRLLRL
+dx -11, leaves the run in at phase 2, 33 steps LLRLLRRLLRRLRLLRRLLRLRRLLRRLRLRLL
+dx -11, leaves the run in at phase 2, 35 steps LLRLLRRLLRRLRLLRRLLRLRRLLRRLRLRLLRL
+dx -11, leaves the run in at phase 2, 33 steps LLRLLRRLLRRLRLLRLRRLRLLRLRRLRLRLL
+dx -11, leaves the run in at phase 2, 35 steps LLRLLRRLLRRLRLLRLRRLRLLRLRRLRLRLLRL
+dx -11, leaves the run in at phase 2, 33 steps LLRLLRRLLRRLRLLRLRRLLRRLLRRLRLRLL
+dx -11, leaves the run in at phase 2, 35 steps LLRLLRRLLRRLRLLRLRRLLRRLLRRLRLRLLRL
+dx -11, leaves the run in at phase 2, 33 steps LLRLLRRLLRRLLRRLRLLRRLLRLRRLRLRLL
+dx -11, leaves the run in at phase 2, 35 steps LLRLLRRLLRRLLRRLRLLRRLLRLRRLRLRLLRL
+dx -11, leaves the run in at phase 2, 33 steps LLRLLRRLLRRLLRRLRLLRLRRLLRRLRLRLL
+dx -11, leaves the run in at phase 2, 35 steps LLRLLRRLLRRLLRRLRLLRLRRLLRRLRLRLLRL
+dx -11, leaves the run in at phase 2, 33 steps LLRLLRRLLRRLLRRLLRRLRLLRLRRLRLRLL
+dx -11, leaves the run in at phase 2, 35 steps LLRLLRRLLRRLLRRLLRRLRLLRLRRLRLRLLRL
+dx -11, leaves the run in at phase 2, 33 steps LLRLLRRLLRRLLRRLLRRLLRRLLRRLRLRLL
+dx -11, leaves the run in at phase 2, 35 steps LLRLLRRLLRRLLRRLLRRLLRRLLRRLRLRLLRL

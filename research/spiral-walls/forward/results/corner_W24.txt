@@ -1,0 +1,3 @@
+# W24 (24 steps, 4 squares, shift (3, 1)) then W24
+# 91136 trials in 20 s; laps survived 0..8: [25670, 19559, 17991, 12583, 8412, 4218, 1923, 630, 150]
+# long room (0-9, 10-19, ... laps, 80 is the limit): [128, 22, 0, 0, 0, 0, 0, 0, 0]; most laps 13; different repeating corners: 0

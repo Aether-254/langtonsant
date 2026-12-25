@@ -1,0 +1,1 @@
+SUMMARY line V concave trials=572600 after0/1/2/3laps=[492803, 59387, 15985, 4425] longer=[3219, 1005, 168, 22, 11, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] parity-skipped offsets=4 corners=0 unresolved=0 hits=[]

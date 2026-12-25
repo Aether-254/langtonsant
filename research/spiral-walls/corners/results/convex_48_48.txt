@@ -1,0 +1,1 @@
+SUMMARY 48 48 convex trials=791000 after0/1/2/3laps=[760203, 30021, 763, 13] longer=[13, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] parity-skipped offsets=8 corners=0 unresolved=0 hits=[]

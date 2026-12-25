@@ -1,0 +1,3 @@
+# E40 (40 steps, 6 squares, shift (1, 1), reflected) then E40
+# 156672 trials in 15 s; laps survived 0..8: [109651, 36975, 8989, 982, 70, 5, 0, 0, 0]
+# long room (0-9, 10-19, ... laps, 80 is the limit): [0, 0, 0, 0, 0, 0, 0, 0, 0]; most laps 5; different repeating corners: 0

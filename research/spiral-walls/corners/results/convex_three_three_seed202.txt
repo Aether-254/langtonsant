@@ -1,0 +1,1 @@
+SUMMARY three three convex trials=6906600 after0/1/2/3laps=[5960920, 780340, 135368, 29972] longer=[26345, 3283, 317, 26, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] parity-skipped offsets=2 corners=0 unresolved=0 hits=[]

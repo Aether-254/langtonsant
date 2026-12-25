@@ -1,0 +1,1 @@
+# band 2 left end, words of up to 36 steps: 240608589 nodes, 24341851 times on the run out, 0 ends

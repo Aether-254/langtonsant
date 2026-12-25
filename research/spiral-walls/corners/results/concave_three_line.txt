@@ -1,0 +1,1 @@
+SUMMARY three line concave trials=558200 after0/1/2/3laps=[537209, 19560, 1197, 234] longer=[224, 8, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] parity-skipped offsets=2 corners=0 unresolved=0 hits=[]

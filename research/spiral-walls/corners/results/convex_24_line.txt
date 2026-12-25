@@ -1,0 +1,1 @@
+SUMMARY 24 line convex trials=2213800 after0/1/2/3laps=[1952849, 232574, 25253, 3124] longer=[2831, 270, 20, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] parity-skipped offsets=4 corners=0 unresolved=0 hits=[]

@@ -1,0 +1,3 @@
+# L20b (20 steps, 2 squares, shift (1, 1)) then L20b
+# 93184 trials in 15 s; laps survived 0..8: [75749, 12271, 4605, 480, 74, 5, 0, 0, 0]
+# long room (0-9, 10-19, ... laps, 80 is the limit): [0, 0, 0, 0, 0, 0, 0, 0, 0]; most laps 5; different repeating corners: 0

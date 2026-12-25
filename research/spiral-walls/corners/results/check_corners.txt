@@ -1,0 +1,13 @@
+24 24 concave repeats after m=2 laps, sigma=(2, 2), core lengths [1, 0]; infinite check: 1198 reads, 0 errors
+24 24 concave repeats after m=2 laps, sigma=(2, 2), core lengths [5, 21]; infinite check: 1198 reads, 0 errors
+24 24 concave repeats after m=2 laps, sigma=(2, 2), core lengths [25, 25]; infinite check: 1230 reads, 0 errors
+V V concave repeats after m=1 laps, sigma=(2, 2), core lengths [0]; infinite check: 795 reads, 0 errors
+V V concave repeats after m=1 laps, sigma=(2, 2), core lengths [27]; infinite check: 785 reads, 0 errors
+V V concave repeats after m=1 laps, sigma=(2, 2), core lengths [57]; infinite check: 773 reads, 0 errors
+line three concave repeats after m=1 laps, sigma=(1, 3), core lengths [12]; infinite check: 989 reads, 0 errors
+line three concave corner does not repeat after 1 laps; core lengths [902, 846, 798, 742, 694, 638]
+right right concave repeats after m=1 laps, sigma=(-1, 1), core lengths [0]; infinite check: 197 reads, 0 errors
+three 24 concave repeats after m=1 laps, sigma=(1, 1), core lengths [3]; infinite check: 777 reads, 0 errors
+three 24 concave repeats after m=1 laps, sigma=(1, 1), core lengths [19]; infinite check: 769 reads, 0 errors
+three 24 concave repeats after m=2 laps, sigma=(2, 2), core lengths [7, 23]; infinite check: 1590 reads, 0 errors
+three three concave repeats after m=1 laps, sigma=(1, 1), core lengths [3]; infinite check: 995 reads, 0 errors

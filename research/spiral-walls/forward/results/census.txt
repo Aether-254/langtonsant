@@ -1,0 +1,336 @@
+# S=2 D=4 variants=3: 140 nodes, 140 expanded (queue empty), 936 edges, 8689 runs, 19 turn words
+# starts that gave no lap: left upwards 1, deeper than D 15393, step cap 0, period multiplied 39, wall gone 0
+== west: 147 laps inside components; cycles of up to 3 laps that gain rows, by turn words: 4
+1 laps (1 walls)
+  20 steps 2 squares west +3 rows | XX/../../.. -> XX/../../.. | start [0, -2, 2, 1] | RRRRLRRRRLLLLRLLLLRL
+1 laps (1 walls)
+  20 steps 2 squares west +1 rows | XX/XX/XX/.. -> XX/XX/XX/.. | start [1, -1, 2, 0] | RRRRLRRRRLRLLLLRLLLL
+2 laps (1 walls)
+  4 steps 2 squares west +-1 rows | XX/../../.. -> XX/../.. | start [1, -2, 1, 0] | RRLL
+  20 steps 2 squares west +3 rows | XX/../.. -> XX/../../.. | start [0, -2, 2, 1] | RRRRLRRRRLLLLRLLLLRL
+3 laps (3 walls)
+  4 steps 2 squares west +-1 rows | XX/../../.. -> XX/../.. | start [1, -2, 1, 0] | RRLL
+  4 steps 2 squares west +-1 rows | XX/../.. -> XX/../.X | start [1, -3, 0, 0] | RRLL
+  20 steps 2 squares west +3 rows | XX/../.X -> XX/../../.. | start [0, 1, 3, 0] | RRRRLRRRRLLLLRLLLLRL
+== east: 147 laps inside components; cycles of up to 3 laps that gain rows, by turn words: 3
+1 laps (1 walls)
+  4 steps 2 squares east +1 rows | XX/../../.. -> XX/../../.. | start [0, -1, 3, 2] | RRLL
+2 laps (2 walls)
+  4 steps 2 squares east +0 rows | XX/../XX/.. -> XX/XX/../.. | start [0, -3, 3, 2] | RRLL
+  4 steps 2 squares east +1 rows | XX/XX/../.. -> XX/../XX/.. | start [0, -2, 0, 2] | RRLL
+3 laps (1 walls)
+  4 steps 2 squares east +0 rows | XX/../XX/XX -> XX/XX/../XX | start [0, -2, 0, 0] | RRLL
+  4 steps 2 squares east +0 rows | XX/XX/../XX -> XX/XX/XX/.. | start [0, -3, 1, 0] | RRLL
+  4 steps 2 squares east +1 rows | XX/XX/XX/.. -> XX/../XX/XX | start [0, -1, 3, 0] | RRLL
+== both directions: 645 laps inside components; cycles of up to 3 laps that gain rows, by turn words: 6
+3 laps (1 walls)
+  4 steps 2 squares west +-1 rows | XX/../../.. -> XX/../.. | start [1, -2, 1, 0] | RRLL
+  4 steps 2 squares east +0 rows | XX/../.. -> XX/../XX/.. | start [0, -3, 1, 0] | RRLL
+  20 steps 2 squares west +3 rows | XX/../XX/.. -> XX/../../.. | start [1, -2, 1, 1] | RRRRLRRRRLLLLRLLLLRL
+3 laps (1 walls)
+  4 steps 2 squares west +-1 rows | XX/../XX/XX -> XX/XX/XX | start [0, -2, 0, 1] | RRLL
+  20 steps 2 squares west +1 rows | XX/XX/XX -> XX/XX/XX/.. | start [1, -1, 2, 0] | RRRRLRRRRLRLLLLRLLLL
+  4 steps 2 squares east +1 rows | XX/XX/XX/.. -> XX/../XX/XX | start [0, -1, 3, 0] | RRLL
+3 laps (23 walls)
+  4 steps 2 squares east +1 rows | XX -> XX/../../.X | start [0, -3, 3, 2] | RRLL
+  20 steps 2 squares west +3 rows | XX/../../.X -> XX/../../.. | start [0, 1, 3, 0] | RRRRLRRRRLLLLRLLLLRL
+  20 steps 2 squares east +-3 rows | XX/../../.. -> XX | start [0, -2, 2, 0] | RRRRLRRRRLLLLRLLLLRL
+3 laps (1 walls)
+  20 steps 2 squares west +1 rows | XX -> XX/../X./X. | start [1, -3, 0, 1] | RRRRLRRLLLLRRLLLLRRL
+  20 steps 2 squares west +3 rows | XX/../X./X. -> XX/../../.. | start [0, 1, 3, 0] | RRRRLRRRRLLLLRLLLLRL
+  20 steps 2 squares east +-3 rows | XX/../../.. -> XX | start [0, -2, 2, 0] | RRRRLRRRRLLLLRLLLLRL
+3 laps (1 walls)
+  20 steps 2 squares east +-3 rows | XX/../../.. -> XX | start [0, -2, 2, 0] | RRRRLRRRRLLLLRLLLLRL
+  20 steps 2 squares west +1 rows | XX -> XX/XX/XX/.. | start [1, -1, 2, 0] | RRRRLRRRRLRLLLLRLLLL
+  20 steps 2 squares west +3 rows | XX/XX/XX/.. -> XX/../../.. | start [0, -1, 3, 1] | RRRRLRRRRLLLLRLLLLRL
+3 laps (1 walls)
+  20 steps 2 squares east +-3 rows | XX/../../.. -> XX | start [0, -2, 2, 0] | RRRRLRRRRLLLLRLLLLRL
+  24 steps 2 squares west +1 rows | XX -> XX/XX/XX/.X | start [1, -1, 2, 0] | RRRRLRRRRLRLLRRRRLLRLLLL
+  20 steps 2 squares west +3 rows | XX/XX/XX/.X -> XX/../../.. | start [0, -1, 3, 1] | RRRRLRRRRLLLLRLLLLRL
+
+# S=2 D=6 variants=3: 8735 nodes, 8735 expanded (queue empty), 193784 edges, 1286814 runs, 65 turn words
+# starts that gave no lap: left upwards 2794, deeper than D 1483472, step cap 0, period multiplied 7033, wall gone 0
+== west: 25439 laps inside components; cycles of up to 3 laps that gain rows, by turn words: 7
+1 laps (1 walls)
+  20 steps 2 squares west +3 rows | XX/../../../../.. -> XX/../../../../.. | start [0, -2, 2, 1] | RRRRLRRRRLLLLRLLLLRL
+1 laps (1 walls)
+  20 steps 2 squares west +1 rows | XX/XX/XX/../../.. -> XX/XX/XX/../../.. | start [1, -1, 2, 0] | RRRRLRRRRLRLLLLRLLLL
+2 laps (1 walls)
+  4 steps 2 squares west +-1 rows | XX/../../../../.. -> XX/../../../.. | start [0, -4, 2, 0] | RRLL
+  20 steps 2 squares west +3 rows | XX/../../../.. -> XX/../../../../.. | start [0, -2, 2, 1] | RRRRLRRRRLLLLRLLLLRL
+2 laps (2 walls)
+  20 steps 2 squares west +0 rows | XX/../../../XX/.. -> XX/XX/../../../.. | start [0, -3, 3, 0] | RRRRLRRRRLLLLRLLLLRL
+  20 steps 2 squares west +3 rows | XX/XX/../../../.. -> XX/../../../XX/.. | start [1, -3, 2, 1] | RRRRLRRRRLLLLRLLLLRL
+3 laps (2 walls)
+  4 steps 2 squares west +-1 rows | XX/../../../../.. -> XX/../../../.. | start [0, -4, 2, 0] | RRLL
+  4 steps 2 squares west +-1 rows | XX/../../../.. -> XX/../../.. | start [0, -3, 1, 0] | RRLL
+  20 steps 2 squares west +3 rows | XX/../../.. -> XX/../../../../.. | start [0, -2, 2, 1] | RRRRLRRRRLLLLRLLLLRL
+3 laps (1 walls)
+  4 steps 2 squares west +0 rows | XX/XX/XX/../XX/XX -> XX/XX/../XX/XX/XX | start [0, -4, 0, 1] | RRLL
+  20 steps 2 squares west +0 rows | XX/XX/../XX/XX/XX -> XX/XX/XX/XX/XX/.. | start [0, -4, 2, 0] | RRRRLRRRRLRLLLLRLLLL
+  20 steps 2 squares west +1 rows | XX/XX/XX/XX/XX/.. -> XX/XX/XX/../XX/XX | start [1, -1, 2, 0] | RRRRLRRRRLRLLLLRLLLL
+3 laps (1 walls)
+  20 steps 2 squares west +0 rows | XX/../../../XX/XX -> XX/XX/../../../XX | start [0, -3, 3, 0] | RRRRLRRRRLLLLRLLLLRL
+  20 steps 2 squares west +0 rows | XX/XX/../../../XX -> XX/XX/XX/../../.. | start [1, -4, 3, 0] | RRRRLRRRRLLLLRLLLLRL
+  20 steps 2 squares west +3 rows | XX/XX/XX/../../.. -> XX/../../../XX/XX | start [0, -4, 2, 1] | RRRRLRRRRLLLLRLLLLRL
+== east: 31646 laps inside components; cycles of up to 3 laps that gain rows, by turn words: 3
+1 laps (1 walls)
+  4 steps 2 squares east +1 rows | XX/../../../../.. -> XX/../../../../.. | start [0, -4, 2, 2] | RRLL
+2 laps (4 walls)
+  4 steps 2 squares east +0 rows | XX/../../../../XX -> XX/../../../XX/.. | start [0, -5, 1, 0] | RRLL
+  4 steps 2 squares east +1 rows | XX/../../../XX/.. -> XX/../../../../XX | start [0, -1, 3, 2] | RRLL
+3 laps (9 walls)
+  4 steps 2 squares east +0 rows | XX/../../../XX/XX -> XX/../../XX/../XX | start [0, -4, 0, 0] | RRLL
+  4 steps 2 squares east +0 rows | XX/../../XX/../XX -> XX/../../XX/XX/.. | start [0, -5, 1, 0] | RRLL
+  4 steps 2 squares east +1 rows | XX/../../XX/XX/.. -> XX/../../../XX/XX | start [1, -2, 3, 2] | RRLL
+== both directions: 155696 laps inside components; cycles of up to 3 laps that gain rows, by turn words: 9
+2 laps (2 walls)
+  4 steps 2 squares east +0 rows | XX/XX/XX/../../XX -> XX/XX/XX/../XX/.. | start [0, -5, 1, 0] | RRLL
+  20 steps 2 squares west +1 rows | XX/XX/XX/../XX/.. -> XX/XX/XX/../../XX | start [1, -1, 2, 0] | RRRRLRRRRLRLLLLRLLLL
+2 laps (2 walls)
+  4 steps 2 squares east +1 rows | XX/XX/XX/XX/../.. -> XX/../XX/XX/XX/.. | start [0, -4, 0, 2] | RRLL
+  20 steps 2 squares west +0 rows | XX/../XX/XX/XX/.. -> XX/XX/XX/XX/../.. | start [1, -3, 2, 0] | RRRRLRRRRLRLLLLRLLLL
+3 laps (1 walls)
+  4 steps 2 squares west +-1 rows | XX/../../../../.. -> XX/../../../.. | start [0, -4, 2, 0] | RRLL
+  4 steps 2 squares east +0 rows | XX/../../../.. -> XX/../../../XX/.. | start [0, -5, 1, 0] | RRLL
+  20 steps 2 squares west +3 rows | XX/../../../XX/.. -> XX/../../../../.. | start [0, -2, 2, 1] | RRRRLRRRRLLLLRLLLLRL
+3 laps (1 walls)
+  4 steps 2 squares west +-1 rows | XX/../XX/XX/../.. -> XX/XX/XX/../.. | start [0, -3, 1, 1] | RRLL
+  20 steps 2 squares west +1 rows | XX/XX/XX/../.. -> XX/XX/XX/../../.. | start [1, -1, 2, 0] | RRRRLRRRRLRLLLLRLLLL
+  4 steps 2 squares east +1 rows | XX/XX/XX/../../.. -> XX/../XX/XX/../.. | start [0, -1, 3, 0] | RRLL
+3 laps (1 walls)
+  4 steps 2 squares east +0 rows | XX/XX/XX/../XX/XX -> XX/XX/XX/XX/../XX | start [0, -4, 0, 0] | RRLL
+  4 steps 2 squares east +0 rows | XX/XX/XX/XX/../XX -> XX/XX/XX/XX/XX/.. | start [0, -5, 1, 0] | RRLL
+  20 steps 2 squares west +1 rows | XX/XX/XX/XX/XX/.. -> XX/XX/XX/../XX/XX | start [1, -1, 2, 0] | RRRRLRRRRLRLLLLRLLLL
+3 laps (1 walls)
+  4 steps 2 squares east +0 rows | XX/XX/XX/XX/../XX -> XX/XX/XX/XX/XX/.. | start [0, -5, 1, 0] | RRLL
+  4 steps 2 squares east +1 rows | XX/XX/XX/XX/XX/.. -> XX/../XX/XX/XX/XX | start [1, -3, 2, 0] | RRLL
+  20 steps 2 squares west +0 rows | XX/../XX/XX/XX/XX -> XX/XX/XX/XX/../XX | start [1, -3, 2, 0] | RRRRLRRRRLRLLLLRLLLL
+3 laps (1 walls)
+  4 steps 2 squares east +0 rows | XX/../XX/XX/XX/XX -> XX/XX/../XX/XX/XX | start [0, -4, 2, 0] | RRLL
+  20 steps 2 squares west +0 rows | XX/XX/../XX/XX/XX -> XX/XX/XX/XX/XX/.. | start [0, -4, 2, 0] | RRRRLRRRRLRLLLLRLLLL
+  4 steps 2 squares east +1 rows | XX/XX/XX/XX/XX/.. -> XX/../XX/XX/XX/XX | start [1, -3, 2, 0] | RRLL
+3 laps (14 walls)
+  4 steps 2 squares east +1 rows | XX/../.. -> XX/../../../X./XX | start [0, -5, 3, 2] | RRLL
+  20 steps 2 squares west +3 rows | XX/../../../X./XX -> XX/../../../../.. | start [0, -2, 2, 1] | RRRRLRRRRLLLLRLLLLRL
+  20 steps 2 squares east +-3 rows | XX/../../../../.. -> XX/../.. | start [0, -2, 2, 0] | RRRRLRRRRLLLLRLLLLRL
+3 laps (7 walls)
+  20 steps 2 squares east +-3 rows | XX/../../../XX/XX -> XX/XX/XX | start [0, -2, 2, 0] | RRRRLRRRRLLLLRLLLLRL
+  20 steps 2 squares west +1 rows | XX/XX/XX -> XX/XX/XX/../X./.X | start [0, -5, 3, 1] | RRRRLRRRRLRLLLLRLLLL
+  20 steps 2 squares west +3 rows | XX/XX/XX/../X./.X -> XX/../../../XX/XX | start [1, -4, 3, 1] | RRRRLRRRRLLLLRLLLLRL
+
+# S=4 D=3 variants=3: 260 nodes, 260 expanded (queue empty), 1214 edges, 19426 runs, 131 turn words
+# starts that gave no lap: left upwards 143, deeper than D 83732, step cap 0, period multiplied 134, wall gone 0
+== west: 105 laps inside components; cycles of up to 3 laps that gain rows, by turn words: 7
+1 laps (1 walls)
+  32 steps 4 squares west +2 rows | XX../XXXX/XX.. -> XX../XXXX/XX.. | start [0, -1, 3, 0] | RRRRLRLLLLRRRRLRLLLLRLRRRRLLLLRL
+1 laps (1 walls)
+  20 steps 2 squares west +3 rows | XXXX/..../.... -> XXXX/..../.... | start [0, 1, 3, 0] | RRRRLRRRRLLLLRLLLLRL
+1 laps (1 walls)
+  24 steps 4 squares west +1 rows | ..XX/..../XX.. -> ..XX/..../XX.. | start [1, -2, 1, 0] | RRRRLRRRRLLLLRLLLLRLLRRL
+1 laps (1 walls)
+  48 steps 4 squares west +4 rows | ..XX/XX../.XX. -> ..XX/XX../.XX. | start [1, 0, 3, 1] | RRRRLRRRRLLLLRLRRRRLRRLRRLRRLLRRRRLLRRLLLLRRLLRL
+1 laps (1 walls)
+  20 steps 2 squares west +1 rows | XXXX/XXXX/XXXX -> XXXX/XXXX/XXXX | start [1, -1, 2, 0] | RRRRLRRRRLRLLLLRLLLL
+2 laps (1 walls)
+  4 steps 2 squares west +-1 rows | XXXX/..../.... -> XXXX/.... | start [0, -1, 3, 0] | RRLL
+  20 steps 2 squares west +3 rows | XXXX/.... -> XXXX/..../.... | start [0, 1, 3, 0] | RRRRLRRRRLLLLRLLLLRL
+3 laps (9 walls)
+  4 steps 2 squares west +-1 rows | XXXX/..../.... -> XXXX/.... | start [0, -1, 3, 0] | RRLL
+  4 steps 2 squares west +-1 rows | XXXX/.... -> XXXX | start [0, -1, 3, 0] | RRLL
+  20 steps 2 squares west +3 rows | XXXX -> XXXX/..../.... | start [0, -2, 0, 1] | RRRRLRRRRLLLLRLLLLRL
+== east: 7 laps inside components; cycles of up to 3 laps that gain rows, by turn words: 2
+1 laps (1 walls)
+  4 steps 2 squares east +1 rows | XXXX/..../.... -> XXXX/..../.... | start [0, -1, 3, 2] | RRLL
+2 laps (1 walls)
+  4 steps 2 squares east +0 rows | XXXX/..../XXXX -> XXXX/XXXX/.... | start [0, -2, 2, 0] | RRLL
+  4 steps 2 squares east +1 rows | XXXX/XXXX/.... -> XXXX/..../XXXX | start [0, -2, 2, 2] | RRLL
+== both directions: 517 laps inside components; cycles of up to 3 laps that gain rows, by turn words: 2
+3 laps (1 walls)
+  4 steps 2 squares west +-1 rows | XXXX/..../.... -> XXXX/.... | start [0, -1, 3, 0] | RRLL
+  4 steps 2 squares east +0 rows | XXXX/.... -> XXXX/XXXX/.... | start [0, -2, 2, 0] | RRLL
+  20 steps 2 squares west +3 rows | XXXX/XXXX/.... -> XXXX/..../.... | start [0, 1, 3, 0] | RRRRLRRRRLLLLRLLLLRL
+3 laps (1 walls)
+  4 steps 2 squares west +-1 rows | XXXX/..../XXXX -> XXXX/XXXX | start [0, -2, 2, 1] | RRLL
+  20 steps 2 squares west +1 rows | XXXX/XXXX -> XXXX/XXXX/XXXX | start [1, -1, 2, 0] | RRRRLRRRRLRLLLLRLLLL
+  4 steps 2 squares east +1 rows | XXXX/XXXX/XXXX -> XXXX/..../XXXX | start [0, -1, 3, 0] | RRLL
+
+# S=4 D=4 variants=3: 10611 nodes, 10611 expanded (queue empty), 91570 edges, 1141963 runs, 917 turn words
+# starts that gave no lap: left upwards 9064, deeper than D 3582874, step cap 65, period multiplied 21068, wall gone 0
+== west: 4361 laps inside components; cycles of up to 3 laps that gain rows, by turn words: 8
+1 laps (1 walls)
+  32 steps 4 squares west +2 rows | XX../XXXX/XX../.... -> XX../XXXX/XX../.... | start [1, -2, 1, 1] | RRRRLRLLLLRRRRLRLLLLRLRRRRLLLLRL
+1 laps (1 walls)
+  16 steps 4 squares west +1 rows | XX../.XX./XX../.XX. -> XX../.XX./XX../.XX. | start [0, -2, 2, 0] | RRRRLRLRLLLLRLRL
+1 laps (1 walls)
+  20 steps 2 squares west +3 rows | XXXX/..../..../.... -> XXXX/..../..../.... | start [0, -2, 2, 1] | RRRRLRRRRLLLLRLLLLRL
+1 laps (1 walls)
+  24 steps 4 squares west +1 rows | ..XX/..../XX../.... -> ..XX/..../XX../.... | start [1, -2, 1, 0] | RRRRLRRRRLLLLRLLLLRLLRRL
+1 laps (1 walls)
+  48 steps 4 squares west +4 rows | XX../..XX/X..X/XX.. -> XX../..XX/X..X/XX.. | start [3, 0, 3, 1] | RRRRLRRRRLLLLRLRRRRLRRLRRLRRLLRRRRLLRRLLLLRRLLRL
+1 laps (1 walls)
+  20 steps 2 squares west +1 rows | XXXX/XXXX/XXXX/.... -> XXXX/XXXX/XXXX/.... | start [1, -1, 2, 0] | RRRRLRRRRLRLLLLRLLLL
+2 laps (1 walls)
+  4 steps 2 squares west +-1 rows | XXXX/..../..../.... -> XXXX/..../.... | start [1, -2, 1, 0] | RRLL
+  20 steps 2 squares west +3 rows | XXXX/..../.... -> XXXX/..../..../.... | start [0, -2, 2, 1] | RRRRLRRRRLLLLRLLLLRL
+3 laps (10 walls)
+  4 steps 2 squares west +-1 rows | XXXX/..../..../.... -> XXXX/..../.... | start [1, -2, 1, 0] | RRLL
+  4 steps 2 squares west +-1 rows | XXXX/..../.... -> XXXX/..../XX.X | start [1, -3, 0, 0] | RRLL
+  20 steps 2 squares west +3 rows | XXXX/..../XX.X -> XXXX/..../..../.... | start [3, -3, 0, 1] | RRRRLRRRRLLLLRLLLLRL
+== east: 2662 laps inside components; cycles of up to 3 laps that gain rows, by turn words: 3
+1 laps (1 walls)
+  4 steps 2 squares east +1 rows | XXXX/..../..../.... -> XXXX/..../..../.... | start [0, -1, 3, 2] | RRLL
+2 laps (2 walls)
+  4 steps 2 squares east +0 rows | XXXX/..../..../XXXX -> XXXX/..../XXXX/.... | start [0, -3, 1, 0] | RRLL
+  4 steps 2 squares east +1 rows | XXXX/..../XXXX/.... -> XXXX/..../..../XXXX | start [0, -1, 3, 2] | RRLL
+3 laps (1 walls)
+  4 steps 2 squares east +0 rows | XXXX/..../XXXX/XXXX -> XXXX/XXXX/..../XXXX | start [0, -2, 0, 0] | RRLL
+  4 steps 2 squares east +0 rows | XXXX/XXXX/..../XXXX -> XXXX/XXXX/XXXX/.... | start [0, -3, 1, 0] | RRLL
+  4 steps 2 squares east +1 rows | XXXX/XXXX/XXXX/.... -> XXXX/..../XXXX/XXXX | start [0, -1, 3, 0] | RRLL
+== both directions: 45553 laps inside components; cycles of up to 3 laps that gain rows, by turn words: 10
+3 laps (1 walls)
+  4 steps 2 squares west +-1 rows | XXXX/..../..../.... -> XXXX/..../.... | start [1, -2, 1, 0] | RRLL
+  4 steps 2 squares east +0 rows | XXXX/..../.... -> XXXX/..../XXXX/.... | start [0, -3, 1, 0] | RRLL
+  20 steps 2 squares west +3 rows | XXXX/..../XXXX/.... -> XXXX/..../..../.... | start [1, -2, 1, 1] | RRRRLRRRRLLLLRLLLLRL
+3 laps (1 walls)
+  4 steps 2 squares west +-1 rows | XXXX/..../XXXX/XXXX -> XXXX/XXXX/XXXX | start [0, -2, 0, 1] | RRLL
+  20 steps 2 squares west +1 rows | XXXX/XXXX/XXXX -> XXXX/XXXX/XXXX/.... | start [1, -1, 2, 0] | RRRRLRRRRLRLLLLRLLLL
+  4 steps 2 squares east +1 rows | XXXX/XXXX/XXXX/.... -> XXXX/..../XXXX/XXXX | start [0, -1, 3, 0] | RRLL
+3 laps (336 walls)
+  4 steps 2 squares east +1 rows | XXXX -> XXXX/..../..../X... | start [0, -3, 1, 2] | RRLL
+  20 steps 2 squares west +3 rows | XXXX/..../..../X... -> XXXX/..../..../.... | start [2, -2, 2, 1] | RRRRLRRRRLLLLRLLLLRL
+  20 steps 2 squares east +-3 rows | XXXX/..../..../.... -> XXXX | start [0, -2, 2, 0] | RRRRLRRRRLLLLRLLLLRL
+3 laps (9 walls)
+  20 steps 2 squares west +1 rows | XXXX -> XXXX/..../X.X./.X.. | start [1, -3, 0, 1] | RRRRLRRLLLLRRLLLLRRL
+  20 steps 2 squares west +3 rows | XXXX/..../X.X./.X.. -> XXXX/..../..../.... | start [1, -2, 3, 1] | RRRRLRRRRLLLLRLLLLRL
+  20 steps 2 squares east +-3 rows | XXXX/..../..../.... -> XXXX | start [0, -2, 2, 0] | RRRRLRRRRLLLLRLLLLRL
+3 laps (1 walls)
+  44 steps 4 squares west +1 rows | XXXX -> XXXX/..XX/X.XX/.X.. | start [1, -3, 2, 1] | RRRRLRRLRRLRLRRLLRRLRRRRLLLLRLLRRLRLLLLRLRRL
+  20 steps 2 squares west +3 rows | XXXX/..XX/X.XX/.X.. -> XXXX/..../..../.... | start [1, -3, 0, 1] | RRRRLRRRRLLLLRLLLLRL
+  20 steps 2 squares east +-3 rows | XXXX/..../..../.... -> XXXX | start [0, -2, 2, 0] | RRRRLRRRRLLLLRLLLLRL
+3 laps (1 walls)
+  20 steps 2 squares east +-3 rows | XXXX/..../..../.... -> XXXX | start [0, -2, 2, 0] | RRRRLRRRRLLLLRLLLLRL
+  20 steps 2 squares west +1 rows | XXXX -> XXXX/XXXX/XXXX/.... | start [1, -1, 2, 0] | RRRRLRRRRLRLLLLRLLLL
+  20 steps 2 squares west +3 rows | XXXX/XXXX/XXXX/.... -> XXXX/..../..../.... | start [0, -1, 3, 1] | RRRRLRRRRLLLLRLLLLRL
+3 laps (1 walls)
+  20 steps 2 squares east +-3 rows | XXXX/..../..../.... -> XXXX | start [0, -2, 2, 0] | RRRRLRRRRLLLLRLLLLRL
+  24 steps 2 squares west +1 rows | XXXX -> XXXX/XXXX/XXXX/.X.X | start [1, -1, 2, 0] | RRRRLRRRRLRLLRRRRLLRLLLL
+  20 steps 2 squares west +3 rows | XXXX/XXXX/XXXX/.X.X -> XXXX/..../..../.... | start [0, -1, 3, 1] | RRRRLRRRRLLLLRLLLLRL
+3 laps (1 walls)
+  20 steps 2 squares east +-3 rows | XXXX/..../..../.... -> XXXX | start [0, -2, 2, 0] | RRRRLRRRRLLLLRLLLLRL
+  44 steps 4 squares west +1 rows | XXXX -> XXXX/XXXX/XXXX/.X.. | start [1, -1, 2, 0] | RRRRLRRRRLRLLRRRRLLRLLLLRRRRLRRRRLRLLLLRLLLL
+  20 steps 2 squares west +3 rows | XXXX/XXXX/XXXX/.X.. -> XXXX/..../..../.... | start [2, -3, 3, 1] | RRRRLRRRRLLLLRLLLLRL
+3 laps (3 walls)
+  20 steps 2 squares east +-3 rows | XXXX/..../..../.... -> XXXX | start [0, -2, 2, 0] | RRRRLRRRRLLLLRLLLLRL
+  40 steps 4 squares west +1 rows | XXXX -> XXXX/XX../XXX./..?. | start [1, -3, 0, 1] | RRRRLRRRRLRRLLLLRRLLLLRRLRRRRLRLLLLRLLLL
+  20 steps 2 squares west +3 rows | XXXX/XX../XXX./..?. -> XXXX/..../..../.... | start [0, -2, 2, 1] | RRRRLRRRRLLLLRLLLLRL
+3 laps (3 walls)
+  20 steps 2 squares east +-3 rows | XXXX/..../..../.... -> XXXX | start [0, -2, 2, 0] | RRRRLRRRRLLLLRLLLLRL
+  44 steps 4 squares west +1 rows | XXXX -> XXXX/..XX/X.XX/XX.. | start [1, -2, 1, 1] | RRRRLRRRRLRRLLLLRRLLLLRRLRRRRLRLLRRRRLLRLLLL
+  20 steps 2 squares west +3 rows | XXXX/..XX/X.XX/XX.. -> XXXX/..../..../.... | start [2, -2, 2, 1] | RRRRLRRRRLLLLRLLLLRL
+
+# S=6 D=3 variants=3: 2252 nodes, 2252 expanded (queue empty), 9537 edges, 214843 runs, 1212 turn words
+# starts that gave no lap: left upwards 3255, deeper than D 1352833, step cap 0, period multiplied 3989, wall gone 0
+== west: 212 laps inside components; cycles of up to 3 laps that gain rows, by turn words: 5
+1 laps (1 walls)
+  20 steps 2 squares west +3 rows | XXXXXX/....../...... -> XXXXXX/....../...... | start [0, 1, 3, 0] | RRRRLRRRRLLLLRLLLLRL
+1 laps (1 walls)
+  20 steps 2 squares west +1 rows | XXXXXX/XXXXXX/XXXXXX -> XXXXXX/XXXXXX/XXXXXX | start [1, -1, 2, 0] | RRRRLRRRRLRLLLLRLLLL
+2 laps (1 walls)
+  4 steps 2 squares west +-1 rows | XXXXXX/....../...... -> XXXXXX/...... | start [0, -1, 3, 0] | RRLL
+  20 steps 2 squares west +3 rows | XXXXXX/...... -> XXXXXX/....../...... | start [0, 1, 3, 0] | RRRRLRRRRLLLLRLLLLRL
+2 laps (1 walls)
+  28 steps 6 squares west +1 rows | ..XXXX/....../XX.... -> ....XX/....../XXXX.. | start [1, -2, 1, 0] | RRRRLRRRRLLLLRLLLLRLLRRLLRRL
+  44 steps 6 squares west +1 rows | ....XX/....../XXXX.. -> ..XXXX/....../XX.... | start [1, -2, 1, 0] | RRRRLRRRRLLLLRLLLLRLRRRRLRRRRLLLLRLLLLRLLRRL
+3 laps (13 walls)
+  4 steps 2 squares west +-1 rows | XXXXXX/....../...... -> XXXXXX/...... | start [0, -1, 3, 0] | RRLL
+  4 steps 2 squares west +-1 rows | XXXXXX/...... -> XXXXXX | start [0, -1, 3, 0] | RRLL
+  20 steps 2 squares west +3 rows | XXXXXX -> XXXXXX/....../...... | start [0, -2, 0, 1] | RRRRLRRRRLLLLRLLLLRL
+== east: 3 laps inside components; cycles of up to 3 laps that gain rows, by turn words: 2
+1 laps (1 walls)
+  4 steps 2 squares east +1 rows | XXXXXX/....../...... -> XXXXXX/....../...... | start [0, -1, 3, 2] | RRLL
+2 laps (1 walls)
+  4 steps 2 squares east +0 rows | XXXXXX/....../XXXXXX -> XXXXXX/XXXXXX/...... | start [0, -2, 2, 0] | RRLL
+  4 steps 2 squares east +1 rows | XXXXXX/XXXXXX/...... -> XXXXXX/....../XXXXXX | start [0, -2, 2, 2] | RRLL
+== both directions: 3274 laps inside components; cycles of up to 3 laps that gain rows, by turn words: 2
+3 laps (1 walls)
+  4 steps 2 squares west +-1 rows | XXXXXX/....../...... -> XXXXXX/...... | start [0, -1, 3, 0] | RRLL
+  4 steps 2 squares east +0 rows | XXXXXX/...... -> XXXXXX/XXXXXX/...... | start [0, -2, 2, 0] | RRLL
+  20 steps 2 squares west +3 rows | XXXXXX/XXXXXX/...... -> XXXXXX/....../...... | start [0, 1, 3, 0] | RRRRLRRRRLLLLRLLLLRL
+3 laps (1 walls)
+  4 steps 2 squares west +-1 rows | XXXXXX/....../XXXXXX -> XXXXXX/XXXXXX | start [0, -2, 2, 1] | RRLL
+  20 steps 2 squares west +1 rows | XXXXXX/XXXXXX -> XXXXXX/XXXXXX/XXXXXX | start [1, -1, 2, 0] | RRRRLRRRRLRLLLLRLLLL
+  4 steps 2 squares east +1 rows | XXXXXX/XXXXXX/XXXXXX -> XXXXXX/....../XXXXXX | start [0, -1, 3, 0] | RRLL
+
+# S=2 D=8 variants=1 minrise=1: 4510 nodes, 4510 expanded (queue empty), 13419 edges, 286121 runs, 91 turn words
+# starts that gave no lap: left upwards 593, deeper than D 531143, step cap 742, period multiplied 3875, wall gone 0
+== west: 2 laps inside components; cycles of up to 3 laps that gain rows, by turn words: 2
+1 laps (1 walls)
+  20 steps 2 squares west +3 rows | XX/../../../../../../.. -> XX/../../../../../../.. | start [0, 1, 3, 0] | RRRRLRRRRLLLLRLLLLRL
+1 laps (1 walls)
+  20 steps 2 squares west +1 rows | XX/XX/XX/../../../../.. -> XX/XX/XX/../../../../.. | start [1, -1, 2, 0] | RRRRLRRRRLRLLLLRLLLL
+== east: 1 laps inside components; cycles of up to 3 laps that gain rows, by turn words: 1
+1 laps (1 walls)
+  4 steps 2 squares east +1 rows | XX/../../../../../../.. -> XX/../../../../../../.. | start [0, 0, 2, 0] | RRLL
+== both directions: 3 laps inside components; cycles of up to 3 laps that gain rows, by turn words: 0
+
+# S=4 D=5 variants=3 minrise=1: 25063 nodes, 25063 expanded (queue empty), 101752 edges, 2991723 runs, 7985 turn words
+# starts that gave no lap: left upwards 60393, deeper than D 12958334, step cap 2809, period multiplied 167767, wall gone 0
+== west: 6 laps inside components; cycles of up to 3 laps that gain rows, by turn words: 6
+1 laps (1 walls)
+  32 steps 4 squares west +2 rows | XX../XXXX/XX../..../.... -> XX../XXXX/XX../..../.... | start [1, -2, 1, 1] | RRRRLRLLLLRRRRLRLLLLRLRRRRLLLLRL
+1 laps (1 walls)
+  16 steps 4 squares west +1 rows | XX../.XX./XX../.XX./.... -> XX../.XX./XX../.XX./.... | start [0, -2, 2, 0] | RRRRLRLRLLLLRLRL
+1 laps (1 walls)
+  20 steps 2 squares west +3 rows | XXXX/..../..../..../.... -> XXXX/..../..../..../.... | start [0, -2, 2, 1] | RRRRLRRRRLLLLRLLLLRL
+1 laps (1 walls)
+  24 steps 4 squares west +1 rows | ..XX/..../XX../..../.... -> ..XX/..../XX../..../.... | start [2, -3, 1, 0] | RRRRLRRRRLLLLRLLLLRLLRRL
+1 laps (1 walls)
+  48 steps 4 squares west +4 rows | XX../..XX/X..X/XX../XX.. -> XX../..XX/X..X/XX../XX.. | start [3, 0, 3, 1] | RRRRLRRRRLLLLRLRRRRLRRLRRLRRLLRRRRLLRRLLLLRRLLRL
+1 laps (1 walls)
+  20 steps 2 squares west +1 rows | XXXX/XXXX/XXXX/..../.... -> XXXX/XXXX/XXXX/..../.... | start [1, -1, 2, 0] | RRRRLRRRRLRLLLLRLLLL
+== east: 1 laps inside components; cycles of up to 3 laps that gain rows, by turn words: 1
+1 laps (1 walls)
+  4 steps 2 squares east +1 rows | XXXX/..../..../..../.... -> XXXX/..../..../..../.... | start [0, -3, 1, 2] | RRLL
+== both directions: 7 laps inside components; cycles of up to 3 laps that gain rows, by turn words: 0
+
+# S=6 D=4 variants=1 minrise=1: 53187 nodes, 53187 expanded (queue empty), 124292 edges, 2747303 runs, 25404 turn words
+# starts that gave no lap: left upwards 74830, deeper than D 20621281, step cap 1005, period multiplied 227096, wall gone 0
+== west: 4 laps inside components; cycles of up to 3 laps that gain rows, by turn words: 3
+1 laps (1 walls)
+  20 steps 2 squares west +3 rows | XXXXXX/....../....../...... -> XXXXXX/....../....../...... | start [0, 1, 3, 0] | RRRRLRRRRLLLLRLLLLRL
+1 laps (1 walls)
+  20 steps 2 squares west +1 rows | XXXXXX/XXXXXX/XXXXXX/...... -> XXXXXX/XXXXXX/XXXXXX/...... | start [1, -1, 2, 0] | RRRRLRRRRLRLLLLRLLLL
+2 laps (1 walls)
+  28 steps 6 squares west +1 rows | ..XXXX/....../XX..../...... -> ....XX/....../XXXX../...... | start [1, -2, 1, 0] | RRRRLRRRRLLLLRLLLLRLLRRLLRRL
+  44 steps 6 squares west +1 rows | ....XX/....../XXXX../...... -> ..XXXX/....../XX..../...... | start [1, -2, 1, 0] | RRRRLRRRRLLLLRLLLLRLRRRRLRRRRLLLLRLLLLRLLRRL
+== east: 2 laps inside components; cycles of up to 3 laps that gain rows, by turn words: 2
+1 laps (1 walls)
+  4 steps 2 squares east +1 rows | XXXXXX/....../....../...... -> XXXXXX/....../....../...... | start [0, 0, 2, 0] | RRLL
+1 laps (1 walls)
+  40 steps 6 squares east +1 rows | ....XX/X....X/.XX.../XX.... -> ....XX/X....X/.XX.../XX.... | start [0, -3, 1, 0] | RRRRLRRRRLLLLRLLRRRRLLRLRRRRLLLLRLLRLRRL
+== both directions: 6 laps inside components; cycles of up to 3 laps that gain rows, by turn words: 0
+
+# S=8 D=3 variants=1 minrise=1: 10748 nodes, 10748 expanded (queue empty), 28332 edges, 649376 runs, 13154 turn words
+# starts that gave no lap: left upwards 19210, deeper than D 7059640, step cap 45, period multiplied 23858, wall gone 0
+== west: 8 laps inside components; cycles of up to 3 laps that gain rows, by turn words: 7
+1 laps (1 walls)
+  32 steps 4 squares west +2 rows | XX..XX../XXXXXXXX/XX..XX.. -> XX..XX../XXXXXXXX/XX..XX.. | start [0, -1, 3, 0] | RRRRLRLLLLRRRRLRLLLLRLRRRRLLLLRL
+1 laps (1 walls)
+  20 steps 2 squares west +3 rows | XXXXXXXX/......../........ -> XXXXXXXX/......../........ | start [0, 1, 3, 0] | RRRRLRRRRLLLLRLLLLRL
+1 laps (1 walls)
+  24 steps 4 squares west +1 rows | ..XX..XX/......../XX..XX.. -> ..XX..XX/......../XX..XX.. | start [1, -2, 1, 0] | RRRRLRRRRLLLLRLLLLRLLRRL
+1 laps (1 walls)
+  48 steps 8 squares west +1 rows | ....XXXX/......../XXXX.... -> ....XXXX/......../XXXX.... | start [1, -2, 1, 0] | RRRRLRRRRLLLLRLLLLRLRRRRLRRRRLLLLRLLLLRLLRRLLRRL
+1 laps (1 walls)
+  48 steps 4 squares west +4 rows | ..XX..XX/XX..XX../.XX..XX. -> ..XX..XX/XX..XX../.XX..XX. | start [2, 1, 1, 0] | RRRRLRRRRLLLLRLRRRRLRRLRRLRRLLRRRRLLRRLLLLRRLLRL
+1 laps (1 walls)
+  20 steps 2 squares west +1 rows | XXXXXXXX/XXXXXXXX/XXXXXXXX -> XXXXXXXX/XXXXXXXX/XXXXXXXX | start [1, -1, 2, 0] | RRRRLRRRRLRLLLLRLLLL
+2 laps (1 walls)
+  32 steps 8 squares west +1 rows | ..XXXXXX/......../XX...... -> ......XX/......../XXXXXX.. | start [1, -2, 1, 0] | RRRRLRRRRLLLLRLLLLRLLRRLLRRLLRRL
+  64 steps 8 squares west +1 rows | ......XX/......../XXXXXX.. -> ..XXXXXX/......../XX...... | start [1, -2, 1, 0] | RRRRLRRRRLLLLRLLLLRLRRRRLRRRRLLLLRLLLLRLRRRRLRRRRLLLLRLLLLRLLRRL
+== east: 1 laps inside components; cycles of up to 3 laps that gain rows, by turn words: 1
+1 laps (1 walls)
+  4 steps 2 squares east +1 rows | XXXXXXXX/......../........ -> XXXXXXXX/......../........ | start [0, 0, 2, 0] | RRLL
+== both directions: 9 laps inside components; cycles of up to 3 laps that gain rows, by turn words: 0
+

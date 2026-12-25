@@ -1,0 +1,41 @@
+# Runs for README.md. --all: equal states are not merged. The (3,3) runs of the old program are left out, they were wrong.
+$ ./strip 3 1 150 80 --all
+drift (3,1) PMAX 150 CF 80 free 0 rows 0..0: back states 830408, front states 1577983, expansions 6734263, pairs 367199940, joins tried 5331775, order-ok 0
+  no word
+COMPLETE
+  time 418s; plans 2159200 nodes 305601320
+$ ./strip 3 -1 150 76 --all
+drift (3,-1) PMAX 150 CF 76 free 0 rows 0..0: back states 774954, front states 2055671, expansions 11432424, pairs 457507996, joins tried 8138048, order-ok 0
+  no word
+COMPLETE
+  time 322s; plans 2866691 nodes 528866523
+$ ./strip 2 -2 140 73 --rows 15 --stage 25 --stage 35 --stage 45 --stage 55 --stage 65 --all
+drift (2,-2) PMAX 140 CF 73 free 0 rows 15..0: back states 128870, front states 63641, expansions 900654, pairs 291658, joins tried 1884, order-ok 0
+  no word
+COMPLETE
+  time 59s; plans 564264 nodes 28738187
+$ ./strip 2 -2 144 75 --rows 15 --stage 25 --stage 35 --stage 45 --stage 55 --stage 65 --all
+drift (2,-2) PMAX 144 CF 75 free 0 rows 15..0: back states 269156, front states 119713, expansions 1457402, pairs 2995279, joins tried 22508, order-ok 0
+  no word
+COMPLETE
+  time 74s; plans 826545 nodes 48700763
+$ ./strip 2 -2 148 77 --rows 15 --stage 25 --stage 35 --stage 45 --stage 55 --stage 65 --all
+drift (2,-2) PMAX 148 CF 77 free 0 rows 15..0: back states 437682, front states 200236, expansions 2139653, pairs 7305841, joins tried 59775, order-ok 0
+  no word
+COMPLETE
+  time 107s; plans 1160503 nodes 75922663
+$ ./strip 2 -2 152 80 --rows 15 --stage 25 --stage 35 --stage 45 --stage 55 --stage 65 --all
+drift (2,-2) PMAX 152 CF 80 free 0 rows 15..0: back states 841145, front states 361944, expansions 3388951, pairs 31425568, joins tried 206550, order-ok 0
+  no word
+COMPLETE
+  time 110s; plans 1667278 nodes 126741773
+$ ./strip 3 1 154 82 --all
+drift (3,1) PMAX 154 CF 82 free 0 rows 0..0: back states 1227254, front states 2295077, expansions 10018518, pairs 566817397, joins tried 8569617, order-ok 0
+  no word
+COMPLETE
+  time 166s; plans 3053005 nodes 463193692
+$ ./strip 3 -1 154 79 --all
+drift (3,-1) PMAX 154 CF 79 free 0 rows 0..0: back states 956076, front states 3523503, expansions 18442605, pairs 949898645, joins tried 17017703, order-ok 0
+  no word
+COMPLETE
+exit 0
