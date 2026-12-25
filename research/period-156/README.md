@@ -29,7 +29,8 @@ Status words: **Lean** = proved in the kernel (recorded reports, not rebuilt her
 
 All ten open cells below period 156 are **confirmed**: `sweep` finds no word in any of them. With the Lean conditions below: a highway from a finite start with period
 below 156 is the standard one. The part from 140 on still rests on programs (now two), not on a proof. At P = 156 the Lean conditions leave only
-(2,2), which is also empty; so the same statement holds **below 158** (P = 156 by `sweep` alone). At 158 only (3,3) is still open. Nothing was run at 160 to 166.
+(2,2), which is also empty; so the same statement holds **below 158**. Later the corrected `strip` gave no word either for (2,2) at 156 and 160 and for all three drifts at 158, so nothing is left below 162. `sweep` was
+not run for (3,3) at 158 nor from 160 on.
 
 ## Is the list of cases complete? (Lean statements checked by reading them)
 

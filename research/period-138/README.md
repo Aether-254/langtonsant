@@ -16,8 +16,11 @@ Status words: **Lean** = proved in the kernel; **exhaustive** = `strip` finished
 | (3,1) | 150, 154 | any | exhaustive, no word |
 | (3,-1) | 150, 154 | any | exhaustive, no word |
 | (3,3) | 150, 154 | 15 or more | exhaustive, no word (needs about 12 GB of memory) |
+| (2,2) | 156, 160 | 15 or more | exhaustive, no word |
+| (3,1), (3,-1) | 158 | any | exhaustive, no word |
+| (3,3) | 158 | 15 or more | exhaustive, no word |
 
-Together with the Lean conditions below this says: **a highway from a finite start whose period is below 156 is the standard one.** The part
+Together with the Lean conditions below this says: **a highway from a finite start whose period is below 162 is the standard one.** The part
 from 140 on rests on an unverified program; the part below 138 is Lean, as recorded in the repository. Fewer than 15 rows
 are excluded by Lean (condition 5) for a diagonal drift.
 
@@ -29,7 +32,8 @@ use `--bound`.
 Their outputs are in `results.txt`.
 
 **Second program.** [`../period-156/`](../period-156/README.md) has a separately written program that confirms all ten cells above and also
-excludes period 156, and a review of `strip.cpp`. The review found one more bug: with a large `CF`, words that were completed while the
+excludes (2,2) at 156 and (3,1), (3,-1) at 158. Only (3,3) at 158 and (2,2) at 160 rest on `strip` alone.
+The same directory has a review of `strip.cpp`. It found one more bug: with a large `CF`, words that were completed while the
 front side was still being listed could be lost (`./strip 2 0 20 16 --free --list` gave 13 words instead of 14). It cannot happen
 for a drift with two nonzero coordinates and the values of `CF` used here. It is corrected now, and `check.py` passes again.
 
@@ -66,7 +70,7 @@ From Lean (packets above and the root library), for a nonstandard highway word:
    (certificates for spans up to 13, `dot-2026-12-12-certified-width-twelve`, `DiagonalCapture.lean`).
 6. A coordinate 3 needs P >= 150 (`dot-2026-12-12-halo`).
 
-So below 156 the open cases were: (2,2) at 140, 144, 148, 152 and (3,1), (3,-1), (3,3) at 150, 154
+So below 162 the open cases were: (2,2) at 140, 144, 148, 152, 156, 160 and (3,1), (3,-1), (3,3) at 150, 154, 158
 (up to rotation; there is no mirror symmetry, so (3,1) and (3,-1) are different).
 
 ## The search (`strip.cpp`)

@@ -47,3 +47,25 @@ $ ./strip 3 -3 154 77 --rows 15 --bound 90 --stage 25 --stage 35 --stage 45 --st
 drift (3,-3) PMAX 154 CF 77 free 0 rows 15..0: back states 2151777, front states 2120124, expansions 7803976, pairs 439409, joins tried 1391, order-ok 0
   no word
 COMPLETE
+
+# Later runs, with the corrected program (both bugs removed)
+$ ./strip 2 -2 156 82 --rows 15 --stage 25 --stage 35 --stage 45 --stage 55 --stage 65
+drift (2,-2) PMAX 156 CF 82 free 0 rows 15..0: back states 1468360, front states 606846, expansions 5345422, pairs 98346424, joins tried 984981, order-ok 0
+  no word
+COMPLETE
+$ ./strip 3 -3 158 79 --rows 15 --bound 92 --stage 25 --stage 35 --stage 45 --stage 55
+drift (3,-3) PMAX 158 CF 79 free 0 rows 15..0: back states 3165202, front states 3013250, expansions 10594996, pairs 1781949, joins tried 9915, order-ok 0
+  no word
+COMPLETE
+$ ./strip 2 -2 160 84 --rows 15 --stage 25 --stage 35 --stage 45 --stage 55 --stage 65
+drift (2,-2) PMAX 160 CF 84 free 0 rows 15..0: back states 2763490, front states 1095296, expansions 8868675, pairs 169652173, joins tried 1815599, order-ok 0
+  no word
+COMPLETE
+$ ./strip 3 1 158 84
+drift (3,1) PMAX 158 CF 84 free 0 rows 0..0: back states 1749969, front states 3256971, expansions 15798909, pairs 1698503192, joins tried 23289817, order-ok 0
+  no word
+COMPLETE
+$ ./strip 3 -1 158 81
+drift (3,-1) PMAX 158 CF 81 free 0 rows 0..0: back states 1351142, front states 5296636, expansions 32229531, pairs 2395493681, joins tried 42827556, order-ok 0
+  no word
+COMPLETE
