@@ -1,0 +1,93 @@
+/-! ## The outline -/
+theorem fin_reps (n : Nat) (x y ux uy hx hy : Int) (h : fin V 0 0 hx hy = (ux, uy, hx, hy)) :
+    fin (reps n) x y hx hy = (x + n * ux, y + n * uy, hx, hy) := by
+  refine (reps_ev ux uy hx hy (fun x y => ?_) n x y).2
+  have := fin_shift V 0 0 hx hy x y
+  simp only [Int.zero_add, h] at this
+  rw [this, Int.add_comm x, Int.add_comm y]
+theorem fin_word {w : List Bool} {hx hy a b hx' hy' : Int} (h : fin w 0 0 hx hy = (a, b, hx', hy')) (x y : Int) :
+    fin w x y hx hy = (x + a, y + b, hx', hy') := by
+  have := fin_shift w 0 0 hx hy x y
+  simp only [Int.zero_add, h] at this
+  rw [this, Int.add_comm x, Int.add_comm y]
+/-- wall `V^n` and then a corner `w` -/
+theorem fin_wall (n : Nat) (w : List Bool) {hx hy ux uy a b hx' hy' : Int} (hV : fin V 0 0 hx hy = (ux, uy, hx, hy))
+    (hw : fin w 0 0 hx hy = (a, b, hx', hy')) (x y : Int) :
+    fin (reps n ++ w) x y hx hy = (x + n * ux + a, y + n * uy + b, hx', hy') := by
+  rw [fin_append, fin_reps n x y ux uy hx hy hV]; exact fin_word hw _ _
+def pos (s : State) : Int × Int × Int × Int := (s.x, s.y, s.dx, s.dy)
+theorem pos_run {w : List Bool} {s : State} (h : foll w s) {x y dx dy : Int} (hs : pos s = (x, y, dx, dy)) :
+    pos (run w.length s) = fin w x y dx dy := by
+  have := (good_of_foll _ _ h).2
+  simp only [pos, Prod.mk.injEq] at hs
+  obtain ⟨rfl, rfl, rfl, rfl⟩ := hs
+  exact this
+theorem q4 {x y x' y' a b : Int} (h : x = x') (h' : y = y') : (x, y, a, b) = (x', y', a, b) := by rw [h, h']
+def side1 (k : Nat) : List Bool := reps (1 + k) ++ K 3
+def side2 (k : Nat) : List Bool := reps (8 + k) ++ K 4
+def side3 (k : Nat) : List Bool := reps (4 + k) ++ K 3
+def notch1 : List Bool := reps 2 ++ C
+def notch2 : List Bool := reps 2 ++ K 3
+theorem lap_sides (k : Nat) : lap k =
+    side1 k ++ (side2 k ++ (side3 k ++ (side1 k ++ (notch1 ++ notch2)))) := by
+  simp only [lap, side1, side2, side3, notch1, notch2, List.append_assoc]
+theorem f1 (k : Nat) (x y : Int) : fin (side1 k) x y 0 1 = (x - 28 - 4 * k, y - 5, -1, 0) := by
+  rw [side1, fin_wall (1 + k) (K 3) (ux := -4) (uy := 0) (a := -24) (b := -5) (hx' := -1) (hy' := 0)
+    (by decide +kernel) (by decide +kernel)]
+  exact q4 (by omega) (by omega)
+theorem f2 (k : Nat) (x y : Int) : fin (side2 k) x y (-1) 0 = (x + 6, y - 61 - 4 * k, 0, -1) := by
+  rw [side2, fin_wall (8 + k) (K 4) (ux := 0) (uy := -4) (a := 6) (b := -29) (hx' := 0) (hy' := -1)
+    (by decide +kernel) (by decide +kernel)]
+  exact q4 (by omega) (by omega)
+theorem f3 (k : Nat) (x y : Int) : fin (side3 k) x y 0 (-1) = (x + 40 + 4 * k, y + 5, 1, 0) := by
+  rw [side3, fin_wall (4 + k) (K 3) (ux := 4) (uy := 0) (a := 24) (b := 5) (hx' := 1) (hy' := 0)
+    (by decide +kernel) (by decide +kernel)]
+  exact q4 (by omega) (by omega)
+theorem f4 (k : Nat) (x y : Int) : fin (side1 k) x y 1 0 = (x - 5, y + 28 + 4 * k, 0, 1) := by
+  rw [side1, fin_wall (1 + k) (K 3) (ux := 0) (uy := 4) (a := -5) (b := 24) (hx' := 0) (hy' := 1)
+    (by decide +kernel) (by decide +kernel)]
+  exact q4 (by omega) (by omega)
+theorem f5 (x y : Int) : fin notch1 x y 0 1 = (x - 6, y + 3, 1, 0) :=
+  fin_word (a := -6) (b := 3) (by decide +kernel) x y
+theorem f6 (x y : Int) : fin notch2 x y 1 0 = (x - 5, y + 32, 0, 1) :=
+  fin_word (a := -5) (b := 32) (by decide +kernel) x y
+
+/-- The outline on lap `k`: position and heading at the beginning of the six walls.
+The ant runs west, south, east, north, west, north; the turn from the fifth wall to the sixth
+is the only right turn.  The fifth and the sixth wall (the notch) have the same length on every lap,
+and the notch moves out by (2, 2) per lap like the other corners. -/
+theorem outline (k : Nat) :
+    ∃ s1 s2 s3 s4 s5 : State, let s0 := run (time lap k) start
+    pos s0 = (2 * (k : Int), 2 * (k : Int), 0, 1) ∧
+    foll (side1 k) s0 ∧ s1 = run (side1 k).length s0 ∧ pos s1 = (-28 - 2 * (k : Int), 2 * (k : Int) - 5, -1, 0) ∧
+    foll (side2 k) s1 ∧ s2 = run (side2 k).length s1 ∧ pos s2 = (-22 - 2 * (k : Int), -66 - 2 * (k : Int), 0, -1) ∧
+    foll (side3 k) s2 ∧ s3 = run (side3 k).length s2 ∧ pos s3 = (18 + 2 * (k : Int), -61 - 2 * (k : Int), 1, 0) ∧
+    foll (side1 k) s3 ∧ s4 = run (side1 k).length s3 ∧ pos s4 = (13 + 2 * (k : Int), 2 * (k : Int) - 33, 0, 1) ∧
+    foll notch1 s4 ∧ s5 = run notch1.length s4 ∧ pos s5 = (7 + 2 * (k : Int), 2 * (k : Int) - 30, 1, 0) ∧
+    foll notch2 s5 ∧ run notch2.length s5 = run (time lap (k + 1)) start := by
+  have key : ∀ k : Nat, pos (run (time lap k) start) = (2 * (k : Int), 2 * (k : Int), 0, 1) := by
+    intro k
+    induction k with
+    | zero => rfl
+    | succ k ih =>
+      rw [time, run_add, pos_run (all_laps k) ih, lap_sides]
+      simp only [fin_append, f1, f2, f3, f4, f5, f6]
+      exact q4 (by omega) (by omega)
+  have h0 := key k
+  have hl := all_laps k
+  rw [lap_sides] at hl
+  obtain ⟨a1, hl⟩ := foll_split _ _ _ hl
+  obtain ⟨a2, hl⟩ := foll_split _ _ _ hl
+  obtain ⟨a3, hl⟩ := foll_split _ _ _ hl
+  obtain ⟨a4, hl⟩ := foll_split _ _ _ hl
+  obtain ⟨a5, a6⟩ := foll_split _ _ _ hl
+  have b1 := (pos_run a1 h0).trans (f1 k _ _)
+  have b2 := (pos_run a2 b1).trans (f2 k _ _)
+  have b3 := (pos_run a3 b2).trans (f3 k _ _)
+  have b4 := (pos_run a4 b3).trans (f4 k _ _)
+  have b5 := (pos_run a5 b4).trans (f5 _ _)
+  refine ⟨_, _, _, _, _, h0, a1, rfl, b1.trans ?_, a2, rfl, b2.trans ?_, a3, rfl, b3.trans ?_, a4, rfl, b4.trans ?_,
+    a5, rfl, b5.trans ?_, a6, ?_⟩
+  case refine_6 => rw [time, lap_sides]; simp only [List.length_append, run_add]
+  all_goals exact q4 (by omega) (by omega)
+

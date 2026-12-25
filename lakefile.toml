@@ -22,6 +22,11 @@ roots = ["ConcaveCorner", "ConcaveCornerOrbit"]
 name = "WallMemories"
 roots = ["WallMemory", "WallMemoryFinite"]
 
+# Finite starts whose spirals have the outline of an L, a T and a plus (a few minutes); build explicitly.
+[[lean_lib]]
+name = "LShapedSpirals"
+roots = ["LShapedSpiralBase", "LShapedSpiralData", "LShapedSpiral", "LShapedSpiralTData", "LShapedSpiralT", "LShapedSpiralPlusData", "LShapedSpiralPlus"]
+
 # The recovery certificates perform long kernel computations; build explicitly.
 [[lean_lib]]
 name = "FreshRecovery"
