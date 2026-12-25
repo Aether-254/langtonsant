@@ -1,0 +1,19 @@
+QjC2 ph0 out unaided highway fresh 1829 runs 496534 alive 1 lost 0
+   ALIVE 1x [[175], [255]] squares [(27, 30), (31, 28)]
+VQjC1 ph0 in unaided highway fresh 2013 runs 603689 alive 1 lost 0
+   ALIVE 1x [[255], [175]] squares [(19, 30), (22, 29)]
+QjC2 ph0 in unaided highway fresh 2200 runs 634454 alive 0 lost 0
+VQjC1 ph0 out unaided highway fresh 1901 runs 686252 alive 17 lost 0
+   ALIVE 3x [[135], [215]] squares [(28, 23), (25, 23)]
+   ALIVE 9x [[215], [135]] squares [(19, 9), (20, 12)]
+   ALIVE 3x [[247], [167]] squares [(7, 14), (23, 26)]
+   ALIVE 2x [[279], [199]] squares [(32, 16), (33, 25)]
+two141_221 ph0 in unaided highway fresh 2336 runs 815974 alive 1 lost 0
+   ALIVE 1x [[229], [309]] squares [(14, 35), (17, 29)]
+two141_221 ph0 out unaided highway fresh 2542 runs 1144729 alive 0 lost 0
+two141_221 ph1 in unaided highway fresh 2629 runs 890917 alive 1 lost 0
+   ALIVE 1x [[165], [245]] squares [(15, 30), (21, 35)]
+two119_199 ph1 in unaided highway fresh 1772 runs 592550 alive 0 lost 0
+two119_199 ph0 out unaided highway fresh 2233 runs 772391 alive 0 lost 0
+two141_221 ph1 out unaided highway fresh 2267 runs 992057 alive 0 lost 0
+two119_199 ph0 in unaided highway fresh 2386 runs 944573 alive 0 lost 0
