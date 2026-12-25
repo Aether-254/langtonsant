@@ -1,0 +1,31 @@
+leaves wall A before turn 0 of its word: [0] turns 
+leaves wall A before turn 1 of its word: [0] turns 
+leaves wall A before turn 1 of its word: [1] turns R
+SUMMARY E4 E4 concave up to 8 turns, m = 1: 302 nodes, 157 joins, 3 corners
+leaves wall A before turn 0 of its word: [3] turns LLL
+SUMMARY L20b L20b concave up to 6 turns, m = 1: 305 nodes, 882 joins, 1 corners
+leaves wall A before turn 19 of its word: [12] turns LLLRRRRLRLLL
+SUMMARY L20a L20b concave up to 13 turns, m = 1: 11662 nodes, 29274 joins, 1 corners
+leaves wall A before turn 5 of its word: [3] turns RLR
+SUMMARY L20b W24 concave up to 6 turns, m = 1: 305 nodes, 1058 joins, 1 corners
+leaves wall A before turn 0 of its word: [0, 1] turns  | R
+leaves wall A before turn 0 of its word: [1, 1] turns L | R
+leaves wall A before turn 19 of its word: [1, 0] turns R | 
+leaves wall A before turn 19 of its word: [1, 1] turns R | L
+SUMMARY W24 W24 concave up to 3 turns, m = 2: 3393 nodes, 58828 joins, 4 corners
+leaves wall A before turn 0 of its word: [3, 3] turns LLL | LLL
+SUMMARY L20b L20b concave up to 6 turns, m = 2: 9253 nodes, 124702 joins, 1 corners
+SUMMARY E4 E4 convex up to 32 turns, m = 1: 57737212 nodes, 28868612 joins, 0 corners
+SUMMARY E4 E4 convex up to 20 turns, m = 2: 9322855 nodes, 5519594 joins, 0 corners
+SUMMARY W24 W24 convex up to 14 turns, m = 2: 3634770 nodes, 20318308 joins, 0 corners
+SUMMARY W16 W16 convex up to 14 turns, m = 2: 3792276 nodes, 11443637 joins, 0 corners
+SUMMARY L20b L20b convex up to 21 turns, m = 1: 671372 nodes, 1678592 joins, 0 corners
+SUMMARY L20a L20b convex up to 21 turns, m = 1: 671372 nodes, 1678508 joins, 0 corners
+SUMMARY L20b L20a convex up to 21 turns, m = 1: 671372 nodes, 1678592 joins, 0 corners
+SUMMARY L20a L20a convex up to 21 turns, m = 1: 671372 nodes, 1678508 joins, 0 corners
+SUMMARY W24 L20b convex up to 21 turns, m = 1: 916037 nodes, 2290152 joins, 0 corners
+SUMMARY L20a W24 convex up to 21 turns, m = 1: 671372 nodes, 2014176 joins, 0 corners
+SUMMARY E48 E48 convex up to 10 turns, m = 2: 762335 nodes, 16095355 joins, 0 corners
+SUMMARY L20b L20b convex up to 12 turns, m = 2: 424728 nodes, 3216550 joins, 0 corners
+SUMMARY L20a L20a convex up to 12 turns, m = 2: 2197926 nodes, 9929973 joins, 0 corners
+SUMMARY W48 W48 convex up to 9 turns, m = 2: 2637984 nodes, 28068126 joins, 0 corners

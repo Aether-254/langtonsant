@@ -8,6 +8,8 @@ convex corner that is rebuilt on every lap, or on every `m`-th lap. We looked fo
 necessary conditions, and a finite board that carries a spiral of single black lines for as many laps as we like, but
 not forever.
 
+A stronger search in [`../convex/`](../convex/README.md) finds the convex corner of `V` in seconds, and still none for the others.
+
 Nothing here is a formal proof. "Hand argument" means a short argument on paper that nobody has checked in a proof
 assistant. "Exhaustive" means that an unverified program emptied its queue in the stated window.
 

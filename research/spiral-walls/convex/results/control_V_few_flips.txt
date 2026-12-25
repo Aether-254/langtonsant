@@ -1,0 +1,2 @@
+SUMMARY V32 V32 depth=8,8 budget=1 c0=0 show=14 w=26 | steps=332721 secs=0 ends: far-outside=0 budget-used-up=0 lap-too-long=38 no-wall-B=189 back-on-A=136 survived=0 | laps survived [148, 119, 71, 16, 6, 3]
+SUMMARY V32 V32 depth=8,8 budget=2 c0=0 show=14 w=26 | steps=7157328 secs=0 ends: far-outside=0 budget-used-up=0 lap-too-long=1565 no-wall-B=4139 back-on-A=2804 survived=0 | laps survived [3218, 3183, 1519, 446, 120, 17, 5]

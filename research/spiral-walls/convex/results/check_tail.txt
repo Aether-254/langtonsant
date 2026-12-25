@@ -1,0 +1,4 @@
+turns between the clean walls: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+PERIOD 1: turns while the ant is less than 20 squares from the corner: RLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRL 
+full period without joints on the walls: True
+lap 32 does not end
