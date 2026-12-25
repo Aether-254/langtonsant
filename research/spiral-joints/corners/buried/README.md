@@ -1,6 +1,6 @@
 # Black squares that wait for a joint
 
-A single 44/76 joint destroys every concave corner we know (`../trains/`). Here one or two extra black squares lie outside the spiral wall from the start, and the ant first reads them in lap 5 or later. Everything is simulation in the local model (two long walls and one corner), not proof.
+A single 44/76 joint destroys every concave corner we know (`../trains/`). Here one or two extra black squares lie outside the spiral wall from the start, and the ant first reads them in lap 5 or later. The searches are simulation in the local model (two long walls and one corner). Result 3 is about finished finite starts, and Result 4 is a Lean proof.
 
 **Result 1: with the right squares a corner uses up a joint and stays regular.** The corner changes to another regular corner. One square is enough in three of the 112 cases tried:
 
@@ -25,11 +25,28 @@ The coordinates in each line belong to a fresh corner. `chain.rs` puts many join
 
 Every change found switches dx + dy of the corner between 1 and 3 mod 4, as the conservation law in `../multi_lap/` demands.
 
+**Result 3: finite spirals.** `closed_chain.py` closes the corner, the joints and the extra squares into an L-shaped spiral with finitely many black squares. `run_closed.rs` runs the finished pictures in `closed_spirals/` with the plain rule and knows no plan.
+
+| start | joints | black squares | steps run | outcome |
+|---|---|---|---|---|
+| `n2` | 2 | 3,109 | 6 million | all joints used up, corner 113/193 again |
+| `n4` | 4 | 3,365 | 6 million | the same |
+| `n10` | 10 | 4,133 | 16 million | the same |
+| `n20` | 20 | 5,925 | 40 million | the same |
+| `n50` | 50 | 11,749 | 300 million (1,833 laps) | the same |
+| `n0` | none | 3,045 | 6 million | regular from the start |
+| `n4_noise` | 4, without extra squares | 3,357 | 0.6 million | highway |
+| `n4_bare` | none, extra squares only | 3,373 | 0.6 million | highway |
+
+**Result 4 (Lean): any number of joints.** `JointChain.lean` in the repository root gives, for every `j`, a finite start (`start j`, `start_finite`) with `j + 3` pairs of joints and four extra squares per pair. `all_blocks` gives the turns of the whole run: `j + 3` blocks of 32 laps, one for each pair, and then blocks of 4 regular laps for ever. `never_periodic` and `no_highway` follow, because one wall grows without bound. The starts are not the ones in `closed_spirals/`: the walls have other lengths.
+
+The proof checks four blocks in the kernel, with 3, 2, 1 and 0 pairs left (100 laps), and shows that whole wall periods, or whole pairs of joints, can be inserted at five lines (`JointChainTheory.lean`, `JointChainRun.lean`). Five finite comparisons show that the board after a block is a board of the next block (`JointChainCompare.lean`, `JointChainNext.lean`). `lean/gen.py` writes the data; it does not have to be trusted.
+
 ## What this does not give
 
-* No finite spiral was built from this.
 * Every joint needs its own squares, laid down outside the spiral in advance. A finite start has finitely many of them, so after the last one this mechanism leaves an ordinary regular corner. An endless irregular run needs something that keeps making joints and squares; none is known (`../../emitters/`).
-* Any number of joints is plausible, because the corner returns to the same word, but this is not proved.
+* So Result 4 is irregularity for as long as we like, not for ever: every one of these starts becomes a regular spiral.
+* The proof treats joints in pairs at distance 64. Freely chosen distances work in simulation only.
 
 ## Search
 
@@ -46,4 +63,7 @@ Every change found switches dx + dy of the corner between 1 and 3 mod 4, as the 
     rustc -O bury.rs && ./bury corners.txt 2 6 0 in,out
     rustc -O chain.rs && ./chain corners.txt 72,64,80 [drop=K] [nojoint=K]
     python check_buried.py two111_151 0 out "27,30" 130
+    python closed_chain.py OUT "72,64,80"            (or none; then noise or bare)
+    rustc -O run_closed.rs && ./run_closed 6000000 closed_spirals/n4.txt
+    python lean/gen.py OUTPUT_DIRECTORY              (the generated Lean files)
     python extract.py results_two_squares_a.txt      (names the final corners; appends to pool.txt in the current directory)

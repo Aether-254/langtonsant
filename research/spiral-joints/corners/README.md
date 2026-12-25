@@ -48,7 +48,7 @@ These four match their predicted laps (`*.words`) for 300 laps in a separate sim
 certificate is not formally verified, but `B27` is now proved in Lean ([`l-shape-lean/`](l-shape-lean/README.md)). `B27_w30.txt` and `B57_w30.txt` match for 200 laps; the
 certificate was not run on them.
 
-Spirals built around one single joint are in [`single_joint/`](single_joint/README.md). Several joints in a row are in [`trains/`](trains/README.md). Corners that use up joints with the help of extra black squares are in [`buried/`](buried/README.md). Corners
+Spirals built around one single joint are in [`single_joint/`](single_joint/README.md). Several joints in a row are in [`trains/`](trains/README.md). Corners that use up joints with the help of extra black squares, proved in Lean for any number of joints, are in [`buried/`](buried/README.md). Corners
 that repeat every two laps, and a joint that moves, are in [`multi_lap/`](multi_lap/README.md).
 
 ## Joints carried into a concave corner

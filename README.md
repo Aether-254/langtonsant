@@ -44,6 +44,8 @@ More on expanding spirals, all pure kernel proofs that must be built explicitly:
 - `DataWalls.lean` (`lake build DataWalls`, about 4 GB of memory): two families of infinite walls that
   carry any sequence of pieces, copied by every lap, and twelve periodic walls. No finite start with
   such a wall is known, apart from the usual wall `V`.
+- `JointChain*.lean` (`lake build JointChains`, slow): for every number of joints from 6 upwards, in pairs,
+  a finite start whose spiral uses up all of them at its concave corner and is a regular spiral afterwards.
 
 Searches by programs that are not verified: `research/spiral-walls/` (other walls and corners),
 `research/spiral-joints/emitters/` (corners that would send out joints), `research/period-138/` and
