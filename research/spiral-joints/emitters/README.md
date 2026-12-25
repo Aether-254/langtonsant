@@ -14,6 +14,8 @@ searches are small windows or random samples, so they do not exclude emitters.
   spiral. The same holds for every run of the larger random searches that was followed to an end.
 * By-products: a second family of convex corners, (383 + 30j)/(311 + 30j) turns, and staircase corners (section 4).
 
+A second, guided search is in [`repair/`](repair/README.md). It is unfinished and has found no emitter so far.
+
 Names: a joint 44/76 is a word of 44 turns in one lap and 76 in the next. 62/134 is the joint that moves with the ant. A letter
 `l` or `r` behind a number marks a corner to the left (convex) or right (concave).
 
