@@ -15,16 +15,17 @@ Status words: **Lean** = proved in the kernel; **exhaustive** = `strip` finished
 | (2,2) | 140, 144, 148, 152 | 15 or more | exhaustive, no word |
 | (3,1) | 150, 154 | any | exhaustive, no word |
 | (3,-1) | 150, 154 | any | exhaustive, no word |
-| (3,3) | 150, 154 | 15 or more | **open**: the search ran out of memory |
+| (3,3) | 150, 154 | 15 or more | exhaustive, no word (needs about 12 GB of memory) |
 
-Together with the Lean conditions below this says: **a highway from a finite start whose period is below 156 is the standard one,
-except possibly at periods 150 and 154 with drift (3,3).** In particular no other period below 150 is possible. The part
+Together with the Lean conditions below this says: **a highway from a finite start whose period is below 156 is the standard one.** The part
 from 140 on rests on an unverified program; the part below 138 is Lean, as recorded in the repository. Fewer than 15 rows
 are excluded by Lean (condition 5) for a diagonal drift.
 
-An earlier run also "excluded" (3,3). That was wrong. It used `--bound` together with `--rows`, and in this combination the
+The first runs for (3,3) were not valid. They used `--bound` together with `--rows`, and in this combination the
 program pruned too much: a missing table entry counted as 255 instead of as "above the limit". This is corrected, and
-`check.py` now has a control that fails with the old code. The other runs in the table do not use `--bound`.
+`check.py` now has a control that fails with the old code. Both (3,3) runs were repeated with the corrected program. They
+merge equal states (no `--all`); in small cases this never lost the existence of a word. The other runs in the table do not
+use `--bound`.
 Their outputs are in `results.txt`.
 
 ## Where "below 138" comes from
@@ -108,5 +109,6 @@ python3 check.py .                                              # controls
 ./strip 2 -2 104                                                # finds the highway, about 10 s
 S="--stage 25 --stage 35 --stage 45 --stage 55 --stage 63"
 ./strip 2 -2 140 --rows 15 $S                                   # about 1 min; likewise 144, 148, 152
+./strip 3 -3 150 75 --rows 15 --bound 90 --stage 25 --stage 35 --stage 45 --stage 55   # -DRSZ=16; 154: CF 77
 ./strip 3 1 150 80 --all                                        # any number of rows
 ```

@@ -1,4 +1,4 @@
-# Runs for README.md. --all: equal states are not merged. The (3,3) runs of the old program are left out, they were wrong.
+# Runs for README.md. --all: equal states are not merged. The two (3,3) runs at the end use the corrected program.
 $ ./strip 3 1 150 80 --all
 drift (3,1) PMAX 150 CF 80 free 0 rows 0..0: back states 830408, front states 1577983, expansions 6734263, pairs 367199940, joins tried 5331775, order-ok 0
   no word
@@ -39,3 +39,11 @@ drift (3,-1) PMAX 154 CF 79 free 0 rows 0..0: back states 956076, front states 3
   no word
 COMPLETE
 exit 0
+$ ./strip 3 -3 150 75 --rows 15 --bound 90 --stage 25 --stage 35 --stage 45 --stage 55
+drift (3,-3) PMAX 150 CF 75 free 0 rows 15..0: back states 1079211, front states 1031052, expansions 4770646, pairs 123204, joins tried 966, order-ok 0
+  no word
+COMPLETE
+$ ./strip 3 -3 154 77 --rows 15 --bound 90 --stage 25 --stage 35 --stage 45 --stage 55
+drift (3,-3) PMAX 154 CF 77 free 0 rows 15..0: back states 2151777, front states 2120124, expansions 7803976, pairs 439409, joins tried 1391, order-ok 0
+  no word
+COMPLETE
