@@ -309,9 +309,9 @@ static void run(Side&S,int cmax,bool joinPhase,const Side*O,const Index*idx){
       int lo=min(JC,LMIN+k-d2),hi=JC; if(!LMAX&&d2==JC)lo=0; if(LMAX){hi=LMAX+k-d2;if(d2>=JC)hi=-1;}
       return [&,n,c,lo,hi](const u8*u,int v){if(c+v>PMAX||(!joinPhase&&c+v>cmax))return false;
       int ne=S.cut[md(n+S.dir,PER)].size();
+      bool z=true;for(int i=0;i<ne;i++)if(u[i])z=false;if(z)return c+v==PMAX; /* nothing is missing: the bound table has no empty cut */
       if(c+v+(S.dir>0?BB:BF).get(md(n,PER),u,ne,lo,hi)>PMAX)return false;
       if(!joinPhase||c+v<=cmax)return true;
-      bool z=true;for(int i=0;i<ne;i++)if(u[i])z=false;if(z)return c+v==PMAX;
       /* this step will be joined at once: is there any partner with these counts and the missing cost? */
       uint64_t key=jkey(md(n+S.dir,PER),u,ne,PMAX-c-v);auto it=lower_bound(idx->begin(),idx->end(),Ent{key,{0,0},0});return it!=idx->end()&&it->key==key;};};
   vector<Rec> path;function<void(const St&,int,int,int)> deeper;

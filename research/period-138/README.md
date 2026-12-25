@@ -28,6 +28,11 @@ merge equal states (no `--all`); in 43 small cases this never lost the existence
 use `--bound`.
 Their outputs are in `results.txt`.
 
+**Second program.** [`../period-156/`](../period-156/README.md) has a separately written program that confirms all ten cells above and also
+excludes period 156, and a review of `strip.cpp`. The review found one more bug: with a large `CF`, words that were completed while the
+front side was still being listed could be lost (`./strip 2 0 20 16 --free --list` gave 13 words instead of 14). It cannot happen
+for a drift with two nonzero coordinates and the values of `CF` used here. It is corrected now, and `check.py` passes again.
+
 ## Where "below 138" comes from
 
 | Range | Trust | Where |
@@ -56,8 +61,7 @@ From Lean (packets above and the root library), for a nonstandard highway word:
    both coordinates and P = 2 mod 4 an odd one.
 2. |v_x|, |v_y| <= P/42 (`forty_two_mul_linf`). So below 168 no coordinate exceeds 3.
 3. v = (1,1) up to rotation is impossible at any P (`UnitDiagonal.lean`).
-4. Axial drift needs P = 156 or 164 below 168; at 156 the path uses exactly ten rows
-   (`dot-2026-12-12-axial-period-156`).
+4. Axial drift needs P >= 168 (`dot-2026-12-12-axial-period-168`; an earlier packet left 156 and 164).
 5. For a diagonal drift the path spans at least 14 in x+y, that is at least 15 rows
    (certificates for spans up to 13, `dot-2026-12-12-certified-width-twelve`, `DiagonalCapture.lean`).
 6. A coordinate 3 needs P >= 150 (`dot-2026-12-12-halo`).

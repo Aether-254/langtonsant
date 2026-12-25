@@ -45,7 +45,8 @@ More on expanding spirals, all pure kernel proofs that must be built explicitly:
   carry any sequence of pieces, copied by every lap, and twelve periodic walls. No finite start with
   such a wall is known, apart from the usual wall `V`.
 
-`research/spiral-walls/` has searches for other walls and corners, `research/period-138/` a search for
-a second highway.
+Searches by programs that are not verified: `research/spiral-walls/` (other walls and corners),
+`research/spiral-joints/emitters/` (corners that would send out joints), `research/period-138/` and
+`research/period-156/` (a second highway), `research/small-starts/` (fewer than 12 black squares).
 
 Copyright (c) 2026 Aether-254. All rights reserved.

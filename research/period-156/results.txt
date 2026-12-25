@@ -1,0 +1,160 @@
+# Finished runs of sweep (each printed COMPLETE and exit code 0). Drift is (a,-b), y up; --free is off: finite starts.
+# Times are wall clock, UTC, on a shared machine. Runs that were stopped or are unfinished are not listed.
+
+$ sweep 2 2 104 54 --stage 25 --stage 35 --stage 45   (06:53:32)
+# top <=49: 23377 states, 4 MB data, rss 14 MB
+WORD LLLLRLRRRRLRLLRRLLLLRRLLRRRRLLRRLRLLRLLRLRLLRRRRLLRLLRRRRLLRRRRLLRLRRRRLRLLLLRRRRLRRLRRRRLLLLRLRRRRLRRRR
+# bottom <=54: 25575 states, rss 20 MB; pairs 328900, one loop 1638, consistent 2
+COMPLETE a=2 b=2 P=104 CF=54 free=0 merge=1 words=1
+exit 0  06:53:33
+
+$ sweep 2 2 140 72 --stage 25 --stage 35 --stage 45 --stage 55 --stage 62   (06:53:33)
+# top <=67: 1004014 states, 433 MB data, rss 571 MB
+# bottom <=72: 675323 states, rss 998 MB; pairs 356304253, one loop 1221867, consistent 0
+COMPLETE a=2 b=2 P=140 CF=72 free=0 merge=1 words=0
+exit 0  06:54:15
+
+$ sweep 2 2 144 74 --stage 25 --stage 35 --stage 45 --stage 55 --stage 63 --maxgb 3   (06:54:15)
+# top <=69: 1482233 states, 680 MB data, rss 866 MB
+# bottom <=74: 989108 states, rss 1541 MB; pairs 991525988, one loop 2730707, consistent 0
+COMPLETE a=2 b=2 P=144 CF=74 free=0 merge=1 words=0
+exit 0  06:55:45
+
+$ sweep 2 2 148 76 --stage 25 --stage 35 --stage 45 --stage 55 --stage 65   (06:22:56)
+# top <=71: 2287491 states, 1112 MB data, rss 2270 MB
+# bottom <=76: 1421700 states, rss 2270 MB; pairs 1213698483, one loop 1981934, consistent 0
+COMPLETE a=2 b=2 P=148 CF=76 free=0 merge=1 words=0
+exit 0  06:27:42
+
+$ sweep 1 3 150 77 --stage 25 --stage 35 --stage 45 --stage 55 --stage 65   (06:21:18)
+# top <=72: 1124704 states, 565 MB data, rss 1259 MB
+# bottom <=77: 732165 states, rss 1259 MB; pairs 502565993, one loop 1460323, consistent 0
+COMPLETE a=1 b=3 P=150 CF=77 free=0 merge=1 words=0
+exit 0  06:22:56
+
+$ sweep 3 1 150 77 --stage 25 --stage 35 --stage 45 --stage 55 --stage 65   (06:18:03)
+# top <=72: 576336 states, 287 MB data, rss 736 MB
+# bottom <=77: 1732229 states, rss 736 MB; pairs 430621993, one loop 466116, consistent 0
+COMPLETE a=3 b=1 P=150 CF=77 free=0 merge=1 words=0
+exit 0  06:21:18
+
+$ sweep 3 3 150 77 --stage 25 --stage 35 --stage 45 --stage 55 --bound 90   (06:27:44)
+# top <=72: 5222654 states, 2236 MB data, rss 3710 MB
+# bottom <=77: 9525116 states, rss 4909 MB; pairs 919132290, one loop 2431108, consistent 0
+COMPLETE a=3 b=3 P=150 CF=77 free=0 merge=1 words=0
+exit 0  06:32:30
+
+$ sweep 2 2 152 79 --stage 25 --stage 35 --stage 45 --stage 55 --stage 65   (06:32:32)
+# top <=72: 2890192 states, 1455 MB data, rss 2270 MB
+# bottom <=79: 2513853 states, rss 3199 MB; pairs 3020842943, one loop 9552021, consistent 0
+COMPLETE a=2 b=2 P=152 CF=79 free=0 merge=1 words=0
+exit 0  06:39:00
+
+$ sweep 1 3 154 79 --stage 25 --stage 35 --stage 45 --stage 55 --stage 65   (06:41:27)
+# top <=74: 1667971 states, 891 MB data, rss 1251 MB
+# bottom <=79: 1046782 states, rss 1924 MB; pairs 790177121, one loop 2890282, consistent 0
+COMPLETE a=1 b=3 P=154 CF=79 free=0 merge=1 words=0
+exit 0  06:46:28
+
+$ sweep 3 1 154 79 --stage 25 --stage 35 --stage 45 --stage 55 --stage 65   (06:39:00)
+# top <=74: 856070 states, 453 MB data, rss 738 MB
+# bottom <=79: 2422063 states, rss 1090 MB; pairs 949898645, one loop 2169936, consistent 0
+COMPLETE a=3 b=1 P=154 CF=79 free=0 merge=1 words=0
+exit 0  06:41:27
+
+$ sweep 3 3 154 84 --stage 25 --stage 35 --stage 45 --stage 55 --stage 60 --bound 94 --maxgb 4.7   (06:49:05)
+# top <=69: 3987441 states, 1685 MB data, rss 2428 MB
+# bottom <=84: 21390603 states, rss 4089 MB; pairs 934683480, one loop 1873114, consistent 0
+COMPLETE a=3 b=3 P=154 CF=84 free=0 merge=1 words=0
+exit 0  06:53:32
+
+$ sweep 2 2 156 83 --stage 25 --stage 35 --stage 45 --stage 55 --stage 67 --maxgb 4.7   (06:55:45)
+# top <=72: 3018400 states, 1536 MB data, rss 1950 MB
+# bottom <=83: 5204972 states, rss 3455 MB; pairs 7168171694, one loop 15607169, consistent 0
+COMPLETE a=2 b=2 P=156 CF=83 free=0 merge=1 words=0
+exit 0  07:08:40
+
+$ sweep 1 3 158 83 --stage 25 --stage 35 --stage 45 --stage 55 --stage 67 --maxgb 4.7   (07:12:08)
+# top <=74: 1773406 states, 969 MB data, rss 1165 MB
+# bottom <=83: 1908234 states, rss 2119 MB; pairs 1780326498, one loop 3501442, consistent 0
+COMPLETE a=1 b=3 P=158 CF=83 free=0 merge=1 words=0
+exit 0  07:14:24
+
+$ sweep 3 1 158 83 --stage 25 --stage 35 --stage 45 --stage 55 --stage 67 --maxgb 4.7   (07:08:40)
+# top <=74: 888065 states, 475 MB data, rss 742 MB
+# bottom <=83: 4708222 states, rss 1209 MB; pairs 2063489692, one loop 3011792, consistent 0
+COMPLETE a=3 b=1 P=158 CF=83 free=0 merge=1 words=0
+exit 0  07:12:08
+
+# Word lists on any periodic background: sweep against walk (plain time-ordered search from the definition)
+drift (2,-2) P 28 walk 0 sweep 0 EQUAL
+drift (2,-2) P 36 walk 0 sweep 0 EQUAL
+drift (2,-2) P 44 walk 4 sweep 4 EQUAL
+drift (2,-2) P 48 walk 32 sweep 32 EQUAL
+FAILURES 0
+drift (3,-1) P 26 walk 26 sweep 26 EQUAL
+drift (3,-1) P 30 walk 49 sweep 49 EQUAL
+drift (3,-1) P 34 walk 94 sweep 94 EQUAL
+drift (3,-1) P 38 walk 187 sweep 187 EQUAL
+drift (3,-1) P 42 walk 379 sweep 379 EQUAL
+FAILURES 0
+drift (1,-3) P 26 walk 26 sweep 26 EQUAL
+drift (1,-3) P 30 walk 49 sweep 49 EQUAL
+drift (1,-3) P 34 walk 94 sweep 94 EQUAL
+drift (1,-3) P 38 walk 187 sweep 187 EQUAL
+drift (1,-3) P 42 walk 379 sweep 379 EQUAL
+FAILURES 0
+drift (3,-3) P 26 walk 127 sweep 127 EQUAL
+drift (3,-3) P 30 walk 337 sweep 337 EQUAL
+drift (3,-3) P 34 walk 927 sweep 927 EQUAL
+drift (3,-3) P 38 walk 2561 sweep 2561 EQUAL
+drift (3,-3) P 42 walk 6991 sweep 6991 EQUAL
+FAILURES 0
+
+# sweep (two option sets) against strip --free --list
+drift (2, -2) P 28 strip 0 sweep 0 0 EQUAL
+drift (2, -2) P 36 strip 0 sweep 0 0 EQUAL
+drift (2, -2) P 44 strip 4 sweep 4 4 EQUAL
+drift (2, -2) P 52 strip 72 sweep 72 72 EQUAL
+drift (2, -2) P 56 strip 96 sweep 96 96 EQUAL
+drift (2, -2) P 60 strip 136 sweep 136 136 EQUAL
+drift (2, -2) P 72 strip 1160 sweep 1160 1160 EQUAL
+FAILURES 0
+drift (3, -1) P 26 strip 26 sweep 26 26 EQUAL
+drift (3, -1) P 30 strip 49 sweep 49 49 EQUAL
+drift (3, -1) P 34 strip 94 sweep 94 94 EQUAL
+drift (3, -1) P 38 strip 187 sweep 187 187 EQUAL
+drift (3, -1) P 42 strip 379 sweep 379 379 EQUAL
+drift (3, -1) P 46 strip 767 sweep 767 767 EQUAL
+drift (3, -1) P 50 strip 1581 sweep 1581 1581 EQUAL
+FAILURES 0
+drift (1, -3) P 26 strip 26 sweep 26 26 EQUAL
+drift (1, -3) P 30 strip 49 sweep 49 49 EQUAL
+drift (1, -3) P 34 strip 94 sweep 94 94 EQUAL
+drift (1, -3) P 38 strip 187 sweep 187 187 EQUAL
+drift (1, -3) P 42 strip 379 sweep 379 379 EQUAL
+drift (1, -3) P 46 strip 767 sweep 767 767 EQUAL
+drift (1, -3) P 50 strip 1581 sweep 1581 1581 EQUAL
+FAILURES 0
+drift (3, -3) P 26 strip 127 sweep 127 127 EQUAL
+drift (3, -3) P 30 strip 337 sweep 337 337 EQUAL
+drift (3, -3) P 34 strip 927 sweep 927 927 EQUAL
+drift (3, -3) P 38 strip 2561 sweep 2561 2561 EQUAL
+FAILURES 0
+
+# check.py: runs 1092 words 371 FAILURES 0
+drift (1,-3) P 46 walk 767 sweep 767 EQUAL
+FAILURES 0
+
+# Controls at the real size (--plant): FOUND = the planted word was listed; ABORT = memory cap set too low, no answer
+drift (2,-2) P 144 planted word on 30 cells, 26 of them black at first;top <=66: 352798 states;bottom <=77: 5657235 states;FOUND;words=1;
+drift (1,-3) P 158 planted word on 38 cells, 33 of them black at first;ABORT memory cap, side 1 cost 73 states 2031616;
+drift (1,-3) P 150 planted word on 39 cells, 8 of them black at first;top <=69: 384514 states;bottom <=80: 3143093 states;FOUND;words=1;
+drift (1,-3) P 146 planted word on 39 cells, 34 of them black at first;top <=67: 407888 states;bottom <=78: 2248907 states;FOUND;words=1;
+drift (3,-1) P 154 planted word on 45 cells, 5 of them black at first;top <=71: 1360868 states;bottom <=82: 4029999 states;FOUND;words=1;
+drift (3,-3) P 150 planted word on 53 cells, 48 of them black at first;top <=69: 3067364 states;ABORT memory cap, side 0 cost 0 states 0;
+drift (3,-3) P 142 planted word on 38 cells, 9 of them black at first;top <=65: 1226616 states;bottom <=76: 1978666 states;FOUND;words=1;
+
+# attack.py seed 2: LOST (2, 0) 20 [16, '--rows', 2, '--stage', 6, '--stage', 16, '--bound', 12, '--list'] 14
+LOST (2, 0) 20 [18, '--rows', 1, '--stage', 7, '--stage', 8, '--bound', 4, '--list'] 14
+cases 84 runs 5000 with words to find 4370 honest aborts 161 FAILURES 2
