@@ -32,6 +32,11 @@ roots = ["LShapedSpiralBase", "LShapedSpiralData", "LShapedSpiral", "LShapedSpir
 name = "MovingJoints"
 roots = ["MovingJoint", "MovingJointFiniteData", "MovingJointFinite"]
 
+# Writing, clearing and erasing bits in a spiral wall by flips during a run (a few minutes); build explicitly.
+[[lean_lib]]
+name = "WallWriting"
+roots = ["WallWrite", "WallWriteX"]
+
 # Infinite walls that carry any data, and twelve periodic walls (1-2 minutes, about 4 GB); build explicitly.
 [[lean_lib]]
 name = "DataWalls"
