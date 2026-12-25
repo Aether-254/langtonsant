@@ -1,0 +1,16 @@
+FLIPS QjC0 ph0 single trials 60000 alive 0 {}
+FLIPS QjC1 ph0 single trials 60000 alive 0 {}
+FLIPS two113_193 ph0 single trials 60000 alive 1 {"Alive [[49], [49]]": (1, [(20, 27), (8, 17)], 9)}
+FLIPS VQjC0 ph0 single trials 60000 alive 0 {}
+FLIPS two113_193 ph1 single trials 60000 alive 0 {}
+FLIPS c137 ph0 single trials 60000 alive 0 {}
+FLIPS QjC0 ph0 double trials 60000 alive 2 {"Alive [[143], [183]]": (1, [(23, 28), (23, 30)], 10), "Alive [[27], [27]]": (1, [(28, 21), (20, 6)], 8)}
+FLIPS QjC1 ph0 double trials 60000 alive 1 {"Alive [[57], [57]]": (1, [(29, 24), (22, 22)], 12)}
+FLIPS VQjC0 ph0 double trials 60000 alive 3 {"Alive [[49], [49]]": (3, [(28, 24), (30, 30)], 9)}
+FLIPS two113_193 ph1 double trials 60000 alive 11 {"Alive [[193], [113]]": (11, [(29, 19), (23, 21)], 10)}
+FLIPS two113_193 ph0 double trials 60000 alive 129 {"Alive [[113], [193]]": (129, [(27, 22), (7, 23)], 10)}
+FLIPS c137 ph0 double trials 60000 alive 0 {}
+FLIPS two165_245 ph0 single trials 60000 alive 0 {}
+FLIPS two165_245 ph1 single trials 60000 alive 0 {}
+FLIPS two165_245 ph0 double trials 60000 alive 1 {"Alive [[165], [245]]": (1, [(24, 22), (29, 19)], 10)}
+FLIPS two165_245 ph1 double trials 60000 alive 9 {"Alive [[245], [165]]": (9, [(30, 18), (2, 29)], 8)}
