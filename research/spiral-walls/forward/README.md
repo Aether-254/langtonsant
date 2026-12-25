@@ -4,7 +4,7 @@ Two questions from <https://github.com/nasqret/langton>: is there a spiral with 
 fate besides highway and spiral? In a spiral the ant runs along the wall of the lap before and builds the next one. Six walls
 that can be rebuilt like this were known (`tools/walls.py` there).
 
-Everything here is computation. Nothing is proved in Lean. Every file says how to run it in its first lines.
+Everything here is computation. The walls themselves are proved in Lean in [`../data-walls-lean/`](../data-walls-lean/README.md). Every file says how to run it in its first lines.
 
 **Results in short.** There are more walls: twelve with at most 48 steps per period, six more than before with one turn word
 each lap and two endless families. In both families the wall carries any sequence of bits, and every lap copies it. No corner
@@ -113,7 +113,7 @@ no other place to leave the first wall. Ends that repeat only after two or more 
 * **West.** For every sequence of A and B there is a wall along which the ant's turns are this sequence. The lap leaves the
   wall for the same sequence with A and B exchanged, one row further out and one column further east. After two laps the
   sequence is back. In the picture a slot of two squares is black for B and white for A; two rows below it is the other way
-  round. W24 is `AB`, the "one line" is A alone.
+  round. W24 is `AB`. (A alone alternates with B alone here; the "one line" with A on every lap is a different wall.)
 * **East.** For every sequence of X and B there is a wall along which the ant's turns are this sequence. The lap leaves the
   wall for the same sequence, one row further out and one column further west. E4 is B alone.
 
@@ -123,7 +123,8 @@ against the ant's direction. The marks known in the V wall are single joints.
 Status: EXHAUSTIVE for all periodic sequences of up to 12 pieces, exactly and for endlessly many laps. Every piece touches at
 most 7 columns and 5 rows and every lap moves one row and one column, so whether a square is right depends on at most 8
 neighbouring pieces. Every such group appears in a periodic sequence of 12, so the check covers all sequences. This is a
-finite check by a program, not a formal proof. SAMPLED: random strips of 400 pieces ran 20 laps as predicted.
+finite check by a program. Both families, and all twelve walls above, are now proved in Lean:
+[`../data-walls-lean/`](../data-walls-lean/README.md). SAMPLED: random strips of 400 pieces ran 20 laps as predicted.
 
 This is about endless walls. No finite start with such a wall is known, because no convex corners are known.
 

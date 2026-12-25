@@ -32,6 +32,11 @@ roots = ["LShapedSpiralBase", "LShapedSpiralData", "LShapedSpiral", "LShapedSpir
 name = "MovingJoints"
 roots = ["MovingJoint", "MovingJointFiniteData", "MovingJointFinite"]
 
+# Infinite walls that carry any data, and twelve periodic walls (1-2 minutes, about 4 GB); build explicitly.
+[[lean_lib]]
+name = "DataWalls"
+roots = ["DataWalls"]
+
 # The recovery certificates perform long kernel computations; build explicitly.
 [[lean_lib]]
 name = "FreshRecovery"
