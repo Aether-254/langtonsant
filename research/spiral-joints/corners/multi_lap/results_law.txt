@@ -1,0 +1,21 @@
+clean wall: black rows (-2, 0) ; offsets (x mod 4, y) of a next lap that follows V: [(2, 2)]
+concave class (dx,dy mod 2, dx+dy mod 4) = (0, 1, 1) 9 words: QjC0:27 VQjC1:79 QjC2:87 VQjC3:139 QjC4:147 VQjC5:199 QjC6:207 VQjC7:259 QjC8:267
+concave class (dx,dy mod 2, dx+dy mod 4) = (1, 0, 1) 28 words: VQjC0:49 QjC1:57 VQjC2:109 QjC3:117 VQjC4:169 QjC5:177 VQjC6:229 QjC7:237 VQjC8:289 stair00:357 stair01:389 stair02:421 stair03:453 stair10:389 stair11:421 stair12:453 stair13:485 stair20:421 stair21:453 stair22:485 stair23:517 stair30:453 stair31:485 stair32:517 stair33:549 c137:137 alternating:141 alternating:221
+wall words: V (0, 0, 0)  44 (0, 0, 2)  76 (0, 0, 2)
+step_words [(476, (-10, 38, 0), (0, 0, 0)), (556, (-10, 38, 0), (0, 0, 0))]
+step_words2 [(468, (-12, 38, 0), (0, 0, 2)), (548, (-12, 38, 0), (0, 0, 2))]
+step_words3 [(96, (-6, 8, 0), (0, 0, 2)), (176, (-6, 8, 0), (0, 0, 2))]
+step_words4 [(182, (-13, 9, 0), (1, 1, 0)), (222, (-13, 9, 0), (1, 1, 0))]
+mover_words [(62, (-9, -1, 0), (1, 1, 2)), (134, (-13, -1, 0), (1, 1, 2))]
+corner_words2 [(165, (-7, 14, 1), (1, 0, 3)), (245, (-7, 14, 1), (1, 0, 3))]
+corner_words3 [(113, (-3, 10, 1), (1, 0, 3)), (193, (-3, 10, 1), (1, 0, 3))]
+collision: step single before {'highway': 4} laps by (turn, class) of the middle part {((0, 0, 0, 2),): 98} ; laps left out: 0
+collision: step double before {'highway': 4} laps by (turn, class) of the middle part {((0, 0, 0, 0),): 94} ; laps left out: 0
+collision: 141/221 corner single before {'highway': 4} laps by (turn, class) of the middle part {((1, 1, 0, 3),): 98} ; laps left out: 2
+collision: 141/221 corner double before {'highway': 4} laps by (turn, class) of the middle part {((1, 1, 0, 1),): 96} ; laps left out: 8
+collision: 141/221 corner single after {'highway': 4} laps by (turn, class) of the middle part {((1, 1, 0, 3),): 98} ; laps left out: 0
+collision: 141/221 corner double after {'highway': 4} laps by (turn, class) of the middle part {((1, 1, 0, 1),): 101} ; laps left out: 3
+49 -> 137 wall direction (0, 1) {(49, (1, 0, 1)): 31, (201, (1, 0, 1)): 2, (265, (1, 0, 1)): 1, (169, (1, 0, 1)): 1, (233, (1, 0, 1)): 1, (137, (1, 0, 1)): 49, (2101, (1, 0, 1)): 1, (125, (1, 0, 1)): 1, (177, (1, 0, 1)): 1, (161, (1, 0, 1)): 1, (121, (1, 0, 1)): 1, (129, (1, 0, 1)): 1}
+49 -> 137 wall direction (1, 0) {(49, (1, 0, 1)): 90}
+49 -> 141/221 wall direction (0, 1) {(49, (1, 0, 1)): 48, (265, (1, 0, 1)): 1, (201, (1, 0, 1)): 2, (233, (1, 0, 1)): 1, (169, (1, 0, 1)): 2, (137, (1, 0, 1)): 1, (105, (1, 0, 1)): 1, (273, (1, 0, 1)): 1, (209, (1, 0, 1)): 1, (141, (1, 0, 1)): 17, (221, (1, 0, 1)): 16}
+49 -> 141/221 wall direction (1, 0) {(49, (1, 0, 1)): 90}

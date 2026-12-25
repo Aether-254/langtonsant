@@ -1,0 +1,28 @@
+Q0 N Q0 C 113 193 {('single before', 'highway'): 4, ('single after', 'highway'): 4, ('double before', 'highway'): 4, ('double after', 'highway'): 4}
+Q0 N Q1 C 143 223 {('single before', 'highway'): 4, ('single after', 'highway'): 4, ('double before', 'highway'): 4, ('double after', 'highway'): 4}
+Q0 N Q2 C 173 253 {('single before', 'highway'): 4, ('single after', 'highway'): 4, ('double before', 'highway'): 4, ('double after', 'highway'): 4}
+Q0 T C 119 199 {('single before', 'highway'): 4, ('single after', 'highway'): 4, ('double before', 'highway'): 4, ('double after', 'highway'): 4}
+Q1 N Q0 C 143 223 {('single before', 'highway'): 4, ('single after', 'highway'): 4, ('double before', 'highway'): 4, ('double after', 'highway'): 4}
+Q1 N Q1 C 173 253 {('single before', 'highway'): 4, ('single after', 'highway'): 4, ('double before', 'highway'): 4, ('double after', 'highway'): 4}
+Q1 N Q2 C 203 283 {('single before', 'highway'): 4, ('single after', 'highway'): 4, ('double before', 'highway'): 4, ('double after', 'highway'): 4}
+Q1 T C 149 229 {('single before', 'highway'): 4, ('single after', 'highway'): 4, ('double before', 'highway'): 4, ('double after', 'highway'): 4}
+Q2 N Q0 C 173 253 {('single before', 'highway'): 4, ('single after', 'highway'): 4, ('double before', 'highway'): 4, ('double after', 'highway'): 4}
+Q2 N Q1 C 203 283 {('single before', 'highway'): 4, ('single after', 'highway'): 4, ('double before', 'highway'): 4, ('double after', 'highway'): 4}
+Q2 N Q2 C 233 313 {('single before', 'highway'): 4, ('single after', 'highway'): 4, ('double before', 'highway'): 4, ('double after', 'highway'): 4}
+Q2 T C 179 259 {('single before', 'highway'): 4, ('single after', 'highway'): 4, ('double before', 'highway'): 4, ('double after', 'highway'): 4}
+V22 Q0 N Q0 C 135 215 {('single before', 'highway'): 4, ('single after', 'highway'): 4, ('double before', 'highway'): 4, ('double after', 'highway'): 4}
+V22 Q0 N Q1 C 165 245 {('single before', 'highway'): 4, ('single after', 'highway'): 4, ('double before', 'highway'): 4, ('double after', 'highway'): 4}
+V22 Q0 N Q2 C 195 275 {('single before', 'highway'): 4, ('single after', 'highway'): 4, ('double before', 'highway'): 4, ('double after', 'highway'): 4}
+V22 Q0 T C 141 221 {('single before', 'highway'): 4, ('single after', 'highway'): 4, ('double before', 'highway'): 4, ('double after', 'highway'): 4}
+V22 Q1 N Q0 C 165 245 {('single before', 'highway'): 4, ('single after', 'highway'): 4, ('double before', 'highway'): 4, ('double after', 'highway'): 4}
+V22 Q1 N Q1 C 195 275 {('single before', 'highway'): 4, ('single after', 'highway'): 4, ('double before', 'highway'): 4, ('double after', 'highway'): 4}
+V22 Q1 N Q2 C 225 305 {('single before', 'highway'): 4, ('single after', 'highway'): 4, ('double before', 'highway'): 4, ('double after', 'highway'): 4}
+V22 Q1 T C 171 251 {('single before', 'highway'): 4, ('single after', 'highway'): 4, ('double before', 'highway'): 4, ('double after', 'highway'): 4}
+V22 Q2 N Q0 C 195 275 {('single before', 'highway'): 4, ('single after', 'highway'): 4, ('double before', 'highway'): 4, ('double after', 'highway'): 4}
+V22 Q2 N Q1 C 225 305 {('single before', 'highway'): 4, ('single after', 'highway'): 4, ('double before', 'highway'): 4, ('double after', 'highway'): 4}
+V22 Q2 N Q2 C 255 335 {('single before', 'highway'): 4, ('single after', 'highway'): 4, ('double before', 'highway'): 4, ('double after', 'highway'): 4}
+V22 Q2 T C 201 281 {('single before', 'highway'): 4, ('single after', 'highway'): 4, ('double before', 'highway'): 4, ('double after', 'highway'): 4}
+N V[22:] V0 C 123 203 {('single before', 'highway'): 4, ('single after', 'highway'): 4, ('double before', 'highway'): 4, ('double after', 'highway'): 4}
+N V[22:] V1 C 155 235 {('single before', 'highway'): 4, ('single after', 'highway'): 4, ('double before', 'highway'): 4, ('double after', 'highway'): 4}
+N V[22:] V2 C 187 267 {('single before', 'highway'): 4, ('single after', 'highway'): 4, ('double before', 'highway'): 4, ('double after', 'highway'): 4}
+{('single before', 'highway'): 108, ('single after', 'highway'): 108, ('double before', 'highway'): 108, ('double after', 'highway'): 108}

@@ -1,0 +1,10 @@
+B=6 H=4 laps=1 sigma=(2,2): clean walls ok, goals=32 roots=32
+  states=928648 queue_left=0 EXHAUSTED cut: backtrack=131392 height=477463 inconsistent=310393
+  live states=86 edges into V: straight=0 right-turn=1
+  states with one residue 919812 two residues 8836; among states that reach a wall: one 86 two 0
+  REACHED right residue 1
+B=4 H=8 laps=1 sigma=(2,2): clean walls ok, goals=32 roots=32
+  states=5041413 queue_left=0 EXHAUSTED cut: backtrack=1301200 height=1782329 inconsistent=1947856
+  live states=41 edges into V: straight=0 right-turn=1
+  states with one residue 4992189 two residues 49224; among states that reach a wall: one 41 two 0
+  REACHED right residue 1

@@ -1,0 +1,6 @@
+mover_joint_q0_p0.txt black squares 2464 highway | (V before, word length): [(20, 62), (12, 44), (20, 134)] .. [(3, 76), (38, 62), (3, 44)] then [(38, 274), (40, 170), (40, 242), (42, 138), (42, 210)]
+mover_joint_q0_p1.txt black squares 2463 highway | (V before, word length): [(20, 62), (12, 76), (20, 134)] .. [(3, 76), (38, 134), (3, 44)] then [(40, 202), (40, 242), (42, 170), (42, 210), (44, 138)]
+mover_joint_q1_p0.txt black squares 2480 highway | (V before, word length): [(20, 134), (12, 44), (22, 62)] .. [(3, 76), (38, 134), (3, 44)] then [(40, 202), (40, 242), (42, 170), (42, 210), (44, 138)]
+mover_joint_q1_p1.txt black squares 2479 highway | (V before, word length): [(20, 134), (12, 76), (22, 62)] .. [(3, 76), (40, 62), (3, 44)] then [(40, 274), (42, 170), (42, 242), (44, 138), (44, 210)]
+mover_q0_p0.txt black squares 2350 NO highway | (V before, word length): [(20, 62), (20, 134), (22, 62)] .. [(102, 62), (102, 134), (104, 62)] then []
+mover_q1_p0.txt black squares 2350 NO highway | (V before, word length): [(20, 134), (22, 62), (22, 134)] .. [(102, 134), (104, 62), (104, 134)] then []

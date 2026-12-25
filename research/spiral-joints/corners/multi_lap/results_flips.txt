@@ -1,0 +1,215 @@
+# flips.rs: hand flips near a defect, local model. s1/s2 = step 476/556 + single/double joint, c49in1 = 49-corner + single joint before it, out = after it, m = moving joint, j = fixed joint.
+lap 4: word lengths [(476, 166)]
+lap 5: word lengths [(556, 164)]
+squares 434 trials 94396 (all 1-2 flips, 0 triples): highway 93102 unresolved 0 still regular 1294 in 4 kinds
+  1279x (undisturbed) [[476], [556], [476], [556]] flips []
+  11x [[556], [476], [556], [476]] flips [(7, 5), (5, 8)]
+  3x [[49, 303], [49, 303], [49, 303], [49, 303]] flips [(7, 4), (6, 9)]
+  1x [[137, 303], [137, 303], [137, 303], [137, 303]] flips [(7, 9), (3, 11)]
+## s1p0 flips before lap 23
+lap 23: word lengths [(664, 137)]
+lap 24: word lengths [(520, 136)]
+squares 500 trials 125251 (all 1-2 flips, 0 triples): highway 125251 unresolved 0 still regular 0 in 0 kinds
+## s1p1 flips before lap 23
+lap 23: word lengths [(600, 137)]
+lap 24: word lengths [(552, 136)]
+squares 482 trials 116404 (all 1-2 flips, 0 triples): highway 116404 unresolved 0 still regular 0 in 0 kinds
+## s2p0 flips before lap 23
+lap 23: word lengths [(740, 137)]
+lap 24: word lengths [(564, 136)]
+squares 542 trials 147154 (all 1-2 flips, 0 triples): highway 147152 unresolved 0 still regular 2 in 1 kinds
+  2x [[556], [476], [556], [476]] flips [(59, 40), (58, 46)]
+## s2p1 flips before lap 23
+lap 23: word lengths [(644, 137)]
+lap 24: word lengths [(628, 136)]
+squares 520 trials 135461 (all 1-2 flips, 0 triples): highway 135461 unresolved 0 still regular 0 in 0 kinds
+## s1p0 flips before lap 26
+lap 26: word lengths [(488, 133)]
+lap 27: word lengths [(660, 131)]
+squares 464 trials 107881 (all 1-2 flips, 0 triples): highway 107881 unresolved 0 still regular 0 in 0 kinds
+## s1p1 flips before lap 26
+lap 26: word lengths [(576, 133)]
+lap 27: word lengths [(632, 131)]
+squares 489 trials 119806 (all 1-2 flips, 0 triples): highway 119805 unresolved 0 still regular 1 in 1 kinds
+  1x [[548], [468], [548], [468]] flips [(47, 58), (48, 61)]
+## s2p0 flips before lap 26
+lap 26: word lengths [(532, 133)]
+lap 27: word lengths [(736, 131)]
+squares 502 trials 126254 (all 1-2 flips, 0 triples): highway 126218 unresolved 0 still regular 36 in 1 kinds
+  36x [[476], [556], [476], [556]] flips [(56, 49), (54, 53)]
+## s2p1 flips before lap 26
+lap 26: word lengths [(652, 133)]
+squares 352 trials 62129 (all 1-2 flips, 0 triples): highway 62126 unresolved 0 still regular 3 in 1 kinds
+  3x [[476], [556], [476], [556]] flips [(52, 49), (58, 49)]
+## no joint, 49
+lap 4: word lengths [(49, 141)]
+lap 5: word lengths [(49, 139)]
+squares 93 trials 4372 (all 1-2 flips, 0 triples): highway 4145 unresolved 0 still regular 227 in 1 kinds
+  227x (undisturbed) [[49], [49], [49], [49]] flips []
+## c49in1 flips before lap 23
+lap 23: word lengths [(157, 103)]
+lap 24: word lengths [(93, 101)]
+squares 149 trials 11176 (all 1-2 flips, 0 triples): highway 11176 unresolved 0 still regular 0 in 0 kinds
+## c49in2 flips before lap 23
+lap 23: word lengths [(233, 103)]
+lap 24: word lengths [(137, 101)]
+squares 191 trials 18337 (all 1-2 flips, 0 triples): highway 18337 unresolved 0 still regular 0 in 0 kinds
+## c49out1 flips before lap 23
+lap 23: word lengths [(125, 101)]
+lap 24: word lengths [(93, 99)]
+squares 135 trials 9181 (all 1-2 flips, 0 triples): highway 9181 unresolved 0 still regular 0 in 0 kinds
+## c49out2 flips before lap 23
+lap 23: word lengths [(201, 100)]
+lap 24: word lengths [(137, 98)]
+squares 177 trials 15754 (all 1-2 flips, 0 triples): highway 15753 unresolved 0 still regular 1 in 1 kinds
+  1x [[117], [117], [117], [117]] flips [(46, 54), (43, 58)]
+## c27in1 flips before lap 23
+lap 23: word lengths [(135, 103)]
+lap 24: word lengths [(71, 101)]
+squares 132 trials 8779 (all 1-2 flips, 0 triples): highway 8779 unresolved 0 still regular 0 in 0 kinds
+## c27in2 flips before lap 23
+lap 23: word lengths [(211, 103)]
+lap 24: word lengths [(115, 101)]
+squares 174 trials 15226 (all 1-2 flips, 0 triples): highway 15226 unresolved 0 still regular 0 in 0 kinds
+## c27out1 flips before lap 23
+lap 23: word lengths [(103, 101)]
+lap 24: word lengths [(71, 99)]
+squares 118 trials 7022 (all 1-2 flips, 0 triples): highway 7022 unresolved 0 still regular 0 in 0 kinds
+## c27out2 flips before lap 23
+lap 23: word lengths [(179, 100)]
+lap 24: word lengths [(115, 98)]
+squares 160 trials 12881 (all 1-2 flips, 0 triples): highway 12881 unresolved 0 still regular 0 in 0 kinds
+## c49in1 flips before lap 25
+lap 25: word lengths [(125, 99)]
+lap 26: word lengths [(61, 97)]
+squares 125 trials 7876 (all 1-2 flips, 0 triples): highway 7876 unresolved 0 still regular 0 in 0 kinds
+## c49in2 flips before lap 25
+lap 25: word lengths [(201, 99)]
+lap 26: word lengths [(105, 97)]
+squares 167 trials 14029 (all 1-2 flips, 0 triples): highway 14026 unresolved 0 still regular 3 in 1 kinds
+  3x [[49], [49], [49], [49]] flips [(52, 46), (50, 50)]
+## c49out1 flips before lap 25
+lap 25: word lengths [(93, 98)]
+lap 26: word lengths [(61, 96)]
+squares 111 trials 6217 (all 1-2 flips, 0 triples): highway 6217 unresolved 0 still regular 0 in 0 kinds
+## c49out2 flips before lap 25
+lap 25: word lengths [(169, 97)]
+lap 26: word lengths [(105, 95)]
+squares 153 trials 11782 (all 1-2 flips, 0 triples): highway 11780 unresolved 0 still regular 2 in 1 kinds
+  2x [[49], [49], [49], [49]] flips [(51, 49), (47, 57)]
+## c27in1 flips before lap 25
+lap 25: word lengths [(103, 99)]
+lap 26: word lengths []
+squares 80 trials 3241 (all 1-2 flips, 0 triples): highway 3241 unresolved 0 still regular 0 in 0 kinds
+## c27in2 flips before lap 25
+lap 25: word lengths [(179, 99)]
+lap 26: word lengths []
+squares 113 trials 6442 (all 1-2 flips, 0 triples): highway 6440 unresolved 0 still regular 2 in 1 kinds
+  2x [[27], [27], [27], [27]] flips [(55, 45), (57, 47)]
+## c27out1 flips before lap 25
+lap 25: word lengths [(71, 98)]
+lap 26: word lengths [(39, 96)]
+squares 94 trials 4466 (all 1-2 flips, 0 triples): highway 4465 unresolved 0 still regular 1 in 1 kinds
+  1x [[247], [167], [247], [167]] flips [(52, 49), (53, 50)]
+## c27out2 flips before lap 25
+lap 25: word lengths [(147, 97)]
+lap 26: word lengths [(83, 95)]
+squares 136 trials 9317 (all 1-2 flips, 0 triples): highway 9315 unresolved 0 still regular 2 in 1 kinds
+  2x [[171], [251], [171], [251]] flips [(48, 54), (52, 55)]
+## n96
+lap 4: word lengths [(96, 167)]
+lap 5: word lengths [(176, 165)]
+squares 136 trials 28854 (all 1-2 flips, 20000 triples): highway 28610 unresolved 0 still regular 244 in 3 kinds
+  231x (undisturbed) [[96], [176], [96], [176]] flips []
+  11x [[176], [96], [176], [96]] flips [(11, 5), (11, 10)]
+  2x [[222, 62], [182, 134], [222, 62], [182, 134]] flips [(10, 6), (8, 9)]
+## n113
+lap 4: word lengths [(113, 139)]
+lap 5: word lengths [(193, 137)]
+squares 150 trials 30940 (all 1-2 flips, 20000 triples): highway 30611 unresolved 0 still regular 329 in 2 kinds
+  315x (undisturbed) [[113], [193], [113], [193]] flips []
+  14x [[193], [113], [193], [113]] flips [(11, 5), (11, 10)]
+## n141
+lap 4: word lengths [(141, 139)]
+lap 5: word lengths [(221, 137)]
+squares 171 trials 34337 (all 1-2 flips, 20000 triples): highway 33858 unresolved 0 still regular 479 in 4 kinds
+  454x (undisturbed) [[141], [221], [141], [221]] flips []
+  17x [[221], [141], [221], [141]] flips [(7, 5), (5, 8)]
+  7x [[49], [49], [49], [49]] flips [(7, 4), (6, 9)]
+  1x [[137], [137], [137], [137]] flips [(7, 9), (3, 11)]
+## n165
+lap 4: word lengths [(165, 138)]
+lap 5: word lengths [(245, 136)]
+squares 192 trials 38201 (all 1-2 flips, 20000 triples): highway 37475 unresolved 0 still regular 726 in 8 kinds
+  603x (undisturbed) [[165], [245], [165], [245]] flips []
+  54x [[197], [317], [197], [317]] flips [(6, 4), (2, 21)]
+  50x [[237], [277], [237], [277]] flips [(6, 4), (0, 19)]
+  11x [[245], [165], [245], [165]] flips [(4, 6), (5, 8)]
+  3x [[229], [349], [229], [349]] flips [(3, 18), (0, 23)]
+  3x [[145], [225], [145], [225]] flips [(-1, 14), (0, 15)]
+  1x [[269], [309], [269], [309]] flips [(2, 21), (0, 23)]
+  1x [[197], [277], [197], [277]] flips [(3, 10), (9, 11), (9, 15)]
+## m
+lap 4: word lengths [(62, 187)]
+lap 5: word lengths [(134, 185)]
+squares 120 trials 65756 (all 1-2 flips, 60000 triples): highway 65422 unresolved 0 still regular 334 in 3 kinds
+  183x (undisturbed) [[62], [134], [62], [134]] flips []
+  150x [[134], [62], [134], [62]] flips [(-18, 3), (-9, 5)]
+  1x [[88, 134], [152, 62], [88, 134], [152, 62]] flips [(-4, 6), (-11, 7), (-9, 8)]
+## s182
+lap 4: word lengths [(182, 190)]
+lap 5: word lengths [(222, 189)]
+squares 210 trials 81299 (all 1-2 flips, 60000 triples): highway 80010 unresolved 0 still regular 1289 in 2 kinds
+  1014x (undisturbed) [[182], [222], [182], [222]] flips []
+  275x [[222], [182], [222], [182]] flips [(6, 4), (4, 6)]
+## mj0 before lap 25
+lap 25: word lengths [(134, 3), (76, 148)]
+lap 26: word lengths [(62, 3), (44, 146)]
+squares 231 trials 26797 (all 1-2 flips, 0 triples): highway 26797 unresolved 0 still regular 0 in 0 kinds
+## mj0 before lap 29
+lap 29: word lengths [(242, 140)]
+lap 30: word lengths [(138, 138)]
+squares 199 trials 19901 (all 1-2 flips, 0 triples): highway 19899 unresolved 0 still regular 2 in 1 kinds
+  2x [[76, 134], [44, 62], [76, 134], [44, 62]] flips [(1, 52), (-2, 56)]
+## mj1 before lap 25
+lap 25: word lengths [(134, 4), (44, 147)]
+lap 26: word lengths [(62, 3), (76, 146)]
+squares 225 trials 25426 (all 1-2 flips, 0 triples): highway 25426 unresolved 0 still regular 0 in 0 kinds
+## mj1 before lap 29
+lap 29: word lengths [(242, 139)]
+lap 30: word lengths [(170, 138)]
+squares 207 trials 21529 (all 1-2 flips, 0 triples): highway 21528 unresolved 0 still regular 1 in 1 kinds
+  1x [[44, 134], [76, 62], [44, 134], [76, 62]] flips [(2, 56), (-4, 57)]
+## s96 triples
+lap 4: word lengths [(96, 192)]
+lap 5: word lengths [(176, 190)]
+squares 136 trials 87585 (all 1-2 flips, 80000 triples): highway 87154 unresolved 0 still regular 431 in 4 kinds
+  404x (undisturbed) [[96], [176], [96], [176]] flips []
+  23x [[176], [96], [176], [96]] flips [(11, 5), (11, 10)]
+  3x [[222, 62], [182, 134], [222, 62], [182, 134]] flips [(10, 6), (8, 9)]
+  1x [[182, 62], [222, 134], [182, 62], [222, 134]] flips [(8, 12), (11, 12), (6, 16)]
+## c27 triples
+lap 4: word lengths [(27, 166)]
+lap 5: word lengths [(27, 164)]
+squares 76 trials 60626 (all 1-2 flips, 60000 triples): highway 59316 unresolved 0 still regular 1310 in 7 kinds
+  668x (undisturbed) [[27], [27], [27], [27]] flips []
+  483x [[79], [79], [79], [79]] flips [(10, 4), (7, 10)]
+  77x [[111], [151], [111], [151]] flips [(9, 8), (11, 14)]
+  58x [[151], [111], [151], [111]] flips [(9, 8), (9, 12)]
+  12x [[143], [183], [143], [183]] flips [(10, 12), (9, 16)]
+  7x [[183], [143], [183], [143]] flips [(12, 7), (11, 14), (9, 16)]
+  5x [[199], [119], [199], [119]] flips [(12, 6), (8, 15), (9, 16)]
+## c49 triples
+lap 4: word lengths [(49, 166)]
+lap 5: word lengths [(49, 164)]
+squares 93 trials 62399 (all 1-2 flips, 60000 triples): highway 61301 unresolved 0 still regular 1098 in 3 kinds
+  1096x (undisturbed) [[49], [49], [49], [49]] flips []
+  1x [[], [], [], []] flips [(11, 6), (13, 6), (8, 14)]
+  1x [[141], [221], [141], [221]] flips [(11, 4), (10, 9), (6, 15)]
+## c113 triples
+lap 4: word lengths [(113, 164)]
+lap 5: word lengths [(193, 162)]
+squares 150 trials 70142 (all 1-2 flips, 60000 triples): highway 69663 unresolved 0 still regular 479 in 3 kinds
+  457x (undisturbed) [[113], [193], [113], [193]] flips []
+  20x [[193], [113], [193], [113]] flips [(11, 5), (11, 10)]
+  2x [[197], [277], [197], [277]] flips [(7, 12), (11, 16), (8, 18)]

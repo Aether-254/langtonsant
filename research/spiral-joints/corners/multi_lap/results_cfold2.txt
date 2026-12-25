@@ -1,0 +1,72 @@
+# cfold2.rs, all runs (word lists left out). EXHAUSTED: complete, exact states, no limit on word length. CAP HIT: not complete.
+# (6,10; 6,8) starts at the known corner 141+221. The run 221+141 in (10,6; 7,9) and one in (4,3; 4,6) were stopped by hand and give no result.
+m=1 B1=3 B2=3 H1=13 U=13: clean walls ok, free reads per period 16
+  states=9246376 expanded=9246376 EXHAUSTED cut: backtrack=3303945 extent=2419149 equation=3522867
+  live states=25 (branching 3) live roots=2 edges into a clean wall: before-type=0 after-type=1
+  all words with at most 300 free reads: 40; of the form [V[0:22]] Q^j C in every lap: 40; two different laps: 0; leading back to the wall before: 0; live states on no such word: 0
+m=1 B1=4 B2=4 H1=8 U=8: clean walls ok, free reads per period 16
+  states=4941532 expanded=4941532 EXHAUSTED cut: backtrack=1272956 extent=1745307 equation=1915663
+  live states=46 (branching 3) live roots=2 edges into a clean wall: before-type=0 after-type=1
+  all words with at most 300 free reads: 38; of the form [V[0:22]] Q^j C in every lap: 38; two different laps: 0; leading back to the wall before: 0; live states on no such word: 0
+m=1 B1=5 B2=5 H1=6 U=6: clean walls ok, free reads per period 16
+  states=10276032 expanded=10276032 EXHAUSTED cut: backtrack=2369064 extent=3735529 equation=4148234
+  live states=69 (branching 3) live roots=2 edges into a clean wall: before-type=0 after-type=1
+  all words with at most 300 free reads: 38; of the form [V[0:22]] Q^j C in every lap: 38; two different laps: 0; leading back to the wall before: 0; live states on no such word: 0
+m=1 B1=6 B2=6 H1=4 U=4: clean walls ok, free reads per period 16
+  states=933839 expanded=933839 EXHAUSTED cut: backtrack=131194 extent=476359 equation=315258
+  live states=91 (branching 3) live roots=2 edges into a clean wall: before-type=0 after-type=1
+  all words with at most 300 free reads: 38; of the form [V[0:22]] Q^j C in every lap: 38; two different laps: 0; leading back to the wall before: 0; live states on no such word: 0
+m=1 B1=7 B2=7 H1=4 U=4: clean walls ok, free reads per period 16
+  states=6547219 expanded=6547219 EXHAUSTED cut: backtrack=872581 extent=3547863 equation=2053884
+  live states=99 (branching 3) live roots=2 edges into a clean wall: before-type=0 after-type=1
+  all words with at most 300 free reads: 38; of the form [V[0:22]] Q^j C in every lap: 38; two different laps: 0; leading back to the wall before: 0; live states on no such word: 0
+m=2 B1=3 B2=3 H1=4 U=6: clean walls ok, free reads per period 24
+  states=22161083 expanded=22161083 EXHAUSTED cut: backtrack=5353705 extent=5629801 equation=11117086
+  live states=144 (branching 3) live roots=2 edges into a clean wall: before-type=0 after-type=1
+  all words with at most 300 free reads: 22; of the form [V[0:22]] Q^j C in every lap: 22; two different laps: 0; leading back to the wall before: 0; live states on no such word: 0
+m=2 B1=3 B2=3 H1=5 U=6: clean walls ok, free reads per period 24
+  states=54122182 expanded=54122182 EXHAUSTED cut: backtrack=14501866 extent=13064746 equation=26447652
+  live states=144 (branching 3) live roots=2 edges into a clean wall: before-type=0 after-type=1
+  all words with at most 300 free reads: 22; of the form [V[0:22]] Q^j C in every lap: 22; two different laps: 0; leading back to the wall before: 0; live states on no such word: 0
+m=2 B1=3 B2=3 H1=4 U=7: clean walls ok, free reads per period 24
+  states=99999999 expanded=94966483 CAP HIT cut: backtrack=21885550 extent=20877089 equation=47118016
+  live states=59 (branching 0) live roots=2 edges into a clean wall: before-type=0 after-type=1
+  all words with at most 300 free reads: 2; of the form [V[0:22]] Q^j C in every lap: 2; two different laps: 0; leading back to the wall before: 0; live states on no such word: 0
+m=2 B1=3 B2=3 H1=4 U=7: clean walls ok, free reads per period 24
+  states=123620450 expanded=123620450 EXHAUSTED (no limit on word length) cut: backtrack=27909817 extent=29302959 equation=66205548
+  live states=144 (branching 3) live roots=2 edges into a clean wall: before-type=0 after-type=1
+  all words with at most 300 free reads: 22; of the form [V[0:22]] Q^j C in every lap: 22; two different laps: 0; leading back to the wall before: 0; live states on no such word: 0
+m=1 B1=3 B2=3 H1=14 U=14: clean walls ok, free reads per period 16
+  states=23718319 expanded=23718319 EXHAUSTED (no limit on word length) cut: backtrack=8498429 extent=6220395 equation=8999010
+  live states=25 (branching 3) live roots=2 edges into a clean wall: before-type=0 after-type=1
+  all words with at most 300 free reads: 40; of the form [V[0:22]] Q^j C in every lap: 40; two different laps: 0; leading back to the wall before: 0; live states on no such word: 0
+m=1 B1=4 B2=4 H1=9 U=9: clean walls ok, free reads per period 16
+  states=17275413 expanded=17275413 EXHAUSTED (no limit on word length) cut: backtrack=4484564 extent=6102340 equation=6670503
+  live states=46 (branching 3) live roots=2 edges into a clean wall: before-type=0 after-type=1
+  all words with at most 300 free reads: 38; of the form [V[0:22]] Q^j C in every lap: 38; two different laps: 0; leading back to the wall before: 0; live states on no such word: 0
+m=1 B1=5 B2=5 H1=7 U=7: clean walls ok, free reads per period 16
+  states=77785396 expanded=77785396 EXHAUSTED (no limit on word length) cut: backtrack=19272688 extent=27449944 equation=30981159
+  live states=69 (branching 3) live roots=2 edges into a clean wall: before-type=0 after-type=1
+  all words with at most 300 free reads: 38; of the form [V[0:22]] Q^j C in every lap: 38; two different laps: 0; leading back to the wall before: 0; live states on no such word: 0
+m=1 B1=6 B2=6 H1=5 U=5: clean walls ok, free reads per period 16
+  states=16751730 expanded=16751730 EXHAUSTED (no limit on word length) cut: backtrack=2956669 extent=7439453 equation=6279172
+  live states=91 (branching 3) live roots=2 edges into a clean wall: before-type=0 after-type=1
+  all words with at most 300 free reads: 38; of the form [V[0:22]] Q^j C in every lap: 38; two different laps: 0; leading back to the wall before: 0; live states on no such word: 0
+m=1 B1=8 B2=8 H1=4 U=4: clean walls ok, free reads per period 16
+  states=45975595 expanded=45975595 EXHAUSTED (no limit on word length) cut: backtrack=5207764 extent=26805127 equation=13475108
+  live states=116 (branching 4) live roots=2 edges into a clean wall: before-type=0 after-type=1
+  all words with at most 300 free reads: 36; of the form [V[0:22]] Q^j C in every lap: 36; two different laps: 0; leading back to the wall before: 0; live states on no such word: 0
+## neighbours of 141+221
+m=2 B1=6 B2=10 H1=6 U=8: clean walls ok, free reads per period 24
+  known corner 141+221 fits this window, satisfies the equation and ends on the clean wall; 174 free reads on it
+  states=119999999 expanded=64737626 CAP HIT, complete only up to 19 free reads after the first deviation cut: backtrack=2909955 extent=4787093 equation=1578414
+  live states=0 (branching 0) live roots=0 edges into a clean wall: before-type=0 after-type=0
+  all words with at most 300 free reads: 0; of the form [V[0:22]] Q^j C in every lap: 0; two different laps: 0; leading back to the wall before: 0; live states on no such word: 0
+## neighbours of 221+141
+m=2 B1=10 B2=6 H1=7 U=9: clean walls ok, free reads per period 24
+  known corner 221+141 fits this window, satisfies the equation and ends on the clean wall; 184 free reads on it
+m=2 B1=3 B2=4 H1=4 U=6: clean walls ok, free reads per period 24
+  states=180000000 expanded=157260879 CAP HIT, complete only up to 38 free reads after the first deviation cut: backtrack=33966967 extent=35909883 equation=64471234
+  live states=0 (branching 0) live roots=0 edges into a clean wall: before-type=0 after-type=0
+  all words with at most 300 free reads: 0; of the form [V[0:22]] Q^j C in every lap: 0; two different laps: 0; leading back to the wall before: 0; live states on no such word: 0
+m=2 B1=4 B2=3 H1=4 U=6: clean walls ok, free reads per period 24

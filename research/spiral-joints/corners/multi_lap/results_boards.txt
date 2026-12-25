@@ -1,0 +1,3 @@
+corner_165_245.txt black squares 3551 NO highway | (V before, word length): [(30, 165), (30, 245), (30, 165)] .. [(30, 165), (30, 245), (30, 165)] then []
+mover_62_134.txt black squares 2350 NO highway | (V before, word length): [(20, 62), (20, 134), (22, 62)] .. [(262, 62), (262, 134), (264, 62)] then []
+step_96_176.txt black squares 2898 NO highway | (V before, word length): [(30, 96), (30, 176), (30, 96)] .. [(30, 176), (30, 96), (30, 176)] then []
