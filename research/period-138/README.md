@@ -24,7 +24,7 @@ are excluded by Lean (condition 5) for a diagonal drift.
 The first runs for (3,3) were not valid. They used `--bound` together with `--rows`, and in this combination the
 program pruned too much: a missing table entry counted as 255 instead of as "above the limit". This is corrected, and
 `check.py` now has a control that fails with the old code. Both (3,3) runs were repeated with the corrected program. They
-merge equal states (no `--all`); in small cases this never lost the existence of a word. The other runs in the table do not
+merge equal states (no `--all`); in 43 small cases this never lost the existence of a word (`check_merge.py`). The other runs in the table do not
 use `--bound`.
 Their outputs are in `results.txt`.
 
