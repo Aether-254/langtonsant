@@ -27,6 +27,11 @@ roots = ["WallMemory", "WallMemoryFinite"]
 name = "LShapedSpirals"
 roots = ["LShapedSpiralBase", "LShapedSpiralData", "LShapedSpiral", "LShapedSpiralTData", "LShapedSpiralT", "LShapedSpiralPlusData", "LShapedSpiralPlus"]
 
+# A joint that moves along a spiral wall for ever (a few minutes); build explicitly.
+[[lean_lib]]
+name = "MovingJoints"
+roots = ["MovingJoint", "MovingJointFiniteData", "MovingJointFinite"]
+
 # The recovery certificates perform long kernel computations; build explicitly.
 [[lean_lib]]
 name = "FreshRecovery"
