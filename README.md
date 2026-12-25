@@ -34,10 +34,16 @@ More on expanding spirals, all pure kernel proofs that must be built explicitly:
 - `WallMemory.lean`, `WallMemoryFinite.lean` (`lake build WallMemories`): the walls store bits. For every
   finite bit string there is a finite start that never becomes periodic and repeats the bits in its
   turns for ever.
+- `WallWrite.lean`, `WallWriteX.lean` (`lake build WallWriting`): in the run of the 12-square spiral,
+  three flips per bit write any string into a wall, in many places at once; three other flips clear a
+  bit and four restore the clean wall. The flips come from outside.
 - `LShapedSpiral*.lean` (`lake build LShapedSpirals`): finite starts whose spirals have the outline of
   an L, a T and a plus for ever.
 - `MovingJoint*.lean` (`lake build MovingJoints`): a joint that moves along the wall for ever, on an
   infinite wall and from a finite start with 564 black squares.
+- `DataWalls.lean` (`lake build DataWalls`, about 4 GB of memory): two families of infinite walls that
+  carry any sequence of pieces, copied by every lap, and twelve periodic walls. No finite start with
+  such a wall is known, apart from the usual wall `V`.
 
 `research/spiral-walls/` has searches for other walls and corners, `research/period-138/` a search for
 a second highway.

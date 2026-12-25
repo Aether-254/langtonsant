@@ -25,6 +25,8 @@
 - `WallMemory.lean`、`WallMemoryFinite.lean`（`lake build WallMemories`）。`wall_memory`：对任意双向序列 `c : Int -> Bool`，在 `c i = true` 处放接头（44/76 步）的双向无限墙每两圈重现，平移 (0,4)；接头可以相邻。`wall_injective`：不同序列给出不同的墙。`spiral_memory`：对任意 N 位比特串存在有限初态，转向序列对任何周期都不会最终周期，且每个双圈都在只依赖 N 的时刻读出全部比特。比特不会改变，这是存储，不是计算；没有证明运行中翻格可以写入。
 - `LShapedSpiral*.lean`（`lake build LShapedSpirals`）。`all_laps`、`never_periodic`、`no_highway`：L 形（703 黑格，即 `B27.txt`）、T 形（855）、加号形（1025）三个有限初态，对每一圈 `k ≥ 0` 给出精确转向字，永不进入任何周期的公路。
 - `MovingJoint*.lean`（`lake build MovingJoints`）。`moving_joint`、`really_moves`：无限墙上 62/134 步的接头每两圈顺蚂蚁方向移动 4 格，墙在接头后低一行。`joint_column`、`no_highway`：564 黑格的有限初态中，该接头每圈都在并永远移动。它与下一个拐角距离不变，因此螺旋仍是规则的；“既非公路又非规则螺旋”的有限初态仍未找到。
+- `WallWrite.lean`、`WallWriteX.lean`（`lake build WallWriting`）。从 12 格螺旋的运行出发，在只依赖 N 的时刻从外部翻格。`write_once`、`write_sparse`、`write_balanced`：每个置 1 的比特翻三格（`write_balanced` 恒为 3N 格），全部槽位同时写入任意 N 位串，此后永不最终周期且永远可读。`toggle_tape`、`rewritable`：同一槽位可无限次置位与清零，每次三格，两次使用之间至少隔三个双圈；这两条不含“永不周期”的结论。`write_erase`：每比特四格恢复干净墙，全部擦除后转向最终与未改动的螺旋完全相同。翻格来自外部，不是计算。
+- `DataWalls.lean`（`lake build DataWalls`，约 4 GB 内存）。`west_walls`、`east_walls`：两族双向无限墙，对任意双向拼块序列，每圈分别交换拼块或原样复制；不同序列给出不同的墙。另证明 12 种周期墙（`IsWall`）。除 `V` 外没有已知的凸角，因此没有得到有限初态。
 
 相关实验在 `research/spiral-joints/`、`research/spiral-walls/`、`research/period-138/`，均不是证明。
 
