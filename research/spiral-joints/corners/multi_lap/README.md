@@ -185,7 +185,8 @@ long-term behaviour next to highways and regular spirals.
 
 ## Limits
 
-* The law is a paper argument with a finite computer check. Nothing here is checked in Lean.
+* The law is a paper argument with a finite computer check. Nothing here is checked in Lean. (The moving joint is proved separately, for its own finite start of 564 squares:
+  [`../../moving-joint-lean/`](../../moving-joint-lean/README.md).)
 * "Survives" means 26 to 80 laps in the local model, or the stated number of steps for the finite boards. One flipped 49-step corner looked regular
   for 33 laps, with a different wall after it, and then ended on the highway.
 * The local model forces the first three `V` of each lap and starts from walls that fit the planned laps.

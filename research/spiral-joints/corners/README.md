@@ -45,10 +45,11 @@ them for `k, m < 4`.
 corner; `B57.txt` has 757 and `Q C`; `B49.txt` is a control; `B27_long.txt` has longer notch walls.
 These four match their predicted laps (`*.words`) for 300 laps in a separate simulation, and
 `verify_board.py` from <https://github.com/SyntaxDavi/langtons-ant-spirals> certifies them. That
-certificate is not formally verified. `B27_w30.txt` and `B57_w30.txt` match for 200 laps; the
+certificate is not formally verified, but `B27` is now proved in Lean ([`l-shape-lean/`](l-shape-lean/README.md)). `B27_w30.txt` and `B57_w30.txt` match for 200 laps; the
 certificate was not run on them.
 
-Spirals built around one single joint are in [`single_joint/`](single_joint/README.md).
+Spirals built around one single joint are in [`single_joint/`](single_joint/README.md). Corners
+that repeat every two laps, and a joint that moves, are in [`multi_lap/`](multi_lap/README.md).
 
 ## Joints carried into a concave corner
 

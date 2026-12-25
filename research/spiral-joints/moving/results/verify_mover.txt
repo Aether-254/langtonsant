@@ -1,0 +1,50 @@
+== S1 wall V expected: repeats every 2 laps with shift -4
+ok | board around the joint (60 columns on each side, top 12 rows) equals the board 2 laps before, shifted by (-4, 4) : from lap 8 to 20
+== S2 wall V expected: repeats every 2 laps with shift -4
+ok | board around the joint (60 columns on each side, top 12 rows) equals the board 2 laps before, shifted by (-4, 4) : from lap 8 to 20
+== S3 wall V expected: repeats every 2 laps with shift -4
+ok | board around the joint (60 columns on each side, top 12 rows) equals the board 2 laps before, shifted by (-4, 4) : from lap 8 to 20
+== S4 wall V expected: repeats every 2 laps with shift -4
+ok | board around the joint (60 columns on each side, top 12 rows) equals the board 2 laps before, shifted by (-4, 4) : from lap 9 to 20
+== M1 wall 24 expected: repeats every 2 laps with shift 2
+ok | board around the joint (60 columns on each side, top 12 rows) equals the board 2 laps before, shifted by (2, 2) : from lap 10 to 20
+== M2 wall 24 expected: repeats every 2 laps with shift 2
+ok | board around the joint (60 columns on each side, top 12 rows) equals the board 2 laps before, shifted by (2, 2) : from lap 11 to 20
+== M3 wall 24 expected: repeats every 2 laps with shift 2
+ok | board around the joint (60 columns on each side, top 12 rows) equals the board 2 laps before, shifted by (2, 2) : from lap 10 to 20
+== M4 wall 24 expected: repeats every 2 laps with shift 2
+ok | board around the joint (60 columns on each side, top 12 rows) equals the board 2 laps before, shifted by (2, 2) : from lap 11 to 20
+== J wall V expected: repeats every 2 laps with shift 0
+ok | board around the joint (60 columns on each side, top 12 rows) equals the board 2 laps before, shifted by (0, 4) : from lap 7 to 20
+== D4 wall V expected: repeats every 2 laps with shift -4
+ok | board around the joint (60 columns on each side, top 12 rows) equals the board 2 laps before, shifted by (-4, 4) : from lap 7 to 20
+== U7 wall V expected: repeats every 2 laps with shift 4
+ok | board around the joint (60 columns on each side, top 12 rows) equals the board 2 laps before, shifted by (4, 4) : from lap 3 to 20
+== X1 wall 24/3 expected: repeats every 2 laps with shift 2
+ok | board around the joint (60 columns on each side, top 12 rows) equals the board 2 laps before, shifted by (2, 2) : from lap 11 to 20
+== X2 wall 24/3 expected: repeats every 2 laps with shift 2
+ok | board around the joint (60 columns on each side, top 12 rows) equals the board 2 laps before, shifted by (2, 2) : from lap 11 to 20
+== X3 wall 24/3 expected: repeats every 2 laps with shift 2
+ok | board around the joint (60 columns on each side, top 12 rows) equals the board 2 laps before, shifted by (2, 2) : from lap 11 to 20
+== X4 wall 24/3 expected: repeats every 2 laps with shift 2
+ok | board around the joint (60 columns on each side, top 12 rows) equals the board 2 laps before, shifted by (2, 2) : from lap 11 to 20
+== D1 wall V expected: repeats every 2 laps with shift -4
+ok | board around the joint (60 columns on each side, top 12 rows) equals the board 2 laps before, shifted by (-4, 4) : from lap 6 to 20
+== D3 wall V expected: repeats every 2 laps with shift -4
+ok | board around the joint (60 columns on each side, top 12 rows) equals the board 2 laps before, shifted by (-4, 4) : from lap 8 to 20
+== D5a wall V expected: repeats every 2 laps with shift -4
+ok | board around the joint (60 columns on each side, top 12 rows) equals the board 2 laps before, shifted by (-4, 4) : from lap 7 to 20
+== D5b wall V expected: repeats every 2 laps with shift -4
+ok | board around the joint (60 columns on each side, top 12 rows) equals the board 2 laps before, shifted by (-4, 4) : from lap 8 to 20
+== D5c wall V expected: repeats every 2 laps with shift -4
+ok | board around the joint (60 columns on each side, top 12 rows) equals the board 2 laps before, shifted by (-4, 4) : from lap 8 to 20
+== D6a wall V expected: repeats every 2 laps with shift -4
+ok | board around the joint (60 columns on each side, top 12 rows) equals the board 2 laps before, shifted by (-4, 4) : from lap 8 to 20
+== D6b wall V expected: repeats every 2 laps with shift -4
+ok | board around the joint (60 columns on each side, top 12 rows) equals the board 2 laps before, shifted by (-4, 4) : from lap 7 to 20
+== D6c wall V expected: repeats every 2 laps with shift -4
+ok | board around the joint (60 columns on each side, top 12 rows) equals the board 2 laps before, shifted by (-4, 4) : from lap 8 to 20
+== R1 wall R expected: repeats every 1 laps with shift 1
+ok | board around the joint (60 columns on each side, top 12 rows) equals the board 1 laps before, shifted by (1, 1) : from lap 11 to 21
+== M5 wall 24 expected: repeats every 2 laps with shift 2
+ok | board around the joint (60 columns on each side, top 12 rows) equals the board 2 laps before, shifted by (2, 2) : from lap 12 to 20

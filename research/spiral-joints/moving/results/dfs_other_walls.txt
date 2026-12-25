@@ -1,0 +1,52 @@
+wall one line: m=1 s=1 B=4 rows -2..3: EXHAUSTED states=1245 evicted=0 merged=0 cycles=0 max steps=72 max depth=16 cut: backtrack=72 height=550 inconsistent=627 long=0 time=0s
+  JOINTS=0
+wall one line: m=1 s=-1 B=4 rows -2..3: EXHAUSTED states=4930 evicted=0 merged=0 cycles=0 max steps=106 max depth=23 cut: backtrack=414 height=2048 inconsistent=2472 long=0 time=0s
+  JOINTS=0
+wall one line: m=1 s=3 B=4 rows -2..3: EXHAUSTED states=889 evicted=0 merged=0 cycles=0 max steps=61 max depth=15 cut: backtrack=17 height=336 inconsistent=540 long=0 time=0s
+  JOINTS=0
+wall one line: m=1 s=-3 B=4 rows -2..3: EXHAUSTED states=4158 evicted=0 merged=0 cycles=0 max steps=90 max depth=23 cut: backtrack=374 height=1663 inconsistent=2125 long=0 time=0s
+  JOINTS=0
+wall one line: m=2 s=0 B=4 rows -2..6: EXHAUSTED states=490745 evicted=15247 merged=0 cycles=0 max steps=265 max depth=32 cut: backtrack=52738 height=192158 inconsistent=245853 long=0 time=1s
+  JOINTS=0
+wall one line: m=2 s=2 B=4 rows -2..6: EXHAUSTED states=478507 evicted=14042 merged=0 cycles=0 max steps=265 max depth=31 cut: backtrack=46481 height=186471 inconsistent=245559 long=0 time=1s
+  JOINTS=0
+wall one line: m=2 s=-2 B=4 rows -2..6: EXHAUSTED states=3241316 evicted=2193309 merged=0 cycles=0 max steps=369 max depth=41 cut: backtrack=333030 height=1369285 inconsistent=1539005 long=0 time=3s
+  JOINTS=0
+wall three lines: m=1 s=1 B=4 rows -3..2: EXHAUSTED states=36591 evicted=0 merged=0 cycles=0 max steps=96 max depth=28 cut: backtrack=6812 height=13644 inconsistent=16143 long=0 time=0s
+  JOINTS=0
+wall three lines: m=1 s=-1 B=4 rows -3..2: EXHAUSTED states=14987 evicted=0 merged=0 cycles=0 max steps=100 max depth=27 cut: backtrack=4331 height=5335 inconsistent=5329 long=0 time=0s
+  JOINTS=0
+wall three lines: m=1 s=3 B=4 rows -3..2: EXHAUSTED states=20847 evicted=0 merged=0 cycles=0 max steps=88 max depth=24 cut: backtrack=1620 height=5688 inconsistent=13547 long=0 time=0s
+  JOINTS=0
+wall three lines: m=2 s=0 B=4 rows -3..3: time limit states=10485760 evicted=9437184 merged=0 cycles=0 max steps=252 max depth=44 cut: backtrack=2556145 height=3722595 inconsistent=4206997 long=0 time=10s (about 1.9e-1 of the tree walked)
+  JOINTS=0
+wall three lines: m=2 s=2 B=4 rows -3..3: time limit states=11534336 evicted=10485760 merged=0 cycles=0 max steps=280 max depth=46 cut: backtrack=2782891 height=3329685 inconsistent=5421743 long=0 time=10s (about 4.7e-3 of the tree walked)
+  JOINTS=0
+wall three lines: m=2 s=-2 B=4 rows -3..3: time limit states=10485760 evicted=9437184 merged=0 cycles=0 max steps=252 max depth=44 cut: backtrack=2556145 height=3722595 inconsistent=4206997 long=0 time=9s (about 1.9e-1 of the tree walked)
+  JOINTS=0
+wall 48 steps: m=1 s=2 B=4 rows -3..4: EXHAUSTED states=17353 evicted=0 merged=0 cycles=0 max steps=137 max depth=23 cut: backtrack=1274 height=6404 inconsistent=9686 long=0 time=0s
+  JOINTS=0
+wall 48 steps: m=1 s=-2 B=4 rows -3..4: EXHAUSTED states=410570 evicted=7697 merged=0 cycles=0 max steps=193 max depth=34 cut: backtrack=59433 height=157262 inconsistent=193886 long=0 time=0s
+  JOINTS=0
+wall 24 steps: m=1 s=3 B=4 rows -2..3: EXHAUSTED states=32130 evicted=0 merged=0 cycles=0 max steps=83 max depth=26 cut: backtrack=2337 height=8885 inconsistent=20920 long=0 time=0s
+  JOINTS=0
+wall 24 steps: m=1 s=-1 B=4 rows -2..3: EXHAUSTED states=71819 evicted=3 merged=0 cycles=0 max steps=106 max depth=30 cut: backtrack=20564 height=25471 inconsistent=25796 long=0 time=0s
+  JOINTS=0
+wall 24 steps: m=2 s=2 B=4 rows -2..4: time limit states=11534336 evicted=10485760 merged=0 cycles=0 max steps=268 max depth=45 cut: backtrack=2776114 height=3339515 inconsistent=5418691 long=0 time=9s (about 1.0e-2 of the tree walked)
+  JOINTS=0
+wall 24 steps: m=2 s=-2 B=4 rows -2..4: time limit states=11534336 evicted=10485760 merged=0 cycles=0 max steps=257 max depth=53 cut: backtrack=2393102 height=4760906 inconsistent=4380308 long=0 time=10s (about 8.1e-2 of the tree walked)
+  JOINTS=0
+wall one line, wall on the right: m=1 s=1 B=4 rows -2..1: EXHAUSTED states=644 evicted=0 merged=0 cycles=0 max steps=62 max depth=22 cut: backtrack=49 height=281 inconsistent=318 long=0 time=0s
+  JOINTS=0
+wall one line, wall on the right: m=1 s=-1 B=4 rows -2..1: EXHAUSTED states=852 evicted=0 merged=0 cycles=0 max steps=75 max depth=31 cut: backtrack=65 height=436 inconsistent=355 long=0 time=0s
+  JOINTS=0
+wall one line, wall on the right: m=1 s=-3 B=4 rows -2..1: EXHAUSTED states=3351 evicted=0 merged=0 cycles=0 max steps=103 max depth=43 cut: backtrack=265 height=1699 inconsistent=1391 long=0 time=0s
+  JOINTS=0
+wall one line, wall on the right: m=2 s=0 B=4 rows -2..2: EXHAUSTED states=118070 evicted=32 merged=0 cycles=0 max steps=161 max depth=37 cut: backtrack=15707 height=57116 inconsistent=45251 long=0 time=0s
+  JOINTS=0
+wall one line, wall on the right: m=2 s=2 B=4 rows -2..2: EXHAUSTED states=116826 evicted=29 merged=0 cycles=0 max steps=161 max depth=37 cut: backtrack=15472 height=55996 inconsistent=45362 long=0 time=0s
+  JOINTS=0
+wall one line, wall on the right: m=2 s=-2 B=4 rows -2..2: EXHAUSTED states=747559 evicted=70689 merged=0 cycles=0 max steps=193 max depth=47 cut: backtrack=99127 height=352776 inconsistent=295660 long=0 time=1s
+  JOINTS=0
+wall one line, wall on the right: m=2 s=4 B=4 rows -2..2: EXHAUSTED states=111589 evicted=23 merged=0 cycles=0 max steps=149 max depth=31 cut: backtrack=15286 height=51167 inconsistent=45140 long=0 time=0s
+  JOINTS=0

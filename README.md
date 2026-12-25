@@ -29,4 +29,17 @@ one can arise from a finite start is still open here.
 corners reproduce themselves lap after lap between infinite spiral walls. Related experiments are in
 `research/spiral-joints/`.
 
+More on expanding spirals, all pure kernel proofs that must be built explicitly:
+
+- `WallMemory.lean`, `WallMemoryFinite.lean` (`lake build WallMemories`): the walls store bits. For every
+  finite bit string there is a finite start that never becomes periodic and repeats the bits in its
+  turns for ever.
+- `LShapedSpiral*.lean` (`lake build LShapedSpirals`): finite starts whose spirals have the outline of
+  an L, a T and a plus for ever.
+- `MovingJoint*.lean` (`lake build MovingJoints`): a joint that moves along the wall for ever, on an
+  infinite wall and from a finite start with 564 black squares.
+
+`research/spiral-walls/` has searches for other walls and corners, `research/period-138/` a search for
+a second highway.
+
 Copyright (c) 2026 Aether-254. All rights reserved.

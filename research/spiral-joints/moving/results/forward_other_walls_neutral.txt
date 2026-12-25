@@ -1,0 +1,10 @@
+wall one_line_wall_on_the_right neu W=8 rows +1..-3 dy=0 laps<=60
+ dx=0 dy=0 trials=3359232 healed=109995 stationary=0 MOVERS=18 unresolved=0 wall-destroyed(height,back,left,long)=[14419, 2887618, 345271, 0] deep-read=1911 distinct cycles=1 laps-steps=96764812
+   (laps per repeat, drift): (kinds, trials) [((1, 1), (1, 18))]
+   MOVER m=1 drift=1 seen 18 start lo=0 cols=[52, 22, 4, 42, 16, 42, 16, 4] lap words (steps, columns): [(76, 24)]
+wall one_line neu W=8 rows +1..-3 dy=0 laps<=60
+ dx=0 dy=0 trials=3359232 healed=83255 stationary=0 MOVERS=0 unresolved=0 wall-destroyed(height,back,left,long)=[54778, 1233202, 1979003, 0] deep-read=8994 distinct cycles=0 laps-steps=188893748
+   (laps per repeat, drift): (kinds, trials) []
+wall three_lines neu W=8 rows +1..-3 dy=0 laps<=60
+ dx=0 dy=0 trials=3359232 healed=2 stationary=0 MOVERS=0 unresolved=0 wall-destroyed(height,back,left,long)=[48169, 1439478, 1870228, 0] deep-read=1355 distinct cycles=0 laps-steps=241324196
+   (laps per repeat, drift): (kinds, trials) []

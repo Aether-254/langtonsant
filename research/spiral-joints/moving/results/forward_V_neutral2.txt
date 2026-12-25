@@ -1,0 +1,10 @@
+wall all_known_spirals neu W=10 rows +1..-2 dy=0 laps<=60
+ dx=0 dy=0 trials=4194304 healed=18480 stationary=73 MOVERS=0 unresolved=0 wall-destroyed(height,back,left,long)=[133764, 1881533, 2132682, 0] deep-read=27772 distinct cycles=2 laps-steps=570258592
+   (laps per repeat, drift): (kinds, trials) [((2, 0), (2, 73))]
+   joint m=2 drift=0 seen 57 start lo=0 cols=[8, 14, 28, 4, 26, 14, 28, 22, 2, 8] lap words (steps, columns): [(184, 16), (152, 20)]
+   joint m=2 drift=0 seen 16 start lo=0 cols=[8, 14, 16, 22, 26, 26, 22, 28, 26, 14] lap words (steps, columns): [(184, 20), (184, 20)]
+wall all_known_spirals neu W=10 rows +0..-3 dy=0 laps<=60
+ dx=0 dy=0 trials=4194304 healed=13411 stationary=22 MOVERS=0 unresolved=0 wall-destroyed(height,back,left,long)=[158995, 1583626, 2372620, 0] deep-read=65630 distinct cycles=2 laps-steps=712396436
+   (laps per repeat, drift): (kinds, trials) [((2, 0), (2, 22))]
+   joint m=2 drift=0 seen 20 start lo=0 cols=[22, 4, 26, 2, 4, 22, 8, 14, 22, 22] lap words (steps, columns): [(152, 20), (184, 16)]
+   joint m=2 drift=0 seen 2 start lo=0 cols=[2, 22, 22, 2, 26, 28, 4, 2, 14, 28] lap words (steps, columns): [(184, 24), (216, 20)]

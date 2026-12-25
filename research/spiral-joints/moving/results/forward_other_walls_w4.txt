@@ -1,0 +1,26 @@
+wall 24_steps all W=4 rows +1..-3 dy=0 laps<=60
+ dx=0 dy=0 trials=4194304 healed=1860 stationary=0 MOVERS=5398 unresolved=0 wall-destroyed(height,back,left,long)=[1771578, 1823723, 0, 4] deep-read=591741 distinct cycles=3 laps-steps=5364233652
+   (laps per repeat, drift): (kinds, trials) [((2, 2), (3, 5398))]
+   MOVER m=2 drift=2 seen 4024 start lo=0 cols=[2, 4, 2, 0] lap words (steps, columns): [(64, 8), (8, 4)]
+   MOVER m=2 drift=2 seen 1366 start lo=0 cols=[14, 32, 42, 6] lap words (steps, columns): [(48, 8), (48, 8)]
+   MOVER m=2 drift=2 seen 8 start lo=0 cols=[8, 40, 36, 18] lap words (steps, columns): [(32, 8), (88, 12)]
+ dx=2 dy=0 trials=4194304 healed=0 stationary=0 MOVERS=5455 unresolved=0 wall-destroyed(height,back,left,long)=[1760151, 1838037, 0, 4] deep-read=590657 distinct cycles=3 laps-steps=10755092632
+   (laps per repeat, drift): (kinds, trials) [((2, 2), (3, 5455))]
+   MOVER m=2 drift=2 seen 4331 start lo=0 cols=[16, 20, 0, 0] lap words (steps, columns): [(4, 2), (44, 6)]
+   MOVER m=2 drift=2 seen 1101 start lo=0 cols=[16, 14, 14, 16] lap words (steps, columns): [(12, 6), (84, 10)]
+   MOVER m=2 drift=2 seen 23 start lo=0 cols=[14, 32, 42, 6] lap words (steps, columns): [(68, 10), (52, 10)]
+wall 48_steps all W=4 rows +1..-3 dy=0 laps<=60
+ dx=0 dy=0 trials=4194304 healed=112868 stationary=0 MOVERS=0 unresolved=0 wall-destroyed(height,back,left,long)=[3928, 41835, 4035673, 0] deep-read=0 distinct cycles=0 laps-steps=115020236
+   (laps per repeat, drift): (kinds, trials) []
+ dx=2 dy=0 trials=4194304 healed=0 stationary=0 MOVERS=0 unresolved=0 wall-destroyed(height,back,left,long)=[440366, 91263, 3662675, 0] deep-read=0 distinct cycles=0 laps-steps=184695792
+   (laps per repeat, drift): (kinds, trials) []
+wall one_line all W=4 rows +1..-3 dy=0 laps<=60
+ dx=0 dy=0 trials=2097152 healed=33694 stationary=0 MOVERS=0 unresolved=0 wall-destroyed(height,back,left,long)=[22470, 691113, 1335337, 0] deep-read=14538 distinct cycles=0 laps-steps=111564768
+   (laps per repeat, drift): (kinds, trials) []
+wall three_lines all W=4 rows +1..-3 dy=0 laps<=60
+ dx=0 dy=0 trials=2097152 healed=161 stationary=0 MOVERS=0 unresolved=0 wall-destroyed(height,back,left,long)=[9058, 942871, 1144983, 0] deep-read=79 distinct cycles=0 laps-steps=55907764
+   (laps per repeat, drift): (kinds, trials) []
+wall one_line_wall_on_the_right all W=4 rows +1..-3 dy=0 laps<=60
+ dx=0 dy=0 trials=2097152 healed=84863 stationary=0 MOVERS=4 unresolved=0 wall-destroyed(height,back,left,long)=[15601, 1816822, 178636, 0] deep-read=1226 distinct cycles=1 laps-steps=72787668
+   (laps per repeat, drift): (kinds, trials) [((1, 1), (1, 4))]
+   MOVER m=1 drift=1 seen 4 start lo=0 cols=[48, 60, 2, 8] lap words (steps, columns): [(76, 24)]

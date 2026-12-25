@@ -26,6 +26,9 @@ The lap lengths after contact agree with the finite starts wherever both were ru
 
 `residues.py` compares corner displacements modulo 4. All 37 corner words tested have dx + dy = 1. If a corner absorbed one joint, whose displacement along the wall is 6, and passed nothing on, the resulting corner would need dx + dy = 3. This suggests looking for corners in the other class, or for corners that emit a joint on the outgoing wall. The argument is informal and has not been formalised.
 
+Update: corners with dx + dy = 3 exist among those that repeat every two laps, see
+[`../multi_lap/`](../multi_lap/README.md). For one-lap corners none is known.
+
 `residue_search.rs` searches for such a corner directly. It follows the residue through the whole
 transition graph of `../families/cfold.rs`, including paths that leave a clean wall again, so word
 length is not limited. In the windows (B, H) = (3, 13), (4, 8), (5, 6), (6, 4) and (7, 4) the search

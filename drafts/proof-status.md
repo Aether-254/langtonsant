@@ -18,6 +18,16 @@
 - 信任基础：纯内核证明，公理仅 `propext`、`Classical.choice`、`Quot.sound`，由 `scripts/ConcaveCornerChecks.lean` 审计。基本定义与回放引理来自 `TwelveSquareSpiral.lean`。
 - 未覆盖：有限初态的闭合螺旋、“仅有这两个家族”、墙上接头与拐角的碰撞。相关计算实验见 `research/spiral-joints/corners/README.md`，不是证明。
 
+## 扩张螺旋：墙上存储、非方形轮廓与移动接头（2026-12-25）
+
+以下均为纯内核证明，公理仅 `propext`、`Classical.choice`、`Quot.sound`，需显式构建，由 `scripts/` 下同名 `*Checks.lean` 审计。
+
+- `WallMemory.lean`、`WallMemoryFinite.lean`（`lake build WallMemories`）。`wall_memory`：对任意双向序列 `c : Int -> Bool`，在 `c i = true` 处放接头（44/76 步）的双向无限墙每两圈重现，平移 (0,4)；接头可以相邻。`wall_injective`：不同序列给出不同的墙。`spiral_memory`：对任意 N 位比特串存在有限初态，转向序列对任何周期都不会最终周期，且每个双圈都在只依赖 N 的时刻读出全部比特。比特不会改变，这是存储，不是计算；没有证明运行中翻格可以写入。
+- `LShapedSpiral*.lean`（`lake build LShapedSpirals`）。`all_laps`、`never_periodic`、`no_highway`：L 形（703 黑格，即 `B27.txt`）、T 形（855）、加号形（1025）三个有限初态，对每一圈 `k ≥ 0` 给出精确转向字，永不进入任何周期的公路。
+- `MovingJoint*.lean`（`lake build MovingJoints`）。`moving_joint`、`really_moves`：无限墙上 62/134 步的接头每两圈顺蚂蚁方向移动 4 格，墙在接头后低一行。`joint_column`、`no_highway`：564 黑格的有限初态中，该接头每圈都在并永远移动。它与下一个拐角距离不变，因此螺旋仍是规则的；“既非公路又非规则螺旋”的有限初态仍未找到。
+
+相关实验在 `research/spiral-joints/`、`research/spiral-walls/`、`research/period-138/`，均不是证明。
+
 ## 当前结论
 
 已完成 Lean 证明：任意棋盘的轨迹无界、通用公路延续证书的可靠性、显式 23 黑格种子的无限标准公路、全白初态从第 12080 步起的无限标准公路，以及这两个具体轨迹的读色最小周期为 104。

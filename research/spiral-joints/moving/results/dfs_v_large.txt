@@ -1,0 +1,28 @@
+wall V: m=1 s=-6 B=4 rows -6..0: EXHAUSTED states=112790573 evicted=112774189 merged=0 cycles=0 max steps=301 max depth=74 cut: backtrack=20116790 height=39375031 inconsistent=53298762 long=0 time=111s
+  JOINTS=0
+wall V: m=1 s=-10 B=5 rows -4..1: EXHAUSTED states=297112244 evicted=297095860 merged=0 cycles=0 max steps=294 max depth=96 cut: backtrack=52655913 height=116113700 inconsistent=128342645 long=0 time=488s
+  JOINTS=0
+wall V: m=2 s=4 B=4 rows -4..3: EXHAUSTED states=128918664 evicted=95365859 merged=0 cycles=0 max steps=340 max depth=42 cut: backtrack=22403954 height=49229738 inconsistent=57284986 long=0 time=403s
+  JOINTS=0
+wall V: m=2 s=-4 B=4 rows -4..3: time limit states=334495744 evicted=300941312 merged=0 cycles=0 max steps=432 max depth=61 cut: backtrack=55904544 height=139783709 inconsistent=138807466 long=0 time=602s (about 1.6e-1 of the tree walked)
+  JOINTS=0
+  CYCLE entered after 139 steps: steps=[44, 76] advance=[(-6, 0), (-6, 0)] words=["LLLRRLLLLRRLRRRRLRLLLLRLRRRRLLLLRLRRRRLRLRRL", "RRRRLRLLLLRRRRLRRLRRRRLRLLRLRRRRLRLLLLRRRRLRRRRLRLRLRRRRLRRRRLLLLRLLRRRRLLRL"]
+  CYCLE entered after 59 steps: steps=[120, 184] advance=[(-16, 0), (-16, 0)] words=["RRRRLLLLRLRRRRLRLRRLLLLRRLLLLRRLRRRRLRLLLLRLRRRRLLLLRLRRRRLRLLLLRRRRLRLLLLRLRRRRLLLLRLRRRRLRLRRLLLLRRLLLLRRLRRRRLRLLLLRL", "RLRRRRLRLLRLRRRRLRLLLLRRRRLRRRRLRLRLRRRRLRRRRLLLLRLLRRRRLLRLRRRRLRLLLLRRRRLRRLRRRRLRLLRLRRRRLRLLLLRRRRLRRRRLRLRLRRRRLRRRRLLLLRLLRRRRLLRLRRRRLRLLLLRRRRLRLLLLRLRRRRLLLLRLRRRRLRLLLLRRRRLR"]
+wall V: m=2 s=0 B=5 rows -4..2: EXHAUSTED states=11238428 evicted=7055233 merged=244929 cycles=2 max steps=700 max depth=84 cut: backtrack=824113 height=4293752 inconsistent=5875641 long=0 time=21s
+  JOINTS=1
+  steps=[151, 216] advance=[(-20, 1), (-20, 0)] words=["RRLLLLRRLLLLRRLRRRRLRLLLLRLRRRRLLLLRLRRRRLRLRRLLLLRRLLLLRRLRRRRLRLLLLRLRRRRLLLLRLRRRRLRLLLLRRRRLRLLLLRLRRRRLLLLRLRRRRLRLLLLRRRRLRLLLLRLRRRRLLLLRLRRRRLR", "LLLLRLRRRRLLLLRLRRRRLRLLLLRRRRLRRLRRRRLRLLRLRRRRLRLLLLRRRRLRRRRLRLRLRRRRLRRRRLLLLRLLRRRRLLRLRRRRLRLLLLRRRRLRRLRRRRLRLLRLRRRRLRLLLLRRRRLRRRRLRLRLRRRRLRRRRLLLLRLLRRRRLLRLRRRRLRLLLLRRRRLRLLLLRLRRRRLLLLRLRRRRLRLLLLRRRRLR"]
+wall V: m=2 s=4 B=5 rows -4..2: EXHAUSTED states=25157645 evicted=20963341 merged=0 cycles=0 max steps=353 max depth=37 cut: backtrack=1890508 height=9654389 inconsistent=13612758 long=0 time=47s
+  JOINTS=0
+wall V: m=2 s=-4 B=5 rows -4..2: time limit states=143654912 evicted=139460608 merged=0 cycles=0 max steps=564 max depth=72 cut: backtrack=11262122 height=62463940 inconsistent=69928809 long=0 time=301s (about 2.3e-1 of the tree walked)
+  JOINTS=0
+wall V: m=2 s=8 B=5 rows -4..2: EXHAUSTED states=13772130 evicted=9579060 merged=0 cycles=0 max steps=325 max depth=37 cut: backtrack=769321 height=5158240 inconsistent=7844579 long=0 time=20s
+  JOINTS=0
+Terminated
+
+thread 'main' (7338) panicked at /home/user/langtonsant/research/spiral-joints/moving/dfs.rs:45:79:
+K too small
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+wall V: m=1 s=2 B=6 rows -6..1: time limit states=85983232 evicted=85966848 merged=0 cycles=0 max steps=301 max depth=48 cut: backtrack=8034319 height=35367649 inconsistent=42581249 long=0 time=61s (about 1.3e-1 of the tree walked)
+  JOINTS=0
+wall V: m=1 s=2 B=5 rows -6..2: time limit states=119537664 evicted=119521280 merged=0 cycles=0 max steps=306 max depth=51 cut: backtrack=13705114 height=43720796 inconsistent=62111747 long=0 time=61s (about 7.0e-1 of the tree walked)
+  JOINTS=0

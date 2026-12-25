@@ -9,6 +9,16 @@ that survive, and probably some that move or react with each other.
 A clean wall is the 32-step turn word `V = RRRLRLLLLRRRRLRLLLLRLRRRRLLLLRLR`, which advances
 4 squares. A joint is a fixed word between two runs of `V`.
 
+## Update (2026-12-25)
+
+* The memory is now proved in Lean, for infinite walls and for finite starts: [`wall-memory-lean/`](wall-memory-lean/README.md).
+* A joint that moves exists. It changes the height of the wall by one row, so it is outside the search below, which asks for
+  the same height on both sides. Found in [`corners/multi_lap/`](corners/multi_lap/README.md), proved in
+  [`moving-joint-lean/`](moving-joint-lean/README.md). No moving joint with the same height on both sides is known in this
+  wall; [`moving/`](moving/README.md) has larger searches and a conservation law.
+* So the answer to the question above is still open: the moving joint keeps a fixed distance to the next corner, and the
+  spiral with it is regular.
+
 ## Results (2026-12-24)
 
 **Memory works in simulation.** Flipping three squares of a clean wall can add a lasting pair of

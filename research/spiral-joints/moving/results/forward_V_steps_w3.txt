@@ -1,0 +1,110 @@
+wall all_known_spirals all W=3 rows +1..-3 dy=-8 laps<=60
+ dx=0 dy=-8 trials=131072 healed=0 stationary=0 MOVERS=0 unresolved=0 wall-destroyed(height,back,left,long)=[8576, 83937, 37548, 0] deep-read=1011 distinct cycles=0 laps-steps=16218344
+   (laps per repeat, drift): (kinds, trials) []
+ dx=2 dy=-8 trials=131072 healed=0 stationary=0 MOVERS=0 unresolved=0 wall-destroyed(height,back,left,long)=[8551, 83284, 38233, 0] deep-read=1004 distinct cycles=0 laps-steps=31685712
+   (laps per repeat, drift): (kinds, trials) []
+wall all_known_spirals all W=3 rows +1..-3 dy=-7 laps<=60
+ dx=1 dy=-7 trials=131072 healed=0 stationary=0 MOVERS=0 unresolved=0 wall-destroyed(height,back,left,long)=[7737, 79309, 43343, 0] deep-read=683 distinct cycles=0 laps-steps=15605008
+   (laps per repeat, drift): (kinds, trials) []
+ dx=3 dy=-7 trials=131072 healed=0 stationary=0 MOVERS=0 unresolved=0 wall-destroyed(height,back,left,long)=[7450, 80119, 42709, 0] deep-read=794 distinct cycles=0 laps-steps=31242958
+   (laps per repeat, drift): (kinds, trials) []
+wall all_known_spirals all W=3 rows +1..-3 dy=-6 laps<=60
+ dx=0 dy=-6 trials=131072 healed=0 stationary=0 MOVERS=7 unresolved=0 wall-destroyed(height,back,left,long)=[7224, 74716, 48548, 0] deep-read=577 distinct cycles=2 laps-steps=18433372
+   (laps per repeat, drift): (kinds, trials) [((2, -4), (2, 7))]
+   MOVER m=2 drift=-4 seen 6 start lo=0 cols=[46, 18, 24] lap words (steps, columns): [(336, 28), (288, 32)]
+   MOVER m=2 drift=-4 seen 1 start lo=0 cols=[2, 4, 0] lap words (steps, columns): [(324, 28), (276, 32)]
+ dx=2 dy=-6 trials=131072 healed=0 stationary=0 MOVERS=1 unresolved=0 wall-destroyed(height,back,left,long)=[7051, 74601, 48750, 0] deep-read=669 distinct cycles=1 laps-steps=36546708
+   (laps per repeat, drift): (kinds, trials) [((2, -4), (1, 1))]
+   MOVER m=2 drift=-4 seen 1 start lo=0 cols=[18, 20, 62] lap words (steps, columns): [(468, 38), (344, 42)]
+wall all_known_spirals all W=3 rows +1..-3 dy=-5 laps<=60
+ dx=1 dy=-5 trials=131072 healed=0 stationary=0 MOVERS=6 unresolved=3 wall-destroyed(height,back,left,long)=[6449, 67396, 56777, 0] deep-read=441 distinct cycles=1 laps-steps=14920792
+   (laps per repeat, drift): (kinds, trials) [((2, -4), (1, 6))]
+   MOVER m=2 drift=-4 seen 6 start lo=0 cols=[12, 10, 22] lap words (steps, columns): [(326, 27), (278, 31)]
+   unresolved: after 60 laps columns -121..5 start [42, 38, 0]
+   unresolved: after 60 laps columns -121..5 start [42, 46, 0]
+   unresolved: after 60 laps columns -121..5 start [42, 62, 0]
+ dx=3 dy=-5 trials=131072 healed=0 stationary=0 MOVERS=8 unresolved=9 wall-destroyed(height,back,left,long)=[6456, 65135, 59005, 0] deep-read=459 distinct cycles=2 laps-steps=31105548
+   (laps per repeat, drift): (kinds, trials) [((2, -4), (2, 8))]
+   MOVER m=2 drift=-4 seen 6 start lo=0 cols=[0, 58, 6] lap words (steps, columns): [(282, 33), (366, 29)]
+   MOVER m=2 drift=-4 seen 2 start lo=0 cols=[20, 24, 4] lap words (steps, columns): [(434, 37), (346, 41)]
+   unresolved: after 60 laps columns -120..6 start [0, 28, 26]
+   unresolved: after 60 laps columns -120..6 start [2, 30, 28]
+   unresolved: after 60 laps columns -119..7 start [30, 34, 28]
+   unresolved: after 60 laps columns -122..8 start [12, 0, 40]
+   unresolved: after 60 laps columns -121..5 start [28, 26, 8]
+wall all_known_spirals all W=3 rows +1..-3 dy=-4 laps<=60
+ dx=0 dy=-4 trials=131072 healed=0 stationary=0 MOVERS=133 unresolved=0 wall-destroyed(height,back,left,long)=[6117, 57200, 67091, 0] deep-read=531 distinct cycles=1 laps-steps=16216932
+   (laps per repeat, drift): (kinds, trials) [((2, -4), (1, 133))]
+   MOVER m=2 drift=-4 seen 133 start lo=0 cols=[1, 7, 0] lap words (steps, columns): [(332, 28), (284, 32)]
+ dx=2 dy=-4 trials=131072 healed=0 stationary=0 MOVERS=0 unresolved=14 wall-destroyed(height,back,left,long)=[5688, 60876, 64130, 0] deep-read=364 distinct cycles=0 laps-steps=30323500
+   (laps per repeat, drift): (kinds, trials) []
+   unresolved: after 60 laps columns -120..6 start [50, 56, 9]
+   unresolved: after 60 laps columns -120..6 start [50, 56, 11]
+   unresolved: after 60 laps columns -120..6 start [50, 58, 11]
+   unresolved: after 60 laps columns -120..6 start [50, 56, 13]
+   unresolved: after 60 laps columns -120..6 start [50, 56, 15]
+wall all_known_spirals all W=3 rows +1..-3 dy=-3 laps<=60
+ dx=1 dy=-3 trials=131072 healed=0 stationary=0 MOVERS=34 unresolved=0 wall-destroyed(height,back,left,long)=[3604, 45241, 81920, 0] deep-read=273 distinct cycles=1 laps-steps=10739142
+   (laps per repeat, drift): (kinds, trials) [((2, -4), (1, 34))]
+   MOVER m=2 drift=-4 seen 34 start lo=0 cols=[1, 5, 3] lap words (steps, columns): [(290, 35), (282, 39)]
+ dx=3 dy=-3 trials=131072 healed=0 stationary=0 MOVERS=0 unresolved=0 wall-destroyed(height,back,left,long)=[3670, 45062, 82080, 0] deep-read=260 distinct cycles=0 laps-steps=20702268
+   (laps per repeat, drift): (kinds, trials) []
+wall all_known_spirals all W=3 rows +1..-3 dy=-2 laps<=60
+ dx=0 dy=-2 trials=131072 healed=0 stationary=0 MOVERS=0 unresolved=0 wall-destroyed(height,back,left,long)=[4316, 39836, 86302, 0] deep-read=618 distinct cycles=0 laps-steps=11618064
+   (laps per repeat, drift): (kinds, trials) []
+ dx=2 dy=-2 trials=131072 healed=0 stationary=0 MOVERS=2795 unresolved=0 wall-destroyed(height,back,left,long)=[2955, 41428, 83647, 0] deep-read=247 distinct cycles=3 laps-steps=24780528
+   (laps per repeat, drift): (kinds, trials) [((2, -4), (3, 2795))]
+   MOVER m=2 drift=-4 seen 2787 start lo=0 cols=[54, 4, 25] lap words (steps, columns): [(260, 30), (252, 34)]
+   MOVER m=2 drift=-4 seen 4 start lo=0 cols=[13, 18, 36] lap words (steps, columns): [(292, 34), (324, 38)]
+   MOVER m=2 drift=-4 seen 4 start lo=0 cols=[9, 16, 44] lap words (steps, columns): [(316, 42), (364, 38)]
+wall all_known_spirals all W=3 rows +1..-3 dy=-1 laps<=60
+ dx=1 dy=-1 trials=131072 healed=0 stationary=0 MOVERS=0 unresolved=1605 wall-destroyed(height,back,left,long)=[5536, 48710, 73520, 0] deep-read=1701 distinct cycles=0 laps-steps=77833798
+   (laps per repeat, drift): (kinds, trials) []
+   unresolved: after 60 laps columns -118..4 start [28, 0, 0]
+   unresolved: after 60 laps columns -118..8 start [62, 0, 0]
+   unresolved: after 60 laps columns -118..4 start [16, 4, 0]
+   unresolved: after 60 laps columns -118..10 start [0, 8, 0]
+   unresolved: after 60 laps columns -118..6 start [32, 8, 0]
+ dx=3 dy=-1 trials=131072 healed=0 stationary=0 MOVERS=5319 unresolved=0 wall-destroyed(height,back,left,long)=[4998, 49502, 69720, 0] deep-read=1533 distinct cycles=1 laps-steps=106004000
+   (laps per repeat, drift): (kinds, trials) [((2, -4), (1, 5319))]
+   MOVER m=2 drift=-4 seen 5319 start lo=0 cols=[8, 0, 0] lap words (steps, columns): [(230, 25), (222, 29)]
+wall all_known_spirals all W=3 rows +1..-3 dy=1 laps<=60
+ dx=1 dy=1 trials=131072 healed=0 stationary=0 MOVERS=0 unresolved=0 wall-destroyed(height,back,left,long)=[2195, 40958, 87192, 0] deep-read=727 distinct cycles=0 laps-steps=11348524
+   (laps per repeat, drift): (kinds, trials) []
+ dx=3 dy=1 trials=131072 healed=0 stationary=0 MOVERS=0 unresolved=0 wall-destroyed(height,back,left,long)=[2587, 43797, 83922, 0] deep-read=766 distinct cycles=0 laps-steps=23813702
+   (laps per repeat, drift): (kinds, trials) []
+wall all_known_spirals all W=3 rows +1..-3 dy=2 laps<=60
+ dx=0 dy=2 trials=131072 healed=0 stationary=0 MOVERS=0 unresolved=0 wall-destroyed(height,back,left,long)=[3665, 50016, 76504, 0] deep-read=887 distinct cycles=0 laps-steps=10925676
+   (laps per repeat, drift): (kinds, trials) []
+ dx=2 dy=2 trials=131072 healed=0 stationary=0 MOVERS=0 unresolved=0 wall-destroyed(height,back,left,long)=[3279, 47629, 79429, 0] deep-read=735 distinct cycles=0 laps-steps=21232184
+   (laps per repeat, drift): (kinds, trials) []
+wall all_known_spirals all W=3 rows +1..-3 dy=3 laps<=60
+ dx=1 dy=3 trials=131072 healed=0 stationary=0 MOVERS=0 unresolved=0 wall-destroyed(height,back,left,long)=[3885, 49676, 76863, 0] deep-read=648 distinct cycles=0 laps-steps=8324798
+   (laps per repeat, drift): (kinds, trials) []
+ dx=3 dy=3 trials=131072 healed=0 stationary=0 MOVERS=0 unresolved=0 wall-destroyed(height,back,left,long)=[3612, 50220, 76732, 0] deep-read=508 distinct cycles=0 laps-steps=16389438
+   (laps per repeat, drift): (kinds, trials) []
+wall all_known_spirals all W=3 rows +1..-3 dy=4 laps<=60
+ dx=0 dy=4 trials=131072 healed=0 stationary=0 MOVERS=0 unresolved=0 wall-destroyed(height,back,left,long)=[5369, 54799, 70330, 0] deep-read=574 distinct cycles=0 laps-steps=7277112
+   (laps per repeat, drift): (kinds, trials) []
+ dx=2 dy=4 trials=131072 healed=0 stationary=0 MOVERS=0 unresolved=0 wall-destroyed(height,back,left,long)=[5396, 55061, 69956, 0] deep-read=659 distinct cycles=0 laps-steps=14932816
+   (laps per repeat, drift): (kinds, trials) []
+wall all_known_spirals all W=3 rows +1..-3 dy=5 laps<=60
+ dx=1 dy=5 trials=131072 healed=0 stationary=0 MOVERS=0 unresolved=0 wall-destroyed(height,back,left,long)=[6788, 62834, 60780, 0] deep-read=670 distinct cycles=0 laps-steps=6852516
+   (laps per repeat, drift): (kinds, trials) []
+ dx=3 dy=5 trials=131072 healed=0 stationary=0 MOVERS=0 unresolved=0 wall-destroyed(height,back,left,long)=[7018, 61190, 62085, 0] deep-read=779 distinct cycles=0 laps-steps=13565606
+   (laps per repeat, drift): (kinds, trials) []
+wall all_known_spirals all W=3 rows +1..-3 dy=6 laps<=60
+ dx=0 dy=6 trials=131072 healed=0 stationary=0 MOVERS=0 unresolved=0 wall-destroyed(height,back,left,long)=[10122, 74790, 45169, 0] deep-read=991 distinct cycles=0 laps-steps=9987444
+   (laps per repeat, drift): (kinds, trials) []
+ dx=2 dy=6 trials=131072 healed=0 stationary=0 MOVERS=0 unresolved=0 wall-destroyed(height,back,left,long)=[10639, 79748, 39730, 0] deep-read=955 distinct cycles=0 laps-steps=19975384
+   (laps per repeat, drift): (kinds, trials) []
+wall all_known_spirals all W=3 rows +1..-3 dy=7 laps<=60
+ dx=1 dy=7 trials=131072 healed=0 stationary=0 MOVERS=0 unresolved=0 wall-destroyed(height,back,left,long)=[12336, 83110, 34639, 0] deep-read=987 distinct cycles=0 laps-steps=8651394
+   (laps per repeat, drift): (kinds, trials) []
+ dx=3 dy=7 trials=131072 healed=0 stationary=0 MOVERS=0 unresolved=0 wall-destroyed(height,back,left,long)=[12565, 83165, 34336, 0] deep-read=1006 distinct cycles=0 laps-steps=17684760
+   (laps per repeat, drift): (kinds, trials) []
+wall all_known_spirals all W=3 rows +1..-3 dy=8 laps<=60
+ dx=0 dy=8 trials=131072 healed=0 stationary=0 MOVERS=0 unresolved=0 wall-destroyed(height,back,left,long)=[14396, 89263, 26422, 0] deep-read=991 distinct cycles=0 laps-steps=10204572
+   (laps per repeat, drift): (kinds, trials) []
+ dx=2 dy=8 trials=131072 healed=0 stationary=0 MOVERS=0 unresolved=0 wall-destroyed(height,back,left,long)=[14066, 86926, 29193, 0] deep-read=887 distinct cycles=0 laps-steps=19362056
+   (laps per repeat, drift): (kinds, trials) []
