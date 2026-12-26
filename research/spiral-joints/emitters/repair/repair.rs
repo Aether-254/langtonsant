@@ -3,7 +3,8 @@
 // is changed, and the change is kept if the corner lives longer. So the run is repaired step by step instead of flipped at random.
 // All changes are made before the first step, so every trial is a start: the corner after twenty laps, with finitely many squares changed.
 // Corners that come out regular join the pool.
-// Usage: repair CORNERS SECONDS THREADS SEED [concave|convex|both [SQUARES]] > LOG   SQUARES: most squares changed in one trial (9)      CORNERS: lines "NAME concave|convex WORD..." (words of successive laps)
+// Mode "late": climbs towards corners that stay irregular for as many laps as possible after the last changed square was met.
+// Usage: repair CORNERS SECONDS THREADS SEED [concave|convex|both [SQUARES [late]]] > LOG   SQUARES: most squares changed in one trial (9)      CORNERS: lines "NAME concave|convex WORD..." (words of successive laps)
 use std::{collections::{HashMap,BTreeMap},env,fs,sync::{Mutex,atomic::{AtomicU64,Ordering::*}},time::Instant};
 const VS:&str="RRRLRLLLLRRRRLRLLLLRLRRRRLLLLRLR"; const S:i32=2400; const O:i32=S/2; const DX:[i32;4]=[0,1,0,-1]; const DY:[i32;4]=[1,0,-1,0];
 const KP:i32=20; const M0:i32=20;
@@ -13,10 +14,10 @@ fn at(x:i32,y:i32)->usize{((y+O)*S+x+O) as usize}
 struct Rng(u64); impl Rng{fn u(&mut self)->u64{self.0^=self.0<<13;self.0^=self.0>>7;self.0^=self.0<<17;self.0.wrapping_mul(0x2545F4914F6CDD1D)>>16} fn b(&mut self,k:usize)->usize{(self.u()%k as u64) as usize}}
 #[derive(Clone)] struct Corner{name:String,vex:bool,w:Vec<Vec<u8>>,off:Vec<i32>} // off: how many squares before the common mark the word starts
 #[derive(Clone,PartialEq,Debug)] struct Pc{h:u64,len:u32,net:i32,at:u32,x:i32,y:i32,ex:i32,ey:i32} // start and end square
-struct W{g:Vec<u8>,seen:Vec<u32>,ep:u32,log:Vec<(u32,u8)>,w:Vec<u8>,p:Vec<(i16,i16)>,laps:i32,xs:i32,ys:i32,vex:bool,v:Vec<u8>}
+struct W{g:Vec<u8>,seen:Vec<u32>,ep:u32,log:Vec<(u32,u8)>,w:Vec<u8>,p:Vec<(i16,i16)>,laps:i32,xs:i32,ys:i32,vex:bool,v:Vec<u8>,f:Vec<usize>} // f: changed squares
 struct Res{dead:bool,time:u64,fresh:Vec<(i32,i32,u64,i32)>,pc:Vec<Vec<Pc>>,words:Vec<Vec<u8>>} // fresh: square, time, lap
 impl W{
- fn new(v:&[u8])->W{let n=(S*S) as usize;W{g:vec![0;n],seen:vec![0;n],ep:0,log:vec![],w:vec![],p:vec![],laps:0,xs:0,ys:0,vex:false,v:v.to_vec()}}
+ fn new(v:&[u8])->W{let n=(S*S) as usize;W{g:vec![0;n],seen:vec![0;n],ep:0,log:vec![],w:vec![],p:vec![],laps:0,xs:0,ys:0,vex:false,v:v.to_vec(),f:vec![]}}
  // corner mark of lap m
  fn mark(&self,m:i32)->(i32,i32){if self.vex{(-2*m,2*m)}else{(2*m,2*m)}}
  fn start(&self,m:i32)->(i32,i32){(self.xs-6*m,2*m)}
@@ -37,7 +38,7 @@ impl W{
  fn undo(&mut self){while let Some((i,v))=self.log.pop(){self.g[i as usize]=v}}
  // one lap; false: lost
  fn lap(&mut self,m:i32,r:&mut Res,words:usize)->bool{ let(mut x,mut y)=self.start(m); let mut h=0usize; self.w.clear();self.p.clear(); let(cx,cy)=self.mark(m); let mut n=0usize; let mut done=false;
-  while !done{ let i=at(x,y); let c0=self.g[i]; let c=if n<96{self.v[n&31]}else{c0}; if self.seen[i]<self.ep{ self.seen[i]=self.ep; if n>=96&&(x-cx).abs()<70&&(y-cy).abs()<70{r.fresh.push((x,y,r.time+n as u64,m))} }
+  while !done{ let i=at(x,y); let c0=self.g[i]; let c=if n<96{self.v[n&31]}else{c0}; if self.seen[i]<self.ep{ self.seen[i]=self.ep; if n>=96&&(x-cx).abs()<70&&(y-cy).abs()<70||self.f.contains(&i){r.fresh.push((x,y,r.time+n as u64,m))} }
    self.log.push((i as u32,c)); self.g[i]=c^1; self.w.push(c); self.p.push((x as i16,y as i16)); h=(h+if c==1{3}else{1})&3;x+=DX[h];y+=DY[h]; n+=1;
    if n&31==0||self.past(y,m){ if self.past(y,m)&&n>=96{ // the lap ends if the ant is on the clean second wall
       let w=&self.w; let e=n; if (0..32).any(|s|(0..64).all(|q|w[e-64+q]==self.v[(q+s)&31])){done=true} else if n&511==0&&n>30000{r.time+=n as u64;r.dead=true;return false} }
@@ -48,16 +49,32 @@ impl W{
  fn pieces(&self)->Vec<Pc>{ let w=&self.w; let v=&self.v[..]; let is=|i:usize|i+32<=w.len()&&&w[i..i+32]==v; let mut r=vec![]; let(mut i,mut last)=(0,0);
   while i+96<=w.len(){ if is(i)&&is(i+32)&&is(i+64){ if i>last{ let q=&w[last..i]; let mut h=0xcbf29ce484222325u64; let mut net=0i32; for &z in q{h=(h^(z as u64+1)).wrapping_mul(0x100000001b3); net+=if z==1{-1}else{1}}
      let k=(net-(q.len() as i32/32)*0).rem_euclid(4); let net=if k==0{0}else{1}; let a=self.p[last]; let e=self.p[i]; r.push(Pc{h,len:q.len() as u32,net,at:last as u32,x:a.0 as i32,y:a.1 as i32,ex:e.0 as i32,ey:e.1 as i32}) } while is(i){i+=32} last=i }else{i+=1} } r }
- fn trial(&mut self,f:&[(i32,i32)],words:bool)->Res{ self.ep+=1; for &(x,y) in f{let i=at(x,y);self.log.push((i as u32,self.g[i]));self.g[i]^=1}
+ fn trial(&mut self,f:&[(i32,i32)],words:bool)->Res{ self.ep+=1; self.f=f.iter().map(|z|at(z.0,z.1)).collect(); for &(x,y) in f{let i=at(x,y);self.log.push((i as u32,self.g[i]));self.g[i]^=1}
   let mut r=Res{dead:false,time:0,fresh:vec![],pc:vec![],words:vec![]}; for m in M0..self.laps{ if !self.lap(m,&mut r,words as usize){break} } self.undo(); r }
 }
 // corner key per lap (word of the turning piece, counted in the frame of its mark), pieces before and after it
 fn shape(w:&W,r:&Res)->Vec<(u64,usize,usize)>{ r.pc.iter().enumerate().map(|(k,p)|{ let q=p.iter().position(|z|z.net!=0); match q{Some(q)=>{let(cx,cy)=w.mark(M0+k as i32); let z=&p[q]; (z.h^((z.ex-cx) as u64).wrapping_mul(0x9E3779B97F4A7C15)^((z.ey-cy) as u64).wrapping_mul(0xD1B54A32D192ED03),q,p.len()-q-1)},None=>(0,99,99)} }).collect() }
 fn period(s:&[(u64,usize,usize)],need:usize)->Option<usize>{ let n=s.len(); (1..=24).find(|&p|n>=2*p+need&&(n-p-need..n).all(|i|s[i].0==s[i-p].0)) }
+// first lap from which the corner repeats every 1, 2 or 3 laps up to the end
+fn settle(s:&[(u64,usize,usize)])->usize{ let n=s.len(); (1..=3).map(|p|{let mut i=n; while i>p&&s[i-1].0==s[i-1-p].0{i-=1} if i==n{n}else{i-p}}).min().unwrap() }
+fn late(pool:&[Corner],secs:u64,th:usize,seed:u64,most:usize,v:&[u8]){ const L:i32=60; let t0=Instant::now(); let out=Mutex::new(HashMap::<(usize,u64),()>::new()); let runs=AtomicU64::new(0); let hist:Mutex<BTreeMap<(usize,bool),u64>>=Mutex::new(BTreeMap::new());
+ std::thread::scope(|sc|for t in 0..th{ let(out,runs,hist)=(&out,&runs,&hist); sc.spawn(move||{ let mut rng=Rng((seed*1000+t as u64+1).wrapping_mul(0x9E3779B97F4A7C15)|1); let mut w=W::new(v); let mut wl=W::new(v);
+  // score: laps between the last changed square that was met and the lap from which the corner is regular (or lost)
+  let score=|w:&W,r:&Res,f:&[(i32,i32)]|->(usize,usize,Vec<(u64,usize,usize)>){ let s=shape(w,r); let used=r.fresh.iter().filter(|z|f.contains(&(z.0,z.1))).map(|z|(z.3-M0) as usize).max().unwrap_or(0); (settle(&s).saturating_sub(used),used,s) };
+  while t0.elapsed().as_secs()<secs{ let c=&pool[rng.b(pool.len())]; if !w.base(c,L){continue} let mut h:BTreeMap<(usize,bool),u64>=BTreeMap::new(); let mut f:Vec<(i32,i32)>=vec![]; let mut r=w.trial(&f,false); let mut sc=0; let mut best=0; let mut stale=0; let mut n=0u64;
+   while stale<2500&&t0.elapsed().as_secs()<secs{ let mut f2=f.clone(); if !f2.is_empty()&&(rng.b(3)==0||f2.len()>=most){let k=rng.b(f2.len());f2.remove(k);} 
+    if f2.len()<most&&(f2.len()<=f.len())&&rng.b(4)>0{ let near=r.fresh.iter().take_while(|z|z.3<M0+10).count(); if near>0{let q=r.fresh[rng.b(near)]; if !f2.contains(&(q.0,q.1)){f2.push((q.0,q.1))}} }
+    if f2==f{stale+=1;continue} let r2=w.trial(&f2,false); n+=1; let(s2,used,sh)=score(&w,&r2,&f2); *h.entry((s2.min(40),r2.dead)).or_default()+=1;
+    if s2+(rng.b(8)==0) as usize>=sc{ f=f2;r=r2;sc=s2; if sc>best{best=sc;stale=0; if sc>=10{ // look at it for longer
+      let key=sh.last().map_or(0,|z|z.0); if wl.base(c,112){ let rl=wl.trial(&f,false); let(sl,ul,shl)=score(&wl,&rl,&f); let cnt:Vec<usize>=shl.iter().map(|z|z.1+z.2).collect(); let mut o=out.lock().unwrap(); if o.insert((sl,key),()).is_none(){
+       let tag=if !rl.dead&&sl+ul+20>shl.len(){"ODD"}else if !rl.dead{"SLOW"}else{"LOST"}; let len:Vec<u32>=rl.pc.iter().map(|z|z.iter().filter(|q|q.net!=0).map(|q|q.len).sum()).collect(); println!("{} {} waits {} used {} laps {} squares {:?} counts {:?} lens {:?}",tag,c.name,sl,ul,shl.len(),f,cnt,len); } } } }else{stale+=1} }else{stale+=1} }
+   runs.fetch_add(n,Relaxed); let mut g=hist.lock().unwrap(); for(k,v) in h{*g.entry(k).or_default()+=v} } }); });
+ println!("SUMMARY late seconds {} trials {} (waited laps, lost): number {:?}",t0.elapsed().as_secs(),runs.load(Relaxed),hist.lock().unwrap()); }
 fn main(){ let a:Vec<String>=env::args().collect(); let v=b(VS); let secs:u64=a[2].parse().unwrap(); let th:usize=a[3].parse().unwrap(); let seed:u64=a[4].parse().unwrap(); let kind=a.get(5).map_or("both",|z|z); let most:usize=a.get(6).map_or(9,|z|z.parse().unwrap());
  let mut pool:Vec<Corner>=vec![]; { let mut w=W::new(&v); for l in fs::read_to_string(&a[1]).unwrap().lines(){ let q:Vec<&str>=l.split(' ').collect(); if q.len()<3||(kind!="both"&&q[1]!=kind){continue} let ws:Vec<Vec<u8>>=q[2..].iter().map(|z|b(z)).collect(); let k=ws.len();
    let mut ok=false; for t in 0..(if k==1{1}else{7}){ let off=(0..k).map(|i|if i==0{(3-t as i32).max(0)*4}else{(t as i32-3).max(0)*4}).collect(); let c=Corner{name:q[0].into(),vex:q[1]=="convex",w:ws.clone(),off}; if w.base(&c,33){pool.push(c);ok=true;break} } if !ok{println!("SKIP {}",q[0])} } }
  println!("POOL {} corners: {}",pool.len(),pool.iter().map(|c|c.name.clone()).collect::<Vec<_>>().join(" ")); let n0=pool.len();
+ if a.get(7).map_or(false,|z|z=="late"){late(&pool,secs,th,seed,most,&v);return}
  let mut known:HashMap<u64,usize>=HashMap::new(); { let mut w=W::new(&v); for(i,c) in pool.iter().enumerate(){ w.base(c,33); let r=w.trial(&[],false); for s in shape(&w,&r){known.insert(s.0,i);} } }
  let pool=Mutex::new(pool); let known=Mutex::new(known); let out=Mutex::new(()); let stats:Mutex<BTreeMap<String,u64>>=Mutex::new(BTreeMap::new()); let runs=AtomicU64::new(0); let t0=Instant::now();
  std::thread::scope(|sc|for t in 0..th{ let(pool,known,out,stats,runs,v)=(&pool,&known,&out,&stats,&runs,&v); sc.spawn(move||{ let mut rng=Rng((seed*1000+t as u64+1).wrapping_mul(0x9E3779B97F4A7C15)|1); let mut w=W::new(v); let mut wl=W::new(v);
