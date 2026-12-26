@@ -52,6 +52,9 @@ T = (2m + c, 2m) in size. So
   of 1 to 5 laps cannot be an emitter of these joints.
 * For an emitter in a **straight** wall the rows on both sides must agree, so it cannot send out only moving joints of the known kind
   (c = 0), and the number of fixed joints on each side is even.
+* **Concave corners are excluded** as emitters of the known joints. Seen from the wall, a concave corner moves at -2 as the end of A and at +2 as
+  the start of B (speeds as in the next subsection). So it runs over every fixed joint on either wall and meets every moving joint on A. A moving
+  joint on B keeps its distance, so there is no room for a second one behind it. The number of these joints therefore stays bounded.
 * Check on real boards: when flips make a corner leave a single fixed joint on A, the corner itself must change its class. That is what happens (section 4).
 
 This covers emitters that repeat exactly, with the joints 44/76 and 62/134. It says nothing about irregular ones or about joints

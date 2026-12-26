@@ -25,8 +25,21 @@ Most trials lose the ant within 13 laps. The counts of regular corners include r
 * `results/concave_2.log`: that search. `check.py` accepts all 1,390 different corners. They are of 690 kinds, and 502 of these are not in
   `corners_2.txt`. All of them repeat after 1 or 2 laps. No longer period has turned up in any run.
 * `results/convex_2.log`: from `corners_2.txt`, up to 18 changed squares per trial instead of 9. `check.py` accepts all 10 different corners,
-  4 of their kinds are not in `corners.txt`. In four trials the corner sent out one joint more than 8 laps after the last change (these
-  trials were counted, but not logged).
+  4 of their kinds are not in `corners.txt`, but all are in `corners_2.txt`, so this run found no new kind. In four trials the corner sent out one joint more than 8 laps after the last change (these
+  trials were counted, but not logged; the program now logs such trials as `RISE`).
+
+## Slow corners
+
+With `late` as last argument the program looks for something else: corners that stay irregular for as long as possible after the ant has met the last
+changed square. It climbs on that number of laps. A run that waits 10 laps or more is repeated for 92 laps and reported as `LOST` (the ant leaves the
+walls), `SLOW` (regular in the end) or `ODD` (still irregular).
+
+`results/convex_late.log`: 33,531,131 trials in 90 minutes on convex corners, up to 12 changed squares. All 944 reported runs are `LOST`, none is `ODD`
+or `SLOW`. The longest wait is 15 laps. Lost runs were not followed further.
+
+16 of the 19 runs that waited 14 or 15 laps start from `K 8`, the largest `K` in the list. In short runs (150 seconds, one thread, one seed each)
+the longest waits for `K 3` to `K 8` were 9, 9, 11, 10, 11 and 15 laps. This suggests that long waits come from the size of the corner. It is a small
+sample, not a proof.
 
 This is a random search with a program that is not verified. It does not show that there is no emitter.
 
@@ -37,8 +50,9 @@ This is a random search with a program that is not verified. It does not show th
     ./repair corners.txt 2700 6 11 concave > concave.log
     ./repair corners_2.txt 5400 6 31 concave > concave_2.log
     ./repair corners_2.txt 5400 6 41 convex 18 > convex_2.log
+    ./repair corners_2.txt 5400 6 51 convex 12 late > convex_late.log
     PYTHONUTF8=1 python check.py convex.log concave.log
 
-A last argument sets how many squares one trial may change (9 if left out).
+The number after `convex` or `concave` sets how many squares one trial may change (9 if left out).
 
 `corners.txt` holds the corners of `../results/corners.txt` and `../../corners/buried/corners.txt` and the convex corners `K 0` to `K 8`. The program skips `K 0` to `K 2`, whose words do not fit its local model.
