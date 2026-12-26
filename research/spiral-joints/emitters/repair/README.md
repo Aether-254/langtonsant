@@ -28,6 +28,19 @@ Most trials lose the ant within 13 laps. The counts of regular corners include r
   4 of their kinds are not in `corners.txt`, but all are in `corners_2.txt`, so this run found no new kind. In four trials the corner sent out one joint more than 8 laps after the last change (these
   trials were counted, but not logged; the program now logs such trials as `RISE`).
 
+## Third convex run: late joints explained
+
+`results/convex_3.log`: 31,916,469 trials in 90 minutes from `corners_2.txt`, up to 12 changed squares. No `INTEREST` and no `ODD`. `check.py`
+accepts all 11 different corners it can test. No kind is new compared with `corners_2.txt`.
+
+Three trials were reported as `RISE`: one more joint is counted at lap 13, ten laps after the ant met the last changed square (lap 3). They were
+replayed lap by lap. **The delay comes from the way pieces are counted.** The corner is disturbed in laps 4 to 8, and the joint 44/76 stands on the wall
+from lap 9, with one `V` between it and the corner. The program counts it as a piece of its own only when there are three `V` between
+them, and the gap grows by one `V` every 2 laps. After lap 8 the corner repeats every 2 laps and no second joint follows. So these are single reactions
+to a changed square. The four trials of the second run were not logged and cannot be replayed, but may well be of the same sort.
+
+The program now waits 14 laps instead of 8 before it counts a joint as late.
+
 ## Slow corners
 
 With `late` as last argument the program looks for something else: corners that stay irregular for as long as possible after the ant has met the last
@@ -51,8 +64,11 @@ This is a random search with a program that is not verified. It does not show th
     ./repair corners_2.txt 5400 6 31 concave > concave_2.log
     ./repair corners_2.txt 5400 6 41 convex 18 > convex_2.log
     ./repair corners_2.txt 5400 6 51 convex 12 late > convex_late.log
+    ./repair corners_2.txt 5400 6 61 convex 12 > convex_3.log
+    ./repair corners_2.txt 5400 6 71 convex 60 block > convex_block.log
     PYTHONUTF8=1 python check.py convex.log concave.log
 
-The number after `convex` or `concave` sets how many squares one trial may change (9 if left out).
+The number after `convex` or `concave` sets how many squares one trial may change (9 if left out). With `block` as
+last argument a trial starts from a random block of up to 8 x 8 squares near the corner instead of one to three single squares.
 
 `corners.txt` holds the corners of `../results/corners.txt` and `../../corners/buried/corners.txt` and the convex corners `K 0` to `K 8`. The program skips `K 0` to `K 2`, whose words do not fit its local model.
