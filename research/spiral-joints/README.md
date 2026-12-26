@@ -16,6 +16,8 @@ A clean wall is the 32-step turn word `V = RRRLRLLLLRRRRLRLLLLRLRRRRLLLLRLR`, wh
   the same height on both sides. Found in [`corners/multi_lap/`](corners/multi_lap/README.md), proved in
   [`moving-joint-lean/`](moving-joint-lean/README.md). No moving joint with the same height on both sides is known in this
   wall; [`moving/`](moving/README.md) has larger searches and a conservation law.
+* Three pieces that meet at once can become one step ([`collisions/`](collisions/README.md)), and concave corners can swallow steps
+  ([`corners/steps/`](corners/steps/README.md)). Neither makes new pieces.
 * So the answer to the question above is still open: the moving joint keeps a fixed distance to the next corner, and the
   spiral with it is regular.
 

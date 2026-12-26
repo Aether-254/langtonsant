@@ -1,0 +1,13 @@
+  UNUSUAL pair (j,u7) n195_355_53 ph_c=1 pa=1 pb=0 g=(13,31) -> Limit lap 30
+  UNUSUAL pair (j,u7) n195_355_53 ph_c=1 pa=1 pb=1 g=(13,31) -> Limit lap 30
+  UNUSUAL pair (j,u7) e31_341_301 ph_c=1 pa=0 pb=1 g=(13,25) -> Limit lap 30
+  UNUSUAL pair (j,u7) g349_229_474 ph_c=0 pa=0 pb=0 g=(13,19) -> Limit lap 23
+  UNUSUAL pair (j,u7) g349_229_474 ph_c=0 pa=1 pb=0 g=(13,19) -> Limit lap 23
+  UNUSUAL pair (j,u7) g315_275_115 ph_c=0 pa=1 pb=0 g=(13,18) -> Limit lap 24
+  UNUSUAL pair (j,u7) g315_275_115 ph_c=1 pa=0 pb=0 g=(13,18) -> Limit lap 25
+  UNUSUAL pair (j,u7) g347_307_455 ph_c=0 pa=0 pb=0 g=(13,18) -> Limit lap 22
+  UNUSUAL pair (j,u7) g347_307_455 ph_c=0 pa=1 pb=0 g=(13,18) -> Limit lap 22
+  UNUSUAL pair (j,u7) g235_315_108 ph_c=0 pa=1 pb=0 g=(13,18) -> Limit lap 22
+  UNUSUAL pair (j,u7) g387_267_400 ph_c=1 pa=0 pb=0 g=(13,18) -> Limit lap 22
+  UNUSUAL pair (j,u7) g387_267_400 ph_c=1 pa=1 pb=0 g=(13,18) -> Limit lap 22
+SUMMARY pairs (j,u7) d=-8..8: total=45832 survivors=0 max_dead_lap=36 stats={"Highway": 45820, "Limit": 12} (120.90s)

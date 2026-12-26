@@ -1,0 +1,8 @@
+# p=2 D=6 N=60: 2092473571 nodes, 0 new, 25.43s (total 25.43s)
+# p=4 D=6 N=60: 2623214169 nodes, 0 new, 35.61s (total 61.04s)
+# p=6 D=6 N=60: 3570331911 nodes, 0 new, 52.46s (total 113.51s)
+# p=8 D=6 N=60: 4887803179 nodes, 0 new, 81.23s (total 194.74s)
+# p=10 D=6 N=60: 6443602467 nodes, 0 new, 108.93s (total 303.67s)
+FOUND N=60 p=12 east span_y=5 shifts(along,rows)=[(11, 1)] word=RRRRLRRLLRRRRLLRRLLLLRRLLRLLRRRRLLRLRRRRLLLLRLLRLRRLLRRLLRRL
+# p=12 D=6 N=60: 7969541174 nodes, 1 new, 144.00s (total 447.67s)
+# DONE ps=[2, 4, 6, 8, 10, 12] D=6 N=60..60: 27586966471 total nodes, 956903155 closed, 1 unique primitive walls, 447.67s

@@ -1,0 +1,22 @@
+# p=2 D=9: 196608 canonical concrete boards generated in 0.01s
+# 20000/196608 boards, 21965 edges, 103 words, 1.0s
+# 40000/196608 boards, 43838 edges, 105 words, 2.0s
+# 60000/196608 boards, 65765 edges, 105 words, 3.1s
+# 80000/196608 boards, 87582 edges, 105 words, 3.9s
+# 100000/196608 boards, 109496 edges, 108 words, 4.9s
+# 120000/196608 boards, 131338 edges, 108 words, 5.8s
+# 140000/196608 boards, 153192 edges, 110 words, 6.7s
+# 160000/196608 boards, 175160 edges, 124 words, 7.8s
+# 180000/196608 boards, 197033 edges, 152 words, 8.7s
+# EXHAUSTED concrete p=2 D=9 minrise=1 variants=1: 196608 boards, 215243 edges, 4543458 runs, 155 words, 9.81s
+# fails: up=8625 deep=3218396 cap=16494 mult=77347 gone=0
+== west: 2 edges inside 2 cyclic SCCs (nodes in cyclic SCCs: 2)
+   cycles up to m=10 with net rise > 0: 2 distinct word-cycles
+  1 laps (1 board cycles):
+    N=20 +3 rows | XX/../../../../../../../.. -> XX/../../../../../../../.. | RRRRLRRRRLLLLRLLLLRL
+  1 laps (1 board cycles):
+    N=20 +1 rows | XX/XX/XX/../../../../../.. -> XX/XX/XX/../../../../../.. | RRRRLRRRRLRLLLLRLLLL
+== east: 1 edges inside 1 cyclic SCCs (nodes in cyclic SCCs: 1)
+   cycles up to m=10 with net rise > 0: 1 distinct word-cycles
+  1 laps (1 board cycles):
+    N=4 +1 rows | XX/../../../../../../../.. -> XX/../../../../../../../.. | RRLL

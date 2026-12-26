@@ -1,5 +1,7 @@
 # Walls and rooms, searched forwards
 
+More walls were found later, see [`../more-walls/`](../more-walls/README.md).
+
 Two questions from <https://github.com/nasqret/langton>: is there a spiral with another kind of wall, and is there a third
 fate besides highway and spiral? In a spiral the ant runs along the wall of the lap before and builds the next one. Six walls
 that can be rebuilt like this were known (`tools/walls.py` there).

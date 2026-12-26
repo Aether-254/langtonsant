@@ -1,0 +1,93 @@
+{
+  "wall_a": "E52",
+  "wall_b": "E4",
+  "kind": "concave",
+  "east": true,
+  "laps_verified": 60,
+  "period_m": 1,
+  "full_clean_no_joints": true,
+  "pa_search": 6,
+  "pb_search": 1,
+  "flips_search": [
+    [
+      -1,
+      0
+    ]
+  ],
+  "pa_real": 2,
+  "pb_real": 1,
+  "flips_real": [
+    [
+      1,
+      0
+    ]
+  ],
+  "between_lens": [
+    5,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "last_m_local_words": [
+    "RRRRLRRLLRRRRLLRRLLLLRRLLRLLRRRRLLRLRRRRLLLLRLLRLRRLRRRRLRRLLRRRRLLRRLLLLRRLLRLLRRRRLLRLRRRRLLLLRLLRLRRLRRRRLRRLLRRRRLLRRLLLLRRLLRLLRRRRLLRLRRRRLLLLRLLRLRRLLRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLRRLLR"
+  ],
+  "last_m_mid_words": [
+    "L"
+  ]
+}

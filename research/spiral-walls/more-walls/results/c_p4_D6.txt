@@ -1,0 +1,90 @@
+# p=4 D=6: 7865856 canonical concrete boards generated in 0.17s
+# 200000/7865856 boards, 240253 edges, 8994 words, 10.9s
+# 400000/7865856 boards, 530659 edges, 12676 words, 22.1s
+# 600000/7865856 boards, 788638 edges, 14173 words, 31.7s
+# 800000/7865856 boards, 1003968 edges, 14605 words, 40.1s
+# 1000000/7865856 boards, 1251030 edges, 17120 words, 50.8s
+# 1200000/7865856 boards, 1433283 edges, 17155 words, 57.6s
+# 1400000/7865856 boards, 1665135 edges, 17344 words, 68.5s
+# 1600000/7865856 boards, 1895283 edges, 17375 words, 79.2s
+# 1800000/7865856 boards, 2112369 edges, 17526 words, 90.1s
+# 2000000/7865856 boards, 2341987 edges, 17784 words, 101.2s
+# 2200000/7865856 boards, 2526138 edges, 17788 words, 108.8s
+# 2400000/7865856 boards, 2775089 edges, 19344 words, 120.0s
+# 2600000/7865856 boards, 3001377 edges, 19539 words, 129.7s
+# 2800000/7865856 boards, 3222320 edges, 19669 words, 139.6s
+# 3000000/7865856 boards, 3467050 edges, 20562 words, 151.4s
+# 3200000/7865856 boards, 3657247 edges, 20661 words, 158.7s
+# 3400000/7865856 boards, 3934735 edges, 22169 words, 171.3s
+# 3600000/7865856 boards, 4147103 edges, 23026 words, 179.9s
+# 3800000/7865856 boards, 4337847 edges, 23042 words, 186.9s
+# 4000000/7865856 boards, 4565114 edges, 25295 words, 196.1s
+# 4200000/7865856 boards, 4830452 edges, 30679 words, 208.8s
+# 4400000/7865856 boards, 5020216 edges, 30963 words, 216.9s
+# 4600000/7865856 boards, 5269736 edges, 35569 words, 229.6s
+# 4800000/7865856 boards, 5483279 edges, 35810 words, 239.0s
+# 5000000/7865856 boards, 5713079 edges, 36431 words, 248.6s
+# 5200000/7865856 boards, 5944226 edges, 36588 words, 259.0s
+# 5400000/7865856 boards, 6132617 edges, 36588 words, 266.3s
+# 5600000/7865856 boards, 6383027 edges, 37043 words, 278.0s
+# 5800000/7865856 boards, 6596102 edges, 37116 words, 286.3s
+# 6000000/7865856 boards, 6810254 edges, 37117 words, 294.3s
+# 6200000/7865856 boards, 7001673 edges, 37121 words, 301.3s
+# 6400000/7865856 boards, 7197734 edges, 37122 words, 308.8s
+# 6600000/7865856 boards, 7414160 edges, 37124 words, 317.7s
+# 6800000/7865856 boards, 7627618 edges, 37181 words, 326.3s
+# 7000000/7865856 boards, 7845961 edges, 37196 words, 335.0s
+# 7200000/7865856 boards, 8075433 edges, 37887 words, 345.3s
+# 7400000/7865856 boards, 8341253 edges, 38215 words, 357.6s
+# 7600000/7865856 boards, 8610092 edges, 39128 words, 369.6s
+# 7800000/7865856 boards, 8861021 edges, 40139 words, 380.1s
+# EXHAUSTED concrete p=4 D=6 minrise=0 variants=1: 7865856 boards, 8945152 edges, 112388966 runs, 40326 words, 383.93s
+# fails: up=1639388 deep=319941477 cap=326591 mult=6191514 gone=0
+== west: 78943 edges inside 36268 cyclic SCCs (nodes in cyclic SCCs: 78506)
+   cycles up to m=3 with net rise > 0: 11 distinct word-cycles
+  1 laps (1 board cycles):
+    N=32 +2 rows | XX../XXXX/XX../..../..../.... -> XX../XXXX/XX../..../..../.... | RRRRLRLLLLRRRRLRLLLLRLRRRRLLLLRL
+  1 laps (1 board cycles):
+    N=16 +1 rows | XX../.XX./XX../.XX./..../.... -> XX../.XX./XX../.XX./..../.... | RRRRLRLRLLLLRLRL
+  1 laps (1 board cycles):
+    N=20 +3 rows | XXXX/..../..../..../..../.... -> XXXX/..../..../..../..../.... | RRRRLRRRRLLLLRLLLLRL
+  1 laps (1 board cycles):
+    N=24 +1 rows | ..XX/..../XX../..../..../.... -> ..XX/..../XX../..../..../.... | RRRRLRRRRLLLLRLLLLRLLRRL
+  1 laps (1 board cycles):
+    N=48 +4 rows | ..XX/XX../.XX./..XX/..XX/.XX. -> ..XX/XX../.XX./..XX/..XX/.XX. | RRRRLRRRRLLLLRLRRRRLRRLRRLRRLLRRRRLLRRLLLLRRLLRL
+  1 laps (1 board cycles):
+    N=20 +1 rows | XXXX/XXXX/XXXX/..../..../.... -> XXXX/XXXX/XXXX/..../..../.... | RRRRLRRRRLRLLLLRLLLL
+  2 laps (1 board cycles):
+    N=32 +0 rows | XX../..XX/..../..XX/XX../.... -> ..XX/..XX/.XX./.XX./..../.... | RRRRLLRRRRLLRLRRRRLLLLRLLLLRLRLL
+    N=32 +1 rows | ..XX/..XX/.XX./.XX./..../.... -> XX../..XX/..../..XX/XX../.... | RRRRLRRRRLLLLRLRRLLLLRRLLLLRRLRL
+  2 laps (2 board cycles):
+    N=20 +0 rows | XXXX/..../..../..../XXXX/.... -> XXXX/XXXX/..../..../..../.... | RRRRLRRRRLLLLRLLLLRL
+    N=20 +3 rows | XXXX/XXXX/..../..../..../.... -> XXXX/..../..../..../XXXX/.... | RRRRLRRRRLLLLRLLLLRL
+  2 laps (1 board cycles):
+    N=24 +0 rows | ..XX/..../XX../X..X/..../.XX. -> ..XX/..../XXXX/..../XX../.... | RRRRLRRRRLLLLRLLLLRLLRRL
+    N=24 +1 rows | ..XX/..../XXXX/..../XX../.... -> ..XX/..../XX../X..X/..../.XX. | RRRRLRRRRLLLLRLLLLRLLRRL
+  3 laps (1 board cycles):
+    N=4 +0 rows | XXXX/XXXX/XXXX/..../XXXX/XXXX -> XXXX/XXXX/..../XXXX/XXXX/XXXX | RRLL
+    N=20 +0 rows | XXXX/XXXX/..../XXXX/XXXX/XXXX -> XXXX/XXXX/XXXX/XXXX/XXXX/.... | RRRRLRRRRLRLLLLRLLLL
+    N=20 +1 rows | XXXX/XXXX/XXXX/XXXX/XXXX/.... -> XXXX/XXXX/XXXX/..../XXXX/XXXX | RRRRLRRRRLRLLLLRLLLL
+  3 laps (1 board cycles):
+    N=20 +0 rows | XXXX/..../..../..../XXXX/XXXX -> XXXX/XXXX/..../..../..../XXXX | RRRRLRRRRLLLLRLLLLRL
+    N=20 +0 rows | XXXX/XXXX/..../..../..../XXXX -> XXXX/XXXX/XXXX/..../..../.... | RRRRLRRRRLLLLRLLLLRL
+    N=20 +3 rows | XXXX/XXXX/XXXX/..../..../.... -> XXXX/..../..../..../XXXX/XXXX | RRRRLRRRRLLLLRLLLLRL
+== east: 78294 edges inside 35984 cyclic SCCs (nodes in cyclic SCCs: 77920)
+   cycles up to m=3 with net rise > 0: 5 distinct word-cycles
+  1 laps (1 board cycles):
+    N=4 +1 rows | XXXX/..../..../..../..../.... -> XXXX/..../..../..../..../.... | RRLL
+  1 laps (1 board cycles):
+    N=48 +1 rows | XX../.XX./..../..../XX../.XX. -> XX../.XX./..../..../XX../.XX. | RRRRLLRLRRRRLLLLRLRRLLLLRRLRRRRLLLLRLRRRRLLLLRLL
+  2 laps (4 board cycles):
+    N=4 +0 rows | XXXX/..../XXXX/..../..../.... -> XXXX/XXXX/..../..../..../.... | RRLL
+    N=4 +1 rows | XXXX/XXXX/..../..../..../.... -> XXXX/..../XXXX/..../..../.... | RRLL
+  3 laps (9 board cycles):
+    N=4 +0 rows | XXXX/..../XXXX/XXXX/..../.... -> XXXX/XXXX/..../XXXX/..../.... | RRLL
+    N=4 +0 rows | XXXX/XXXX/..../XXXX/..../.... -> XXXX/XXXX/XXXX/..../..../.... | RRLL
+    N=4 +1 rows | XXXX/XXXX/XXXX/..../..../.... -> XXXX/..../XXXX/XXXX/..../.... | RRLL
+  3 laps (1 board cycles):
+    N=36 +0 rows | XX../.XX./XX../XX../XX../.XX. -> ..XX/XXXX/..XX/.XX./XXXX/.XX. | RRRRLRLLRRRRLLRRRRLLRLRLLRRRRLLRLLLL
+    N=36 +0 rows | ..XX/XXXX/..XX/.XX./XXXX/.XX. -> XX../.XX./.XX./.XX./XX../.XX. | RRRRLRRLLLLRRLRLRRLLLLRRLLLLRRLRLLLL
+    N=56 +1 rows | XX../.XX./.XX./.XX./XX../.XX. -> XX../.XX./XX../XX../XX../.XX. | RRRRLRRLLLLRRLRRRRLLLLRLRRRRLLLLRLLRRRRLLRLLLLRRRRLRLLLL

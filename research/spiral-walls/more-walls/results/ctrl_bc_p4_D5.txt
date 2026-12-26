@@ -1,0 +1,86 @@
+# p=4 D=5: 491904 canonical concrete boards generated in 0.01s
+# 200000/491904 boards, 198541 edges, 3425 words, 7.3s
+# 400000/491904 boards, 386065 edges, 4412 words, 14.0s
+# EXHAUSTED concrete p=4 D=5 minrise=0 variants=1: 491904 boards, 481361 edges, 5224413 runs, 5104 words, 17.38s
+# fails: up=65243 deep=18079024 cap=10133 mult=232579 gone=0
+== west: 3537 edges inside 1716 cyclic SCCs (nodes in cyclic SCCs: 3525)
+   cycles up to m=8 with net rise > 0: 11 distinct word-cycles
+  1 laps (1 board cycles):
+    N=32 +2 rows | XX../XXXX/XX../..../.... -> XX../XXXX/XX../..../.... | RRRRLRLLLLRRRRLRLLLLRLRRRRLLLLRL
+  1 laps (1 board cycles):
+    N=16 +1 rows | XX../.XX./XX../.XX./.... -> XX../.XX./XX../.XX./.... | RRRRLRLRLLLLRLRL
+  1 laps (1 board cycles):
+    N=20 +3 rows | XXXX/..../..../..../.... -> XXXX/..../..../..../.... | RRRRLRRRRLLLLRLLLLRL
+  1 laps (1 board cycles):
+    N=24 +1 rows | ..XX/..../XX../..../.... -> ..XX/..../XX../..../.... | RRRRLRRRRLLLLRLLLLRLLRRL
+  1 laps (1 board cycles):
+    N=48 +4 rows | XX../..XX/X..X/XX../XX.. -> XX../..XX/X..X/XX../XX.. | RRRRLRRRRLLLLRLRRRRLRRLRRLRRLLRRRRLLRRLLLLRRLLRL
+  1 laps (1 board cycles):
+    N=20 +1 rows | XXXX/XXXX/XXXX/..../.... -> XXXX/XXXX/XXXX/..../.... | RRRRLRRRRLRLLLLRLLLL
+  2 laps (1 board cycles):
+    N=32 +0 rows | XX../..XX/..../..XX/XX.. -> ..XX/..XX/.XX./.XX./.... | RRRRLLRRRRLLRLRRRRLLLLRLLLLRLRLL
+    N=32 +1 rows | ..XX/..XX/.XX./.XX./.... -> XX../..XX/..../..XX/XX.. | RRRRLRRRRLLLLRLRRLLLLRRLLLLRRLRL
+  2 laps (1 board cycles):
+    N=20 +0 rows | XXXX/..../..../..../XXXX -> XXXX/XXXX/..../..../.... | RRRRLRRRRLLLLRLLLLRL
+    N=20 +3 rows | XXXX/XXXX/..../..../.... -> XXXX/..../..../..../XXXX | RRRRLRRRRLLLLRLLLLRL
+  4 laps (1 board cycles):
+    N=4 +0 rows | XXXX/XXXX/XXXX/..../XXXX -> XXXX/XXXX/..../XXXX/XXXX | RRLL
+    N=4 +0 rows | XXXX/XXXX/..../XXXX/XXXX -> XXXX/..../XXXX/XXXX/XXXX | RRLL
+    N=20 +0 rows | XXXX/..../XXXX/XXXX/XXXX -> XXXX/XXXX/XXXX/XXXX/.... | RRRRLRRRRLRLLLLRLLLL
+    N=20 +1 rows | XXXX/XXXX/XXXX/XXXX/.... -> XXXX/XXXX/XXXX/..../XXXX | RRRRLRRRRLRLLLLRLLLL
+  8 laps (1 board cycles):
+    N=16 +0 rows | XX../.XX./XX../X..X/.XX. -> XX../.XX./X..X/.XX./XX.. | RRRRLLLLRLLRLRRL
+    N=12 +1 rows | XX../.XX./X..X/.XX./XX.. -> ..XX/X..X/..XX/XXXX/XX.. | RRRRLRLRRLRL
+    N=16 +1 rows | ..XX/X..X/..XX/XXXX/XX.. -> XX../.XX./XX../.XX./XX.. | RRRRLRLRLLLLRLRL
+    N=16 +1 rows | XX../.XX./XX../.XX./XX.. -> XX../.XX./XX../.XX./.... | RRRRLRLRLLLLRLRL
+    N=12 +0 rows | XX../.XX./XX../.XX./.... -> XX../XXXX/XX../X..X/.XX. | RRRRLRLRRLRL
+    N=16 +0 rows | XX../XXXX/XX../X..X/.XX. -> XX../XXXX/X..X/.XX./XX.. | RRRRLLLLRLLRLRRL
+    N=48 +3 rows | XX../XXXX/X..X/.XX./XX.. -> ..XX/XX../.XX./..../XX.. | RRRRLRRRRLLLLRLRLLLLRRRRLRLLRLLRLLRLRLRRRRLLLLRL
+    N=20 +2 rows | ..XX/XX../.XX./..../XX.. -> XX../.XX./XX../X..X/.XX. | RRRRLRLRRLRRRRLLLLRL
+  8 laps (1 board cycles):
+    N=16 +0 rows | XX../.XX./XX../X..X/.XX. -> XX../.XX./X..X/.XX./XX.. | RRRRLLLLRLLRLRRL
+    N=12 +1 rows | XX../.XX./X..X/.XX./XX.. -> ..XX/X..X/..XX/XXXX/XX.. | RRRRLRLRRLRL
+    N=16 +1 rows | ..XX/X..X/..XX/XXXX/XX.. -> XX../.XX./XX../.XX./XX.. | RRRRLRLRLLLLRLRL
+    N=16 +1 rows | XX../.XX./XX../.XX./XX.. -> XX../.XX./XX../.XX./.... | RRRRLRLRLLLLRLRL
+    N=12 +0 rows | XX../.XX./XX../.XX./.... -> XX../XXXX/XX../X..X/.XX. | RRRRLRLRRLRL
+    N=64 +4 rows | XX../XXXX/XX../X..X/.XX. -> XX../..XX/..../XX../XX.. | RRRRLRRRRLLLLRLRRRRLRRLLLLRRLLLLRRLRLLLLRLRRLLRRRRLLRRLLLLRRLLRL
+    N=48 +4 rows | XX../..XX/..../XX../XX.. -> XX../..XX/X..X/XX../XX.. | RRRRLRRRRLLLLRLRRRRLRRLRRLRRLLRRRRLLRRLLLLRRLLRL
+    N=20 +2 rows | XX../..XX/X..X/XX../XX.. -> XX../.XX./XX../X..X/.XX. | RRRRLRLRRLRRRRLLLLRL
+== east: 3553 edges inside 1714 cyclic SCCs (nodes in cyclic SCCs: 3540)
+   cycles up to m=8 with net rise > 0: 7 distinct word-cycles
+  1 laps (1 board cycles):
+    N=4 +1 rows | XXXX/..../..../..../.... -> XXXX/..../..../..../.... | RRLL
+  2 laps (3 board cycles):
+    N=4 +0 rows | XXXX/..../XXXX/..../.... -> XXXX/XXXX/..../..../.... | RRLL
+    N=4 +1 rows | XXXX/XXXX/..../..../.... -> XXXX/..../XXXX/..../.... | RRLL
+  3 laps (4 board cycles):
+    N=4 +0 rows | XXXX/..../XXXX/XXXX/.... -> XXXX/XXXX/..../XXXX/.... | RRLL
+    N=4 +0 rows | XXXX/XXXX/..../XXXX/.... -> XXXX/XXXX/XXXX/..../.... | RRLL
+    N=4 +1 rows | XXXX/XXXX/XXXX/..../.... -> XXXX/..../XXXX/XXXX/.... | RRLL
+  4 laps (1 board cycles):
+    N=4 +0 rows | XXXX/..../XXXX/XXXX/XXXX -> XXXX/XXXX/..../XXXX/XXXX | RRLL
+    N=4 +0 rows | XXXX/XXXX/..../XXXX/XXXX -> XXXX/XXXX/XXXX/..../XXXX | RRLL
+    N=4 +0 rows | XXXX/XXXX/XXXX/..../XXXX -> XXXX/XXXX/XXXX/XXXX/.... | RRLL
+    N=4 +1 rows | XXXX/XXXX/XXXX/XXXX/.... -> XXXX/..../XXXX/XXXX/XXXX | RRLL
+  5 laps (2 board cycles):
+    N=8 +0 rows | ..XX/XX../..XX/XX../XXXX -> ..XX/XX../XXXX/..XX/XX.. | RRLRLLRL
+    N=8 +0 rows | ..XX/XX../XXXX/..XX/XX.. -> XXXX/..XX/XX../..XX/XX.. | RRLRLLRL
+    N=8 +0 rows | XXXX/..XX/XX../..XX/XX.. -> XXXX/..XX/XXXX/XX../.... | RRLRLLRL
+    N=24 +0 rows | XXXX/..XX/XXXX/XX../.... -> X..X/XXXX/.XX./XXXX/.... | RRRRLRRRRLRRLLRLLLLRLLLL
+    N=8 +1 rows | X..X/XXXX/.XX./XXXX/.... -> ..XX/XX../..XX/XX../XXXX | RRLRLLRL
+  6 laps (1 board cycles):
+    N=4 +0 rows | XXXX/..../..../XXXX/XXXX -> XXXX/..../XXXX/..../XXXX | RRLL
+    N=4 +0 rows | XXXX/..../XXXX/..../XXXX -> XXXX/XXXX/..../..../XXXX | RRLL
+    N=4 +0 rows | XXXX/XXXX/..../..../XXXX -> XXXX/XXXX/..../XXXX/.... | RRLL
+    N=4 +0 rows | XXXX/XXXX/..../XXXX/.... -> XXXX/XXXX/XXXX/..../.... | RRLL
+    N=4 +1 rows | XXXX/XXXX/XXXX/..../.... -> XXXX/..../XXXX/XXXX/.... | RRLL
+    N=4 +1 rows | XXXX/..../XXXX/XXXX/.... -> XXXX/..../..../XXXX/XXXX | RRLL
+  8 laps (1 board cycles):
+    N=4 +0 rows | .XX./..../.XX./..../XXXX -> .XX./..../.XX./XXXX/.... | RRLL
+    N=8 +0 rows | .XX./..../.XX./XXXX/.... -> .XX./.XX./X..X/.XX./.... | RRLRLLRL
+    N=8 +0 rows | .XX./.XX./X..X/.XX./.... -> .XX./XXXX/.XX./..../.... | RRLRLLRL
+    N=8 +1 rows | .XX./XXXX/.XX./..../.... -> XX../..XX/XX../XX../.... | RRLRLLRL
+    N=8 +0 rows | XX../..XX/XX../XX../.... -> XXXX/XX../..../XX../.... | RRLRLLRL
+    N=4 +1 rows | XXXX/XX../..../XX../.... -> XXXX/..../.XX./..../.XX. | RRLL
+    N=24 +0 rows | XXXX/..../.XX./..../.XX. -> .XX./XX../..../..XX/.XX. | RRRRLRRRRLLLLRLLLLRLLRRL
+    N=24 +0 rows | .XX./XX../..../..XX/.XX. -> .XX./..../.XX./..../XXXX | RRRRLRRRRLLLLRLLLLRLLRRL

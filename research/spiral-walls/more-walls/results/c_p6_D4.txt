@@ -1,0 +1,52 @@
+# p=6 D=4: 5505152 canonical concrete boards generated in 0.24s
+# 200000/5505152 boards, 100610 edges, 6447 words, 8.3s
+# 400000/5505152 boards, 186359 edges, 7242 words, 15.4s
+# 600000/5505152 boards, 278570 edges, 8827 words, 22.8s
+# 800000/5505152 boards, 364064 edges, 9034 words, 30.4s
+# 1000000/5505152 boards, 448703 edges, 9278 words, 37.3s
+# 1200000/5505152 boards, 524757 edges, 12052 words, 43.8s
+# 1400000/5505152 boards, 617401 edges, 15809 words, 51.3s
+# 1600000/5505152 boards, 704249 edges, 16706 words, 58.7s
+# 1800000/5505152 boards, 780950 edges, 17257 words, 64.9s
+# 2000000/5505152 boards, 854666 edges, 17872 words, 71.0s
+# 2200000/5505152 boards, 924032 edges, 18069 words, 76.5s
+# 2400000/5505152 boards, 1000500 edges, 18401 words, 82.8s
+# 2600000/5505152 boards, 1070442 edges, 18578 words, 88.6s
+# 2800000/5505152 boards, 1162995 edges, 19133 words, 96.2s
+# 3000000/5505152 boards, 1247956 edges, 19616 words, 103.5s
+# 3200000/5505152 boards, 1342861 edges, 20085 words, 111.4s
+# 3400000/5505152 boards, 1410642 edges, 20372 words, 116.9s
+# 3600000/5505152 boards, 1484280 edges, 20732 words, 122.8s
+# 3800000/5505152 boards, 1553486 edges, 20765 words, 128.2s
+# 4000000/5505152 boards, 1627676 edges, 21171 words, 134.4s
+# 4200000/5505152 boards, 1702438 edges, 21293 words, 140.6s
+# 4400000/5505152 boards, 1785496 edges, 22719 words, 147.8s
+# 4600000/5505152 boards, 1881011 edges, 24471 words, 157.2s
+# 4800000/5505152 boards, 1969277 edges, 24717 words, 164.3s
+# 5000000/5505152 boards, 2030767 edges, 24721 words, 169.1s
+# 5200000/5505152 boards, 2108320 edges, 24756 words, 175.4s
+# 5400000/5505152 boards, 2195564 edges, 24961 words, 182.5s
+# EXHAUSTED concrete p=6 D=4 minrise=0 variants=1: 5505152 boards, 2256990 edges, 36328864 runs, 25761 words, 187.47s
+# fails: up=647343 deep=292025190 cap=10527 mult=1297196 gone=0
+== west: 84 edges inside 36 cyclic SCCs (nodes in cyclic SCCs: 84)
+   cycles up to m=3 with net rise > 0: 3 distinct word-cycles
+  1 laps (1 board cycles):
+    N=20 +3 rows | XXXXXX/....../....../...... -> XXXXXX/....../....../...... | RRRRLRRRRLLLLRLLLLRL
+  1 laps (1 board cycles):
+    N=20 +1 rows | XXXXXX/XXXXXX/XXXXXX/...... -> XXXXXX/XXXXXX/XXXXXX/...... | RRRRLRRRRLRLLLLRLLLL
+  2 laps (1 board cycles):
+    N=28 +1 rows | ..XXXX/....../XX..../...... -> ....XX/....../XXXX../...... | RRRRLRRRRLLLLRLLLLRLLRRLLRRL
+    N=44 +1 rows | ....XX/....../XXXX../...... -> ..XXXX/....../XX..../...... | RRRRLRRRRLLLLRLLLLRLRRRRLRRRRLLLLRLLLLRLLRRL
+== east: 73 edges inside 31 cyclic SCCs (nodes in cyclic SCCs: 72)
+   cycles up to m=3 with net rise > 0: 4 distinct word-cycles
+  1 laps (1 board cycles):
+    N=4 +1 rows | XXXXXX/....../....../...... -> XXXXXX/....../....../...... | RRLL
+  1 laps (1 board cycles):
+    N=40 +1 rows | ....XX/X....X/.XX.../XX.... -> ....XX/X....X/.XX.../XX.... | RRRRLRRRRLLLLRLLRRRRLLRLRRRRLLLLRLLRLRRL
+  2 laps (2 board cycles):
+    N=4 +0 rows | XXXXXX/....../XXXXXX/...... -> XXXXXX/XXXXXX/....../...... | RRLL
+    N=4 +1 rows | XXXXXX/XXXXXX/....../...... -> XXXXXX/....../XXXXXX/...... | RRLL
+  3 laps (1 board cycles):
+    N=4 +0 rows | XXXXXX/....../XXXXXX/XXXXXX -> XXXXXX/XXXXXX/....../XXXXXX | RRLL
+    N=4 +0 rows | XXXXXX/XXXXXX/....../XXXXXX -> XXXXXX/XXXXXX/XXXXXX/...... | RRLL
+    N=4 +1 rows | XXXXXX/XXXXXX/XXXXXX/...... -> XXXXXX/....../XXXXXX/XXXXXX | RRLL

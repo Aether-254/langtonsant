@@ -1,0 +1,3 @@
+SUMMARY single_in  m   : survivors=0 max_dead_lap=27 stats={"Highway": 2695, "Limit": 1} (6.67s)
+SUMMARY single_in  j   : survivors=0 max_dead_lap=29 stats={"Highway": 1348} (3.38s)
+SUMMARY single_in  jj  : survivors=0 max_dead_lap=30 stats={"Highway": 1348} (3.56s)

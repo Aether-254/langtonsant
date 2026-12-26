@@ -1,0 +1,43 @@
+FOUND N=4 p=2 east span_y=2 shifts(along,rows)=[(1, 1)] word=RRLL
+FOUND N=20 p=2 west span_y=4 shifts(along,rows)=[(1, 3)] word=RRRRLRRRRLLLLRLLLLRL
+FOUND N=20 p=2 west span_y=4 shifts(along,rows)=[(1, 1)] word=RRRRLRRRRLRLLLLRLLLL
+# p=2 D=7 N=4: 6 nodes, 1 new, 0.00s (total 0.00s)
+# p=2 D=7 N=8: 33 nodes, 0 new, 0.00s (total 0.00s)
+# p=2 D=7 N=12: 171 nodes, 0 new, 0.00s (total 0.00s)
+# p=2 D=7 N=16: 840 nodes, 0 new, 0.00s (total 0.00s)
+# p=2 D=7 N=20: 3922 nodes, 2 new, 0.00s (total 0.00s)
+# p=2 D=7 N=24: 18588 nodes, 0 new, 0.00s (total 0.00s)
+# p=2 D=7 N=28: 86098 nodes, 0 new, 0.00s (total 0.00s)
+# p=2 D=7 N=32: 388614 nodes, 0 new, 0.01s (total 0.01s)
+# p=2 D=7 N=36: 1698119 nodes, 0 new, 0.03s (total 0.04s)
+# p=2 D=7 N=40: 7215112 nodes, 0 new, 0.11s (total 0.15s)
+# p=2 D=7 N=44: 30040506 nodes, 0 new, 0.47s (total 0.62s)
+FOUND N=16 p=4 west span_y=5 shifts(along,rows)=[(3, 1)] word=RRRRLRLRLLLLRLRL
+FOUND N=24 p=4 west span_y=4 shifts(along,rows)=[(3, 1)] word=RRRRLRRRRLLLLRLLLLRLLRRL
+# p=2 D=7 N=48: 123169655 nodes, 0 new, 1.82s (total 2.44s)
+# p=4 D=7 N=8: 15 nodes, 0 new, 0.00s (total 2.44s)
+# p=4 D=7 N=12: 100 nodes, 0 new, 0.00s (total 2.44s)
+# p=4 D=7 N=16: 595 nodes, 1 new, 0.00s (total 2.44s)
+# p=4 D=7 N=20: 3337 nodes, 0 new, 0.00s (total 2.45s)
+# p=4 D=7 N=24: 17947 nodes, 1 new, 0.00s (total 2.45s)
+# p=4 D=7 N=28: 89952 nodes, 0 new, 0.00s (total 2.45s)
+FOUND N=32 p=4 west span_y=5 shifts(along,rows)=[(2, 2)] word=RRRRLRLLLLRRRRLRLLLLRLRRRRLLLLRL
+# p=4 D=7 N=32: 428416 nodes, 1 new, 0.01s (total 2.46s)
+# p=4 D=7 N=36: 1942366 nodes, 0 new, 0.04s (total 2.51s)
+# p=4 D=7 N=40: 8474260 nodes, 0 new, 0.18s (total 2.69s)
+# p=4 D=7 N=44: 35896956 nodes, 0 new, 0.72s (total 3.41s)
+FOUND N=48 p=4 west span_y=6 shifts(along,rows)=[(2, 4)] word=RRRRLRRRRLLLLRLRRRRLRRLRRLRRLLRRRRLLRRLLLLRRLLRL
+FOUND N=48 p=4 east span_y=7 shifts(along,rows)=[(3, 1)] word=RRRRLLRLRRRRLLLLRLRRLLLLRRLRRRRLLLLRLRRRRLLLLRLL
+# p=4 D=7 N=48: 148903442 nodes, 2 new, 2.78s (total 6.19s)
+# p=6 D=7 N=12: 40 nodes, 0 new, 0.00s (total 6.19s)
+# p=6 D=7 N=16: 326 nodes, 0 new, 0.00s (total 6.19s)
+# p=6 D=7 N=20: 2247 nodes, 0 new, 0.00s (total 6.19s)
+# p=6 D=7 N=24: 14332 nodes, 0 new, 0.00s (total 6.19s)
+# p=6 D=7 N=28: 82878 nodes, 0 new, 0.00s (total 6.20s)
+# p=6 D=7 N=32: 435298 nodes, 0 new, 0.01s (total 6.21s)
+# p=6 D=7 N=36: 2125385 nodes, 0 new, 0.06s (total 6.26s)
+FOUND N=40 p=6 east span_y=5 shifts(along,rows)=[(5, 1)] word=RRRRLRRRRLLLLRLLRRRRLLRLRRRRLLLLRLLRLRRL
+# p=6 D=7 N=40: 9793341 nodes, 1 new, 0.23s (total 6.49s)
+# p=6 D=7 N=44: 43230179 nodes, 0 new, 0.95s (total 7.44s)
+# DONE ps=[2, 4, 6] D=7 N=4..48: 598801966 total nodes, 23516224 closed, 9 unique primitive walls, 11.31s
+# p=6 D=7 N=48: 184738890 nodes, 0 new, 3.88s (total 11.31s)

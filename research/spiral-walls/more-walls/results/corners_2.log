@@ -1,0 +1,7 @@
+SUMMARY W32a W32a convex secs=300.0 climbs=661920 runs=36586978 best_laps=12 best_free=10 survived_long=0 unique_corners=0 hist=[160562, 166096, 134833, 83236, 81965, 20601, 10139, 3112, 1064, 250, 44, 11, 7]
+SUMMARY W32a W32b convex secs=300.0 climbs=526101 runs=29266464 best_laps=14 best_free=7 survived_long=0 unique_corners=0 hist=[107078, 163453, 77136, 80496, 34613, 49933, 8402, 4032, 689, 226, 33, 8, 1, 0, 1]
+SUMMARY W32b W32a convex secs=300.0 climbs=765734 runs=42411475 best_laps=11 best_free=7 survived_long=0 unique_corners=0 hist=[313697, 155040, 172113, 48316, 59483, 10144, 5670, 909, 309, 44, 8, 1]
+SUMMARY V W32a convex secs=300.0 climbs=813261 runs=45968985 best_laps=11 best_free=7 survived_long=0 unique_corners=0 hist=[249585, 206058, 188832, 71412, 74515, 15111, 6252, 1154, 307, 28, 6, 1]
+SUMMARY W32a V convex secs=300.0 climbs=389771 runs=23911238 best_laps=14 best_free=10 survived_long=0 unique_corners=0 hist=[12431, 54043, 63329, 80673, 89016, 55082, 22402, 9622, 2411, 608, 114, 32, 5, 2, 1]
+SUMMARY W32a W32a concave secs=300.0 climbs=1302614 runs=58667722 best_laps=8 best_free=6 survived_long=0 unique_corners=0 hist=[975537, 252330, 56637, 12424, 4920, 658, 94, 13, 1]
+SUMMARY W32a W32b concave secs=300.0 climbs=915176 runs=45879365 best_laps=9 best_free=6 survived_long=0 unique_corners=0 hist=[533610, 215942, 94672, 50363, 14330, 5201, 814, 223, 16, 5]
