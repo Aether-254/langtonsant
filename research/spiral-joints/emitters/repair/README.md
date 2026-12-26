@@ -41,6 +41,12 @@ to a changed square. The four trials of the second run were not logged and canno
 
 The program now waits 14 laps instead of 8 before it counts a joint as late.
 
+## Starts from random blocks
+
+`results/convex_block.log`: 18,213,675 trials in 90 minutes on 5 threads, each from a random block of up to 8 x 8 squares near the corner, up to 60 changed squares.
+No `INTEREST`, `ODD` or `RISE`. `check.py` accepts all 14 different corners it can test; 3 kinds (713/833, 797/717 and 793/753 turns) are not in `corners_2.txt`.
+All of them repeat after 2 laps.
+
 ## Slow corners
 
 With `late` as last argument the program looks for something else: corners that stay irregular for as long as possible after the ant has met the last
@@ -65,7 +71,7 @@ This is a random search with a program that is not verified. It does not show th
     ./repair corners_2.txt 5400 6 41 convex 18 > convex_2.log
     ./repair corners_2.txt 5400 6 51 convex 12 late > convex_late.log
     ./repair corners_2.txt 5400 6 61 convex 12 > convex_3.log
-    ./repair corners_2.txt 5400 6 71 convex 60 block > convex_block.log
+    ./repair corners_2.txt 5400 5 71 convex 60 block > convex_block.log
     PYTHONUTF8=1 python check.py convex.log concave.log
 
 The number after `convex` or `concave` sets how many squares one trial may change (9 if left out). With `block` as
