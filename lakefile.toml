@@ -49,6 +49,13 @@ roots = ["JointChainTheory", "JointChainRun", "JointChainWords", "JointChainData
   "JointChainData3", "JointChainCheck0", "JointChainCheck1", "JointChainCheck2", "JointChainCheck3", "JointChainCompare",
   "JointChainNext", "JointChain"]
 
+# Finite starts that carry a message of any length (needs JointChains; about 30 minutes, 3 GB per module); build explicitly.
+[[lean_lib]]
+name = "JointMessages"
+roots = ["JointMessageTheory", "JointMessageRun", "JointMessageCell", "JointMessageWords", "JointMessageDataZ", "JointMessageDataW",
+  "JointMessageDataE", "JointMessageCheckZ", "JointMessageCheckW", "JointMessageCheckE", "JointMessageCompare",
+  "JointMessageNext", "JointMessage"]
+
 # The recovery certificates perform long kernel computations; build explicitly.
 [[lean_lib]]
 name = "FreshRecovery"

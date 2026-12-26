@@ -46,6 +46,8 @@ More on expanding spirals, all pure kernel proofs that must be built explicitly:
   such a wall is known, apart from the usual wall `V`.
 - `JointChain*.lean` (`lake build JointChains`, slow): for every number of joints from 6 upwards, in pairs,
   a finite start whose spiral uses up all of them at its concave corner and is a regular spiral afterwards.
+- `JointMessage*.lean` (`lake build JointMessages`, slow): the same with free distances between the pairs, so that a
+  finite start carries any list of numbers and the ant reads it. `research/spiral-joints/message/` writes a text this way.
 
 Searches by programs that are not verified: `research/spiral-walls/` (other walls and corners),
 `research/spiral-joints/emitters/` (corners that would send out joints), `research/period-138/` and

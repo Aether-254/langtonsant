@@ -42,6 +42,29 @@ Every change found switches dx + dy of the corner between 1 and 3 mod 4, as the 
 
 The proof checks four blocks in the kernel, with 3, 2, 1 and 0 pairs left (100 laps), and shows that whole wall periods, or whole pairs of joints, can be inserted at five lines (`JointChainTheory.lean`, `JointChainRun.lean`). Five finite comparisons show that the board after a block is a board of the next block (`JointChainCompare.lean`, `JointChainNext.lean`). `lean/gen.py` writes the data; it does not have to be trusted.
 
+**Result 5 (Lean): free distances, so any message.** `JointMessage.lean` gives a finite start for every list `ks` of natural numbers (`start ks`, `start_finite`). It has one more pair of joints than `ks` has entries, and neighbouring pairs are `64 + 8 k` rows apart. The run is a sequence of blocks (`all_blocks`): 32 laps for every pair, then `k` blocks of 4 regular laps, and regular blocks for ever after the last pair (`kinds`). So the list can be read off from the turns of the ant. The turns are never periodic (`never_periodic`), and there is no highway (`no_highway`). Result 4 is the case of zeros, from one pair upwards.
+
+Here only three blocks are checked in the kernel: `E` (32 laps, one pair is used up), `W` and `Z` (4 regular laps, with and without joints left). The pairs higher up in the wall are put in by the proof (`JointMessageTheory.lean`, `JointMessageRun.lean`): outside 44 rows around a pair the ant does the same as at a clean wall, and inside them the turns depend on this pair only. `lean/gen_message.py` writes the data. [`../../message/`](../../message/README.md) writes a text into a start and reads it back from a run.
+
+## Entries that depend on the start of the simulation
+
+Bartosz's agent asked whether the lists contain a cycle with seven squares for four joints: 111/151 -> 167/247 -> 79 -> 135/215 -> 111/151. They do not. The step 167/247 -> 79 with squares (15,9), (18,21) works only if the corner starts at lap 0. At every shift tried (1 to 50 earlier laps) the ant is lost.
+
+`shift_check.rs` runs every listed entry again for 44 laps, and then with the joint and the squares moved by (c,c), c = 32, 34, ..., 62, so that the corner first makes c/2 more laps.
+
+| entries with a joint | one square | two squares |
+|---|---|---|
+| lost between laps 30 and 38 (the search stopped after 30) | 0 | 701 |
+| works only from the starting board | 0 | 38 |
+| works at some shifts | 0 | 31 |
+| works at all 16 shifts | 3 | 97 |
+
+So 739 of the 867 two-square entries are not usable changes of a corner. The three cases of Result 1 work at all shifts. Of the two steps of Result 2, the first works at all shifts and the second when c is 0 or 2 mod 8, which includes the distances used in the chains and in Result 4. The step 135/215 -> 111/151 with squares (17,26), (22,29) works when c is a multiple of 8.
+
+Of the 10,499 one-square entries without a joint, 9,515 are lost in the same way within 44 laps and 3 work only from the starting board.
+
+Each entry stands for all runs with the same last laps and gives the squares of one of them; only those squares were tested. The search itself also starts at lap 0, so it can have missed changes that need a longer history. No cycle with fewer than two squares per joint is known.
+
 ## What this does not give
 
 * Every joint needs its own squares, laid down outside the spiral in advance. A finite start has finitely many of them, so after the last one this mechanism leaves an ordinary regular corner. An endless irregular run needs something that keeps making joints and squares; none is known (`../../emitters/`).
@@ -55,12 +78,14 @@ The proof checks four blocks in the kernel, with 3, 2, 1 and 0 pairs left (100 l
 * `results_one_square.txt`: one square, 42 corners, joint on either wall, 112 cases, complete. The lines `none` have no joint.
 * `results_two_squares_a.txt`, `_b.txt`: up to two squares, 17 corners, 60 cases, complete.
 * `results_two_squares_c_partial.txt`: 13 more corners, stopped after the cycle was found.
+* `results_shift_two_squares.txt`, `results_shift_one_square.txt`: output of `shift_check.rs`. `DIES`, `START_ONLY`, `SOME` and `ALWAYS` are the rows of the table above, with the shifts that work. The one-square file leaves out the lines with `DIES`.
 * `results_chain.txt`: the chains and controls above. `#` is a lap with the corner 113/193.
 * `corners.txt`: the 42 corners of `../trains/` and the corners found here.
 
 ## Running
 
     rustc -O bury.rs && ./bury corners.txt 2 6 0 in,out
+    rustc -O shift_check.rs && ./shift_check corners.txt 6 results_two_squares_a.txt results_two_squares_b.txt results_two_squares_c_partial.txt
     rustc -O chain.rs && ./chain corners.txt 72,64,80 [drop=K] [nojoint=K]
     python check_buried.py two111_151 0 out "27,30" 130
     python closed_chain.py OUT "72,64,80"            (or none; then noise or bare)
