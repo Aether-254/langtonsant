@@ -3,7 +3,7 @@
 // is changed, and the change is kept if the corner lives longer. So the run is repaired step by step instead of flipped at random.
 // All changes are made before the first step, so every trial is a start: the corner after twenty laps, with finitely many squares changed.
 // Corners that come out regular join the pool.
-// Usage: repair CORNERS SECONDS THREADS SEED [concave|convex|both] > LOG      CORNERS: lines "NAME concave|convex WORD..." (words of successive laps)
+// Usage: repair CORNERS SECONDS THREADS SEED [concave|convex|both [SQUARES]] > LOG   SQUARES: most squares changed in one trial (9)      CORNERS: lines "NAME concave|convex WORD..." (words of successive laps)
 use std::{collections::{HashMap,BTreeMap},env,fs,sync::{Mutex,atomic::{AtomicU64,Ordering::*}},time::Instant};
 const VS:&str="RRRLRLLLLRRRRLRLLLLRLRRRRLLLLRLR"; const S:i32=2400; const O:i32=S/2; const DX:[i32;4]=[0,1,0,-1]; const DY:[i32;4]=[1,0,-1,0];
 const KP:i32=20; const M0:i32=20;
@@ -54,7 +54,7 @@ impl W{
 // corner key per lap (word of the turning piece, counted in the frame of its mark), pieces before and after it
 fn shape(w:&W,r:&Res)->Vec<(u64,usize,usize)>{ r.pc.iter().enumerate().map(|(k,p)|{ let q=p.iter().position(|z|z.net!=0); match q{Some(q)=>{let(cx,cy)=w.mark(M0+k as i32); let z=&p[q]; (z.h^((z.ex-cx) as u64).wrapping_mul(0x9E3779B97F4A7C15)^((z.ey-cy) as u64).wrapping_mul(0xD1B54A32D192ED03),q,p.len()-q-1)},None=>(0,99,99)} }).collect() }
 fn period(s:&[(u64,usize,usize)],need:usize)->Option<usize>{ let n=s.len(); (1..=24).find(|&p|n>=2*p+need&&(n-p-need..n).all(|i|s[i].0==s[i-p].0)) }
-fn main(){ let a:Vec<String>=env::args().collect(); let v=b(VS); let secs:u64=a[2].parse().unwrap(); let th:usize=a[3].parse().unwrap(); let seed:u64=a[4].parse().unwrap(); let kind=a.get(5).map_or("both",|z|z);
+fn main(){ let a:Vec<String>=env::args().collect(); let v=b(VS); let secs:u64=a[2].parse().unwrap(); let th:usize=a[3].parse().unwrap(); let seed:u64=a[4].parse().unwrap(); let kind=a.get(5).map_or("both",|z|z); let most:usize=a.get(6).map_or(9,|z|z.parse().unwrap());
  let mut pool:Vec<Corner>=vec![]; { let mut w=W::new(&v); for l in fs::read_to_string(&a[1]).unwrap().lines(){ let q:Vec<&str>=l.split(' ').collect(); if q.len()<3||(kind!="both"&&q[1]!=kind){continue} let ws:Vec<Vec<u8>>=q[2..].iter().map(|z|b(z)).collect(); let k=ws.len();
    let mut ok=false; for t in 0..(if k==1{1}else{7}){ let off=(0..k).map(|i|if i==0{(3-t as i32).max(0)*4}else{(t as i32-3).max(0)*4}).collect(); let c=Corner{name:q[0].into(),vex:q[1]=="convex",w:ws.clone(),off}; if w.base(&c,33){pool.push(c);ok=true;break} } if !ok{println!("SKIP {}",q[0])} } }
  println!("POOL {} corners: {}",pool.len(),pool.iter().map(|c|c.name.clone()).collect::<Vec<_>>().join(" ")); let n0=pool.len();
@@ -66,7 +66,7 @@ fn main(){ let a:Vec<String>=env::args().collect(); let v=b(VS); let secs:u64=a[
    for _ in 0..60{ // one climb: start with a few squares outside, then repair
     let mut f:Vec<(i32,i32)>=vec![]; for _ in 0..1+rng.b(3){ let z=if rng.b(3)>0&&!frame.is_empty(){let q=frame[rng.b(frame.len().min(700))];(q.0,q.1)}else{let k=M0+1+rng.b(8) as i32;let m=w.mark(k);let s=if c.vex{-1}else{1};(m.0+s*(rng.b(34) as i32-12),m.1+rng.b(34) as i32-12)}; if !f.contains(&z){f.push(z)} }
     if f.is_empty(){continue} let mut r=w.trial(&f,false); let mut n=1; let mut stale=0;
-    while r.dead&&stale<24&&f.len()<9{ // a square met for the first time in the last part of the run
+    while r.dead&&stale<24&&f.len()<most{ // a square met for the first time in the last part of the run
      let l=r.fresh.len(); if l==0{break} let end=r.time; // highways also meet new squares: go back before the last 1500 steps with some chance
      let hi=r.fresh.iter().rposition(|z|z.2+1100<end).map_or(0,|q|q+1); let hi=(hi+rng.b(60)).min(l).max(1); let bx=1+rng.b(7); let back=1+rng.b(1<<bx); let q=r.fresh[hi.saturating_sub(back)]; let mut f2=f.clone(); if rng.b(8)==0&&f2.len()>1{let k=rng.b(f2.len());f2.remove(k);} if f2.contains(&(q.0,q.1)){stale+=1;continue} f2.push((q.0,q.1));
      let r2=w.trial(&f2,false); n+=1; if !r2.dead||r2.time>r.time+200{f=f2;r=r2;stale=0}else{stale+=1} }

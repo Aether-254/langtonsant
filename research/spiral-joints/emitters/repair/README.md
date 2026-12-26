@@ -8,20 +8,22 @@ A run that survives 13 laps is repeated for 92 laps. The program reports `INTERE
 
 ## State
 
-| | convex | concave |
-|---|---|---|
-| time, 6 threads | 45 minutes | 45 minutes |
-| trials | 14,403,072 | 18,711,956 |
-| ended in a known corner | 61,309 | 96,808 |
-| new regular corner, repeats every lap | 1,774 | 1,531 |
-| new regular corner, repeats every 2 laps | 4,562 | 6,950 |
-| `INTEREST` or `ODD` | 0 | 0 |
+| | convex | concave | concave, second run |
+|---|---|---|---|
+| time, 6 threads | 45 minutes | 45 minutes | 90 minutes |
+| trials | 14,403,072 | 18,711,956 | 42,111,370 |
+| ended in a known corner | 61,309 | 96,808 | 201,926 |
+| new regular corner, repeats every lap | 1,774 | 1,531 | 1,609 |
+| new regular corner, repeats every 2 laps | 4,562 | 6,950 | 14,318 |
+| `INTEREST` or `ODD` | 0 | 0 | 0 |
 
 Most trials lose the ant within 13 laps. The counts of regular corners include repetitions.
 
 * `results/convex.log`, `results/concave.log`: the two runs. `results/convex_partial.log` is an earlier convex run, stopped by hand.
-* `check.py`, which shares no code with the search, accepts all 579 different corners of the two runs for 40 laps. They are of 283 kinds, and 256 of these are not in `corners.txt` (not compared with other lists). Corners with a joint still close to them are left out.
+* `check.py`, which shares no code with the search, accepts all 579 different corners of the first two runs for 40 laps. They are of 283 kinds, and 256 of these are not in `corners.txt` (not compared with other lists). Corners with a joint still close to them are left out.
 * `corners_2.txt`: `corners.txt` and one corner of each of the 256 kinds, as a start for a longer concave search.
+* `results/concave_2.log`: that search. `check.py` accepts all 1,390 different corners. They are of 690 kinds, and 502 of these are not in
+  `corners_2.txt`. All of them repeat after 1 or 2 laps. No longer period has turned up in any run.
 
 This is a random search with a program that is not verified. It does not show that there is no emitter.
 
@@ -30,6 +32,9 @@ This is a random search with a program that is not verified. It does not show th
     rustc -O -C target-cpu=native repair.rs
     ./repair corners.txt 2700 6 12 convex > convex.log       # seconds, threads, seed
     ./repair corners.txt 2700 6 11 concave > concave.log
+    ./repair corners_2.txt 5400 6 31 concave > concave_2.log
     PYTHONUTF8=1 python check.py convex.log concave.log
+
+A last argument sets how many squares one trial may change (9 if left out).
 
 `corners.txt` holds the corners of `../results/corners.txt` and `../../corners/buried/corners.txt` and the convex corners `K 0` to `K 8`. The program skips `K 0` to `K 2`, whose words do not fit its local model.
