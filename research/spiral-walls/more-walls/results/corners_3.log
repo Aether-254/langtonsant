@@ -1,0 +1,10 @@
+FOUND V V convex period=Some(2) laps=64 last_flip_lap=2 free=62 phases=1,2 tail_lens=[725, 645, 725, 645, 725, 645, 725, 645, 725, 645, 725, 645] flip=3,-5 9,-7 4,-15 6,-4 10,-10 0,-4
+SUMMARY V V convex secs=300.0 climbs=349299 runs=21827628 best_laps=64 best_free=62 survived_long=8 unique_corners=1 hist=[10696, 41228, 71461, 66239, 85516, 42073, 23376, 6668, 1662, 305, 46, 3, 0, 0, 0, 0, 0, 0, 1, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 21]
+SUMMARY E52 E52 convex secs=1200.0 climbs=2759824 runs=149400306 best_laps=10 best_free=4 survived_long=0 unique_corners=0 hist=[678069, 992676, 608500, 260771, 158565, 45823, 13137, 2050, 211, 17, 5]
+SUMMARY E4 E52 convex secs=1100.0 climbs=3997600 runs=221224069 best_laps=8 best_free=6 survived_long=0 unique_corners=0 hist=[1509922, 1487341, 660819, 203958, 110205, 21221, 3698, 405, 31]
+SUMMARY E52 E4 convex secs=1100.0 climbs=2133866 runs=128161849 best_laps=11 best_free=5 survived_long=0 unique_corners=0 hist=[262672, 649100, 476219, 265995, 281320, 103279, 77544, 15319, 2082, 290, 43, 3]
+
+thread 'main' (10248) panicked at walls_common.rs:316:17:
+self_test runaway for E64
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+SUMMARY E52 E40 convex secs=700.0 climbs=751648 runs=51554887 best_laps=11 best_free=5 survived_long=0 unique_corners=0 hist=[21389, 85189, 146514, 126862, 176681, 111408, 59993, 19047, 3950, 554, 58, 3]

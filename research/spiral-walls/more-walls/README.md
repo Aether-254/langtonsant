@@ -55,6 +55,10 @@ runs two of them for 60 laps; with another square flipped the corner is lost at 
 * convex: `E4` to `X_1`, `X_1` to `E4`, `X_1` to `X_1`, `X_0` to `X_1`, 32/32 to itself (all four combinations of the two laps), 32/32 to `V` and `V` to 32/32;
 * concave: `X_1` to `X_1`, 32/32 to itself (two of the combinations).
 
+A longer and wider run (`results/corners_3.log`: up to 24 changed squares, also up to 3 squares outside the corner) found no convex corner either: `X_1` to
+`X_1` (149 million runs), `E4` to `X_1` (221 million), `X_1` to `E4` (128 million), `X_1` to `X_0` (52 million). None kept going for more than 11 laps. Its control,
+`V` to `V`, found a convex corner that repeats every 2 laps in 5 minutes. `X_2` to `X_1` was stopped by the self-test and not searched.
+
 Not searched: `X_1 B` (its start fails the self-test of the program) and the wall 36/36/56. In the first log the self-test also stopped 32/32 with
 the first lap first (`W32a`). The test strip was too short, the wall is fine; `results/corners_2.log` has these pairs. `X_k` and `V` cannot meet
 in a corner: seen from the ant they have the wall on different sides (`arithmetic.py`, which also lists after how many laps a corner can repeat at the
