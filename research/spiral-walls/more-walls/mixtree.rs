@@ -2,7 +2,7 @@
 // Every square near the corner gets its colour when the ant reads it for the first time, and both colours are tried.
 // The corner moves outwards, so pieces far from it never matter again: only the pieces next to the corner are listed
 // (all rows of them), the rest of both walls is made of the first piece of the family. Nothing is repaired between laps.
-// usage: mixtree FAMILY depth flips [kmax=2 w=8 out=3 extra=1000 laps=40 show=8 secs=1e9 threads=5 gain=0 gainfrom=4 only=-1 cap=0]
+// usage: mixtree FAMILY depth flips [kmax=2 w=8 out=3 extra=1000 laps=40 show=8 secs=1e9 threads=5 gain=0 gainfrom=4 only=-1 cap=0 from=0 to=]
 //   FAMILY: X (B and X_0..X_kmax) or V (control, mirrored)
 use std::collections::{HashMap, HashSet};
 use std::sync::{atomic::*, Mutex};
@@ -63,10 +63,10 @@ fn main() {
         if (x[0].0 + 1 - (y[0].0) - 2).rem_euclid(2) != 0 { continue; }
         combos.push(Combo { a: x.clone(), b: y.clone(), name: format!("[{} | {}]", nm(x, -ww - 2, 4), nm(y, -10, ww)) }); } }
     eprintln!("self-test ok; rows A {}, rows B {}, pairs {}", ra.len(), rb.len(), combos.len());
-    let next = AtomicUsize::new(0); let t0 = Instant::now(); let tot = Mutex::new((vec![0u64; laps as usize + 1], [0u64; 6], 0u64, 0u64, 0u64)); // hist, ends, steps, capped, late
+    let next = AtomicUsize::new(opt("from", 0.) as usize); let t0 = Instant::now(); let tot = Mutex::new((vec![0u64; laps as usize + 1], [0u64; 6], 0u64, 0u64, 0u64)); // hist, ends, steps, capped, late
     let done = AtomicUsize::new(0);
     std::thread::scope(|sc| { for _ in 0..nth { sc.spawn(|| loop {
-        let ci = next.fetch_add(1, Ordering::Relaxed); if ci >= combos.len() { break; } if only >= 0 && ci as i64 != only { continue; }
+        let ci = next.fetch_add(1, Ordering::Relaxed); if ci >= combos.len().min(opt("to", 1e9) as usize) { break; } if only >= 0 && ci as i64 != only { continue; }
         if t0.elapsed().as_secs_f64() > secs { break; }
         let c = &combos[ci]; let (la, lb) = (lay(&fam, &c.a, 90), lay(&fam, &c.b, 90));
         let mut g = vec![0u8; (N * N) as usize]; let mut def = vec![0u8; (N * N) as usize];
@@ -114,6 +114,7 @@ fn main() {
             if cap > 0 && nodes >= cap { capped = 1; break; }
             if nodes & 0xffff == 0 && t0.elapsed().as_secs_f64() > secs { capped = 1; break; }
         }
+        if capped > 0 { println!("CUT pair={ci}"); }
         let mut t = tot.lock().unwrap(); for i in 0..hist.len() { t.0[i] += hist[i]; } for i in 0..6 { t.1[i] += fails[i]; } t.2 += steps; t.3 += capped;
         let k = done.fetch_add(1, Ordering::Relaxed) + 1; if k % 200 == 0 { eprintln!("{k}/{} {:.0}s {:?}", combos.len(), t0.elapsed().as_secs_f64(), t.0); }
     }); } });

@@ -92,11 +92,19 @@ only the pieces next to it have to be listed. `mixtree.rs` does this for rows of
 
 All pairs were finished in the first three rows; in the last one 21 pairs were cut at a million cases. **No corner was found.**
 
+With 4 flips only short laps were tried (about 100 turns more than a straight one instead of 1000): about 14 billion cases, at most 8 laps, no corner (`results/mixtree_X_4flips.log`). The first run
+stopped at its time limit with 5 pairs cut; it does not say which. All pairs from number 1780 on were run again to the end, so this covers all pairs unless one of the cut pairs came earlier, which would
+mean that it alone had taken over 10 minutes. Most cases (86%) ended because a lap was too long.
+
 Control: for `V` (mirrored) 3 flips give five starts that last all 40 laps, in 4 seconds. `check_mixtree.py`, a plain ant that shares no code, runs these five for 60 laps (two laps later
 a lap is always 64 steps longer, as it should be) and gets the same lap lengths for the longest runs of the first three rows. With one flip left out the five starts are lost after 3 laps at most.
 
 Limits: a flip lies less than 8 squares inside and at most 3 outside of the clean corner, or under both walls (5 to 39 rows deep). A lap may take about 1000 turns more than a straight one; 254,941,194 of
 the cases with 3 flips ended because a lap was longer. `X_3` and longer pieces next to the corner were not tried. The program is not verified.
+
+[`corner-conditions/REPORT.md`](corner-conditions/REPORT.md) collects necessary conditions for such a corner (paper proofs, written by one AI agent and read by another, tested by `verify_all.py`, not checked by Lean).
+Parity and counting exclude nothing. The tip has to move outwards by the turns `LRRRRL`. A corner of bounded size between clean walls repeats after some time, so
+it cannot make an irregular pattern by itself.
 
 Not searched: `X_1 B` (its start fails the self-test of the program) and the wall 36/36/56. In the first log the self-test also stopped 32/32 with
 the first lap first (`W32a`). The test strip was too short, the wall is fine; `results/corners_2.log` has these pairs. `X_k` and `V` cannot meet
