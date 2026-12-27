@@ -106,6 +106,8 @@ the cases with 3 flips ended because a lap was longer. `X_3` and longer pieces n
 Parity and counting exclude nothing. The tip has to move outwards by the turns `LRRRRL`. A corner of bounded size between clean walls repeats after some time, so
 it cannot make an irregular pattern by itself.
 
+[`corner-words/`](corner-words/README.md) lists corners by turn word: none that is the same on every lap, up to 48 turns, onto any row of `B`, `X_0` to `X_3`.
+
 Not searched: `X_1 B` (its start fails the self-test of the program) and the wall 36/36/56. In the first log the self-test also stopped 32/32 with
 the first lap first (`W32a`). The test strip was too short, the wall is fine; `results/corners_2.log` has these pairs. `X_k` and `V` cannot meet
 in a corner: seen from the ant they have the wall on different sides (`arithmetic.py`, which also lists after how many laps a corner can repeat at the

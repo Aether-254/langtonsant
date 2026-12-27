@@ -1,0 +1,27 @@
+SUMMARY convex 24 tail=-4 show=0 prune=0 threads=1 | nodes=704021 corners=0 secs=0.1 finished=true
+SUMMARY convex 24 tail=-4 show=0 prune=1 threads=1 | nodes=273577 corners=0 secs=0.1 finished=true
+SUMMARY convex 24 tail=-4 show=0 prune=2 threads=1 | nodes=189780 corners=0 secs=0.1 finished=true
+SUMMARY convex 24 tail=-3 show=0 prune=0 threads=1 | nodes=704021 corners=0 secs=0.1 finished=true
+SUMMARY convex 24 tail=-3 show=0 prune=1 threads=1 | nodes=273438 corners=0 secs=0.1 finished=true
+SUMMARY convex 24 tail=-3 show=0 prune=2 threads=1 | nodes=189730 corners=0 secs=0.1 finished=true
+SUMMARY convex 24 tail=-2 show=0 prune=0 threads=1 | nodes=704021 corners=0 secs=0.1 finished=true
+SUMMARY convex 24 tail=-2 show=0 prune=1 threads=1 | nodes=335734 corners=0 secs=0.1 finished=true
+SUMMARY convex 24 tail=-2 show=0 prune=2 threads=1 | nodes=227007 corners=0 secs=0.1 finished=true
+SUMMARY convex 24 tail=-1 show=0 prune=0 threads=1 | nodes=704021 corners=126 secs=0.1 finished=true
+SUMMARY convex 24 tail=-1 show=0 prune=1 threads=1 | nodes=402244 corners=126 secs=0.1 finished=true
+SUMMARY convex 24 tail=-1 show=0 prune=2 threads=1 | nodes=309802 corners=126 secs=0.1 finished=true
+SUMMARY convex 24 tail=0 show=0 prune=0 threads=1 | nodes=704021 corners=0 secs=0.1 finished=true
+SUMMARY convex 24 tail=0 show=0 prune=1 threads=1 | nodes=338502 corners=0 secs=0.1 finished=true
+SUMMARY convex 24 tail=0 show=0 prune=2 threads=1 | nodes=235322 corners=0 secs=0.1 finished=true
+SUMMARY convex 24 tail=1 show=0 prune=0 threads=1 | nodes=704021 corners=13 secs=0.1 finished=true
+SUMMARY convex 24 tail=1 show=0 prune=1 threads=1 | nodes=338502 corners=13 secs=0.1 finished=true
+SUMMARY convex 24 tail=1 show=0 prune=2 threads=1 | nodes=235183 corners=13 secs=0.1 finished=true
+SUMMARY convex 24 tail=2 show=0 prune=0 threads=1 | nodes=704021 corners=0 secs=0.1 finished=true
+SUMMARY convex 24 tail=2 show=0 prune=1 threads=1 | nodes=338502 corners=0 secs=0.1 finished=true
+SUMMARY convex 24 tail=2 show=0 prune=2 threads=1 | nodes=233095 corners=0 secs=0.1 finished=true
+SUMMARY convex 24 tail=3 show=0 prune=0 threads=1 | nodes=704021 corners=0 secs=0.1 finished=true
+SUMMARY convex 24 tail=3 show=0 prune=1 threads=1 | nodes=338502 corners=0 secs=0.1 finished=true
+SUMMARY convex 24 tail=3 show=0 prune=2 threads=1 | nodes=232983 corners=0 secs=0.1 finished=true
+SUMMARY convex 24 show=0 prune=0 threads=1 | nodes=704021 corners=0 secs=0.1 finished=true
+SUMMARY convex 24 show=0 prune=1 threads=1 | nodes=338502 corners=0 secs=0.1 finished=true
+SUMMARY convex 24 show=0 prune=2 threads=1 | nodes=240358 corners=0 secs=0.1 finished=true

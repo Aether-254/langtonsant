@@ -1,0 +1,14 @@
+CORNER turns=3 word=LRR row=B X0
+CORNER turns=3 word=LRR row=B X1
+CORNER turns=3 word=LRR row=B X2
+CORNER turns=3 word=LRR row=B X3
+CORNER turns=3 word=LRR row=B B X0
+CORNER turns=3 word=LRR row=B B X1
+CORNER turns=3 word=LRR row=B B X2
+CORNER turns=3 word=LRR row=B B X3
+CORNER turns=3 word=LRR row=B B B B
+CORNER turns=3 word=LRR row=B B B X0
+CORNER turns=3 word=LRR row=B B B X1
+CORNER turns=3 word=LRR row=B B B X2
+CORNER turns=3 word=LRR row=B B B X3
+SUMMARY convex 24 tail=1 show=1000 threads=1 | nodes=235183 corners=13 secs=0.1 finished=true

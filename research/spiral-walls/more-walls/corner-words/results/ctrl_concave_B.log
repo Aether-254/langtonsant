@@ -1,0 +1,7 @@
+CORNER turns=3 word=LRL row=B B B B B
+CORNER turns=7 word=LRLLRRL row=B B B B B
+CORNER turns=11 word=LRLLRRLLRRL row=B B B B B
+CORNER turns=15 word=LRLLRRLLRRLLRRL row=B B B B B
+CORNER turns=19 word=LRLLRRLLRRLLRRLLRRL row=B B B B B
+CORNER turns=23 word=LRLLRRLLRRLLRRLLRRLLRRL row=B B B B B
+SUMMARY concave 24 show=100 threads=1 | nodes=503828 corners=6 secs=0.1 finished=true
