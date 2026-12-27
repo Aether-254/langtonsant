@@ -46,7 +46,10 @@ T = (2m + c, 2m) in size. So
 * One joint per cycle is impossible. With fixed joints alone, each wall gets an even number.
 * Fixed and moving joints on B together would collide, because later moving joints catch the fixed ones left before. So without collisions the smallest
   emitters are two fixed joints on one wall, or four moving joints on B.
-* A moving joint on A would have to run into the corner or keep its distance, so it is not counted here.
+* Moving joints left on A were not counted here. If the corner leaves none on B (c = 0) they keep their distance to it, so there is no room for new ones. With c > 0
+  the corner gets ahead of them by c squares per cycle. Counting d of them gives T = (2m + c, 2m - d) in size, `2a + c - d = 0 mod 4` and `2b + c + d = 0 mod 4`.
+  Without collisions a = b = 0, so the smallest case is d = 2 and c = 22 (two joints fill 9 + 13 squares), and then B needs 4m - 2 >= 11 * 22, that is m >= 61.
+  This does not change the bounds below. (An earlier version said that a moving joint on A always runs into the corner or keeps its distance. A review found the gap.)
 * Room: the corner moves 2 squares per lap, a fixed joint fills 6 squares. So two fixed joints on one wall need **m >= 6**: at least 3
   laps per joint on each wall. Moving joints also run away from the corner, so four of them (9 and 13 squares in turn) need m >= 11. A corner with a period
   of 1 to 5 laps cannot be an emitter of these joints.

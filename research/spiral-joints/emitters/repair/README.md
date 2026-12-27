@@ -72,6 +72,24 @@ The program now counts first visits up to 250 squares from the corner instead of
 
 So longer corners stay irregular for longer, but no emitter turned up.
 
+## What happens inside a long corner
+
+A long corner contains a chain of 33 or 40 copies of `Q`, a small wall of its own. If disturbances could travel along it and be sent back at its ends, it
+could be the clock of an emitter. `chain.rs` changes every set of up to 2 or 3 squares near the middle of the chain (one within the given distance of the path of
+one copy, the others of five copies), runs 50 laps and prints how the corner word splits into copies of `Q` and the rest.
+
+| corner | squares, at most | distance | runs | changed squares never met | met, corner as before in the end | lost | longest, laps |
+|---|---|---|---|---|---|---|---|
+| `K40` | 2 | 3 | 18,432 | 3,045 | 3,716 | 11,671 | below 14 |
+| `e100_383_311q30` | 2 | 3 | 18,432 | 3,045 | 3,716 | 11,671 | below 14 |
+| `e119_717_757q30` | 2 | 3 | 18,432 | 3,045 | 3,716 | 11,671 | below 14 |
+| `e154_793_825q30` | 2 | 3 | 18,432 | 3,045 | 3,716 | 11,671 | 14 |
+| `K40` | 3 | 2 | 907,921 | 57,020 | 171,131 | 679,770 | 18 |
+| `e100_383_311q30` | 3 | 2 | 907,921 | 57,020 | 171,131 | 679,770 | 20 |
+
+All sets were run. **No disturbance stays in the chain**, neither at rest nor moving. In the longest runs that we looked at it grows from lap to lap until the ant leaves the walls.
+Other places, more squares and other chains were not tried.
+
 This is a random search with a program that is not verified. It does not show that there is no emitter.
 
 ## Running
@@ -86,6 +104,7 @@ This is a random search with a program that is not verified. It does not show th
     ./repair corners_2.txt 5400 5 71 convex 60 block > convex_block.log
     ./repair corners_long.txt 2700 3 81 convex 12 late > convex_long_late.log
     ./repair corners_long.txt 3600 3 91 convex 24 > convex_long.log
+    ./chain corners_long.txt K40 3 50 4 2 2400               # squares, laps, threads, distance, seconds at most
     PYTHONUTF8=1 python check.py convex.log concave.log
 
 The number after `convex` or `concave` sets how many squares one trial may change (9 if left out). With `block` as

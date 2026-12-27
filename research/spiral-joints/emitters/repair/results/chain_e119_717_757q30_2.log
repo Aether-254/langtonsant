@@ -1,0 +1,5 @@
+CLEAN [145] Q33 [324] Q3 [68]
+CLEAN [145] Q33 [364] Q3 [68]
+CHAIN 33 copies of Q, one copy moves by (-5, -1)
+SQUARES 72 256 JOBS 18432
+SUMMARY seconds 17 done 18432 of 18432 {"changed squares met, corner as before in the end": 3716, "changed squares never met": 3045, "lost after 000s laps": 11646, "lost after 010s laps": 25, "no single turning piece": 2, "runs": 18432}

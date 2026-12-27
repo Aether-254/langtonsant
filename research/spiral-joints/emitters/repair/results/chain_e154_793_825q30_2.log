@@ -1,0 +1,7 @@
+CLEAN [153] Q33 [392] Q3 [68]
+CLEAN [225] Q33 [352] Q3 [68]
+CHAIN 33 copies of Q, one copy moves by (-5, -1)
+SQUARES 72 256 JOBS 18432
+LOST 0 laps 14 [(-136, 30), (-152, 30)] :: [153:0db5]Q15[70:7b34]Q2[100:11d1]Q13[392:c9ad]Q3[68:82dd] [225:e0bd]Q15[182:6ae0]Q2[1298:f274]Q12[352:abe9]Q3[68:82dd] [153:0db5]Q14[468:ea8d]Q11[392:c9ad]Q3[68:82dd] [225:e0bd]Q14[618:e060]Q10[352:abe9]Q3[68:82dd] [153:0db5]Q14[1512:f919]Q9[392:c9ad]Q3[68:82dd] [225:e0bd]Q14[958:dbe0]Q8[352:abe9]Q3[68:82dd] [153:0db5]Q14[1760:4189]Q7[392:c9ad]Q3[68:82dd] [225:e0bd]Q14[6342:ba1c]Q6[352:abe9]Q3[68:82dd] [4429:1fe9]Q5[392:c9ad]Q3[68:82dd] [6963:36a0]Q4[352:abe9]Q3[68:82dd] [9909:11f1]Q3[392:c9ad]Q3[68:82dd] [3015:e30c]Q2[352:abe9]Q3[68:82dd] [10767:6640]Q3[68:82dd] [5523:f880]Q3[68:82dd]
+LOST 0 laps 14 [(-141, 35), (-131, 37)] :: [153:0db5]Q33[392:c9ad]Q3[68:82dd] [225:e0bd]Q33[352:abe9]Q3[68:82dd] [153:0db5]Q13[216:27e5]Q16[392:c9ad]Q3[68:82dd] [225:e0bd]Q13[854:8198]Q15[352:abe9]Q3[68:82dd] [153:0db5]Q13[296:c97d]Q14[392:c9ad]Q3[68:82dd] [225:e0bd]Q13[3894:1838]Q13[352:abe9]Q3[68:82dd] [3303:d310]Q12[392:c9ad]Q3[68:82dd] [7881:03a1]Q11[352:abe9]Q3[68:82dd] [1655:6780]Q10[392:c9ad]Q3[68:82dd] [9677:93c5]Q9[352:abe9]Q3[68:82dd] [5131:9580]Q8[392:c9ad]Q3[68:82dd] [3781:aa19]Q7[352:abe9]Q3[68:82dd] [3763:d5fc]Q6[392:c9ad]Q3[68:82dd] [2277:2959]Q5[352:abe9]Q3[68:82dd]
+SUMMARY seconds 15 done 18432 of 18432 {"changed squares met, corner as before in the end": 3716, "changed squares never met": 3045, "lost after 000s laps": 11557, "lost after 010s laps": 114, "runs": 18432}
