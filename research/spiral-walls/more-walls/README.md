@@ -1,7 +1,7 @@
 # More periodic walls, and corners between them
 
 Continues [`../forward/`](../forward/README.md), which listed twelve one-lap walls of up to 48 steps and the two families of data walls.
-Nothing here is proved in Lean and the search programs are not verified. **No finite start follows from this.**
+Nothing here is proved in Lean (there is a paper proof for the walls made of `B` and `X_k`) and the search programs are not verified. **No finite start follows from this.**
 
 ## New walls
 
@@ -20,8 +20,24 @@ Nothing here is proved in Lean and the search programs are not verified. **No fi
 `check_walls.py` shares no code with the searches. It lays 60 laps of each wall on top of each other and finds no conflict, for `X_0` to `X_3`,
 32/32, 36/36/56 and, as a control, `V`. A word with one pair of turns exchanged is rejected.
 
-Mixed walls of `X_k` and `B = LRRL` turned up too (56, 60 and 68 steps below). It looks as if all these pieces can be mixed freely, as the known
-family `X_0`, `B` can. That is a guess, not proved.
+Mixed walls of `X_k` and `B = LRRL` turned up too (56, 60 and 68 steps below). All these pieces can be mixed freely, as the known family
+`X_0`, `B` can: see below.
+
+## Any row of `B` and `X_k` is a wall
+
+[`PROOF.md`](PROOF.md) has a paper proof: for every two-way infinite row of pieces from `B`, `X_0`, `X_1`, `X_2`, ... there is a board, white outside,
+on which the ant walks along the row, makes exactly the turns of the pieces, and leaves the same board moved one square left and one up. So the next lap does the same,
+forever. Different rows give different boards, so the row can be read back. For `B` and `X_0` alone this is `DataWalls.lean`; **the general statement is not
+checked by Lean**. It was written by one AI agent and read by another.
+
+The idea: `X_k` for larger `k` only has more copies of the same middle column, and two neighbours share only one column, always in the same way. So only 34 cases
+of five neighbouring columns are left.
+
+* `check_tables.py` checks these tables, and `X_0` to `X_20` one by one.
+* `test_plain_ant.py` runs a plain ant for 25 laps on 25 random rows of 40 pieces with k up to 8.
+* `check_mix.py` shares no code with them: 150 random rows of 40 pieces, k up to 12, 30 laps each, no conflict. With one turn changed there is one.
+
+The wall is infinite to both sides. For a finite start it would have to be bent into a closed spiral, and no convex corner is known for it.
 
 ## What was exhausted
 
@@ -74,5 +90,8 @@ These are random searches. They do not show that there is no corner.
     ./repair2 E52 E4 concave 300 3 18 most=14 laps=30   # seconds, threads, seed
     PYTHONUTF8=1 python verify_corner.py E52 E4 concave 6,1 "-1,0" 60
     PYTHONUTF8=1 python check_walls.py
+    PYTHONUTF8=1 python check_tables.py                 # the next three take seconds
+    PYTHONUTF8=1 python test_plain_ant.py
+    PYTHONUTF8=1 python check_mix.py
 
 Written with AI agents (Gemini, Claude).
