@@ -7,7 +7,7 @@
 // Usage: repair CORNERS SECONDS THREADS SEED [concave|convex|both [SQUARES [late]]] > LOG   SQUARES: most squares changed in one trial (9)      CORNERS: lines "NAME concave|convex WORD..." (words of successive laps)
 use std::{collections::{HashMap,BTreeMap},env,fs,sync::{Mutex,atomic::{AtomicU64,Ordering::*}},time::Instant};
 const VS:&str="RRRLRLLLLRRRRLRLLLLRLRRRRLLLLRLR"; const S:i32=2400; const O:i32=S/2; const DX:[i32;4]=[0,1,0,-1]; const DY:[i32;4]=[1,0,-1,0];
-const KP:i32=20; const M0:i32=20;
+const NEAR:i32=250; /* first visits this close to the corner count */ const KP:i32=20; const M0:i32=20;
 fn b(s:&str)->Vec<u8>{s.bytes().map(|c|(c==b'L') as u8).collect()}
 fn st(w:&[u8])->String{w.iter().map(|c|if *c==1{'L'}else{'R'}).collect()}
 fn at(x:i32,y:i32)->usize{((y+O)*S+x+O) as usize}
@@ -38,7 +38,7 @@ impl W{
  fn undo(&mut self){while let Some((i,v))=self.log.pop(){self.g[i as usize]=v}}
  // one lap; false: lost
  fn lap(&mut self,m:i32,r:&mut Res,words:usize)->bool{ let(mut x,mut y)=self.start(m); let mut h=0usize; self.w.clear();self.p.clear(); let(cx,cy)=self.mark(m); let mut n=0usize; let mut done=false;
-  while !done{ let i=at(x,y); let c0=self.g[i]; let c=if n<96{self.v[n&31]}else{c0}; if self.seen[i]<self.ep{ self.seen[i]=self.ep; if n>=96&&(x-cx).abs()<70&&(y-cy).abs()<70||self.f.contains(&i){r.fresh.push((x,y,r.time+n as u64,m))} }
+  while !done{ let i=at(x,y); let c0=self.g[i]; let c=if n<96{self.v[n&31]}else{c0}; if self.seen[i]<self.ep{ self.seen[i]=self.ep; if n>=96&&(x-cx).abs()<NEAR&&(y-cy).abs()<NEAR||self.f.contains(&i){r.fresh.push((x,y,r.time+n as u64,m))} }
    self.log.push((i as u32,c)); self.g[i]=c^1; self.w.push(c); self.p.push((x as i16,y as i16)); h=(h+if c==1{3}else{1})&3;x+=DX[h];y+=DY[h]; n+=1;
    if n&31==0||self.past(y,m){ if self.past(y,m)&&n>=96{ // the lap ends if the ant is on the clean second wall
       let w=&self.w; let e=n; if (0..32).any(|s|(0..64).all(|q|w[e-64+q]==self.v[(q+s)&31])){done=true} else if n&511==0&&n>30000{r.time+=n as u64;r.dead=true;return false} }

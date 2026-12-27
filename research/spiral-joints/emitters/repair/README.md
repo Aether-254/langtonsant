@@ -60,6 +60,18 @@ or `SLOW`. The longest wait is 15 laps. Lost runs were not followed further.
 the longest waits for `K 3` to `K 8` were 9, 9, 11, 10, 11 and 15 laps. This suggests that long waits come from the size of the corner. It is a small
 sample, not a proof.
 
+## Long corners
+
+`corners_long.txt` has 95 corners made longer with copies of the 30-turn piece `Q`: `K 6` to `K 40`, and 21 two-lap convex corners with 6, 12, 20 or 30 more copies.
+The program now counts first visits up to 250 squares from the corner instead of 70.
+
+* `results/convex_long_late.log` (mode `late`, 45 minutes, 3 threads, 8,162,120 trials): all 1,756 reported runs are `LOST`, none is `ODD` or `SLOW`. The longest wait is
+  22 laps, against 15 before. Nearly all runs that waited 18 laps or more start from a corner with 30 extra copies of `Q`, the longest in the list.
+* `results/convex_long.log` (60 minutes, 3 threads, 11,962,842 trials, up to 24 changed squares): no `INTEREST`, `ODD` or `RISE`, and no new corner. All regular
+  ends repeat after 1 or 2 laps.
+
+So longer corners stay irregular for longer, but no emitter turned up.
+
 This is a random search with a program that is not verified. It does not show that there is no emitter.
 
 ## Running
@@ -72,6 +84,8 @@ This is a random search with a program that is not verified. It does not show th
     ./repair corners_2.txt 5400 6 51 convex 12 late > convex_late.log
     ./repair corners_2.txt 5400 6 61 convex 12 > convex_3.log
     ./repair corners_2.txt 5400 5 71 convex 60 block > convex_block.log
+    ./repair corners_long.txt 2700 3 81 convex 12 late > convex_long_late.log
+    ./repair corners_long.txt 3600 3 91 convex 24 > convex_long.log
     PYTHONUTF8=1 python check.py convex.log concave.log
 
 The number after `convex` or `concave` sets how many squares one trial may change (9 if left out). With `block` as
