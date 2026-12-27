@@ -197,6 +197,18 @@ as the joint leaves nothing behind and fits the window. It makes the search abou
 
 Controls: the program finds the 44/76 joint and the pairs 88/152 and 120/120 in `V`, and nothing else flat.
 
+### All speeds in larger windows (`forward2.rs`)
+
+`forward2.rs` is `forward.rs` with one addition. A trial whose picture never repeats is followed for 72 more laps, and its turning word is cut into pieces between runs of
+`V`. So two pieces that drift apart are recognised, and the speed of each is printed. This settles the "unresolved" cases above that were looked at again: the 1,605
+for `dy` = -1 are a standing joint (93 steps in both laps) and a step of 45/117 steps that run away from each other.
+
+Every content of 4 columns, rows +1..-3, for `dy` = -8 to 8, and 6 million random contents of 12 columns, rows +4..-4, for each `dy` from -8 to 11 and each possible `dx`:
+382,606,336 trials, 60 laps each. **All pieces, single or in pairs, have speed 0, +2 or -2 columns per lap.** All 37,701 unresolved cases are pairs that
+separate; none stays irregular. Summary: `results/forward2_speeds.txt`.
+
+New up-steps, all moving against the ant: `U5` (repeats every lap; the other joints and steps in `cases.txt` for `V` need two), `U8` and `U11`. `verify_mover.py` confirms the three.
+
 ## 4. Limits
 
 * The programs are not verified. `forward.rs` gives up on a trial if the ant reads more than 14 rows below the top of the wall ("deep-read" in the
