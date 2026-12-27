@@ -21,7 +21,8 @@ back, moved by `s` columns. Negative = in the ant's direction.
   (six kinds seen, five of them checked twice) and the 4-step wall (one kind). The border between a 24-step wall and the wall of three lines moves too.
   No corners are known for these walls, so this gives no finite start.
 * A conservation law mod 4 explains why the 44/76 joint cannot simply start to move.
-* In all collisions tried (moving step against standing joint, step against step) the wall broke.
+* In the first collisions tried (moving step against standing joint, step against step) the wall always broke. Later two pairs of steps were found that merge into
+  one step (section 3).
 
 ## 1. The column law
 
@@ -208,6 +209,32 @@ Every content of 4 columns, rows +1..-3, for `dy` = -8 to 8, and 6 million rando
 separate; none stays irregular. Summary: `results/forward2_speeds.txt`.
 
 New up-steps, all moving against the ant: `U5` (repeats every lap; the other joints and steps in `cases.txt` for `V` need two), `U8` and `U11`. `verify_mover.py` confirms the three.
+
+### Collisions of two pieces (`collide2.rs`, `collide_deep.rs`)
+
+`pieces.txt` lists 40 joints and steps from the sweep. They give 272 pairs that run into each other. Each pair was tried at 16 distances and 2 phases with
+nothing else changed, then at random with 1 to 9 squares changed near and between the two pieces.
+
+* **Two steps can merge into one** without any help, and the wall stays whole. `U11` + `D4` becomes `U7` in all 32 settings. `U5` + `D4` becomes a step up by one row that
+  repeats every lap, in 16 of the 32 settings; in the others the wall is lost. All other pairs lose the wall or go too deep when nothing is changed.
+* With changed squares there are a few more outcomes, all rare: two steps leave one standing joint (`U7` with a step down by 7), two steps become a step down, a standing joint
+  and a step end up with the step on the other side, or two steps run apart. The changed squares lie next to the pieces, so we cannot say that pieces went through each other.
+* **Never more than two pieces were left.** An emitter, or anything else that makes pieces, would need that.
+
+| log | trials | pairs | followed down to |
+|---|---:|---:|---|
+| `results/collide2_long.txt` | 413,674,497 | 168 | 14 rows |
+| `results/collide2.txt` | 62,518,266 | 272 | 14 rows |
+| `results/collide_deep.txt` | 138,609,571 | 272 | 70 rows |
+
+In about one trial in six the ant goes deeper than the program follows. This hardly changes between 14 and 70 rows, so most of these runs probably leave the wall for good,
+but they were not followed.
+
+`results/collide2_long.txt` was made before two errors were found. 13 pieces could not be set up, because their picture was cut off at the bottom. And a wall word cut off
+at the end of a lap was counted as a piece (15 or 17 steps), so its 549,349 cases of "speeds 2 2" and 4 of "-2 -2" are single pieces.
+
+`verify_collide.py` replays, with the separate simulator, `U5` + `D4` at six distances and the logged example of every outcome with changed squares. One line of `results/collide_deep.txt` ("speeds 0") does not
+replay, because that log keeps only 14 rows of the picture; `results/collide_deep_example.txt` has the same start with 70 rows and does. The program now logs 70 rows.
 
 ## 4. Limits
 

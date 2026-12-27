@@ -1,0 +1,49 @@
+PIECE p0 dx 3 dy -1 period 2 drift -4 width 19
+PIECE p1 dx 2 dy -2 period 2 drift -4 width 24
+PIECE p2 dx 2 dy -2 period 2 drift -4 width 28
+PIECE p3 dx 2 dy -2 period 2 drift -4 width 28
+PIECE p4 dx 2 dy -2 period 2 drift -4 width 34
+PIECE p5 dx 2 dy -2 period 2 drift -4 width 34
+PIECE p6 dx 1 dy -3 period 2 drift -4 width 29
+PIECE p7 dx 1 dy -3 period 2 drift -4 width 35
+PIECE p8 dx 1 dy -3 period 2 drift -4 width 35
+PIECE p9 dx 0 dy -4 period 2 drift -4 width 21
+PIECE p10 dx 1 dy -5 period 2 drift -4 width 23
+PIECE p11 dx 3 dy -5 period 2 drift -4 width 25
+PIECE p12 dx 3 dy -5 period 2 drift -4 width 23
+PIECE p13 dx 3 dy -5 period 2 drift -4 width 29
+PIECE p14 dx 3 dy -5 period 2 drift -4 width 29
+PIECE p15 dx 3 dy -5 period 2 drift -4 width 32
+PIECE p16 dx 3 dy -5 period 2 drift -4 width 32
+PIECE p17 dx 0 dy -6 period 2 drift -4 width 21
+PIECE p18 dx 0 dy -6 period 2 drift -4 width 22
+PIECE p19 dx 0 dy -6 period 2 drift -4 width 28
+PIECE p20 dx 0 dy -6 period 2 drift -4 width 26
+PIECE p21 dx 0 dy -6 period 2 drift -4 width 30
+PIECE p22 dx 0 dy -6 period 2 drift -4 width 32
+PIECE p23 dx 2 dy -6 period 2 drift -4 width 32
+PIECE p24 dx 2 dy -6 period 2 drift -4 width 37
+PIECE p25 dx 2 dy -6 period 2 drift -4 width 38
+PIECE p26 dx 3 dy -7 period 2 drift -4 width 25
+PIECE p27 dx 3 dy -7 period 2 drift -4 width 30
+PIECE p28 dx 0 dy 0 period 2 drift 0 width 12
+PIECE p29 dx 0 dy 0 period 2 drift 0 width 14
+PIECE p30 dx 2 dy 0 period 2 drift 0 width 6
+PIECE p31 dx 3 dy 7 period 2 drift 4 width 26
+PIECE p32 dx 2 dy -2 period 2 drift -4 width 38
+PIECE p33 dx 1 dy -3 period 2 drift -4 width 39
+PIECE p34 dx 1 dy -3 period 2 drift -4 width 39
+PIECE p35 dx 1 dy -3 period 2 drift -4 width 37
+PIECE p36 dx 0 dy 0 period 2 drift 0 width 18
+PIECE p37 dx 3 dy 11 period 2 drift 4 width 30
+PIECE p38 dx 3 dy 5 period 1 drift 2 width 27
+PIECE p39 dx 2 dy 8 period 2 drift 4 width 28
+PAIRS 272
+3 x 1 pieces, speeds 0 :: p31 then p26 gap 0 late 0 flips [(-66, -5), (-72, -4), (-72, -4), (-73, -8), (-69, -5), (-75, -4)] -> period 2: [108, 108] moves 0 BOARD left 3 0 right 1 from -94 columns [8192, 28672, 28672, 8192, 8192, 28672, 28672, 8192, 8193, 28672, 28677, 8192, 8209, 28676, 28764, 8193, 8470, 28744, 30153, 9243, 14191, 332, 48668, 58160, 18928, 12608, 224, 224, 576, 64, 224, 336, 280, 6292, 15398, 23397, 19081, 10329, 8866, 29206, 31528, 10245, 9386, 32545, 28850, 8320, 8266, 28914, 28683, 8200, 8196, 28687, 28672, 8192, 8192, 28672]
+51443 x 1 pieces, speeds 2 :: p37 then p9 gap 0 late 0 flips [] -> period 2: [103, 183] moves 4 BOARD left 3 7 right 0 from 0 columns []
+3 x 2 pieces, speeds 0 -2 :: p30 then p0 gap 0 late 0 flips [(-59, -6), (-60, -2), (-74, -2), (-65, -2), (-70, -4), (-67, -4)] -> period 2: [93, 93] moves 0 | [45, 117] moves -4 BOARD left 1 -1 right 0 from -74 columns [11878, 9011, 10239, 6143, 5939, 15974, 14336, 5120, 4096, 10240, 21504, 17920, 9472, 2432, 18752, 29280, 8656, 9176, 29652, 29110, 8989, 8253, 28733, 28699, 8241, 8195, 28675, 28673, 8195]
+2 x 2 pieces, speeds 2 -2 :: p31 then p9 gap 0 late 0 flips [(-77, -8), (-76, -2), (-73, -2), (-72, -5), (-61, -5), (-62, -3), (-71, -1)] -> period 2: [103, 183] moves 4 | [107, 219] moves -4 BOARD left 3 3 right 0 from -98 columns [65536, 229376, 229376, 65536, 65536, 229376, 229378, 65536, 65544, 229378, 229422, 65536, 65675, 229412, 230116, 65549, 67767, 229958, 241230, 65752, 113528, 2080, 385248, 465280, 151424, 100864, 1280, 9984, 512, 512, 1792, 1792, 6656, 12800, 23296, 18688, 8256, 2112, 23056, 30352, 8324, 8900, 29185, 28969, 9160, 8236, 28704, 28690, 8252, 8194, 28674, 28673, 8195]
+32 x PAIR p37 + p9 nothing changed: period 2: [103, 183] moves 4 :: 
+16 x PAIR p38 + p9 nothing changed: period 1: [115] moves 2 :: 
+11157095 x too deep :: 
+51309720 x wall lost :: 
