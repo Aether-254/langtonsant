@@ -1,0 +1,8 @@
+long laps=7 pair=1922 [B B X0 X0 @-11 | B B B B B B B X0 @-10] flips=1,3 steps=[195, 215, 559, 583, 483, 1387, 723]
+SUMMARY X 8 1 show=7 | pairs 2401 done 2401 cut short 0 | steps=171959189 secs=40 | ends: outside=0 too-long=32863 lost-on-B=45991 back-on-A=105917 survived=0 | laps [75318, 76137, 25828, 6033, 1349, 98, 7, 1]
+long laps=8 pair=298 [B B B X1 @-10 | B B B B X0 B X0 @-11] flips=-1,-2 -2,-6 steps=[177, 265, 1033, 193, 1297, 1381, 845, 333]
+long laps=9 pair=1646 [B B B B B X0 @-11 | B B B B B B B X0 @-10] flips=3,-2 -3,-7 steps=[167, 211, 1271, 331, 291, 307, 191, 935, 567]
+SUMMARY X 8 2 | pairs 2401 done 2401 cut short 0 | steps=9640871416 secs=55 | ends: outside=0 too-long=2986329 lost-on-B=3106922 back-on-A=4274248 survived=0 | laps [2874546, 4359487, 2335907, 636317, 144235, 16017, 903, 85, 1, 1]
+long laps=10 pair=2267 [B X1 B X0 @-11 | B B B B B B B X0 @-10] flips=2,1 -2,-2 -14,-7 steps=[183, 215, 343, 507, 1035, 299, 1103, 655, 411, 1239]
+SUMMARY X 8 3 show=10 | pairs 2401 done 2401 cut short 0 | steps=583266033323 secs=1601 | ends: outside=1 too-long=254941194 lost-on-B=185364048 back-on-A=208243435 survived=0 | laps [140487735, 265190044, 175586107, 53448940, 12133146, 1559008, 133602, 9427, 580, 88, 1]
+SUMMARY X 8 2 gain=1 gainfrom=5 cap=1000000 show=14 | pairs 2401 done 2401 cut short 21 | steps=22266245565 secs=99 | ends: outside=0 too-long=25188164 lost-on-B=6727165 back-on-A=8601010 survived=0 | laps [2857052, 4331631, 2316360, 627736, 138640, 426715, 1371432, 6414487, 8936531, 7856759, 2803377, 1371144, 1053678, 10797]

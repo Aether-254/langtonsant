@@ -75,12 +75,35 @@ A longer and wider run (`results/corners_3.log`: up to 24 changed squares, also 
 `X_1` (149 million runs), `E4` to `X_1` (221 million), `X_1` to `E4` (128 million), `X_1` to `X_0` (52 million). None kept going for more than 11 laps. Its control,
 `V` to `V`, found a convex corner that repeats every 2 laps in 5 minutes. `X_2` to `X_1` was stopped by the self-test and not searched.
 
+### Few flips, any row of pieces (`mixtree.rs`)
+
+The corner moves by (+1, +1) per lap. The incoming wall moves by (-1, +1), so its old pieces fall behind by 2 columns per lap and the corner has to make 2 new columns.
+The outgoing wall moves by (+1, +1), like the corner, so its pieces keep their distance. Either way pieces far from the corner do not matter to a corner of bounded size, and
+only the pieces next to it have to be listed. `mixtree.rs` does this for rows of `B`, `X_0`, `X_1`, `X_2`: all rows within 8 to 10 columns of the corner, 2401 pairs
+(incoming | outgoing) after leaving out equal boards and pairs with the wrong parity. The rest of both walls is `B`. For each pair it flips up to `k` squares. As in
+[`../convex/tree.rs`](../convex/README.md) a square gets its colour when the ant first reads it. Nothing is repaired between laps, and the corner may leave joints on the outgoing wall.
+
+| flips | cases run | most laps | cases with 6 laps or more |
+|---|---:|---:|---:|
+| up to 1 | 184,771 | 7 | 8 |
+| up to 2 | 10,367,499 | 9 | 990 |
+| up to 3 | 648,548,678 | 10 | 143,698 |
+| up to 2, and one more for every lap from the 5th on | 40,516,339 | 13 | not comparable |
+
+All pairs were finished in the first three rows; in the last one 21 pairs were cut at a million cases. **No corner was found.**
+
+Control: for `V` (mirrored) 3 flips give five starts that last all 40 laps, in 4 seconds. `check_mixtree.py`, a plain ant that shares no code, runs these five for 60 laps (two laps later
+a lap is always 64 steps longer, as it should be) and gets the same lap lengths for the longest runs of the first three rows. With one flip left out the five starts are lost after 3 laps at most.
+
+Limits: a flip lies less than 8 squares inside and at most 3 outside of the clean corner, or under both walls (5 to 39 rows deep). A lap may take about 1000 turns more than a straight one; 254,941,194 of
+the cases with 3 flips ended because a lap was longer. `X_3` and longer pieces next to the corner were not tried. The program is not verified.
+
 Not searched: `X_1 B` (its start fails the self-test of the program) and the wall 36/36/56. In the first log the self-test also stopped 32/32 with
 the first lap first (`W32a`). The test strip was too short, the wall is fine; `results/corners_2.log` has these pairs. `X_k` and `V` cannot meet
 in a corner: seen from the ant they have the wall on different sides (`arithmetic.py`, which also lists after how many laps a corner can repeat at the
 earliest; 4 for `X_1` to `X_1`, 8 for 32/32 to `V`. This arithmetic was not checked separately).
 
-These are random searches. They do not show that there is no corner.
+Except for `mixtree.rs` these are random searches. None of this shows that there is no corner.
 
 Concave corners cannot be run backwards to get a convex one for `X_k` on a white outside, see [`../reverse/`](../reverse/README.md).
 
@@ -91,6 +114,9 @@ Concave corners cannot be run backwards to get a convex one for `X_k` on a white
     ./board_census 4 6 0 1 3                            # period, depth, least rise, variants, most laps
     ./repair2 E52 E4 concave 300 3 18 most=14 laps=30   # seconds, threads, seed
     PYTHONUTF8=1 python verify_corner.py E52 E4 concave 6,1 "-1,0" 60
+    ./mixtree X 8 3 show=10                             # depth, flips; 27 minutes on 5 threads
+    ./mixtree V 8 3 mir=1 t=-2                          # control, 4 seconds
+    PYTHONUTF8=1 python check_mixtree.py results/mixtree_X.log 4
     PYTHONUTF8=1 python check_walls.py
     PYTHONUTF8=1 python check_tables.py                 # the next three take seconds
     PYTHONUTF8=1 python test_plain_ant.py
