@@ -82,6 +82,8 @@ earliest; 4 for `X_1` to `X_1`, 8 for 32/32 to `V`. This arithmetic was not chec
 
 These are random searches. They do not show that there is no corner.
 
+Concave corners cannot be run backwards to get a convex one for `X_k` on a white outside, see [`../reverse/`](../reverse/README.md).
+
 ## Running
 
     rustc -O -C target-cpu=native m1_search.rs          # same for the other programs

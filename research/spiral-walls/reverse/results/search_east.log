@@ -1,0 +1,30 @@
+
+>>> repair_white.exe E4 E4 concave 90 1 11 most=18 box=16 laps=32 long=64 want_white=1
+FOUND E4 E4 concave per=Some(1) trail_band=Some((1, 1, 1)) score=21 laps=64 free=63 ph=0,1 flip=-14,0 -7,0 -5,-1 0,2 -1,11 14,-3 -8,5 -14,-2 0,9 -7,13 -1,-14 0,1 0,7 6,-1 0,-1 10,-1 0,8 8,0
+SUMMARY E4 E4 concave secs=90.0 climbs=21560 runs=2237412 best_laps=64 best_free=64 surv=3676 uniq=1 min_trail_score=21 white_hits=0
+>>> repair_white.exe E48 E4 concave 90 1 12 most=18 box=16 laps=32 long=64 want_white=1
+FOUND E48 E4 concave per=Some(1) trail_band=Some((1, 4, 4)) score=84 laps=64 free=63 ph=2,1 flip=-9,6 -8,3 -7,4 -7,5 -7,6 -7,7 -6,3 0,-14 1,-14 0,-15 2,-13 6,-15 3,0 1,-4 -1,9 -1,7
+FOUND E48 E4 concave per=Some(1) trail_band=Some((1, 4, 4)) score=84 laps=64 free=63 ph=0,1 flip=-1,-14 -15,-11 -11,5 14,-6 15,-5 -3,-1 4,-5 2,-15 3,-15 -9,-1 1,-8 12,-10 -6,-11 1,-2 -2,7 -1,-11 -9,-5
+FOUND E48 E4 concave per=Some(1) trail_band=Some((1, 4, 4)) score=84 laps=64 free=61 ph=0,1 flip=-1,-14 4,-3 -8,0 -5,-9 12,-5 11,-8 7,-8 -4,-5 10,0 -1,9 -4,2 -6,-12 -4,-12
+FOUND E48 E4 concave per=Some(1) trail_band=Some((1, 4, 4)) score=84 laps=64 free=62 ph=0,1 flip=7,-5 14,-8 -6,12 -1,-14 -1,-15 0,-14 -12,-3 -14,-6 -15,2 -14,1 -10,2 -3,-1 8,-5 5,-1 2,0 -13,1 9,-6 -3,1
+FOUND E48 E4 concave per=Some(1) trail_band=Some((1, 4, 4)) score=84 laps=64 free=62 ph=2,1 flip=2,-12 0,-9 -9,-12 5,-11 5,-3 4,0 7,-15 -7,-14 7,-13 11,-15 -12,-7 -4,-4 -2,-12 -2,-15 3,0 0,-3
+FOUND E48 E4 concave per=Some(1) trail_band=Some((1, 4, 4)) score=74 laps=64 free=61 ph=2,1 flip=-11,3 12,-2 9,-1 -4,14 13,-4 13,-1 12,-11 7,-1 9,-5 3,-1 7,-5 13,0 4,-3 11,-1 -14,0 -13,1 14,-5 -10,-3
+FOUND E48 E4 concave per=Some(1) trail_band=Some((1, 4, 4)) score=83 laps=64 free=62 ph=2,1 flip=7,-1 -5,-11 -5,3 6,-14 -1,-14 -11,-6 11,-3 14,-5 10,-8 4,-2 6,-8 -1,0 -1,15 5,-11 8,-7 0,-4 11,-6 13,-11
+SUMMARY E48 E4 concave secs=90.0 climbs=20367 runs=2525318 best_laps=64 best_free=64 surv=573 uniq=7 min_trail_score=74 white_hits=0
+>>> repair_white.exe E4 E48 concave 90 1 13 most=18 box=16 laps=32 long=64 want_white=1
+SUMMARY E4 E48 concave secs=90.0 climbs=74240 runs=4533359 best_laps=6 best_free=4 surv=0 uniq=0 min_trail_score=-1 white_hits=0
+>>> repair_white.exe E48 E48 concave 90 1 14 most=18 box=16 laps=32 long=64 want_white=1
+SUMMARY E48 E48 concave secs=90.0 climbs=65625 runs=4167289 best_laps=5 best_free=3 surv=0 uniq=0 min_trail_score=-1 white_hits=0
+>>> repair_white.exe W36a E4 concave 75 1 15 most=18 box=16 laps=36 long=72 want_white=1
+SUMMARY W36a E4 concave secs=75.0 climbs=17905 runs=2039023 best_laps=12 best_free=6 surv=0 uniq=0 min_trail_score=-1 white_hits=0
+>>> repair_white.exe W36b E4 concave 75 1 16 most=18 box=16 laps=36 long=72 want_white=1
+SUMMARY W36b E4 concave secs=75.0 climbs=17077 runs=2140364 best_laps=11 best_free=5 surv=0 uniq=0 min_trail_score=-1 white_hits=0
+>>> repair_white.exe W36c E4 concave 75 1 17 most=18 box=16 laps=36 long=72 want_white=1
+SUMMARY W36c E4 concave secs=75.0 climbs=17600 runs=2228908 best_laps=13 best_free=6 surv=0 uniq=0 min_trail_score=-1 white_hits=0
+>>> repair_white.exe E4 W36a concave 45 1 18 most=18 box=16 laps=36 long=72 want_white=1
+SUMMARY E4 W36a concave secs=45.0 climbs=24163 runs=1920623 best_laps=5 best_free=2 surv=0 uniq=0 min_trail_score=-1 white_hits=0
+>>> repair_white.exe E4 W36b concave 45 1 19 most=18 box=16 laps=36 long=72 want_white=1
+SUMMARY E4 W36b concave secs=45.0 climbs=32678 runs=2226261 best_laps=4 best_free=3 surv=0 uniq=0 min_trail_score=-1 white_hits=0
+>>> repair_white.exe E4 W36c concave 45 1 20 most=18 box=16 laps=36 long=72 want_white=1
+SUMMARY E4 W36c concave secs=45.0 climbs=42886 runs=2158270 best_laps=5 best_free=2 surv=0 uniq=0 min_trail_score=-1 white_hits=0
+=== BATCH B1 (EAST) DONE ===

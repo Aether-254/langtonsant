@@ -1,0 +1,71 @@
+
+=== BATCH D1: E4 -> E4 CONCAVE ALL-TRAILS CHECK (m=2, 3) ===
+>>> words_white.exe E4 E4 concave 14 2 0
+phA=0 trail_orbits=2: lens=[0, 0] words= | 
+phA=0 trail_orbits=2: lens=[0, 0] words= | 
+phA=0 trail_orbits=2: lens=[0, 1] words= | R
+phA=1 trail_orbits=2: lens=[0, 0] words= | 
+phA=1 trail_orbits=2: lens=[0, 0] words= | 
+phA=1 trail_orbits=2: lens=[0, 1] words= | R
+phA=1 trail_orbits=2: lens=[1, 0] words=R | 
+phA=1 trail_orbits=2: lens=[1, 0] words=R | 
+phA=1 trail_orbits=2: lens=[1, 1] words=R | R
+SUMMARY E4 E4 concave N=14 m=2 white_only=0: nodes=132074 joins=96999 corners=9 (white_trail=0)
+>>> words_white.exe E4 E4 concave 10 3 0
+phA=0 trail_orbits=3: lens=[0, 0, 0] words= |  | 
+phA=0 trail_orbits=3: lens=[0, 0, 0] words= |  | 
+phA=0 trail_orbits=3: lens=[0, 0, 1] words= |  | R
+phA=0 trail_orbits=3: lens=[0, 0, 0] words= |  | 
+phA=0 trail_orbits=3: lens=[0, 0, 0] words= |  | 
+phA=0 trail_orbits=3: lens=[0, 0, 1] words= |  | R
+phA=0 trail_orbits=3: lens=[0, 1, 0] words= | R | 
+phA=0 trail_orbits=3: lens=[0, 1, 0] words= | R | 
+phA=0 trail_orbits=3: lens=[0, 1, 1] words= | R | R
+phA=1 trail_orbits=3: lens=[0, 0, 0] words= |  | 
+phA=1 trail_orbits=3: lens=[0, 0, 0] words= |  | 
+phA=1 trail_orbits=3: lens=[0, 0, 1] words= |  | R
+phA=1 trail_orbits=3: lens=[0, 0, 0] words= |  | 
+phA=1 trail_orbits=3: lens=[0, 0, 0] words= |  | 
+phA=1 trail_orbits=3: lens=[0, 0, 1] words= |  | R
+phA=1 trail_orbits=3: lens=[0, 1, 0] words= | R | 
+phA=1 trail_orbits=3: lens=[0, 1, 0] words= | R | 
+phA=1 trail_orbits=3: lens=[0, 1, 1] words= | R | R
+phA=1 trail_orbits=3: lens=[1, 0, 0] words=R |  | 
+phA=1 trail_orbits=3: lens=[1, 0, 0] words=R |  | 
+phA=1 trail_orbits=3: lens=[1, 0, 1] words=R |  | R
+phA=1 trail_orbits=3: lens=[1, 0, 0] words=R |  | 
+phA=1 trail_orbits=3: lens=[1, 0, 0] words=R |  | 
+phA=1 trail_orbits=3: lens=[1, 0, 1] words=R |  | R
+phA=1 trail_orbits=3: lens=[1, 1, 0] words=R | R | 
+phA=1 trail_orbits=3: lens=[1, 1, 0] words=R | R | 
+phA=1 trail_orbits=3: lens=[1, 1, 1] words=R | R | R
+SUMMARY E4 E4 concave N=10 m=3 white_only=0: nodes=211004 joins=212784 corners=27 (white_trail=0)
+=== BATCH D2: ANNEALING BASIN-ESCAPE WHITE-TRAIL SEARCH (1 thread) ===
+>>> repair_anneal.exe E4 E4 concave 90 1 41 most=24 box=18 laps=32 long=64
+ANNEAL_FOUND E4 E4 per=Some(1) trail_band=Some((1, 1, 1)) score=21 ph=0,1 flip=-15,0 -1,13 -1,-16 -5,6 -9,-1 -13,7 -17,-1 -11,12 10,-7 5,-11 -8,9 -2,16 16,-2 2,-4 15,-2 -7,-4 -1,0
+ANNEAL_SUMMARY E4 E4 secs=90.0 runs=1236123 best_laps=64 surv=10610 uniq=1 min_score=21 per_gt1=0 white_hits=0
+>>> repair_anneal.exe E48 E4 concave 90 1 42 most=24 box=18 laps=32 long=64
+ANNEAL_FOUND E48 E4 per=Some(1) trail_band=Some((1, 4, 4)) score=84 ph=0,1 flip=-1,0
+ANNEAL_FOUND E48 E4 per=Some(1) trail_band=Some((1, 4, 4)) score=84 ph=2,1 flip=-5,0 -4,-3 -2,-1 -2,0 0,-3 0,-1 0,0 1,-3 1,-1
+ANNEAL_FOUND E48 E4 per=Some(1) trail_band=Some((1, 4, 4)) score=84 ph=0,1 flip=1,-8 1,-1 1,0 2,-6 2,-5 2,-3 2,0 3,-6 3,-4 3,-2 3,-1 3,0 4,-5 4,-1 -1,-17 -2,-14 -1,-16 -9,-16 -4,2 0,-2 -6,3 -10,5 -9,9 3,-9
+ANNEAL_FOUND E48 E4 per=Some(1) trail_band=Some((1, 4, 4)) score=84 ph=2,1 flip=3,-7 3,-6 4,-10 5,-9 5,-8 5,-6 6,-9 6,-8 6,-6 7,-10 7,-8 7,-7 7,-6 8,-10 8,-9 8,-7 4,-3 0,-4 10,-5 -2,-16 -5,-13 -9,-15 8,0 7,0
+ANNEAL_FOUND E48 E4 per=Some(1) trail_band=Some((1, 4, 4)) score=84 ph=0,1 flip=1,-3 5,-4 6,-5 7,-3 -1,-10 -14,-6 6,0 -5,-6 -17,-16 -3,3 -2,3 -2,-17
+ANNEAL_FOUND E48 E4 per=Some(1) trail_band=Some((1, 4, 4)) score=83 ph=2,1 flip=6,-4 8,-5 10,-6 5,-2 10,-5 11,-1 8,0 8,-1 7,-1 2,-15 13,-16
+ANNEAL_SUMMARY E48 E4 secs=90.0 runs=2053690 best_laps=64 surv=1624 uniq=6 min_score=83 per_gt1=0 white_hits=0
+>>> repair_anneal.exe L20b W16 concave 60 1 43 most=24 box=18 laps=32 long=64
+ANNEAL_FOUND L20b W16 per=Some(2) trail_band=Some((2, 8, 8)) score=84 ph=0,1 flip=2,-3 -2,-1 -16,-3 0,-1
+ANNEAL_FOUND L20b W16 per=Some(2) trail_band=Some((2, 8, 8)) score=84 ph=0,1 flip=-5,0 -5,2 -4,0 -3,1 -2,0 -1,2 0,2 1,0 -16,-4 -17,-8 0,-11 -5,3 -5,1 -3,2 -3,-7 -17,-3 -11,-5 7,-6 -17,-2 2,-7 5,-9 10,-6 -2,-17 0,-3
+ANNEAL_FOUND L20b W16 per=Some(2) trail_band=Some((2, 8, 8)) score=84 ph=0,1 flip=-3,-2 -3,-1 -2,-5 -1,-3 -1,-1 -4,-8 -4,-10
+ANNEAL_FOUND L20b W16 per=Some(2) trail_band=Some((2, 8, 8)) score=84 ph=0,1 flip=-1,-5 -1,-3 0,-5 0,-3 2,-5 2,-4 -14,-3 -2,-16 -4,-16 15,-4 17,-4 -5,-2
+ANNEAL_FOUND L20b W16 per=Some(2) trail_band=Some((2, 8, 8)) score=84 ph=0,1 flip=-6,-5 -6,-2 -6,1 -5,-4 -3,-4 -3,0 -2,0 2,-3 3,-2 10,-5 -2,-1
+ANNEAL_SUMMARY L20b W16 secs=60.0 runs=983624 best_laps=64 surv=61 uniq=5 min_score=84 per_gt1=61 white_hits=0
+>>> repair_anneal.exe W24 W16 concave 60 1 44 most=24 box=18 laps=32 long=64
+ANNEAL_FOUND W24 W16 per=Some(2) trail_band=Some((2, 4, 4)) score=42 ph=2,1 flip=-7,-4 -7,-3 -6,-3 -5,-5 -5,-2 -4,-5 -4,-3 -4,12 -7,-8 -15,-17 6,-9 16,-13 -2,-6
+ANNEAL_FOUND W24 W16 per=Some(2) trail_band=Some((2, 4, 4)) score=42 ph=0,1 flip=-5,-4 -5,-2 -5,-1 -4,-4 -4,-3 -3,-2 -3,-1 -2,-3 -2,-2 -2,-1 -1,-3 -1,-2 -1,-1 -17,-3 -16,-3 -2,-16 -2,-5 17,-14 17,-15 4,-9 13,-4 17,-16 15,-9 0,-1
+ANNEAL_FOUND W24 W16 per=Some(2) trail_band=Some((2, 4, 4)) score=42 ph=0,1 flip=-3,-2 -2,-3 -2,-1 -1,-4 -1,-3 14,-3 -3,15 -2,-17 14,-12 -2,0 -5,-17 -16,-2 -13,-2 -6,1 17,-6 14,-7 -17,1 -15,9 -14,6 16,-14 -8,-11
+ANNEAL_SUMMARY W24 W16 secs=60.0 runs=1006117 best_laps=64 surv=11 uniq=3 min_score=42 per_gt1=11 white_hits=0
+>>> repair_anneal.exe W36a E4 concave 60 1 45 most=22 box=18 laps=36 long=72
+ANNEAL_SUMMARY W36a E4 secs=60.0 runs=1406573 best_laps=11 surv=0 uniq=0 min_score=-1 per_gt1=0 white_hits=0
+>>> repair_anneal.exe W36c E4 concave 60 1 46 most=22 box=18 laps=36 long=72
+ANNEAL_SUMMARY W36c E4 secs=60.0 runs=1459309 best_laps=12 surv=0 uniq=0 min_score=-1 per_gt1=0 white_hits=0
+=== BATCH D DONE ===

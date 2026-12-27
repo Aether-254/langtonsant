@@ -1,0 +1,38 @@
+
+>>> words_white.exe E48 E4 concave 26 1 1
+SUMMARY E48 E4 concave N=26 m=1 white_only=1: nodes=17591675 joins=8786857 corners=0 (white_trail=0)
+>>> words_white.exe L20b W16 concave 26 1 1
+SUMMARY L20b W16 concave N=26 m=1 white_only=1: nodes=8348202 joins=16684162 corners=0 (white_trail=0)
+>>> words_white.exe E4 E48 concave 16 2 1
+SUMMARY E4 E48 concave N=16 m=2 white_only=1: nodes=2245877 joins=20746876 corners=0 (white_trail=0)
+>>> words_white.exe W16 L20b concave 16 2 1
+SUMMARY W16 L20b concave N=16 m=2 white_only=1: nodes=4977529 joins=21097177 corners=0 (white_trail=0)
+>>> words_white.exe W16 W24 concave 14 2 1
+SUMMARY W16 W24 concave N=14 m=2 white_only=1: nodes=2796292 joins=13950402 corners=0 (white_trail=0)
+>>> words_white.exe W24 W16 concave 14 2 1
+SUMMARY W24 W16 concave N=14 m=2 white_only=1: nodes=1651551 joins=7918363 corners=0 (white_trail=0)
+>>> words_white.exe L20a W16 concave 14 2 1
+SUMMARY L20a W16 concave N=14 m=2 white_only=1: nodes=3640836 joins=13815283 corners=0 (white_trail=0)
+>>> words_white.exe W16 L20a concave 14 2 1
+SUMMARY W16 L20a concave N=14 m=2 white_only=1: nodes=2011000 joins=8480480 corners=0 (white_trail=0)
+>>> words_white.exe E4 E4 concave 10 4 1
+SUMMARY E4 E4 concave N=10 m=4 white_only=1: nodes=1470642 joins=1684038 corners=0 (white_trail=0)
+>>> words_white.exe E4 E4 concave 12 4 1
+SUMMARY E4 E4 concave N=12 m=4 white_only=1: nodes=4781153 joins=5186748 corners=0 (white_trail=0)
+>>> back_white.exe E48 E4 concave 5 6 2000000 1
+wall 0 does not fit window (B=5, H=6): DieH at step 68
+>>> back_white.exe E48 E4 concave 5 7 2000000 1
+E48 E4 concave white=1 B=5 H=7 sigma=(-1,1) roots=20 states=2000001 queue=196205 CAP cut(B,H,C)=(385561,613846,608204) hits=0
+>>> back_white.exe E48 E4 concave 6 6 2000000 1
+wall 0 does not fit window (B=6, H=6): DieH at step 68
+>>> back_white.exe L20b W16 concave 3 10 2000000 1
+L20b W16 concave white=1 B=3 H=10 sigma=(1,1) roots=8 states=8977 queue=0 EXHAUSTED cut(B,H,C)=(3278,2077,3630) hits=0
+>>> back_white.exe L20b W16 concave 4 7 2000000 1
+L20b W16 concave white=1 B=4 H=7 sigma=(1,1) roots=8 states=43873 queue=0 EXHAUSTED cut(B,H,C)=(11281,15505,17095) hits=0
+>>> back_white.exe L20b W16 concave 4 8 2000000 1
+L20b W16 concave white=1 B=4 H=8 sigma=(1,1) roots=8 states=152848 queue=0 EXHAUSTED cut(B,H,C)=(39919,53587,59350) hits=0
+>>> back_white.exe L20b W16 concave 5 6 2000000 1
+L20b W16 concave white=1 B=5 H=6 sigma=(1,1) roots=8 states=294342 queue=0 EXHAUSTED cut(B,H,C)=(77122,103835,113393) hits=0
+>>> back_white.exe L20b W16 concave 6 5 2000000 1
+L20b W16 concave white=1 B=6 H=5 sigma=(1,1) roots=8 states=536926 queue=0 EXHAUSTED cut(B,H,C)=(97108,245264,194562) hits=0
+=== BATCH A DONE ===
