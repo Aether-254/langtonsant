@@ -1,0 +1,14 @@
+name = "Cert1"
+version = "0.1.0"
+defaultTargets = ["Cert1"]
+
+[leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[require]]
+name = "AntSurgery"
+path = "../upstream/few-squares/lean"
+
+[[lean_lib]]
+name = "Cert1"
