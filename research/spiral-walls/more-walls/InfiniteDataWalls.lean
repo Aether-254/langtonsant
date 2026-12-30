@@ -179,13 +179,15 @@ def antRun (s : AntState) : Nat → AntState
 
 /-- **Exact Ant-Word Equivalence:** If `good (s.bd u v) (vl (ev w s.x s.y s.dx s.dy) u v) = true`
     for every square `(u, v)`, then running actual Langton's ant for `w.length` steps arrives
-    at `fin w s.x s.y s.dx s.dy` with final board colors `par (s.bd u v) (vl ... u v)`. -/
+    at `fin w s.x s.y s.dx s.dy`, leaves final board colors `par (s.bd u v) (vl ... u v)`,
+    and makes the exact turn `w[t]` (i.e. reads board color `w[t]`) at every step `0 ≤ t < w.length`. -/
 theorem antRun_of_good (w : List Bool) (s : AntState)
     (hgood : ∀ u v, good (s.bd u v) (vl (ev w s.x s.y s.dx s.dy) u v) = true) :
     let p := fin w s.x s.y s.dx s.dy
     let s' := antRun s w.length
     s'.x = p.1 ∧ s'.y = p.2.1 ∧ s'.dx = p.2.2.1 ∧ s'.dy = p.2.2.2 ∧
-    ∀ u v, s'.bd u v = par (s.bd u v) (vl (ev w s.x s.y s.dx s.dy) u v) := by
+    (∀ u v, s'.bd u v = par (s.bd u v) (vl (ev w s.x s.y s.dx s.dy) u v)) ∧
+    (∀ (t : Nat) (ht : t < w.length), (antRun s t).bd (antRun s t).x (antRun s t).y = w[t]) := by
   induction w generalizing s with
   | nil =>
     simp [antRun, fin, ev, vl, par]
@@ -210,20 +212,27 @@ theorem antRun_of_good (w : List Bool) (s : AntState)
         simp only [hxy, ↓reduceIte]
         exact huv
     have hrec := ih (antStep s) hstep_good
+    have hrec_turns := hrec.2.2.2.2.2
     simp only [List.length_cons, antRun, fin]
     unfold antStep at hrec ⊢
     simp only [hb] at hrec ⊢
-    refine ⟨hrec.1, hrec.2.1, hrec.2.2.1, hrec.2.2.2.1, ?_⟩
-    intro u v
-    have hbd := hrec.2.2.2.2 u v
-    rw [hbd]
-    unfold Board.flip
-    simp only [ev, vl]
-    by_cases hxy : u = s.x ∧ v = s.y
-    · rcases hxy with ⟨rfl, rfl⟩
-      simp [par]
-    · have hne : ¬(s.x = u ∧ s.y = v) := fun ⟨h1, h2⟩ => hxy ⟨h1.symm, h2.symm⟩
-      simp [hxy, hne]
+    refine ⟨hrec.1, hrec.2.1, hrec.2.2.1, hrec.2.2.2.1, ?_, ?_⟩
+    · intro u v
+      have hbd := hrec.2.2.2.2.1 u v
+      rw [hbd]
+      unfold Board.flip
+      simp only [ev, vl]
+      by_cases hxy : u = s.x ∧ v = s.y
+      · rcases hxy with ⟨rfl, rfl⟩
+        simp [par]
+      · have hne : ¬(s.x = u ∧ s.y = v) := fun ⟨h1, h2⟩ => hxy ⟨h1.symm, h2.symm⟩
+        simp [hxy, hne]
+    · intro t ht
+      cases t with
+      | zero => exact hb
+      | succ t' =>
+        simp only [antRun, List.getElem_cons_succ]
+        exact hrec_turns t' (Nat.lt_of_succ_lt_succ ht)
 
 /-! ## 3. The Infinite Alphabet `{B} ∪ {X_k : k ∈ ℕ}` and Inductive Visit Tables -/
 
@@ -1371,7 +1380,9 @@ theorem boardAtPiece_single (c : Int → Sym) (m i0 : Int) :
     let st : AntState := { bd := boardAtPiece c m i0, x := pos c i0 - m, y := m, dx := 1, dy := 0 }
     let st' := antRun st (word (c i0)).length
     st'.x = pos c (i0 + 1) - m ∧ st'.y = m ∧ st'.dx = 1 ∧ st'.dy = 0 ∧
-    ∀ a b, st'.bd a b = boardAtPiece c m (i0 + 1) a b := by
+    (∀ a b, st'.bd a b = boardAtPiece c m (i0 + 1) a b) ∧
+    (∀ (t : Nat) (ht : t < (word (c i0)).length),
+      (antRun st t).bd (antRun st t).x (antRun st t).y = (word (c i0))[t]) := by
   intro st st'
   have hvl_eq : ∀ a b, vl (ev (word (c i0)) (pos c i0 - m) m 1 0) a b = vis c m i0 a b := by
     intro a b
@@ -1404,13 +1415,13 @@ theorem boardAtPiece_single (c : Int → Sym) (m i0 : Int) :
     simp only [Int.zero_add, fin_word] at hsh
     rw [hsh, pos_succ]
     refine Prod.ext (by omega) rfl
-  refine ⟨?_, ?_, ?_, ?_, ?_⟩
+  refine ⟨?_, ?_, ?_, ?_, ?_, hrun.2.2.2.2.2⟩
   · rw [hrun.1, hfin]
   · rw [hrun.2.1, hfin]
   · rw [hrun.2.2.1, hfin]
   · rw [hrun.2.2.2.1, hfin]
   · intro a b
-    rw [hrun.2.2.2.2 a b]
+    rw [hrun.2.2.2.2.1 a b]
     change par (boardAtPiece c m i0 a b) (vl (ev (word (c i0)) (pos c i0 - m) m 1 0) a b) =
       boardAtPiece c m (i0 + 1) a b
     rw [hvl_eq]
@@ -1452,33 +1463,62 @@ theorem antRun_add (s : AntState) (n1 n2 : Nat) :
     For EVERY `c : Int → Sym`, lap `m : Int`, starting piece `i0 : Int`, and segment length `n : Nat`,
     running actual 2D Langton's ant from `(pos c i0 - m, m)` facing East `(1, 0)` on `boardAtPiece c m i0`
     for `(segWord c i0 n).length` steps arrives at `(pos c (i0 + n) - m, m)` facing East `(1, 0)`
-    with exact board `boardAtPiece c m (i0 + n)`.
+    with exact board `boardAtPiece c m (i0 + n)`, making the exact turn `(segWord c i0 n)[t]` at every
+    intermediate step `0 ≤ t < (segWord c i0 n).length`.
     In particular, every square `(a, b)` in the interior (`pos c i0 - m ≤ a < pos c (i0 + n) - m - 1`)
     transitions from `wall c m a b` to `wall c (m + 1) a b = wall c m (a + 1) (b - 1)`. -/
 theorem antRun_segment (c : Int → Sym) (m i0 : Int) (n : Nat) :
     let st : AntState := { bd := boardAtPiece c m i0, x := pos c i0 - m, y := m, dx := 1, dy := 0 }
     let st' := antRun st (segWord c i0 n).length
     st'.x = pos c (i0 + n) - m ∧ st'.y = m ∧ st'.dx = 1 ∧ st'.dy = 0 ∧
-    ∀ a b, st'.bd a b = boardAtPiece c m (i0 + n) a b := by
+    (∀ a b, st'.bd a b = boardAtPiece c m (i0 + n) a b) ∧
+    (∀ (t : Nat) (ht : t < (segWord c i0 n).length),
+      (antRun st t).bd (antRun st t).x (antRun st t).y = (segWord c i0 n)[t]) := by
   induction n with
   | zero =>
     simp [segWord, antRun]
   | succ n ih =>
-    simp only [segWord, List.length_append, antRun_add]
-    have hmid : antRun { bd := boardAtPiece c m i0, x := pos c i0 - m, y := m, dx := 1, dy := 0 } (segWord c i0 n).length =
+    intro st st'
+    dsimp only at ih
+    rcases ih with ⟨hx, hy, hdx, hdy, hbd, hturns⟩
+    have hmid : antRun st (segWord c i0 n).length =
         { bd := boardAtPiece c m (i0 + n), x := pos c (i0 + n) - m, y := m, dx := 1, dy := 0 } := by
-      cases hs : antRun { bd := boardAtPiece c m i0, x := pos c i0 - m, y := m, dx := 1, dy := 0 } (segWord c i0 n).length
-      dsimp only at ih
-      rw [hs] at ih
-      rcases ih with ⟨hx, hy, hdx, hdy, hbd⟩
+      cases hs : antRun st (segWord c i0 n).length
+      change (antRun st (segWord c i0 n).length).x = _ at hx
+      change (antRun st (segWord c i0 n).length).y = _ at hy
+      change (antRun st (segWord c i0 n).length).dx = _ at hdx
+      change (antRun st (segWord c i0 n).length).dy = _ at hdy
+      change ∀ a b, (antRun st (segWord c i0 n).length).bd a b = _ at hbd
+      rw [hs] at hx hy hdx hdy hbd
       dsimp only at hx hy hdx hdy hbd
       subst hx; subst hy; subst hdx; subst hdy
       congr 1
       funext a b; exact hbd a b
-    rw [hmid]
     have hstep := boardAtPiece_single c m (i0 + n)
     have hidx : i0 + ((n + 1 : Nat) : Int) = (i0 + n) + 1 := by omega
-    simpa only [hidx] using hstep
+    have hst'_eq : st' = antRun
+        { bd := boardAtPiece c m (i0 + n), x := pos c (i0 + n) - m, y := m, dx := 1, dy := 0 }
+        (word (c (i0 + n))).length := by
+      change antRun st (segWord c i0 n ++ word (c (i0 + n))).length = _
+      rw [List.length_append, antRun_add, hmid]
+    refine ⟨?_, ?_, ?_, ?_, ?_, ?_⟩
+    · rw [hst'_eq, hidx]; exact hstep.1
+    · rw [hst'_eq]; exact hstep.2.1
+    · rw [hst'_eq]; exact hstep.2.2.1
+    · rw [hst'_eq]; exact hstep.2.2.2.1
+    · rw [hst'_eq, hidx]; exact hstep.2.2.2.2.1
+    · intro t ht
+      simp only [segWord] at ht ⊢
+      by_cases hlt : t < (segWord c i0 n).length
+      · rw [List.getElem_append_left hlt]
+        exact hturns t hlt
+      · have hge : (segWord c i0 n).length ≤ t := by omega
+        have ht_sub : t - (segWord c i0 n).length < (word (c (i0 + n))).length := by
+          rw [List.length_append] at ht; omega
+        rw [List.getElem_append_right hge]
+        have ht_split : t = (segWord c i0 n).length + (t - (segWord c i0 n).length) := by omega
+        conv => lhs; rw [ht_split, antRun_add, hmid]
+        exact hstep.2.2.2.2.2 (t - (segWord c i0 n).length) ht_sub
 
 /-- **Exact Interior Copy Corollary:** After running `segWord c i0 n`, every column `a` strictly inside
     `[pos c i0 - m, pos c (i0 + n - 1) - m)` carries the exact `(-1, 1)`-shifted board `wall c (m + 1) a b = wall c m (a + 1) (b - 1)`. -/

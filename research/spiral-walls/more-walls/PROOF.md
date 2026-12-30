@@ -1,14 +1,13 @@
-# Paper proof: data walls over $\{B\} \cup \{X_k : k \ge 0\}$
+# Proof: data walls over $\{B\} \cup \{X_k : k \ge 0\}$
 
 ## Status Summary (Proved vs. Tested)
 
 * **Already in repo (`DataWalls.lean`)**: Lean 4 proof (`east_walls`, `east_injective`, `copying_memory`) for the two-letter sub-alphabet $\{B, X_0\}$ ($X_0 = \text{E40}$, $B = \text{E4} = \mathtt{LRRL}$).
-* **Proved in this document (paper proof, not checked by Lean)**: The full generalization to the **countably infinite alphabet** $\mathcal{A} = \{B\} \cup \{X_k : k = 0, 1, 2, \dots\}$, for **every** two-way infinite sequence $c : \mathbb{Z} \to \mathcal{A}$ and **every** lap $m \in \mathbb{Z}$, including exact trajectories, white exterior rows, $(-1, 1)$ shift per lap, finite-box pass, and injectivity (uniquely decoding $c$ from the board). Every step is proved analytically by induction on $k$ plus finite tables small enough to check by hand.
+* **Proved in Lean 4 (`InfiniteDataWalls.lean`, pure kernel, Lean 4.36.0)**: The full generalization to the **countably infinite alphabet** $\mathcal{A} = \{B\} \cup \{X_k : k = 0, 1, 2, \dots\}$, for **every** two-way infinite sequence $c : \mathbb{Z} \to \mathcal{A}$ and **every** lap $m \in \mathbb{Z}$, is formalized and kernel-checked in [`InfiniteDataWalls.lean`](InfiniteDataWalls.lean) (zero `sorry`, zero `axiom`, zero `native_decide`, zero Mathlib dependency; axioms at most `[propext, Classical.choice, Quot.sound]`). It proves exact 2D Langton's ant execution (`antRun_segment`, including final pose, final board, and every intermediate turn), white exterior (`wall_white_exterior`), exact $(-1, 1)$ shift per lap (`wall_shift`, `boardAtPiece_interior`), and global injectivity (`wall_injective`). This document gives the human-readable exposition of the same proof.
 * **Checked by separate Python programs (`check_tables.py`, `test_plain_ant.py`)**:
   * Exhaustive check of all finite tables, segment induction formulas ($k = 0 \dots 20$), all $625$ four-piece seam combinations ($k \le 3$), all $31$ reachable 5-column diagonal histories (and all $34$ length-5 paths of the 10-state 1-step Markov graph), all $7776$ five-piece forward/backward decoding contexts ($k \le 4$), and $3$ negative controls.
   * Plain-ant simulation (`test_plain_ant.py`, a plain ant on a `set` of black squares with no board edits between laps): $3$ positive controls (`E4`, `E40`, `E44`), $1$ negative control, $4$ structured extremal sequences ($k \le 8$), and $25$ random sequences of $40$ pieces each with $k \in \{0, \dots, 8\}$ over **$25$ laps** ($\ge 20$ laps).
 * **Not proved / out of scope**:
-  * **Lean compilation**: The Lean 4 formalization blueprint in Section 5 has never been compiled.
   * **Finite starts**: As in `DataWalls.lean`, all walls here are two-way infinite. No finite start of Langton's ant follows without convex corners (none are known for east walls).
 
 ---
@@ -373,9 +372,9 @@ $$\mathrm{Box}(c, m, i, i + n) := \big\{(a, b) \in \mathbb{Z}^2 : X(c, m, i) - 1
 
 ---
 
-## 5. Blueprint for a Later Lean 4 Version (`InfiniteDataWalls.lean`)
+## 5. Lean 4 Formalization Architecture (`InfiniteDataWalls.lean`)
 
-To formalize this theorem in Lean 4.36.0 using **core library only, no `native_decide`, no `sorry`**, importing `WallMemory` (and `TwelveSquareSpiral`), one does **not** need `Fam`'s uniform width bound `uh`. Instead, using the 10-state 1-step Markov graph $\mathcal{G}_{10}$ should keep every `decide +kernel` check small (words of at most 27 steps, 34 paths of length 5 for `good`). This is a plan; none of it has been run.
+The complete, self-contained pure-kernel Lean 4 formalization is in [`InfiniteDataWalls.lean`](InfiniteDataWalls.lean) (compiled and checked with Lean 4.36.0 using `-M1536 -DwarningAsError=true`, core library only, zero `sorry`, zero `axiom`, zero `native_decide`). It implements the architecture below directly without needing `Fam`'s uniform width bound `uh`: using the 10-state 1-step Markov graph $\mathcal{G}_{10}$ keeps every kernel `decide` check small (words of at most 27 steps, 34 paths of length 5 for `good`). The outline below documents the design.
 
 ### 5.1 Definitions Needed
 

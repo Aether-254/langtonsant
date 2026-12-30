@@ -1,7 +1,7 @@
 # More periodic walls, and corners between them
 
 Continues [`../forward/`](../forward/README.md), which listed twelve one-lap walls of up to 48 steps and the two families of data walls.
-Nothing here is proved in Lean (there is a paper proof for the walls made of `B` and `X_k`) and the search programs are not verified. **No finite start follows from this.**
+The infinite-alphabet wall theorem for rows of `B` and `X_k` is now proved in Lean 4 ([`InfiniteDataWalls.lean`](InfiniteDataWalls.lean), pure kernel, zero `sorry`, zero `native_decide`); the search programs and corner experiments below are not verified in Lean. **No finite start follows from this.**
 
 ## New walls
 
@@ -25,10 +25,9 @@ Mixed walls of `X_k` and `B = LRRL` turned up too (56, 60 and 68 steps below). A
 
 ## Any row of `B` and `X_k` is a wall
 
-[`PROOF.md`](PROOF.md) has a paper proof: for every two-way infinite row of pieces from `B`, `X_0`, `X_1`, `X_2`, ... there is a board, white outside,
+[`InfiniteDataWalls.lean`](InfiniteDataWalls.lean) proves this in Lean 4 (pure kernel, Lean 4.36.0, zero `sorry`, zero `axiom`, zero `native_decide`), and [`PROOF.md`](PROOF.md) gives the human-readable exposition: for every two-way infinite row of pieces from `B`, `X_0`, `X_1`, `X_2`, ... there is a board, white outside,
 on which the ant walks along the row, makes exactly the turns of the pieces, and leaves the same board moved one square left and one up. So the next lap does the same,
-forever. Different rows give different boards, so the row can be read back. For `B` and `X_0` alone this is `DataWalls.lean`; **the general statement is not
-checked by Lean**. It was written by one AI agent and read by another.
+forever. Different rows give different boards, so the row can be read back. For `B` and `X_0` alone this was `DataWalls.lean`; `InfiniteDataWalls.lean` proves the general statement for all `k : Nat`.
 
 The idea: `X_k` for larger `k` only has more copies of the same middle column, and two neighbours share only one column, always in the same way. So only 34 cases
 of five neighbouring columns are left.
